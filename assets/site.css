@@ -368,6 +368,33 @@ html[lang="sw"] .section-head h2 {
 }
 .section-head p { margin: 0; color: var(--muted); font-size: 16px; }
 
+/* free-tools:start */
+.free-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.free-card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius-md); padding: 22px 22px 20px;
+  box-shadow: var(--shadow-sm); color: var(--ink); text-decoration: none;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.free-card:hover { border-color: var(--leaf); transform: translateY(-1px); }
+.free-card:first-child { background: var(--leaf-deep); border-color: var(--leaf-deep); color: #f3f8ec; }
+.free-card h3 { margin: 0; font-size: 18px; line-height: 1.35; }
+.free-card p { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
+.free-card:first-child p { color: #cfe3cf; }
+.free-go { margin-top: auto; padding-top: 6px; font-size: 15px; font-weight: 700; color: var(--leaf); }
+.free-card:first-child .free-go { color: #f2c94c; }
+.free-go::after { content: " \2192"; }
+/* the first card grows so that 4, 5 or 6 cards always fill the rows */
+@media (min-width: 600px) {
+  .free-grid { grid-template-columns: repeat(2, 1fr); }
+  .free-card:first-child:nth-last-child(5) { grid-column: span 2; }
+}
+@media (min-width: 900px) {
+  .free-grid { grid-template-columns: repeat(3, 1fr); }
+  .free-card:first-child:nth-last-child(4) { grid-column: span 3; }
+}
+/* free-tools:end */
+
 /* ===================== Interactive WordGarden Studio (#try) ===================== */
 .studio-shell {
   background: var(--surface); border: 1px solid var(--line);

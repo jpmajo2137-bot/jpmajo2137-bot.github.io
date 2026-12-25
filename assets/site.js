@@ -1,4 +1,4 @@
-/* WordGarden official website — zero cookies, zero analytics, pure static JS */
+/* WordGarden official website — zero cookies, pure static JS; visits are counted as daily totals by wg-count.js */
 (function () {
   'use strict'
 
@@ -344,7 +344,7 @@
         dev: '개발자: 박종훈 (Joung Hun Park)',
         colApp: '앱 & 가이드',
         colLegal: '개인정보 & 지원',
-        privacyNotice: '이 웹사이트는 쿠키나 방문자 추적·분석 도구를 쓰지 않습니다.'
+        privacyNotice: '이 웹사이트는 쿠키를 쓰지 않고 방문자를 추적하지 않습니다. 방문 횟수만 날짜별 합계로 셉니다.'
       }
     },
     en: {
@@ -462,7 +462,7 @@
         dev: 'Developer: Joung Hun Park (박종훈)',
         colApp: 'App & Guides',
         colLegal: 'Privacy & Support',
-        privacyNotice: 'This website uses no cookies, no analytics, and no tracking.'
+        privacyNotice: 'No cookies and no tracking. We only count visits as daily totals.'
       }
     },
     fil: {
@@ -580,7 +580,7 @@
         dev: 'Developer: Joung Hun Park (박종훈)',
         colApp: 'App at Mga Gabay',
         colLegal: 'Privacy at Suporta',
-        privacyNotice: 'Hindi gumagamit ng cookies o analytics ang website na ito.'
+        privacyNotice: 'Walang cookies at walang tracking. Binibilang lang namin ang kabuuang bilang ng pagbisita bawat araw.'
       }
     },
     sw: {
@@ -698,7 +698,7 @@
         dev: 'Msanidi: Joung Hun Park (박종훈)',
         colApp: 'Programu na Miongozo',
         colLegal: 'Faragha na Msaada',
-        privacyNotice: 'Tovuti hii haitumii vidakuzi (cookies) wala zana za ufuatiliaji.'
+        privacyNotice: 'Hatutumii vidakuzi (cookies) wala hatufuatilii watu. Tunahesabu tu jumla ya matembeleo ya kila siku.'
       }
     },
     vi: {
@@ -816,7 +816,7 @@
         dev: 'Nhà phát triển: Joung Hun Park (박종훈)',
         colApp: 'Ứng dụng & Hướng dẫn',
         colLegal: 'Quyền riêng tư & Hỗ trợ',
-        privacyNotice: 'Trang web này không sử dụng cookie hay công cụ theo dõi.'
+        privacyNotice: 'Không dùng cookie và không theo dõi bạn. Chúng tôi chỉ đếm tổng số lượt truy cập mỗi ngày.'
       }
     }
   }
@@ -870,6 +870,45 @@
     }
     return COURSES[0]
   }
+
+  /* free-tools:start */
+  var FREE = {"ko":{"eyebrow":"무료 · 가입 없음","h2":"앱 없이 바로 해 보세요","sub":"이 웹사이트에서 바로 됩니다. 결과도 바로 나와요.","cards":[["2분 영어 단어 테스트","가짜 단어가 섞여 있어요. 내가 아는 영어 단어가 몇 개쯤인지 알려 드려요.","테스트 시작","/test/"],
+    ["14일 단어 챌린지","하루 10개씩 14일이면 140개. 빠진 날이 있어도 이어서 하면 돼요.","1일차 시작","/challenge/"],
+    ["기초 영단어 1,764개","16개 주제별 목록이에요. 뜻과 예문이 있고, PDF로도 받을 수 있어요.","목록 보기","/words/english/"],
+    ["외국인 직원과 보는 현장 한국어","366단어와 안전 포스터예요. 베트남어, 필리핀어, 영어 뜻이 있어요.","자료 보기","/eps/korea/"]]},
+   "en":{"eyebrow":"Free · no sign-up","h2":"Start here, no app needed","sub":"These free pages work right in your browser.","cards":[["2-minute Korean word test","Some of the words are fake. See how many Korean words you really know.","Start the test","/test/korean/"],
+    ["14-day word challenge","10 Korean words a day for 14 days. Miss a day? Just carry on.","Start day 1","/challenge/korean/"],
+    ["1,967 basic Korean words","Sorted into 16 topics, with example sentences and a free PDF.","See the lists","/words/korean/"],
+    ["Hangul chart and quiz","The 24 basic letters with their sounds, plus a chart to print.","Learn Hangul","/hangul/"],
+    ["Korean for work (EPS-TOPIK)","366 workplace words with a free PDF. An unofficial study list.","See the words","/eps/"]]},
+   "fil":{"eyebrow":"Libre · walang sign-up","h2":"Subukan dito, kahit wala pang app","sub":"Gumagana agad sa browser mo ang mga pahinang ito.","cards":[["2-minutong Korean word test","May mga pekeng salitang nakahalo. Alamin kung ilang salitang Korean ang alam mo.","Simulan ang test","/test/tagalog-korean/"],
+    ["2-minutong English word test","Alamin kung ilang salitang English ang alam mo.","Simulan ang test","/test/tagalog-english/"],
+    ["14-araw na word challenge","10 salitang Korean bawat araw sa loob ng 14 na araw.","Simulan ang Araw 1","/challenge/tagalog-korean/"],
+    ["1,984 salitang Korean","Nakaayos sa 16 na paksa, may mga halimbawa at libreng PDF.","Tingnan ang listahan","/words/korean-tagalog/"],
+    ["Hangul: alpabetong Korean","Ang 24 na pangunahing titik, may tunog at maikling quiz.","Matuto ng Hangul","/hangul/tagalog/"],
+    ["Korean sa trabaho (EPS-TOPIK)","366 salita para sa trabaho, may libreng PDF. Hindi opisyal na listahan.","Tingnan ang mga salita","/eps/tagalog/"]]},
+   "sw":{"eyebrow":"Bure · bila kujisajili","h2":"Anza hapa, hata bila programu","sub":"Kurasa hizi zinafanya kazi moja kwa moja kwenye kivinjari chako.","cards":[["Jaribio la Kiingereza la dakika 2","Kuna maneno ya uongo ndani yake. Jua unajua maneno mangapi ya Kiingereza.","Anza jaribio","/test/kiingereza/"],
+    ["Jaribio la Kikorea la dakika 2","Jua unajua maneno mangapi ya Kikorea.","Anza jaribio","/test/kikorea/"],
+    ["Changamoto ya siku 14","Maneno 10 ya Kiingereza kila siku kwa siku 14.","Anza siku ya 1","/challenge/kiingereza/"],
+    ["Maneno 1,764 ya Kiingereza","Katika mada 16, yenye mifano na PDF ya bure.","Tazama orodha","/words/kiingereza/"],
+    ["Hangul: alfabeti ya Kikorea","Herufi 24 za msingi na sauti zake, pamoja na maswali mafupi.","Jifunze Hangul","/hangul/kiswahili/"]]},
+   "vi":{"eyebrow":"Miễn phí · không cần đăng ký","h2":"Thử ngay, chưa cần tải ứng dụng","sub":"Các trang này dùng được ngay trên trình duyệt.","cards":[["Kiểm tra vốn từ tiếng Hàn trong 2 phút","Có vài từ giả trộn vào. Xem bạn thật sự biết bao nhiêu từ tiếng Hàn.","Bắt đầu","/test/tieng-han/"],
+    ["Kiểm tra vốn từ tiếng Anh trong 2 phút","Xem bạn biết bao nhiêu từ tiếng Anh.","Bắt đầu","/test/tieng-anh/"],
+    ["Thử thách từ vựng 14 ngày","Mỗi ngày 10 từ tiếng Hàn trong 14 ngày. Lỡ một ngày vẫn học tiếp được.","Bắt đầu ngày 1","/challenge/tieng-han/"],
+    ["3000 từ vựng tiếng Hàn","Xếp theo 16 chủ đề, có câu ví dụ và PDF miễn phí.","Xem danh sách","/words/tieng-han/"],
+    ["Bảng chữ cái tiếng Hàn","24 chữ cơ bản, có cách đọc và câu đố nhỏ.","Học Hangul","/hangul/tieng-viet/"],
+    ["Tiếng Hàn đi làm (EPS-TOPIK)","366 từ cho công việc, có PDF miễn phí. Danh sách không chính thức.","Xem từ vựng","/eps/tieng-viet/"]]}}
+  function renderFree() {
+    var f = FREE[state.lang]
+    if (!f || !$('free-grid')) return
+    $('free-eyebrow').textContent = f.eyebrow
+    $('free-h2').textContent = f.h2
+    $('free-sub').textContent = f.sub
+    $('free-grid').innerHTML = f.cards.map(function (c) {
+      return '<a class="free-card" href="' + c[3] + '?c=home"><h3>' + escapeHtml(c[0]) + '</h3><p>' + escapeHtml(c[1]) + '</p><span class="free-go">' + escapeHtml(c[2]) + '</span></a>'
+    }).join('')
+  }
+  /* free-tools:end */
 
   /* ===================== Render Language & Static Text ===================== */
   function renderLanguage() {
@@ -979,6 +1018,7 @@
     $('footer-col-legal').textContent = t.footer.colLegal
     $('footer-privacy-note').textContent = t.footer.privacyNotice
 
+    renderFree()
     renderHeroScenes()
     renderHowStages()
     renderGallery()
