@@ -571,6 +571,6 @@ function copy(){if(navigator.clipboard&&navigator.clipboard.writeText)navigator.
 button.addEventListener('click',function(){said.textContent='';ev('share');if(navigator.share)navigator.share({title:document.title,url:url}).catch(function(x){if(!x||x.name!=='AbortError')copy()});else copy()})
 button.hidden=false
 })()</script>
-<script src="/wg-count.js" defer></script>
+<script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
 </body>
 </html>
