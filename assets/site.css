@@ -384,14 +384,23 @@ html[lang="sw"] .section-head h2 {
 .free-go { margin-top: auto; padding-top: 6px; font-size: 15px; font-weight: 700; color: var(--leaf); }
 .free-card:first-child .free-go { color: #f2c94c; }
 .free-go::after { content: " \2192"; }
-/* the first card grows so that 4, 5 or 6 cards always fill the rows */
-@media (min-width: 600px) {
+/* phones: from the fifth card on only the title, so that the list stays short */
+@media (max-width: 599px) {
+  .free-grid { gap: 12px; }
+  .free-card:nth-child(n+5) { padding: 15px 22px; }
+  .free-card:nth-child(n+5) p, .free-card:nth-child(n+5) .free-go { display: none; }
+  .free-card:nth-child(n+5) h3 { display: flex; justify-content: space-between; gap: 12px; font-size: 16.5px; }
+  .free-card:nth-child(n+5) h3::after { content: "\2192"; color: var(--leaf); }
+}
+/* the first card grows so that the cards always fill the rows */
+@media (min-width: 600px) and (max-width: 899px) {
   .free-grid { grid-template-columns: repeat(2, 1fr); }
-  .free-card:first-child:nth-last-child(5) { grid-column: span 2; }
+  .free-card:first-child:nth-last-child(odd) { grid-column: span 2; }
 }
 @media (min-width: 900px) {
   .free-grid { grid-template-columns: repeat(3, 1fr); }
-  .free-card:first-child:nth-last-child(4) { grid-column: span 3; }
+  .free-card:first-child:nth-last-child(3n+1) { grid-column: span 3; }
+  .free-card:first-child:nth-last-child(3n+2) { grid-column: span 2; }
 }
 /* free-tools:end */
 

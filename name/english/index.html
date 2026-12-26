@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>이름 영문 변환기 - 한글 이름 영어로, 여권 영문 이름 표기</title>
+<meta name="description" content="한글 이름을 넣으면 로마자 표기법에 맞는 영문 이름이 바로 나와요. 여권에 쓰는 모양, 많이 쓰는 성씨 표기(Kim, Lee, Park), 붙임표 쓰는 법까지 한눈에 볼 수 있어요. 가입 없이 무료예요.">
+<link rel="canonical" href="https://wordgardenapp.com/name/english/">
+<link rel="icon" type="image/png" href="/hangul/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WordGarden">
+<meta property="og:url" content="https://wordgardenapp.com/name/english/">
+<meta property="og:title" content="이름 영문 변환기 - 한글 이름 영어로, 여권 영문 이름 표기">
+<meta property="og:description" content="한글 이름을 넣으면 로마자 표기법에 맞는 영문 이름이 바로 나와요. 여권에 쓰는 모양, 많이 쓰는 성씨 표기(Kim, Lee, Park), 붙임표 쓰는 법까지 한눈에 볼 수 있어요. 가입 없이 무료예요.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://wordgardenapp.com/name/og-ko.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="이름 영문 변환기">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://wordgardenapp.com/name/english/#page","url":"https://wordgardenapp.com/name/english/","name":"이름 영문 변환기 - 한글 이름 영어로, 여권 영문 이름 표기","description":"한글 이름을 넣으면 로마자 표기법에 맞는 영문 이름이 바로 나와요. 여권에 쓰는 모양, 많이 쓰는 성씨 표기(Kim, Lee, Park), 붙임표 쓰는 법까지 한눈에 볼 수 있어요. 가입 없이 무료예요.","inLanguage":"ko","isPartOf":{"@type":"WebSite","name":"WordGarden","url":"https://wordgardenapp.com/"},"primaryImageOfPage":"https://wordgardenapp.com/name/og-ko.png","mainEntity":{"@id":"https://wordgardenapp.com/name/english/#main"}},{"@type":"WebApplication","@id":"https://wordgardenapp.com/name/english/#main","name":"이름 영문 변환기","description":"한글 이름을 넣으면 로마자 표기법에 맞는 영문 이름이 바로 나와요. 여권에 쓰는 모양, 많이 쓰는 성씨 표기(Kim, Lee, Park), 붙임표 쓰는 법까지 한눈에 볼 수 있어요. 가입 없이 무료예요.","url":"https://wordgardenapp.com/name/english/","inLanguage":["ko","en"],"applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"author":{"@type":"Person","name":"Joung Hun Park"}}]}</script>
+<style>
+:root{--bg:#f6f2e7;--card:#fffdf7;--soft:#efe9d8;--line:#e2dac3;--ink:#1f2b22;--muted:#526155;--leaf:#26763f;--leaf-ink:#fff;--leaf-soft:#dcefd9;--sun-soft:#f9ecc7;--sun-ink:#6b4700;--rose:#b3362b;--rose-soft:#fbe1dd;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1712;--card:#15231b;--soft:#1c2e24;--line:#2a4234;--ink:#edf4ec;--muted:#9eb5a3;--leaf:#7dd28a;--leaf-ink:#0e1712;--leaf-soft:#1f3a29;--sun-soft:#3a3318;--sun-ink:#f7d979;--rose:#ff9d92;--rose-soft:#46241f;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+:lang(ko){font-family:"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--leaf);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--leaf);outline-offset:2px}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:800;color:var(--ink);text-decoration:none}
+.brand img{width:32px;height:32px;border-radius:8px}
+.langs{display:flex;flex-wrap:wrap;gap:4px}
+.langs a{display:inline-flex;align-items:center;min-height:40px;padding:0 9px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted);font-size:13.5px;font-weight:700;text-decoration:none}
+.langs a[aria-current]{background:var(--leaf);border-color:var(--leaf);color:var(--leaf-ink)}
+.crumb{margin:12px 0 0;font-size:14px;font-weight:700}
+.crumb a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none}
+h1{font-size:26px;line-height:1.25;margin:18px 0 8px;text-wrap:balance}
+.crumb+h1{margin-top:4px}
+@media (min-width:700px){h1{font-size:36px}}
+h2{font-size:21px;line-height:1.3;margin:32px 0 8px;scroll-margin-top:10px}
+h3{font-size:16px;line-height:1.35;margin:18px 0 6px}
+p{margin:0 0 10px}
+.lead{max-width:68ch;font-size:16.5px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 20px;border:2px solid var(--leaf);border-radius:999px;background:var(--leaf);color:var(--leaf-ink);font-weight:700;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--leaf)}
+.said{margin:0 0 8px;color:var(--leaf);font-weight:700;overflow-wrap:anywhere}
+.said:empty{margin:0}
+.meta{color:var(--muted);font-size:14.5px;max-width:76ch}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.i{width:22px;height:22px;fill:currentColor;flex:none}
+.spk{position:relative;flex:none;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;margin:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--leaf);cursor:pointer}
+.say{position:relative;flex:none;display:none;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--leaf);cursor:pointer}
+.voice .say{display:inline-flex}
+html:not(.js) .js-only{display:none!important}
+.note{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:15px;max-width:82ch}
+.note.warn{background:var(--rose-soft)}
+.jump,.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.chips{margin:0 0 10px;align-items:center}
+.jump a,.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:14.5px;font-weight:700;text-decoration:none;cursor:pointer}
+.chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
+.rr{color:var(--muted);font-size:14.5px}
+.scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:700}
+td[lang=ko],td [lang=ko]{font-weight:700}
+.cta{margin:30px 0 0;padding:18px 16px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.cta h2{margin:0 0 8px;font-size:19px}
+.cta p{max-width:70ch}
+.cta p:last-child{margin:0}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (min-width:560px){.links{grid-template-columns:1fr 1fr}}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;padding:8px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-weight:700;text-decoration:none}
+.links a::after{content:"→";color:var(--leaf)}
+footer{margin:28px 0 0;padding:14px 0 28px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{margin:0 0 8px}
+footer a{display:inline-block;padding:6px 0}
+/* names */
+.nf{margin:14px 0 6px;padding:14px;border:2px solid var(--leaf);border-radius:20px;background:var(--card)}
+.nf label{display:block;margin:0 0 6px;font-weight:800}
+.nf .row{display:flex;flex-wrap:wrap;gap:8px}
+.nf input[type=text]{flex:1 1 220px;min-width:0;min-height:52px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:19px;font-weight:700}
+.nf input[type=text]:focus{border-color:var(--leaf);outline:none}
+.nf .btn{flex:1 1 160px}
+.nf .chips{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.nf .chip{min-height:40px;padding:0 12px;font-size:14px}
+.res{margin:12px 0 0;padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);scroll-margin-top:8px}
+.res h3{margin:18px 0 6px}
+.res>h3:first-child,.res>:first-child{margin-top:0}
+.big-name{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 10px;border-radius:16px;background:var(--leaf-soft);text-align:center}
+.big-name b{font-size:clamp(34px,11vw,60px);line-height:1.2;font-weight:800;color:var(--leaf)}
+.read{margin:8px 0 6px;text-align:center;font-size:17px;font-weight:700;color:var(--muted);white-space:pre-wrap}
+.res .chips{justify-content:center}
+.res .chip{font-size:19px}
+.blk{display:flex;flex-wrap:wrap;gap:6px}
+.b1{display:flex;flex-direction:column;align-items:center;min-width:66px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.b1 b{font-size:28px;line-height:1.25}
+.b1 .rr{font-weight:700;color:var(--leaf)}
+.b1 small{font-size:13px;color:var(--muted)}
+.hello{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--sun-soft);color:var(--sun-ink)}
+.hello p{flex:1;min-width:0;margin:0}
+.hello b{font-size:18px}
+.hello .rr{color:inherit}
+.hv td:nth-child(2),.hv td:nth-child(3){font-size:19px}
+.pic{margin:14px 0 0;padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);text-align:center}
+.pic h2{margin:0 0 10px;font-size:19px}
+.pic img{display:block;width:min(100%,340px);height:auto;margin:0 auto 12px;border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.16)}
+.pic .actions,.pic .chips{justify-content:center}
+.dots{display:flex;justify-content:center;gap:10px;margin:0 0 12px}
+.dot{width:44px;height:44px;padding:0;border:2px solid var(--line);border-radius:50%;cursor:pointer}
+.dot[aria-pressed=true]{border:4px solid var(--leaf)}
+.bf{padding:14px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.bf .row{display:grid;grid-template-columns:1fr 1.5fr 1.2fr;gap:8px;margin:0 0 10px}
+.bf label{font-size:14px;font-weight:700;color:var(--muted)}
+.bf select{display:block;width:100%;min-height:48px;margin:4px 0 0;padding:4px 8px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-weight:700}
+.bf .who{display:flex;gap:8px;margin:0 0 10px}
+.bf .who label{display:flex;flex:1;align-items:center;justify-content:center;gap:8px;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-size:16px;cursor:pointer}
+.bf .who input{width:20px;height:20px;accent-color:var(--leaf)}
+.bf .btn{width:100%}
+#kres{margin-top:12px}
+#kres .actions{justify-content:center}
+.mean-big{text-align:center;font-size:17px;font-weight:600}
+.han{font-weight:700}
+.nl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+@media (min-width:620px){.nl{grid-template-columns:repeat(3,1fr)}}
+.nl li>*{display:flex;flex-direction:column;width:100%;min-height:62px;height:100%;padding:7px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-align:left;text-decoration:none;line-height:1.35}
+.nl button,.nl a{cursor:pointer}
+.nl b{font-size:19px;color:var(--leaf)}
+.nl small{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.nl span{font-weight:700}
+.kn{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (min-width:620px){.kn{grid-template-columns:1fr 1fr}}
+/* sentences */
+.find{position:sticky;top:0;z-index:4;display:flex;gap:8px;padding:8px 0;background:var(--bg)}
+.find input{flex:1;min-width:0;min-height:48px;padding:6px 14px;border:2px solid var(--line);border-radius:999px;background:var(--card)}
+.find button{flex:none;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:999px;background:var(--card);font-weight:700;cursor:pointer}
+.find button[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
+.gh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:28px 0 8px;scroll-margin-top:70px}
+.gh h2{margin:0}
+.all{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--leaf);font-size:14px;font-weight:700;cursor:pointer}
+.all.on{background:var(--leaf);color:var(--leaf-ink)}
+.ph{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.ph li{display:flex;align-items:center;gap:12px;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer}
+.ph li.on,.tt td.on,.g10 li.on{border-color:var(--leaf);background:var(--leaf-soft)}
+.ph p{flex:1;min-width:0;margin:0;line-height:1.4}
+.ph b{font-size:18.5px}
+.ph .rr,.ph .mn{display:block}
+.ph .rr{color:var(--leaf);font-weight:600}
+.lv{display:inline-block;margin:0 0 0 6px;padding:1px 9px;border-radius:999px;background:var(--soft);color:var(--muted);font-size:12.5px;font-weight:700;vertical-align:2px;white-space:nowrap}
+.lv.c{background:var(--sun-soft);color:var(--sun-ink)}
+.answer{display:flex;align-items:center;gap:14px;margin:12px 0;padding:16px 14px;border-radius:20px;background:var(--leaf-soft);cursor:pointer}
+.answer p{flex:1;min-width:0;margin:0}
+.answer b{display:block;font-size:clamp(28px,8.4vw,46px);line-height:1.25;color:var(--leaf)}
+.answer .rr{font-size:18px;font-weight:700;color:var(--ink)}
+.answer .spk{width:56px;height:56px;background:var(--card)}
+.talk{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.talk li{display:flex;align-items:center;gap:10px;max-width:88%;padding:9px 12px;border-radius:18px;background:var(--card);border:1px solid var(--line);cursor:pointer}
+.talk li.b{justify-self:end;background:var(--leaf-soft)}
+.talk li.on{border-color:var(--leaf)}
+.talk p{margin:0;flex:1;min-width:0;line-height:1.4}
+.talk b{font-size:17.5px}
+.talk .rr,.talk .mn{display:block;font-size:14.5px}
+.tips{margin:0;padding:0 0 0 20px}
+.tips li{margin:0 0 8px}
+.quiz{max-width:560px;padding:14px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.quiz>.btn{margin-top:4px}
+.q-head{margin:0 0 8px;font-weight:700}
+.q-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.q-opts.wide{grid-template-columns:1fr}
+.q-opts button{min-height:52px;padding:6px 10px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-weight:700;cursor:pointer}
+.q-opts button.good{border-color:var(--leaf);background:var(--leaf-soft)}
+.q-opts button.good::before{content:"✓ "}
+.q-opts button.bad{border-color:var(--rose);background:var(--rose-soft)}
+.q-opts button.bad::before{content:"✗ "}
+.q-opts button[disabled]{cursor:default}
+.q-msg{min-height:24px;margin:0 0 8px;font-weight:700}
+.q-score{font-size:22px;font-weight:800;margin:0 0 10px}
+.tq{margin:0 0 18px}
+/* numbers */
+.g10{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+@media (min-width:700px){.g10{grid-template-columns:repeat(10,minmax(0,1fr))}}
+.g10 button{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:76px;padding:4px 0;border:1px solid var(--line);border-radius:12px;background:var(--card);line-height:1.25;cursor:pointer}
+.g10 button.on{border-color:var(--leaf);background:var(--leaf-soft)}
+.g10 i{font-style:normal;font-size:13px;color:var(--muted)}
+.g10 b{font-size:20px}
+.g10 small{font-size:12.5px;color:var(--leaf);font-weight:700}
+.conv{padding:14px;border:2px solid var(--leaf);border-radius:20px;background:var(--card)}
+.conv .chip{min-height:44px}
+.conv input{width:100%;min-height:52px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:20px;font-weight:700}
+.conv .two{display:flex;gap:8px}
+.conv .two label{flex:1;font-size:14px;font-weight:700;color:var(--muted)}
+.conv select{display:block;width:100%;min-height:52px;margin:4px 0 0;padding:4px 10px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:18px;font-weight:700}
+.nline{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:10px 12px;border-radius:14px;background:var(--leaf-soft)}
+.nline p{flex:1;min-width:0;margin:0}
+.nline small{color:var(--muted);font-weight:700}
+.nline b{font-size:23px;line-height:1.35}
+#nout .meta,#nout .note{margin:10px 0 0}
+.two-col{display:grid;gap:10px}
+@media (min-width:620px){.two-col{grid-template-columns:1fr 1fr}}
+.two-col>div{padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.two-col h3{margin:0 0 6px;color:var(--leaf)}
+.two-col ul{margin:0;padding:0 0 0 18px}
+.two-col li{margin:0 0 5px}
+.tt{table-layout:fixed}
+.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt td[data-a]{cursor:pointer}
+.tt td b{display:block;font-size:17px}
+.tt tr.ten td{background:var(--soft)}
+@media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
+
+.pp{display:grid;gap:8px;padding:14px;border-radius:16px;background:var(--leaf-soft)}
+.pp p{margin:0}.pp small{display:block;color:var(--muted);font-size:13.5px;font-weight:700}
+.pp b{display:block;font-size:clamp(28px,9vw,44px);line-height:1.2;color:var(--leaf);letter-spacing:.02em;overflow-wrap:anywhere}
+@media (min-width:560px){.pp{grid-template-columns:auto 1fr;gap:8px 36px}}
+.res .meta{margin:8px 0 10px}
+.res .chips{justify-content:flex-start}
+.pick{display:flex;align-items:flex-start;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.pick>b{flex:none;min-width:38px;padding-top:8px;font-size:20px}
+.pick .chips{margin:0}
+.res .chip{font-size:16px}.chip small{margin-left:6px;color:var(--muted);font-size:12.5px}
+.forms{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:7px}
+.forms li{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.forms p{flex:1;min-width:0;margin:0;line-height:1.35}.forms small{display:block;color:var(--muted);font-size:13px}.forms b{font-size:17px;overflow-wrap:anywhere}
+.fl{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+@media (min-width:620px){.fl{grid-template-columns:repeat(4,1fr)}}
+.fl li{display:grid;grid-template-columns:auto 1fr;gap:0 10px;align-items:baseline;padding:7px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);line-height:1.35}
+.fl b{grid-row:span 2;font-size:19px;color:var(--leaf)}.fl span{font-weight:700}.fl small{color:var(--muted);font-size:13px}.fl small span{font-weight:400}
+details{margin:0 0 10px}summary{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--leaf);cursor:pointer}
+.src{font-size:14px}
+td:first-child,th:first-child{white-space:nowrap}</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="spk" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.500 12zM14 3.230v2.060c2.890.860 5 3.540 5 6.710s-2.110 5.850-5 6.710v2.060c4.010-.910 7-4.490 7-8.770s-2.990-7.860-7-8.770z"/></symbol></svg>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="/"><img src="/hangul/icon.png" alt="" width="32" height="32">WordGarden</a>
+
+</header>
+<main>
+<h1>이름 영문 변환기</h1>
+<p class="lead">한글 이름을 넣으면 영문 이름을 바로 보여 줘요. 여권에 쓰는 표기와 사람들이 많이 쓰는 다른 표기를 함께 볼 수 있어요. 이름은 이 화면 안에서만 쓰고 어디에도 보내지 않아요.</p>
+<form class="nf js-only" id="f" autocomplete="off"><label for="n">한글 이름 (성까지)</label><div class="row"><input type="text" id="n" maxlength="20" placeholder="김민수" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go"><button class="btn" type="submit">영문으로 바꾸기</button></div>
+<p class="chips">예: <button type="button" class="chip" data-try="김민수">김민수</button><button type="button" class="chip" data-try="이서연">이서연</button><button type="button" class="chip" data-try="최은희">최은희</button><button type="button" class="chip" data-try="남궁민">남궁민</button></p></form>
+<div class="res" id="res" aria-live="polite" hidden></div>
+<section id="passport"><h2>여권 영문 이름, 이것만 알면 돼요</h2>
+<h3>이름은 붙여 써요</h3>
+<p>Kim Minsu처럼 붙여 쓰는 것이 원칙이에요. 원하면 붙임표를 넣어 Kim Min-su로 쓸 수도 있어요. ‘Min Su’로 띄어 쓰면 외국에서 Su를 가운데 이름으로 볼 수 있어요.</p>
+<h3>소리가 바뀌어도 글자대로 적어요</h3>
+<p>한복남은 [한봉남]으로 들리지만 Han Boknam, 홍빛나는 Hong Bitna로 적어요. 이름에서는 글자 사이에서 바뀌는 소리를 적지 않아요.</p>
+<h3>성은 많이 쓰는 표기가 따로 있어요</h3>
+<p>로마자 표기법은 성의 표기를 ‘따로 정한다’고만 해요. 그래서 Kim, Lee, Park처럼 오래 써 온 표기를 많이 써요. 가족이 이미 여권을 만들었다면 같은 표기인지 먼저 확인하세요.</p>
+<h3>한 번 정하면 바꾸기 어려워요</h3>
+<p>여권 영문 이름은 정해진 이유가 있을 때만 바꿀 수 있어요. 처음 만들 때 천천히 정하세요.</p>
+<h3>항공권은 여권과 똑같이</h3>
+<p>비행기표와 호텔은 여권에 있는 철자 그대로 예약하세요.</p>
+<p class="meta src">기준: 국어의 로마자 표기법(문화체육관광부 고시), 여권법 시행규칙 제2조의2. 이 페이지는 정부 사이트가 아니에요. 신청하기 전에 외교부 여권안내에서 한 번 더 확인하세요. <a href="https://www.passport.go.kr/" rel="noopener">외교부 여권안내 (passport.go.kr) →</a></p></section>
+<section id="family"><h2>성씨 영문 표기</h2>
+<p class="meta">사람들이 많이 쓰는 표기를 앞에 두었어요. ‘표기법’은 로마자 표기법대로 적은 모양이에요.</p>
+<ul class="fl"><li><b>김</b><span lang="en">Kim</span><small>표기법 <span lang="en">Gim</span></small></li><li><b>이</b><span lang="en">Lee, Yi, Rhee</span><small>표기법 <span lang="en">I</span></small></li><li><b>박</b><span lang="en">Park, Pak</span><small>표기법 <span lang="en">Bak</span></small></li><li><b>최</b><span lang="en">Choi</span><small>표기법 <span lang="en">Choe</span></small></li><li><b>정</b><span lang="en">Jung, Chung</span><small>표기법 <span lang="en">Jeong</span></small></li><li><b>강</b><span lang="en">Kang</span><small>표기법 <span lang="en">Gang</span></small></li><li><b>조</b><span lang="en">Cho</span><small>표기법 <span lang="en">Jo</span></small></li><li><b>윤</b><span lang="en">Yoon</span><small>표기법 <span lang="en">Yun</span></small></li><li><b>장</b><span lang="en">Chang</span><small>표기법 <span lang="en">Jang</span></small></li><li><b>임</b><span lang="en">Lim, Yim</span><small>표기법 <span lang="en">Im</span></small></li><li><b>한</b><span lang="en">Han</span><small>표기법 <span lang="en">Han</span></small></li><li><b>오</b><span lang="en">Oh</span><small>표기법 <span lang="en">O</span></small></li><li><b>서</b><span lang="en">Suh</span><small>표기법 <span lang="en">Seo</span></small></li><li><b>신</b><span lang="en">Shin</span><small>표기법 <span lang="en">Sin</span></small></li><li><b>권</b><span lang="en">Kwon</span><small>표기법 <span lang="en">Gwon</span></small></li><li><b>황</b><span lang="en">Hwang</span><small>표기법 <span lang="en">Hwang</span></small></li><li><b>안</b><span lang="en">Ahn</span><small>표기법 <span lang="en">An</span></small></li><li><b>송</b><span lang="en">Song</span><small>표기법 <span lang="en">Song</span></small></li><li><b>류</b><span lang="en">Yoo</span><small>표기법 <span lang="en">Ryu</span></small></li><li><b>유</b><span lang="en">Yoo, You</span><small>표기법 <span lang="en">Yu</span></small></li><li><b>전</b><span lang="en">Jun, Chun</span><small>표기법 <span lang="en">Jeon</span></small></li><li><b>홍</b><span lang="en">Hong</span><small>표기법 <span lang="en">Hong</span></small></li><li><b>고</b><span lang="en">Ko, Koh</span><small>표기법 <span lang="en">Go</span></small></li><li><b>문</b><span lang="en">Moon</span><small>표기법 <span lang="en">Mun</span></small></li><li><b>양</b><span lang="en">Yang</span><small>표기법 <span lang="en">Yang</span></small></li><li><b>손</b><span lang="en">Sohn</span><small>표기법 <span lang="en">Son</span></small></li><li><b>배</b><span lang="en">Bae</span><small>표기법 <span lang="en">Bae</span></small></li><li><b>백</b><span lang="en">Paik</span><small>표기법 <span lang="en">Baek</span></small></li><li><b>허</b><span lang="en">Hur, Huh</span><small>표기법 <span lang="en">Heo</span></small></li><li><b>남</b><span lang="en">Nam</span><small>표기법 <span lang="en">Nam</span></small></li><li><b>심</b><span lang="en">Shim</span><small>표기법 <span lang="en">Sim</span></small></li><li><b>노</b><span lang="en">Noh, Roh</span><small>표기법 <span lang="en">No</span></small></li><li><b>하</b><span lang="en">Ha</span><small>표기법 <span lang="en">Ha</span></small></li><li><b>곽</b><span lang="en">Kwak</span><small>표기법 <span lang="en">Gwak</span></small></li><li><b>성</b><span lang="en">Sung</span><small>표기법 <span lang="en">Seong</span></small></li><li><b>차</b><span lang="en">Cha</span><small>표기법 <span lang="en">Cha</span></small></li><li><b>주</b><span lang="en">Joo</span><small>표기법 <span lang="en">Ju</span></small></li><li><b>우</b><span lang="en">Woo</span><small>표기법 <span lang="en">U</span></small></li><li><b>구</b><span lang="en">Koo, Ku</span><small>표기법 <span lang="en">Gu</span></small></li><li><b>나</b><span lang="en">Ra</span><small>표기법 <span lang="en">Na</span></small></li><li><b>라</b><span lang="en">Ra</span><small>표기법 <span lang="en">Ra</span></small></li><li><b>민</b><span lang="en">Min</span><small>표기법 <span lang="en">Min</span></small></li><li><b>진</b><span lang="en">Chin</span><small>표기법 <span lang="en">Jin</span></small></li><li><b>지</b><span lang="en">Jee</span><small>표기법 <span lang="en">Ji</span></small></li><li><b>엄</b><span lang="en">Um, Uhm</span><small>표기법 <span lang="en">Eom</span></small></li><li><b>채</b><span lang="en">Chae</span><small>표기법 <span lang="en">Chae</span></small></li><li><b>원</b><span lang="en">Won</span><small>표기법 <span lang="en">Won</span></small></li><li><b>천</b><span lang="en">Chun</span><small>표기법 <span lang="en">Cheon</span></small></li></ul>
+<details><summary>다른 성씨 더 보기 (67개)</summary><ul class="fl"><li><b>방</b><span lang="en">Bang</span><small>표기법 <span lang="en">Bang</span></small></li><li><b>공</b><span lang="en">Kong</span><small>표기법 <span lang="en">Gong</span></small></li><li><b>현</b><span lang="en">Hyun</span><small>표기법 <span lang="en">Hyeon</span></small></li><li><b>함</b><span lang="en">Hahm</span><small>표기법 <span lang="en">Ham</span></small></li><li><b>변</b><span lang="en">Byun</span><small>표기법 <span lang="en">Byeon</span></small></li><li><b>염</b><span lang="en">Youm</span><small>표기법 <span lang="en">Yeom</span></small></li><li><b>여</b><span lang="en">Yuh</span><small>표기법 <span lang="en">Yeo</span></small></li><li><b>추</b><span lang="en">Choo</span><small>표기법 <span lang="en">Chu</span></small></li><li><b>도</b><span lang="en">Doh</span><small>표기법 <span lang="en">Do</span></small></li><li><b>소</b><span lang="en">So</span><small>표기법 <span lang="en">So</span></small></li><li><b>석</b><span lang="en">Suk</span><small>표기법 <span lang="en">Seok</span></small></li><li><b>선</b><span lang="en">Sun</span><small>표기법 <span lang="en">Seon</span></small></li><li><b>설</b><span lang="en">Sul</span><small>표기법 <span lang="en">Seol</span></small></li><li><b>마</b><span lang="en">Ma</span><small>표기법 <span lang="en">Ma</span></small></li><li><b>길</b><span lang="en">Kil</span><small>표기법 <span lang="en">Gil</span></small></li><li><b>연</b><span lang="en">Youn</span><small>표기법 <span lang="en">Yeon</span></small></li><li><b>위</b><span lang="en">Wee</span><small>표기법 <span lang="en">Wi</span></small></li><li><b>표</b><span lang="en">Pyo</span><small>표기법 <span lang="en">Pyo</span></small></li><li><b>명</b><span lang="en">Myung</span><small>표기법 <span lang="en">Myeong</span></small></li><li><b>기</b><span lang="en">Ki</span><small>표기법 <span lang="en">Gi</span></small></li><li><b>반</b><span lang="en">Bahn</span><small>표기법 <span lang="en">Ban</span></small></li><li><b>왕</b><span lang="en">Wang</span><small>표기법 <span lang="en">Wang</span></small></li><li><b>금</b><span lang="en">Keum</span><small>표기법 <span lang="en">Geum</span></small></li><li><b>옥</b><span lang="en">Ock</span><small>표기법 <span lang="en">Ok</span></small></li><li><b>육</b><span lang="en">Yook</span><small>표기법 <span lang="en">Yuk</span></small></li><li><b>인</b><span lang="en">In</span><small>표기법 <span lang="en">In</span></small></li><li><b>맹</b><span lang="en">Maeng</span><small>표기법 <span lang="en">Maeng</span></small></li><li><b>제</b><span lang="en">Je</span><small>표기법 <span lang="en">Je</span></small></li><li><b>모</b><span lang="en">Mo</span><small>표기법 <span lang="en">Mo</span></small></li><li><b>탁</b><span lang="en">Tak</span><small>표기법 <span lang="en">Tak</span></small></li><li><b>국</b><span lang="en">Kook</span><small>표기법 <span lang="en">Guk</span></small></li><li><b>어</b><span lang="en">Uh</span><small>표기법 <span lang="en">Eo</span></small></li><li><b>은</b><span lang="en">Eun</span><small>표기법 <span lang="en">Eun</span></small></li><li><b>편</b><span lang="en">Pyun</span><small>표기법 <span lang="en">Pyeon</span></small></li><li><b>용</b><span lang="en">Yong</span><small>표기법 <span lang="en">Yong</span></small></li><li><b>예</b><span lang="en">Ye</span><small>표기법 <span lang="en">Ye</span></small></li><li><b>경</b><span lang="en">Kyung</span><small>표기법 <span lang="en">Gyeong</span></small></li><li><b>봉</b><span lang="en">Bong</span><small>표기법 <span lang="en">Bong</span></small></li><li><b>사</b><span lang="en">Sa</span><small>표기법 <span lang="en">Sa</span></small></li><li><b>부</b><span lang="en">Boo</span><small>표기법 <span lang="en">Bu</span></small></li><li><b>가</b><span lang="en">Ka</span><small>표기법 <span lang="en">Ga</span></small></li><li><b>복</b><span lang="en">Bok</span><small>표기법 <span lang="en">Bok</span></small></li><li><b>태</b><span lang="en">Tae</span><small>표기법 <span lang="en">Tae</span></small></li><li><b>목</b><span lang="en">Mok</span><small>표기법 <span lang="en">Mok</span></small></li><li><b>형</b><span lang="en">Hyung</span><small>표기법 <span lang="en">Hyeong</span></small></li><li><b>피</b><span lang="en">Pi</span><small>표기법 <span lang="en">Pi</span></small></li><li><b>두</b><span lang="en">Doo</span><small>표기법 <span lang="en">Du</span></small></li><li><b>감</b><span lang="en">Kam</span><small>표기법 <span lang="en">Gam</span></small></li><li><b>호</b><span lang="en">Ho</span><small>표기법 <span lang="en">Ho</span></small></li><li><b>동</b><span lang="en">Dong</span><small>표기법 <span lang="en">Dong</span></small></li><li><b>온</b><span lang="en">On</span><small>표기법 <span lang="en">On</span></small></li><li><b>시</b><span lang="en">Si</span><small>표기법 <span lang="en">Si</span></small></li><li><b>범</b><span lang="en">Beom</span><small>표기법 <span lang="en">Beom</span></small></li><li><b>빈</b><span lang="en">Bin</span><small>표기법 <span lang="en">Bin</span></small></li><li><b>승</b><span lang="en">Seung</span><small>표기법 <span lang="en">Seung</span></small></li><li><b>간</b><span lang="en">Kan</span><small>표기법 <span lang="en">Gan</span></small></li><li><b>상</b><span lang="en">Sang</span><small>표기법 <span lang="en">Sang</span></small></li><li><b>갈</b><span lang="en">Kal</span><small>표기법 <span lang="en">Gal</span></small></li><li><b>좌</b><span lang="en">Joa</span><small>표기법 <span lang="en">Jwa</span></small></li><li><b>팽</b><span lang="en">Paeng</span><small>표기법 <span lang="en">Paeng</span></small></li><li><b>남궁</b><span lang="en">Namkoong</span><small>표기법 <span lang="en">Namgung</span></small></li><li><b>황보</b><span lang="en">Hwangbo</span><small>표기법 <span lang="en">Hwangbo</span></small></li><li><b>제갈</b><span lang="en">Jegal</span><small>표기법 <span lang="en">Jegal</span></small></li><li><b>사공</b><span lang="en">Sakong</span><small>표기법 <span lang="en">Sagong</span></small></li><li><b>선우</b><span lang="en">Sunwoo</span><small>표기법 <span lang="en">Seonu</span></small></li><li><b>독고</b><span lang="en">Dokko</span><small>표기법 <span lang="en">Dokgo</span></small></li><li><b>서문</b><span lang="en">Seomoon</span><small>표기법 <span lang="en">Seomun</span></small></li></ul></details></section>
+<section id="syllables"><h2>헷갈리기 쉬운 글자</h2>
+<p class="meta">왼쪽이 로마자 표기법, 오른쪽이 이름에서 자주 보이는 다른 표기예요.</p>
+<table><tr><th>글자</th><th>표기법</th><th>다른 표기</th></tr><tr><td><b>영</b></td><td lang="en">Yeong</td><td lang="en">Young, Yung</td></tr><tr><td><b>현</b></td><td lang="en">Hyeon</td><td lang="en">Hyun</td></tr><tr><td><b>은</b></td><td lang="en">Eun</td><td lang="en">Un</td></tr><tr><td><b>희</b></td><td lang="en">Hui</td><td lang="en">Hee</td></tr><tr><td><b>의</b></td><td lang="en">Ui</td><td lang="en">Eui</td></tr><tr><td><b>준</b></td><td lang="en">Jun</td><td lang="en">Joon</td></tr><tr><td><b>수</b></td><td lang="en">Su</td><td lang="en">Soo</td></tr><tr><td><b>우</b></td><td lang="en">U</td><td lang="en">Woo</td></tr><tr><td><b>성</b></td><td lang="en">Seong</td><td lang="en">Sung</td></tr><tr><td><b>석</b></td><td lang="en">Seok</td><td lang="en">Suk</td></tr><tr><td><b>선</b></td><td lang="en">Seon</td><td lang="en">Sun</td></tr><tr><td><b>정</b></td><td lang="en">Jeong</td><td lang="en">Jung</td></tr><tr><td><b>경</b></td><td lang="en">Gyeong</td><td lang="en">Kyung, Kyeong</td></tr><tr><td><b>규</b></td><td lang="en">Gyu</td><td lang="en">Kyu</td></tr><tr><td><b>철</b></td><td lang="en">Cheol</td><td lang="en">Chul</td></tr><tr><td><b>혁</b></td><td lang="en">Hyeok</td><td lang="en">Hyuk</td></tr><tr><td><b>훈</b></td><td lang="en">Hun</td><td lang="en">Hoon</td></tr><tr><td><b>열</b></td><td lang="en">Yeol</td><td lang="en">Yul</td></tr><tr><td><b>연</b></td><td lang="en">Yeon</td><td lang="en">Youn</td></tr><tr><td><b>주</b></td><td lang="en">Ju</td><td lang="en">Joo</td></tr></table></section>
+<section><h2>자주 묻는 질문</h2>
+<h3>Kim Minsu와 Minsu Kim, 어느 쪽이 맞나요?</h3>
+<p>둘 다 써요. 여권과 서류에서는 성과 이름을 나눠 적고, 영어로 인사할 때는 보통 이름을 먼저 말해요. My name is Minsu Kim.</p>
+<h3>이씨는 Lee인가요, Yi인가요?</h3>
+<p>로마자 표기법대로 적으면 I예요. 그런데 한 글자라 알아보기 어려워서 Lee를 가장 많이 쓰고, Yi나 Rhee를 쓰는 사람도 있어요.</p>
+<h3>이름에 ‘희’가 있으면 Hui인가요, Hee인가요?</h3>
+<p>표기법은 Hui예요. Hee도 자주 보여요. 여권은 표기법이 원칙이니, Hee로 쓰고 싶다면 신청할 때 먼저 물어보세요.</p>
+<h3>영문 이름의 대문자는 어떻게 쓰나요?</h3>
+<p>여권에는 모두 대문자로 나와요(KIM MINSU). 명함이나 이메일에는 첫 글자만 대문자로 써요(Minsu Kim). 붙임표를 넣을 때는 뒤 글자를 소문자로 써요(Min-su).</p>
+<h3>영어 이름이 꼭 있어야 하나요?</h3>
+<p>아니요. 한글 이름을 그대로 쓰는 사람이 많아요. 부르기 쉬운 영어 이름이 하나 있으면 좋겠다면 영어 이름 추천 페이지에서 골라 보세요.</p>
+<p><a class="more" href="/name/english-names/">영어 이름 추천 210개 보기 →</a></p></section>
+<p class="actions" style="margin-top:22px"><button class="btn alt" type="button" id="share" hidden>이 페이지 공유</button></p>
+<p class="said" id="said" role="status"></p>
+<section class="cta">
+<h2>영어 단어, 얼마나 알고 있나요?</h2>
+<p class="actions"><a class="btn" href="/test/?c=name" data-ev="test">2분 레벨 테스트 (무료)</a> <a class="more" href="/words/english/" data-ev="words">기초 영단어 1,764개 →</a></p>
+</section>
+<section class="cta">
+<h2>워드가든: 무료 영어 단어 앱</h2>
+<p>워드가든(WordGarden)은 무료 단어 앱이에요. 가입 없이 바로 쓰고, 인터넷이 없어도 공부할 수 있어요. 영어 단어 15,000개 이상을 7단계로 나눠 담았고, 잊을 때쯤 다시 물어봐요.</p>
+<p>광고로 운영하는 무료 앱이지만, 학습하는 동안에는 광고가 없어요.</p>
+<p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.wordgarden.app&amp;referrer=utm_source%3Dname-ko%26utm_campaign%3Dpage" data-ev="play">Google Play에서 받기</a> <a class="btn alt" href="https://apps.apple.com/app/id6825913827?ct=name-ko" data-ev="appstore">App Store에서 받기</a></p>
+</section>
+<section>
+<h2>다른 무료 페이지</h2>
+<ul class="links"><li><a href="/name/english-names/">영어 이름 추천 210개</a></li><li><a href="/words/english/">기초 영단어 1,764개 (PDF)</a></li><li><a href="/challenge/">14일 영어 단어 챌린지</a></li><li><a href="/anki/english/">Anki 영단어 덱 (음성 포함)</a></li></ul>
+</section>
+</main>
+<footer>
+<p>© Joung Hun Park · WordGarden · <a href="/wordgarden-privacy/">개인정보처리방침</a></p>
+</footer>
+</div>
+<script>(function baseScript(cfg) {
+  var W = window.WG = { cfg: cfg }, root = document.documentElement
+  function $(id) { return document.getElementById(id) }
+  function ev(name) { try { window.wgEvent && window.wgEvent(name, cfg.page) } catch (x) {} }
+  function up(el, attr) { while (el && el.getAttribute) { if (el.getAttribute(attr) !== null) return el; el = el.parentNode } return null }
+  function make(tag, cls, text, lang) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; if (lang) e.lang = lang; return e }
+  var audio = null, slow = false, playing = null, queue = []
+  function stop() { queue = []; if (audio) { try { audio.pause() } catch (x) {} } if (playing) playing.classList.remove('on'); playing = null; var a = document.querySelectorAll('[data-all].on'); for (var i = 0; i < a.length; i++) { a[i].classList.remove('on'); a[i].textContent = a[i].getAttribute('data-label') } }
+  function play(file, el, done) {
+    if (!audio) audio = new Audio()
+    try { audio.pause() } catch (x) {}
+    if (playing) playing.classList.remove('on')
+    playing = el || null; if (el) el.classList.add('on')
+    audio.onended = function () { if (playing) playing.classList.remove('on'); playing = null; if (done) done() }
+    audio.onerror = audio.onended
+    audio.src = '/phrases/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
+    try { audio.preservesPitch = true } catch (x) {}
+    var p = audio.play(); if (p && p.catch) p.catch(function () {})
+  }
+  var synth = window.speechSynthesis, voice = null, waiting = []
+  function findVoice() { if (voice || !synth) return; var l = []; try { l = synth.getVoices() || [] } catch (x) {} for (var i = 0; i < l.length; i++) if (/^ko([-_]|$)/i.test(l[i].lang)) { voice = l[i]; root.classList.add('voice'); return } }
+  if (synth && window.SpeechSynthesisUtterance) { findVoice(); if (synth.addEventListener) synth.addEventListener('voiceschanged', findVoice); else synth.onvoiceschanged = findVoice; setTimeout(findVoice, 400); setTimeout(findVoice, 2000) }
+  function speak(text) { if (!voice) return; try { stop(); synth.cancel(); var u = new window.SpeechSynthesisUtterance(text); u.voice = voice; u.lang = voice.lang.replace('_', '-'); u.rate = slow ? 0.6 : 0.85; synth.speak(u) } catch (x) {} }
+  document.addEventListener('click', function (e) {
+    var a = up(e.target, 'data-a'), s = up(e.target, 'data-say'), v = up(e.target, 'data-ev'), all = up(e.target, 'data-all'), c = up(e.target, 'data-copy'), sl = up(e.target, 'data-slow')
+    if (v) ev(v.getAttribute('data-ev'))
+    if (sl) { slow = !slow; var b = document.querySelectorAll('[data-slow]'); for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', slow ? 'true' : 'false'); return }
+    if (c) { copy(c.getAttribute('data-copy'), function (ok) { if (!ok) return; var t = c.textContent; c.textContent = cfg.copiedText; setTimeout(function () { c.textContent = t }, 1500) }); return }
+    if (all) {
+      if (all.classList.contains('on')) { stop(); return }
+      stop(); all.classList.add('on'); all.setAttribute('data-label', all.textContent); all.textContent = cfg.stop
+      var box = $(all.getAttribute('data-all')), list = box.querySelectorAll('[data-a]'); queue = []; for (var k = 0; k < list.length; k++) if (list[k].offsetParent) queue.push(list[k])
+      ;(function next() { var n = queue.shift(); if (!n) { stop(); return } var r = n.getBoundingClientRect(); if (r.top < 60 || r.bottom > window.innerHeight - 90) n.scrollIntoView({ block: 'center', behavior: 'smooth' }); play(n.getAttribute('data-a'), n, function () { setTimeout(function () { if (all.classList.contains('on')) next() }, 700) }) })()
+      return
+    }
+    if (a) { stop(); play(a.getAttribute('data-a'), a); return }
+    if (s) speak(s.getAttribute('data-say'))
+  })
+  function oldCopy(text) { var t = document.createElement('textarea'), ok = false; t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.appendChild(t); t.select(); try { ok = document.execCommand('copy') } catch (x) {} document.body.removeChild(t); return ok }
+  function copy(text, done) { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true) }, function () { done(oldCopy(text)) }); else done(oldCopy(text)) }
+  var share = $('share'), said = $('said')
+  if (share) {
+    share.hidden = false
+    share.addEventListener('click', function () {
+      said.textContent = ''; ev('share')
+      function c() { copy(cfg.url, function (ok) { said.textContent = ok ? cfg.copied : cfg.url }) }
+      if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
+    })
+  }
+  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+})({"page":"name-ko","url":"https://wordgardenapp.com/name/english/?c=share","copied":"링크를 복사했어요","copiedText":"복사했어요","stop":""})</script>
+<script>(function () { var R = (function romanEngine() {
+  var I = ['g', 'kk', 'n', 'd', 'tt', 'r', 'm', 'b', 'pp', 's', 'ss', '', 'j', 'jj', 'ch', 'k', 't', 'p', 'h'], M = ['a', 'ae', 'ya', 'yae', 'eo', 'e', 'yeo', 'ye', 'o', 'wa', 'wae', 'oe', 'yo', 'u', 'wo', 'we', 'wi', 'yu', 'eu', 'ui', 'i']
+  var F = ['', 'k', 'k', 'k', 'n', 'n', 'n', 't', 'l', 'k', 'm', 'l', 'l', 'l', 'p', 'l', 'm', 'p', 'p', 't', 't', 'ng', 't', 't', 'k', 't', 'p', 't']
+  function rr(c) { var n = c.charCodeAt(0) - 0xac00; if (n < 0 || n > 11171) return ''; return I[Math.floor(n / 588)] + M[Math.floor((n % 588) / 28)] + F[n % 28] }
+  var FAM = {}; ('김 Kim,이 Lee Yi Rhee,박 Park Pak,최 Choi,정 Jung Jeong Chung,강 Kang,조 Cho Jo,윤 Yoon Yun,장 Jang Chang,임 Lim Im Yim,한 Han,오 Oh,서 Seo Suh,신 Shin,권 Kwon,황 Hwang,안 Ahn An,송 Song,류 Ryu Yoo,유 Yoo Yu You,전 Jeon Jun Chun,홍 Hong,고 Ko Koh,문 Moon,양 Yang,손 Son Sohn,배 Bae,백 Baek Paik,허 Heo Hur Huh,남 Nam,심 Shim,노 Noh Roh,하 Ha,곽 Kwak,성 Sung Seong,차 Cha,주 Joo Ju,우 Woo,구 Koo Ku,나 Na Ra,라 Ra,민 Min,진 Jin Chin,지 Ji Jee,엄 Um Eom Uhm,채 Chae,원 Won,천 Cheon Chun,방 Bang,공 Kong Gong,현 Hyun,함 Ham Hahm,변 Byun,염 Yeom Youm,여 Yeo Yuh,추 Choo Chu,도 Do Doh,소 So,석 Seok Suk,선 Sun Seon,설 Seol Sul,마 Ma,길 Gil Kil,연 Yeon Youn,위 Wi Wee,표 Pyo,명 Myung,기 Ki,반 Ban Bahn,왕 Wang,금 Keum,옥 Ok Ock,육 Yook Yuk,인 In,맹 Maeng,제 Je,모 Mo,탁 Tak,국 Kook,어 Eo Uh,은 Eun,편 Pyun,용 Yong,예 Ye,경 Kyung,봉 Bong,사 Sa,부 Boo Bu,가 Ka,복 Bok,태 Tae,목 Mok,형 Hyung,피 Pi,두 Doo Du,감 Kam,호 Ho,동 Dong,온 On,시 Si,범 Beom,빈 Bin,승 Seung,간 Kan,상 Sang,갈 Kal,좌 Jwa Joa,팽 Paeng,남궁 Namkoong Namgung,황보 Hwangbo,제갈 Jegal,사공 Sakong,선우 Sunwoo,독고 Dokko,서문 Seomoon').split(',').forEach(function (x) { var a = x.split(' '); FAM[a[0]] = a.slice(1) })
+  var SYL = {}; ('건 Gun Kun,강 Kang,경 Kyung Kyeong,관 Kwan,광 Kwang,교 Kyo,구 Koo Goo,국 Kook,권 Kwon,규 Kyu,균 Kyun,근 Keun,금 Keum,기 Ki Kee,길 Kil,노 Noh,덕 Duk,도 Doh,두 Doo,라 La,란 Lan,래 Lae,련 Ryun,령 Ryung,루 Lu,리 Lee,린 Lin Lynn,림 Lim,명 Myung,무 Moo,문 Moon,미 Mee,범 Bum,별 Byul,병 Byung,서 Suh,석 Suk,선 Sun,설 Sul,섭 Sub Sup,성 Sung,수 Soo,숙 Sook,순 Soon,승 Sung,시 Shi,식 Shik,신 Shin,아 Ah,안 Ahn,언 Un,연 Youn,열 Yul,영 Young Yung,예 Yeh,오 Oh,옥 Ock,우 Woo,욱 Wook,운 Woon,웅 Woong,유 Yoo You,윤 Yoon Youn,율 Yool,은 Un,의 Eui,이 Yi Lee,재 Jay,전 Jun,정 Jung,제 Jae,조 Cho,주 Joo,준 Joon,중 Joong,지 Jee,천 Chun,철 Chul,청 Chung,춘 Choon,충 Choong,태 Tai,필 Phil,혁 Hyuk,현 Hyun,형 Hyung,후 Hoo,훈 Hoon,희 Hee,비 Bee,소 Soh,하 Hah,다 Dah,나 Nah,가 Ka,채 Che,헌 Hun,흥 Heung,황 Hwang,엽 Yup,협 Hyup,익 Ick,환 Hwan').split(',').forEach(function (x) { var a = x.split(' '); SYL[a[0]] = a.slice(1) })
+  var OFTEN = '건강경관광교구국권규균근금기길덕두련령명무문범별병석선설섭성숙순신식열영우욱운웅의정천철춘충혁현형훈희헌엽협'
+  var BAD = { Sin: ['sin', '죄'], No: ['no', '아니요'], Gang: ['gang', '폭력 조직'], Bum: ['bum', '엉덩이, 부랑자'], Gun: ['gun', '총'], Suk: ['suck', '형편없다'], Sik: ['sick', '아픈'], Shik: ['sick', '아픈'], Kil: ['kill', '죽이다'], Duk: ['duck', '오리'], Yuk: ['yuck', '웩, 더러워'] }
+  function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s }
+  function uniq(a) { return a.filter(function (x, i) { return x && a.indexOf(x) === i }) }
+  function family(f) { var o = cap(f.split('').map(rr).join('')); return uniq((FAM[f] || []).concat([o])) }
+  function syllable(c) { return uniq([cap(rr(c))].concat(SYL[c] || [])) }
+  function inName(g, i) {
+    var a = syllable(g[i]), n = g[i].charCodeAt(0) - 0xac00, p = i ? g[i - 1].charCodeAt(0) - 0xac00 : 0
+    if (i && Math.floor(n / 588) === 5 && p % 28 === 8) return uniq(['L' + a[0].slice(1)].concat(a))
+    return a
+  }
+  function often(c) { return OFTEN.indexOf(c) > -1 && SYL[c] ? SYL[c][0] : cap(rr(c)) }
+  function join(a, hyphen) { return hyphen ? a.map(function (x, i) { return i ? x.toLowerCase() : x }).join('-') : a.map(function (x, i) { return i ? x.toLowerCase() : x }).join('') }
+  function name(text, famLen) {
+    var s = text.normalize('NFC').replace(/[\s\u00b7.,-]+/g, ''); if (!s) return null
+    if (/[\u3131-\u318e]/.test(s)) return { jamo: true }
+    if (!/^[가-힣]+$/.test(s)) return { bad: true }
+    if (s.length < 2 && famLen === undefined) return { short: true }
+    if (s.length > 6) return { long: true }
+    var one = !!FAM[s.charAt(0)], two = s.length > 2 && !!FAM[s.slice(0, 2)], splits = [], n = famLen
+    if (two) splits.push(2); if (one || !two) splits.push(1); splits.push(0)
+    if (n === undefined) n = two && (s.length > 3 || !one || '남궁제갈독고사공'.indexOf(s.slice(0, 2)) > -1) ? 2 : one ? 1 : 0
+    if (n >= s.length) n = 0
+    var fam = s.slice(0, n), given = s.slice(n), g = given.split('')
+    return { ko: s, fam: fam, given: given, splits: splits.filter(function (x) { return x < s.length }), famList: fam ? family(fam) : [], famOfficial: fam ? cap(fam.split('').map(rr).join('')) : '', syl: g.map(function (c, i) { return inName(g, i) }), official: g.map(function (c, i) { return inName(g, i)[0] }), often: g.map(function (c, i) { var o = often(c), a = inName(g, i); return o === cap(rr(c)) ? a[0] : o }) }
+  }
+  function warn(parts) { return uniq(parts).filter(function (x) { return BAD[x] }).map(function (x) { return BAD[x] }) }
+  return { rr: rr, name: name, join: join, family: family, syllable: syllable, often: often, warn: warn, families: Object.keys(FAM) }
+})(), ALONE = "서연 지우 하은 민서 수아 지유 채원 서윤 하윤 지아 예은 소율 다은 유나 은서 윤서 서현 예린 시은 나은 지민 수빈 유진 은지 혜진 민지 수진 미나 연주 수연 지현 선영 하늘 이슬 아름 나래 슬기 새롬 윤슬 한별 가을 단비 샛별 보라 새봄 나리 가온 사랑 민준 서준 도윤 예준 시우 하준 지호 주원 지후 준우 준서 건우 현우 우진 선우 연우 유준 정우 승우 은우 준혁 민재 태민 동현 성민 진우 민수 지훈 영호 태양 한결 가람 마루 우람 찬솔 푸름 누리 한빛 다온 바다 한나 안나 세라 지나 리나 리아 수지 제인 로라 하나 이안 노아 이든 시온 레오 로이 루이 제이 지수 도현 서진 현준 승현 시윤 지환 지원 지윤 윤아 가은 서영 민정 지은 지혜 지영 미영 은영 현정 은정 수정 미경 정희 영희 순자 영수 성호 정훈 상훈 성진 준호 태현 재현 민석 진호 현수 나라 노을 구름 소라 아라 유리 유미 주희 연희 정은 정아 정민 정현 황제 고은 문수 전진 배우".split(' '), name = R.name
+R.name = function (s, n) { return name(s, n === undefined && ALONE.indexOf(s.trim()) > -1 ? 0 : n) }
+;(function romanScript(R, SAME, t) {
+  var W = window.WG, $ = W.$, make = W.make, form = $('f'), input = $('n'), out = $('res'), first = true, st = null
+  function chip(key, text, on, fn, mark) {
+    var b = make('button', 'chip', text); b.type = 'button'; b.setAttribute('data-key', key); b.setAttribute('aria-pressed', on ? 'true' : 'false')
+    if (mark) b.appendChild(make('small', '', mark))
+    b.addEventListener('click', function () { fn(); draw(); var a = out.querySelectorAll('[data-key]'); for (var i = 0; i < a.length; i++) if (a[i].getAttribute('data-key') === key) { a[i].focus(); break } })
+    return b
+  }
+  function row(label, chips) { var d = make('div', 'pick'); d.appendChild(make('b', '', label)); var p = make('p', 'chips'); chips.forEach(function (c) { p.appendChild(c) }); d.appendChild(p); return d }
+  function start(text, famLen) {
+    var r = R.name(text, famLen), keep = st && st.r && famLen !== undefined ? st.hyphen : false
+    st = { text: text, r: r, fam: 0, syl: r && r.syl ? r.syl.map(function () { return 0 }) : [], hyphen: keep }
+  }
+  function quick(often) {
+    st.fam = often ? 0 : Math.max(0, st.r.famList.indexOf(st.r.famOfficial))
+    st.syl = st.r.syl.map(function (a, i) { return often ? Math.max(0, a.indexOf(st.r.often[i])) : 0 })
+  }
+  function line(name, text) {
+    var li = make('li'), p = make('p'), b = make('button', 'chip', t.copy); p.appendChild(make('small', '', name)); p.appendChild(make('b', '', text, 'en')); li.appendChild(p)
+    b.type = 'button'; b.setAttribute('data-copy', text); b.setAttribute('aria-label', t.copy + ': ' + text); li.appendChild(b); return li
+  }
+  function note(text, warn) { out.appendChild(make('p', warn ? 'note warn' : 'note', text)) }
+  function draw() {
+    var r = st.r; out.textContent = ''; out.hidden = false
+    if (!r || r.bad || r.short || r.long || r.jamo) {
+      note(!r || r.short ? t.short : r.long ? t.long : r.jamo ? t.jamo : t.latin)
+      if (r && r.bad) { var a = make('a', 'more', t.latinLink); a.href = '/name/#n=' + encodeURIComponent(st.text); out.appendChild(a) }
+      return
+    }
+    var fam = r.famList[st.fam] || '', parts = r.syl.map(function (x, i) { return x[st.syl[i]] }), given = R.join(parts, st.hyphen), plain = R.join(parts, false)
+    out.appendChild(make('h3', '', t.pass)); var pp = make('div', 'pp')
+    ;[[t.fam, fam], [t.given, given]].forEach(function (x) { if (!x[1]) return; var p = make('p'); p.appendChild(make('small', '', x[0])); p.appendChild(make('b', '', x[1].toUpperCase(), 'en')); pp.appendChild(p) }); out.appendChild(pp)
+    var diff = []; r.syl.forEach(function (x, i) { if (st.syl[i]) diff.push(r.given.charAt(i) + ' ' + x[st.syl[i]] + ' (' + t.official + ' ' + x[0] + ')') })
+    if (diff.length) note(t.other.replace('{x}', diff.join(', '))); else out.appendChild(make('p', 'meta', !fam ? t.onlyGiven : fam === r.famOfficial ? t.all : t.famCommon))
+    R.warn([fam].concat(parts)).forEach(function (x) { note(t.warn.replace('{w}', x[0]).replace('{m}', x[1]), true) })
+    out.appendChild(make('h3', '', t.pick)); var q = make('p', 'chips')
+    var isOff = !diff.length && (!fam || fam === r.famOfficial), isOften = (!fam || st.fam === 0) && parts.every(function (x, i) { return x === r.often[i] })
+    q.appendChild(chip('q0', t.quickOfficial, isOff, function () { quick(false) })); q.appendChild(chip('q1', t.quickOften, isOften, function () { quick(true) })); out.appendChild(q)
+    if (r.splits.length > 1 && (r.ko.length !== 3 || r.splits[0] === 2 || !r.fam)) out.appendChild(row(t.famRow, r.splits.map(function (n) { return chip('s' + n, n ? r.ko.slice(0, n) : t.none, n === r.fam.length, function () { start(st.text, n) }) })))
+    if (fam && r.famList.length > 1) out.appendChild(row(r.fam, r.famList.map(function (x, i) { return chip('f' + i, x, i === st.fam, function () { st.fam = i }, x === r.famOfficial ? t.official : '') })))
+    r.syl.forEach(function (a, i) { out.appendChild(row(r.given.charAt(i), a.map(function (x, k) { return chip('g' + i + k, x, k === st.syl[i], function () { st.syl[i] = k }, k ? '' : t.official) }))) })
+    if (parts.length > 1) out.appendChild(row('-', [chip('h0', t.without, !st.hyphen, function () { st.hyphen = false }, plain), chip('h1', t.withH, st.hyphen, function () { st.hyphen = true }, R.join(parts, true))]))
+    out.appendChild(make('h3', '', t.forms)); var ul = make('ul', 'forms')
+    if (fam) { ul.appendChild(line(t.formPass, (fam + ' ' + given).toUpperCase())); ul.appendChild(line(t.formCard, given + ' ' + fam)); ul.appendChild(line(t.formPaper, fam + ', ' + given)); ul.appendChild(line(t.formTalk, 'My name is ' + given + ' ' + fam + '.')) } else { ul.appendChild(line(t.formPass, given.toUpperCase())); ul.appendChild(line(t.formTalk, 'My name is ' + given + '.')) }
+    out.appendChild(ul)
+    var s = SAME[r.given]; if (s) out.appendChild(make('p', 'note', t.same.replace('{k}', r.given).replace('{e}', s)))
+    var l = make('a', 'more', t.similar); l.href = '/name/english-names/#n=' + encodeURIComponent(r.ko); out.appendChild(l)
+  }
+  function run(text) { start(text); draw(); if (first && st.r && st.r.syl) { W.ev('start'); first = false } }
+  function show() { if (out.scrollIntoView) out.scrollIntoView({ block: 'start', behavior: 'smooth' }) }
+  form.addEventListener('submit', function (e) { e.preventDefault(); run(input.value); input.blur(); show() })
+  function fromHash() { var h = /^#n=(.+)/.exec(location.hash); if (!h) return; try { input.value = decodeURIComponent(h[1]).slice(0, 20) } catch (x) { return } run(input.value) }
+  fromHash(); window.addEventListener('hashchange', fromHash)
+  var tr = document.querySelectorAll('[data-try]'); for (var i = 0; i < tr.length; i++) tr[i].addEventListener('click', function () { input.value = this.getAttribute('data-try'); run(input.value); show() })
+})(R, {"유진":"Eugene","한나":"Hannah","안나":"Anna","세라":"Sarah","지나":"Gina","미나":"Mina","리나":"Lina","리아":"Leah, Lia","수지":"Susie","제인":"Jane","로라":"Laura","하나":"Hannah, Hana","이안":"Ian","노아":"Noah","이든":"Eden","시온":"Zion","레오":"Leo","로이":"Roy","루이":"Louis","제이":"Jay","준":"June","진":"Jean, Gene"}, {"pass":"여권에 쓰는 모양","fam":"성 Surname","given":"이름 Given names","official":"표기법","all":"성과 이름 모두 로마자 표기법 그대로예요.","famCommon":"이름은 로마자 표기법 그대로예요. 성은 사람들이 많이 쓰는 표기예요.","onlyGiven":"이름은 로마자 표기법 그대로예요.","other":"로마자 표기법과 다른 글자가 있어요: {x}. 여권은 표기법대로 쓰는 것이 원칙이라, 이 표기를 쓰고 싶다면 신청할 때 창구에 먼저 물어보세요.","quickOfficial":"표기법대로","quickOften":"많이 보이는 표기로","pick":"글자마다 고르기","famRow":"성","none":"없음","hyphen":"붙임표","without":"없이","withH":"넣기","warn":"영어 단어 {w}처럼 보일 수 있어요: {m}. 다른 표기도 살펴보세요.","forms":"이렇게 써요","copy":"복사","formPass":"여권·항공권","formCard":"명함·이메일","formTalk":"인사할 때","formPaper":"성 먼저 쓰는 서류","same":"‘{k}’은(는) 영어 이름 {e}와(과) 소리가 비슷해요.","similar":"소리가 비슷한 영어 이름 보기 →","latin":"영문으로 쓰셨어요. 한글로 이름을 넣어 주세요. 외국 이름을 한글로 바꾸려면 아래 링크를 이용하세요.","latinLink":"외국 이름을 한글로 (영어 페이지) →","short":"이름을 두 글자 이상 넣어 주세요.","long":"성과 이름을 합쳐 여섯 글자까지 넣을 수 있어요.","jamo":"자음과 모음이 따로 떨어져 있어요. 완성된 글자로 넣어 주세요."}) })()</script>
+<script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
+</body>
+</html>
