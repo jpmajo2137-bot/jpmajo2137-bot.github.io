@@ -379,6 +379,11 @@ html[lang="sw"] .section-head h2 {
 .free-card:hover { border-color: var(--leaf); transform: translateY(-1px); }
 .free-card:first-child { background: var(--leaf-deep); border-color: var(--leaf-deep); color: #f3f8ec; }
 .free-card h3 { margin: 0; font-size: 18px; line-height: 1.35; }
+.free-all { margin-top: 22px; }
+.free-all summary { cursor: pointer; width: max-content; max-width: 100%; margin: 0 auto; padding: 11px 20px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 15px; font-weight: 600; color: var(--leaf); }
+.free-all div { margin-top: 20px; }
+.free-all h3 { margin: 0 0 4px; font-size: 15px; }
+.free-all a { display: inline-block; margin: 0 18px 0 0; padding: 7px 0; font-size: 14.5px; color: var(--leaf); text-underline-offset: 3px; }
 .free-card p { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
 .free-card:first-child p { color: #cfe3cf; }
 .free-go { margin-top: auto; padding-top: 6px; font-size: 15px; font-weight: 700; color: var(--leaf); }

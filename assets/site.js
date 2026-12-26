@@ -879,7 +879,7 @@
     ["Anki 영단어 덱 (음성 포함)","기초 영어 단어 140개예요. 카드마다 예문이 있고, 무료로 내려받을 수 있어요.","덱 받기","/anki/english/"],
     ["이름 영문 변환기","한글 이름을 넣으면 여권에 쓰는 영문 이름이 바로 나와요.","내 이름 바꿔 보기","/name/english/"],
     ["영어 이름 추천 210개","내 이름과 소리가 비슷한 영어 이름을 찾고, 뜻과 발음도 확인하세요.","이름 고르기","/name/english-names/"],
-    ["외국인 직원과 보는 현장 한국어","366단어와 안전 포스터예요. 베트남어, 필리핀어, 영어 뜻이 있어요.","자료 보기","/eps/korea/"]]},
+    ["외국인 직원과 보는 현장 한국어","366단어와 안전 포스터예요. 베트남어, 필리핀어, 영어 뜻이 있어요.","자료 보기","/eps/korea/"]],"all":"무료 페이지 모두 보기"},
    "en":{"eyebrow":"Free · no sign-up","h2":"Start here, no app needed","sub":"These free pages work right in your browser.","cards":[["2-minute Korean word test","Some of the words are fake. See how many Korean words you really know.","Start the test","/test/korean/"],
     ["14-day word challenge","10 Korean words a day for 14 days. Miss a day? Just carry on.","Start day 1","/challenge/korean/"],
     ["1,967 basic Korean words","Sorted into 16 topics, with example sentences and a free PDF.","See the lists","/words/korean/"],
@@ -888,7 +888,7 @@
     ["Hangul chart and quiz","The 24 basic letters with their sounds, plus a chart to print.","Learn Hangul","/hangul/"],
     ["Korean numbers 1–100","Both number systems with sound, and a converter for prices, time and age.","Learn the numbers","/numbers/"],
     ["Korean for work (EPS-TOPIK)","366 workplace words with a free PDF. An unofficial study list.","See the words","/eps/"],
-    ["Korean Anki decks with sound","140 basic words and 366 words for work, with example sentences. Free to download.","Get the decks","/anki/"]]},
+    ["Korean Anki decks with sound","140 basic words and 366 words for work, with example sentences. Free to download.","Get the decks","/anki/"]],"all":"See all free pages"},
    "fil":{"eyebrow":"Libre · walang sign-up","h2":"Subukan dito, kahit wala pang app","sub":"Gumagana agad sa browser mo ang mga pahinang ito.","cards":[["2-minutong Korean word test","May mga pekeng salitang nakahalo. Alamin kung ilang salitang Korean ang alam mo.","Simulan ang test","/test/tagalog-korean/"],
     ["2-minutong English word test","Alamin kung ilang salitang English ang alam mo.","Simulan ang test","/test/tagalog-english/"],
     ["14-araw na word challenge","10 salitang Korean bawat araw sa loob ng 14 na araw.","Simulan ang Araw 1","/challenge/tagalog-korean/"],
@@ -897,7 +897,7 @@
     ["100 Korean phrases na may audio","Hello, salamat, mahal kita at 97 pa. Pindutin para marinig, may libreng PDF.","Pakinggan","/phrases/tagalog/"],
     ["Hangul: alpabetong Korean","Ang 24 na pangunahing titik, may tunog at maikling quiz.","Matuto ng Hangul","/hangul/tagalog/"],
     ["Korean numbers 1–100","Dalawang set ng numero na may audio, at converter para sa presyo, oras at edad.","Aralin ang mga numero","/numbers/tagalog/"],
-    ["Korean sa trabaho (EPS-TOPIK)","366 salita para sa trabaho, may libreng PDF. Hindi opisyal na listahan.","Tingnan ang mga salita","/eps/tagalog/"]]},
+    ["Korean sa trabaho (EPS-TOPIK)","366 salita para sa trabaho, may libreng PDF. Hindi opisyal na listahan.","Tingnan ang mga salita","/eps/tagalog/"]],"all":"Tingnan ang lahat ng libreng pahina"},
    "sw":{"eyebrow":"Bure · bila kujisajili","h2":"Anza hapa, hata bila programu","sub":"Kurasa hizi zinafanya kazi moja kwa moja kwenye kivinjari chako.","cards":[["Jaribio la Kiingereza la dakika 2","Kuna maneno ya uongo ndani yake. Jua unajua maneno mangapi ya Kiingereza.","Anza jaribio","/test/kiingereza/"],
     ["Jaribio la Kikorea la dakika 2","Jua unajua maneno mangapi ya Kikorea.","Anza jaribio","/test/kikorea/"],
     ["Changamoto ya siku 14","Maneno 10 ya Kiingereza kila siku kwa siku 14.","Anza siku ya 1","/challenge/kiingereza/"],
@@ -905,7 +905,7 @@
     ["Hangul: alfabeti ya Kikorea","Herufi 24 za msingi na sauti zake, pamoja na maswali mafupi.","Jifunze Hangul","/hangul/kiswahili/"],
     ["Jina langu kwa Kikorea","Andika jina lako, lione kwa Hangul na ulihifadhi kama picha.","Andika jina langu","/name/kiswahili/"],
     ["Sentensi 100 za Kikorea zenye sauti","Hujambo, asante, nakupenda na nyingine 97. Gusa usikie, na PDF ya bure.","Sikiliza","/phrases/kiswahili/"],
-    ["Nambari za Kikorea 1–100","Seti mbili za nambari zenye sauti, na kigeuzi cha bei, saa na umri.","Jifunze nambari","/numbers/kiswahili/"]]},
+    ["Nambari za Kikorea 1–100","Seti mbili za nambari zenye sauti, na kigeuzi cha bei, saa na umri.","Jifunze nambari","/numbers/kiswahili/"]],"all":"Tazama kurasa zote za bure"},
    "vi":{"eyebrow":"Miễn phí · không cần đăng ký","h2":"Thử ngay, chưa cần tải ứng dụng","sub":"Các trang này dùng được ngay trên trình duyệt.","cards":[["Kiểm tra vốn từ tiếng Hàn trong 2 phút","Có vài từ giả trộn vào. Xem bạn thật sự biết bao nhiêu từ tiếng Hàn.","Bắt đầu","/test/tieng-han/"],
     ["Kiểm tra vốn từ tiếng Anh trong 2 phút","Xem bạn biết bao nhiêu từ tiếng Anh.","Bắt đầu","/test/tieng-anh/"],
     ["Thử thách từ vựng 14 ngày","Mỗi ngày 10 từ tiếng Hàn trong 14 ngày. Lỡ một ngày vẫn học tiếp được.","Bắt đầu ngày 1","/challenge/tieng-han/"],
@@ -914,13 +914,14 @@
     ["100 câu giao tiếp tiếng Hàn","Xin chào, cảm ơn, anh yêu em và 97 câu nữa. Chạm để nghe, có PDF miễn phí.","Nghe ngay","/phrases/tieng-han/"],
     ["Bảng chữ cái tiếng Hàn","24 chữ cơ bản, có cách đọc và câu đố nhỏ.","Học Hangul","/hangul/tieng-viet/"],
     ["Số đếm tiếng Hàn 1–100","Số Hán Hàn và số thuần Hàn có phát âm, kèm công cụ đổi giá tiền, giờ và tuổi.","Học số đếm","/numbers/so-dem-tieng-han/"],
-    ["Tiếng Hàn đi làm (EPS-TOPIK)","366 từ cho công việc, có PDF miễn phí. Danh sách không chính thức.","Xem từ vựng","/eps/tieng-viet/"]]}}
+    ["Tiếng Hàn đi làm (EPS-TOPIK)","366 từ cho công việc, có PDF miễn phí. Danh sách không chính thức.","Xem từ vựng","/eps/tieng-viet/"]],"all":"Xem tất cả trang miễn phí"}}
   function renderFree() {
     var f = FREE[state.lang]
     if (!f || !$('free-grid')) return
     $('free-eyebrow').textContent = f.eyebrow
     $('free-h2').textContent = f.h2
     $('free-sub').textContent = f.sub
+    if ($('free-all-h')) $('free-all-h').textContent = f.all
     $('free-grid').innerHTML = f.cards.map(function (c) {
       return '<a class="free-card" href="' + c[3] + '?c=home"><h3>' + escapeHtml(c[0]) + '</h3><p>' + escapeHtml(c[1]) + '</p><span class="free-go">' + escapeHtml(c[2]) + '</span></a>'
     }).join('')
