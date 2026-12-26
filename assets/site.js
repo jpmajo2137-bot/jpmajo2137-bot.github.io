@@ -893,7 +893,7 @@
     ["1,967 basic Korean words","Sorted into 16 topics, with example sentences and a free PDF.","See the lists","/words/korean/"],
     ["My name in Korean","Type your name, see it in Hangul and save it as a picture. You can also get a real Korean name.","Write my name","/name/"],
     ["100 Korean phrases with sound","Hello, thank you, I love you and 97 more. Tap to listen, with a free PDF.","Hear them","/phrases/"],
-    ["200 words from K-dramas and K-pop","Oppa, aigoo, daebak: what they mean and who says them to whom, with sound and a PDF.","See the words","/kdrama-words/"],
+    ["200 K-drama and K-pop words","Oppa, aigoo, daebak: what they mean and who says them to whom, with sound and a PDF.","See the words","/kdrama-words/"],
     ["Hangul chart and quiz","The 24 basic letters with their sounds, plus a chart to print.","Learn Hangul","/hangul/"],
     ["Korean handwriting practice","Trace Korean letters with your finger, check the stroke order and print free practice sheets.","Write Korean","/write/"],
     ["Vocabulary quiz maker","Paste your words and get a test with answers to print, or a link for the phone. Free Korean tests included.","Make a test","/test-maker/english/"],
