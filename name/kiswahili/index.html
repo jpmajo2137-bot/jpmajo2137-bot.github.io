@@ -275,7 +275,7 @@ footer a{display:inline-block;padding:6px 0}
 </section>
 <section>
 <h2>Kurasa nyingine za bure</h2>
-<ul class="links"><li><a href="/phrases/kiswahili/">Sentensi 100 za Kikorea</a></li><li><a href="/numbers/kiswahili/">Nambari za Kikorea</a></li><li><a href="/hangul/kiswahili/">Alfabeti ya Kikorea</a></li></ul>
+<ul class="links"><li><a href="/phrases/kiswahili/">Sentensi 100 za Kikorea</a></li><li><a href="/numbers/kiswahili/">Nambari za Kikorea</a></li><li><a href="/write/kiswahili/">Mazoezi ya kuandika Kikorea</a></li><li><a href="/hangul/kiswahili/">Alfabeti ya Kikorea</a></li></ul>
 </section>
 </main>
 <footer>
@@ -620,7 +620,7 @@ footer a{display:inline-block;padding:6px 0}
       out.appendChild(make('p', 'meta', r.rude ? t.hvRude : r.hv ? t.hvNote + ' ' + t.chars : t.hvMissing))
       if (r.hv && !r.careful) pics.push({ ko: r.hv, read: reading(r.fam && r.given ? r.fam + ' ' + r.given : r.hv), name: r.name, title: t.picTitle, foot: t.picFoot, note: r.list.filter(function (x) { return x.ko && !x.skip }).map(function (x, i) { return r.pair && !(r.fam && i === 0) ? '' : x.w + ' ' + x.hanja }).filter(Boolean).join(' · ') + (r.pair ? (r.fam ? ' · ' : '') + r.pair[0] : '') })
     }
-    out.appendChild(h(t.blocks)); out.appendChild(blocks(ko)); out.appendChild(h(t.intro)); out.appendChild(hello(ko))
+    out.appendChild(h(t.blocks)); out.appendChild(blocks(ko)); out.appendChild(h(t.intro)); out.appendChild(hello(ko)); if (t.write) { var wl = make('a', 'more', t.write[0].replace('{x}', ko)); wl.href = t.write[1] + '#t=' + encodeURIComponent(ko.replace(/ /g, '')); out.appendChild(wl) }
     var sw = $('pic-pick'); sw.textContent = ''; sw.hidden = pics.length < 2
     if (pics.length > 1) [t.pickSound, t.pickHv].forEach(function (x, i) { var b = make('button', 'chip', x); b.type = 'button'; b.setAttribute('aria-pressed', i ? 'false' : 'true'); b.addEventListener('click', function () { var a = sw.children; for (var k = 0; k < a.length; k++) a[k].setAttribute('aria-pressed', a[k] === b ? 'true' : 'false'); picture(pics[i]) }); sw.appendChild(b) })
     picture(pics[0])
@@ -650,7 +650,7 @@ footer a{display:inline-block;padding:6px 0}
   var sp = $('sharepic')
   if (sp && navigator.canShare && window.File) { try { if (navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] })) sp.hidden = false } catch (x) {} }
   if (sp) sp.addEventListener('click', function () { W.ev('share'); file(function (b) { if (!b) return; navigator.share({ files: [new File([b], 'korean-name.png', { type: 'image/png' })], text: t.picTitle + ' 🌱 ' + W.cfg.url }).catch(function () {}) }) })
-})(E, A, {"lang":"sw","listen":"Sikiliza","copied":"Kiungo kimenakiliwa","unsure":"Jina hili bado halipo kwenye orodha yetu, kwa hiyo tumeliandika kwa sauti yake. Litamke kwa sauti kisha uguse lililo karibu zaidi:","two":"Zote mbili hutumika Korea. Gusa unayoipenda:","typedKorean":"Hili tayari limeandikwa kwa Kikorea.","none":"Tafadhali andika jina kwa herufi za kawaida.","rude":"Angalia: kwa Kikorea linasikika kama neno baya au la kuchekesha. Jaribu jina lako kamili.","blocks":"Jinsi ya kulisoma","intro":"Jitambulishe","introLine":"Habari. Mimi ni {n}.","save":"Hifadhi picha","color":"Rangi","picTitle":"Jina langu kwa Kikorea","picFoot":"Na wewe je? wordgardenapp.com/name","kPure":"neno halisi la Kikorea","kNote":"Ni kwa burudani tu: nchini Korea, familia huchagua jina, wakati mwingine kwa msaada wa mtaalamu. Herufi hizi ni njia moja ya kawaida ya kuliandika.","kAnother":"Jina lingine","picK":"Jina langu la Kikorea"}) })()</script>
+})(E, A, {"lang":"sw","listen":"Sikiliza","copied":"Kiungo kimenakiliwa","write":["Andika {x} kwa kidole →","/write/kiswahili/"],"unsure":"Jina hili bado halipo kwenye orodha yetu, kwa hiyo tumeliandika kwa sauti yake. Litamke kwa sauti kisha uguse lililo karibu zaidi:","two":"Zote mbili hutumika Korea. Gusa unayoipenda:","typedKorean":"Hili tayari limeandikwa kwa Kikorea.","none":"Tafadhali andika jina kwa herufi za kawaida.","rude":"Angalia: kwa Kikorea linasikika kama neno baya au la kuchekesha. Jaribu jina lako kamili.","blocks":"Jinsi ya kulisoma","intro":"Jitambulishe","introLine":"Habari. Mimi ni {n}.","save":"Hifadhi picha","color":"Rangi","picTitle":"Jina langu kwa Kikorea","picFoot":"Na wewe je? wordgardenapp.com/name","kPure":"neno halisi la Kikorea","kNote":"Ni kwa burudani tu: nchini Korea, familia huchagua jina, wakati mwingine kwa msaada wa mtaalamu. Herufi hizi ni njia moja ya kawaida ya kuliandika.","kAnother":"Jina lingine","picK":"Jina langu la Kikorea"}) })()</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
 </body>
 </html>

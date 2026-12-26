@@ -277,7 +277,7 @@ footer a{display:inline-block;padding:6px 0}
 </section>
 <section>
 <h2>Iba pang libreng page</h2>
-<ul class="links"><li><a href="/phrases/tagalog/">100 Korean phrases</a></li><li><a href="/numbers/tagalog/">Mga numero sa Korean</a></li><li><a href="/hangul/tagalog/">Alpabeto ng Korean</a></li></ul>
+<ul class="links"><li><a href="/phrases/tagalog/">100 Korean phrases</a></li><li><a href="/numbers/tagalog/">Mga numero sa Korean</a></li><li><a href="/write/tagalog/">Korean handwriting practice</a></li><li><a href="/test-maker/tagalog/">Vocabulary quiz maker (PDF)</a></li><li><a href="/hangul/tagalog/">Alpabeto ng Korean</a></li></ul>
 </section>
 </main>
 <footer>
@@ -622,7 +622,7 @@ footer a{display:inline-block;padding:6px 0}
       out.appendChild(make('p', 'meta', r.rude ? t.hvRude : r.hv ? t.hvNote + ' ' + t.chars : t.hvMissing))
       if (r.hv && !r.careful) pics.push({ ko: r.hv, read: reading(r.fam && r.given ? r.fam + ' ' + r.given : r.hv), name: r.name, title: t.picTitle, foot: t.picFoot, note: r.list.filter(function (x) { return x.ko && !x.skip }).map(function (x, i) { return r.pair && !(r.fam && i === 0) ? '' : x.w + ' ' + x.hanja }).filter(Boolean).join(' · ') + (r.pair ? (r.fam ? ' · ' : '') + r.pair[0] : '') })
     }
-    out.appendChild(h(t.blocks)); out.appendChild(blocks(ko)); out.appendChild(h(t.intro)); out.appendChild(hello(ko))
+    out.appendChild(h(t.blocks)); out.appendChild(blocks(ko)); out.appendChild(h(t.intro)); out.appendChild(hello(ko)); if (t.write) { var wl = make('a', 'more', t.write[0].replace('{x}', ko)); wl.href = t.write[1] + '#t=' + encodeURIComponent(ko.replace(/ /g, '')); out.appendChild(wl) }
     var sw = $('pic-pick'); sw.textContent = ''; sw.hidden = pics.length < 2
     if (pics.length > 1) [t.pickSound, t.pickHv].forEach(function (x, i) { var b = make('button', 'chip', x); b.type = 'button'; b.setAttribute('aria-pressed', i ? 'false' : 'true'); b.addEventListener('click', function () { var a = sw.children; for (var k = 0; k < a.length; k++) a[k].setAttribute('aria-pressed', a[k] === b ? 'true' : 'false'); picture(pics[i]) }); sw.appendChild(b) })
     picture(pics[0])
@@ -652,7 +652,7 @@ footer a{display:inline-block;padding:6px 0}
   var sp = $('sharepic')
   if (sp && navigator.canShare && window.File) { try { if (navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] })) sp.hidden = false } catch (x) {} }
   if (sp) sp.addEventListener('click', function () { W.ev('share'); file(function (b) { if (!b) return; navigator.share({ files: [new File([b], 'korean-name.png', { type: 'image/png' })], text: t.picTitle + ' 🌱 ' + W.cfg.url }).catch(function () {}) }) })
-})(E, A, {"lang":"tl","listen":"Pakinggan","copied":"Nakopya ang link","unsure":"Wala pa sa listahan namin ang pangalang ito, kaya isinulat namin ayon sa tunog. Bigkasin nang malakas at pindutin ang mas malapit:","two":"Parehong ginagamit sa Korea ang dalawang ito. Pindutin ang gusto mo:","typedKorean":"Nakasulat na ito sa Korean.","none":"I-type ang pangalan gamit ang karaniwang letra.","rude":"Ingat: kapareho ito ng bastos o nakakatawang salita sa Korean. Subukan ang buong pangalan mo.","blocks":"Paano basahin","intro":"Magpakilala","introLine":"Hello. Ako si {n}.","save":"I-save ang larawan","color":"Kulay","picTitle":"Ang pangalan ko sa Korean","picFoot":"Ikaw naman: wordgardenapp.com/name","kPure":"purong salitang Korean","kNote":"Pang-aliw lang ito: sa Korea, ang pamilya ang pumipili ng pangalan, minsan sa tulong ng eksperto. Isa lang sa karaniwang paraan ng pagsulat ang mga karakter na ito.","kAnother":"Ibang pangalan","picK":"Ang Korean name ko"}) })()</script>
+})(E, A, {"lang":"tl","listen":"Pakinggan","copied":"Nakopya ang link","write":["Isulat ang {x} gamit ang daliri →","/write/tagalog/"],"unsure":"Wala pa sa listahan namin ang pangalang ito, kaya isinulat namin ayon sa tunog. Bigkasin nang malakas at pindutin ang mas malapit:","two":"Parehong ginagamit sa Korea ang dalawang ito. Pindutin ang gusto mo:","typedKorean":"Nakasulat na ito sa Korean.","none":"I-type ang pangalan gamit ang karaniwang letra.","rude":"Ingat: kapareho ito ng bastos o nakakatawang salita sa Korean. Subukan ang buong pangalan mo.","blocks":"Paano basahin","intro":"Magpakilala","introLine":"Hello. Ako si {n}.","save":"I-save ang larawan","color":"Kulay","picTitle":"Ang pangalan ko sa Korean","picFoot":"Ikaw naman: wordgardenapp.com/name","kPure":"purong salitang Korean","kNote":"Pang-aliw lang ito: sa Korea, ang pamilya ang pumipili ng pangalan, minsan sa tulong ng eksperto. Isa lang sa karaniwang paraan ng pagsulat ang mga karakter na ito.","kAnother":"Ibang pangalan","picK":"Ang Korean name ko"}) })()</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
 </body>
 </html>
