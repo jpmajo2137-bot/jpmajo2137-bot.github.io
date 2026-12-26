@@ -902,6 +902,7 @@
     ["Jaribio la Kikorea la dakika 2","Jua unajua maneno mangapi ya Kikorea.","Anza jaribio","/test/kikorea/"],
     ["Changamoto ya siku 14","Maneno 10 ya Kiingereza kila siku kwa siku 14.","Anza siku ya 1","/challenge/kiingereza/"],
     ["Maneno 1,764 ya Kiingereza","Katika mada 16, yenye mifano na PDF ya bure.","Tazama orodha","/words/kiingereza/"],
+    ["Hii inaitwaje kwa Kiingereza?","Pole, karibu, shemeji, iliki, saa moja asubuhi: tafuta neno la Kiswahili, usikie Kiingereza chake.","Tafuta neno","/kiingereza/"],
     ["Hangul: alfabeti ya Kikorea","Herufi 24 za msingi na sauti zake, pamoja na maswali mafupi.","Jifunze Hangul","/hangul/kiswahili/"],
     ["Jina langu kwa Kikorea","Andika jina lako, lione kwa Hangul na ulihifadhi kama picha.","Andika jina langu","/name/kiswahili/"],
     ["Sentensi 100 za Kikorea zenye sauti","Hujambo, asante, nakupenda na nyingine 97. Gusa usikie, na PDF ya bure.","Sikiliza","/phrases/kiswahili/"],

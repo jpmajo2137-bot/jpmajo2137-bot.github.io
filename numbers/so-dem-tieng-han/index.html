@@ -533,10 +533,11 @@ return rr })(), {"listen":"Nghe","tooBig":"Hãy gõ số không quá 9.999.999.9
   var W = window.WG, box = W.$('lq'); if (!box) return
   var make = W.make, turn = 0, good = 0, order = [], N = 5
   function mix(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var k = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[k]; a[k] = x } return a }
+  function others(it) { var o = [], seen = {}, a = mix(items); seen[it[2]] = 1; for (var i = 0; i < a.length && o.length < 3; i++) if (!seen[a[i][2]]) { seen[a[i][2]] = 1; o.push(a[i]) } return o }
   function ask() {
     box.textContent = ''
     if (turn === N) { box.appendChild(make('p', 'q-score', t.score.replace('{a}', good).replace('{b}', N))); var r = make('button', 'btn', t.again); r.type = 'button'; r.addEventListener('click', start); box.appendChild(r); W.ev('quiz'); return }
-    var it = order[turn], opts = mix(items.filter(function (x) { return x[2] !== it[2] })).slice(0, 3).concat([it]), head = make('p', 'q-head', (turn + 1) + ' / ' + N), b = make('button', 'btn alt', '▶ ' + t.play), list = make('div', 'q-opts' + (t.wide ? ' wide' : '')), msg = make('p', 'q-msg'), next = make('button', 'btn', t.next); msg.setAttribute('role', 'status')
+    var it = order[turn], opts = others(it).concat([it]), head = make('p', 'q-head', (turn + 1) + ' / ' + N), b = make('button', 'btn alt', '▶ ' + t.play), list = make('div', 'q-opts' + (t.wide ? ' wide' : '')), msg = make('p', 'q-msg'), next = make('button', 'btn', t.next); msg.setAttribute('role', 'status')
     b.type = next.type = 'button'; next.hidden = true; b.addEventListener('click', function () { W.play(it[0], b) })
     mix(opts).forEach(function (o) { var k = make('button', '', o[2]); k.type = 'button'; k.addEventListener('click', function () { if (!next.hidden) return; var right = o === it; if (right) good++; for (var i = 0; i < list.children.length; i++) { list.children[i].disabled = true; if (list.children[i].textContent === it[2]) list.children[i].classList.add('good') } if (!right) k.classList.add('bad'); msg.textContent = ''; msg.appendChild(document.createTextNode((right ? t.right + ' ' : t.wrong))); msg.appendChild(make('b', '', it[1], 'ko')); if (!right) msg.appendChild(document.createTextNode(' = ' + it[2])); next.hidden = false }); list.appendChild(k) })
     next.addEventListener('click', function () { turn++; ask() })
