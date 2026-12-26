@@ -933,6 +933,8 @@
     ["3000 từ vựng tiếng Anh","Xếp theo 16 chủ đề, có nghĩa tiếng Việt, câu ví dụ và PDF miễn phí.","Xem danh sách","/words/tieng-anh/"],
     ["Từ này tiếng Anh là gì?","Cảm ơn, chúc mừng sinh nhật, kế toán, măng cụt: gõ tiếng Việt, xem tiếng Anh và nghe đọc.","Tra từ","/tieng-anh/"],
     ["Bảng động từ bất quy tắc","200 động từ như go, went, gone: có nghĩa, phát âm, quiz và PDF kèm bài kiểm tra.","Xem bảng","/tieng-anh/dong-tu-bat-quy-tac/"],
+    ["Tạo chữ kiểu có dấu","Gõ tiếng Việt, xem ngay 30 kiểu chữ đẹp vẫn giữ dấu. Sao chép rồi dán vào bài đăng, tiểu sử, tin nhắn.","Tạo chữ kiểu","/chu-kieu/"],
+    ["154 cap tiếng Anh ngắn","Tình yêu, cuộc sống, bạn bè: có dịch, nghe đọc, đổi kiểu chữ và tạo ảnh có chữ.","Chọn cap","/tieng-anh/cap-tieng-anh-ngan/"],
     ["Thử thách từ vựng 14 ngày","Mỗi ngày 10 từ tiếng Hàn trong 14 ngày. Lỡ một ngày vẫn học tiếp được.","Bắt đầu ngày 1","/challenge/tieng-han/"],
     ["3000 từ vựng tiếng Hàn","Xếp theo 16 chủ đề, có câu ví dụ và PDF miễn phí.","Xem danh sách","/words/tieng-han/"],
     ["Tên tiếng Hàn của bạn","Gõ tên, xem tên bằng chữ Hàn và lưu thành ảnh. Có cả tên Hán Hàn.","Xem tên của tôi","/name/ten-tieng-han/"],
