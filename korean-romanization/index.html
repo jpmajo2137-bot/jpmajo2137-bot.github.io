@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Korean Romanization Converter: Hangul to English Letters and Back</title>
+<meta name="description" content="Paste Korean and see how it is read in English letters, or type saranghae and get 사랑해. With sound, meanings, a letter chart and a free PDF. No sign-up.">
+<link rel="canonical" href="https://wordgardenapp.com/korean-romanization/">
+<link rel="alternate" hreflang="en" href="https://wordgardenapp.com/korean-romanization/">
+<link rel="alternate" hreflang="tl" href="https://wordgardenapp.com/korean-romanization/tagalog/">
+<link rel="alternate" hreflang="vi" href="https://wordgardenapp.com/korean-romanization/phien-am-tieng-han/">
+<link rel="alternate" hreflang="sw" href="https://wordgardenapp.com/korean-romanization/kiswahili/">
+<link rel="alternate" hreflang="x-default" href="https://wordgardenapp.com/korean-romanization/">
+<link rel="icon" type="image/png" href="/hangul/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WordGarden">
+<meta property="og:url" content="https://wordgardenapp.com/korean-romanization/">
+<meta property="og:title" content="Korean Romanization Converter: Hangul to English Letters and Back">
+<meta property="og:description" content="Paste Korean and see how it is read in English letters, or type saranghae and get 사랑해. With sound, meanings, a letter chart and a free PDF. No sign-up.">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://wordgardenapp.com/korean-romanization/og-en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Korean romanization converter">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://wordgardenapp.com/korean-romanization/#page","url":"https://wordgardenapp.com/korean-romanization/","name":"Korean Romanization Converter: Hangul to English Letters and Back","description":"Paste Korean and see how it is read in English letters, or type saranghae and get 사랑해. With sound, meanings, a letter chart and a free PDF. No sign-up.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"WordGarden","url":"https://wordgardenapp.com/"},"primaryImageOfPage":"https://wordgardenapp.com/korean-romanization/og-en.png","mainEntity":{"@id":"https://wordgardenapp.com/korean-romanization/#main"}},{"@type":"WebApplication","@id":"https://wordgardenapp.com/korean-romanization/#main","name":"Korean romanization converter","description":"Paste Korean and see how it is read in English letters, or type saranghae and get 사랑해. With sound, meanings, a letter chart and a free PDF. No sign-up.","url":"https://wordgardenapp.com/korean-romanization/","inLanguage":["en","ko"],"applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"author":{"@type":"Person","name":"Joung Hun Park"}}]}</script>
+<style>
+:root{--bg:#f6f2e7;--card:#fffdf7;--soft:#efe9d8;--line:#e2dac3;--ink:#1f2b22;--muted:#526155;--leaf:#26763f;--leaf-ink:#fff;--leaf-soft:#dcefd9;--sun-soft:#f9ecc7;--sun-ink:#6b4700;--rose:#b3362b;--rose-soft:#fbe1dd;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1712;--card:#15231b;--soft:#1c2e24;--line:#2a4234;--ink:#edf4ec;--muted:#9eb5a3;--leaf:#7dd28a;--leaf-ink:#0e1712;--leaf-soft:#1f3a29;--sun-soft:#3a3318;--sun-ink:#f7d979;--rose:#ff9d92;--rose-soft:#46241f;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+:lang(ko){font-family:"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--leaf);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--leaf);outline-offset:2px}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:800;color:var(--ink);text-decoration:none}
+.brand img{width:32px;height:32px;border-radius:8px}
+.langs{display:flex;flex-wrap:wrap;gap:4px}
+.langs a{display:inline-flex;align-items:center;min-height:40px;padding:0 9px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted);font-size:13.5px;font-weight:700;text-decoration:none}
+.langs a[aria-current]{background:var(--leaf);border-color:var(--leaf);color:var(--leaf-ink)}
+.crumb{margin:12px 0 0;font-size:14px;font-weight:700}
+.crumb a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none}
+h1{font-size:26px;line-height:1.25;margin:18px 0 8px;text-wrap:balance}
+.crumb+h1{margin-top:4px}
+@media (min-width:700px){h1{font-size:36px}}
+h2{font-size:21px;line-height:1.3;margin:32px 0 8px;scroll-margin-top:10px}
+h3{font-size:16px;line-height:1.35;margin:18px 0 6px}
+p{margin:0 0 10px}
+.lead{max-width:68ch;font-size:16.5px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 20px;border:2px solid var(--leaf);border-radius:999px;background:var(--leaf);color:var(--leaf-ink);font-weight:700;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--leaf)}
+.said{margin:0 0 8px;color:var(--leaf);font-weight:700;overflow-wrap:anywhere}
+.said:empty{margin:0}
+.meta{color:var(--muted);font-size:14.5px;max-width:76ch}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.i{width:22px;height:22px;fill:currentColor;flex:none}
+.spk{position:relative;flex:none;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;margin:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--leaf);cursor:pointer}
+.say{position:relative;flex:none;display:none;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--leaf);cursor:pointer}
+.voice .say{display:inline-flex}
+html:not(.js) .js-only{display:none!important}
+.note{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:15px;max-width:82ch}
+.note.warn{background:var(--rose-soft)}
+.jump,.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.chips{margin:0 0 10px;align-items:center}
+.jump a,.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:14.5px;font-weight:700;text-decoration:none;cursor:pointer}
+.chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
+.rr{color:var(--muted);font-size:14.5px}
+.scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:700}
+td[lang=ko],td [lang=ko]{font-weight:700}
+.cta{margin:30px 0 0;padding:18px 16px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.cta h2{margin:0 0 8px;font-size:19px}
+.cta p{max-width:70ch}
+.cta p:last-child{margin:0}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (min-width:560px){.links{grid-template-columns:1fr 1fr}}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;padding:8px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-weight:700;text-decoration:none}
+.links a::after{content:"→";color:var(--leaf)}
+footer{margin:28px 0 0;padding:14px 0 28px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{margin:0 0 8px}
+footer a{display:inline-block;padding:6px 0}
+/* names */
+.nf{margin:14px 0 6px;padding:14px;border:2px solid var(--leaf);border-radius:20px;background:var(--card)}
+.nf label{display:block;margin:0 0 6px;font-weight:800}
+.nf .row{display:flex;flex-wrap:wrap;gap:8px}
+.nf input[type=text]{flex:1 1 220px;min-width:0;min-height:52px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:19px;font-weight:700}
+.nf input[type=text]:focus{border-color:var(--leaf);outline:none}
+.nf .btn{flex:1 1 160px}
+.nf .chips{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.nf .chip{min-height:40px;padding:0 12px;font-size:14px}
+.res{margin:12px 0 0;padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);scroll-margin-top:8px}
+.res h3{margin:18px 0 6px}
+.res>h3:first-child,.res>:first-child{margin-top:0}
+.big-name{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 10px;border-radius:16px;background:var(--leaf-soft);text-align:center}
+.big-name b{font-size:clamp(34px,11vw,60px);line-height:1.2;font-weight:800;color:var(--leaf)}
+.read{margin:8px 0 6px;text-align:center;font-size:17px;font-weight:700;color:var(--muted);white-space:pre-wrap}
+.res .chips{justify-content:center}
+.res .chip{font-size:19px}
+.blk{display:flex;flex-wrap:wrap;gap:6px}
+.b1{display:flex;flex-direction:column;align-items:center;min-width:66px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.b1 b{font-size:28px;line-height:1.25}
+.b1 .rr{font-weight:700;color:var(--leaf)}
+.b1 small{font-size:13px;color:var(--muted)}
+.hello{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--sun-soft);color:var(--sun-ink)}
+.hello p{flex:1;min-width:0;margin:0}
+.hello b{font-size:18px}
+.hello .rr{color:inherit}
+.hv td:nth-child(2),.hv td:nth-child(3){font-size:19px}
+.pic{margin:14px 0 0;padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);text-align:center}
+.pic h2{margin:0 0 10px;font-size:19px}
+.pic img{display:block;width:min(100%,340px);height:auto;margin:0 auto 12px;border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.16)}
+.pic .actions,.pic .chips{justify-content:center}
+.dots{display:flex;justify-content:center;gap:10px;margin:0 0 12px}
+.dot{width:44px;height:44px;padding:0;border:2px solid var(--line);border-radius:50%;cursor:pointer}
+.dot[aria-pressed=true]{border:4px solid var(--leaf)}
+.bf{padding:14px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.bf .row{display:grid;grid-template-columns:1fr 1.5fr 1.2fr;gap:8px;margin:0 0 10px}
+.bf label{font-size:14px;font-weight:700;color:var(--muted)}
+.bf select{display:block;width:100%;min-height:48px;margin:4px 0 0;padding:4px 8px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-weight:700}
+.bf .who{display:flex;gap:8px;margin:0 0 10px}
+.bf .who label{display:flex;flex:1;align-items:center;justify-content:center;gap:8px;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-size:16px;cursor:pointer}
+.bf .who input{width:20px;height:20px;accent-color:var(--leaf)}
+.bf .btn{width:100%}
+#kres{margin-top:12px}
+#kres .actions{justify-content:center}
+.mean-big{text-align:center;font-size:17px;font-weight:600}
+.han{font-weight:700}
+.nl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+@media (min-width:620px){.nl{grid-template-columns:repeat(3,1fr)}}
+.nl li>*{display:flex;flex-direction:column;width:100%;min-height:62px;height:100%;padding:7px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-align:left;text-decoration:none;line-height:1.35}
+.nl button,.nl a{cursor:pointer}
+.nl b{font-size:19px;color:var(--leaf)}
+.nl small{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.nl span{font-weight:700}
+.kn{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (min-width:620px){.kn{grid-template-columns:1fr 1fr}}
+/* sentences */
+.find{position:sticky;top:0;z-index:4;display:flex;gap:8px;padding:8px 0;background:var(--bg)}
+.find input{flex:1;min-width:0;min-height:48px;padding:6px 14px;border:2px solid var(--line);border-radius:999px;background:var(--card)}
+.find button{flex:none;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:999px;background:var(--card);font-weight:700;cursor:pointer}
+.find button[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
+.gh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:28px 0 8px}
+[data-group]{scroll-margin-top:72px}
+.gh h2{margin:0}
+.all{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--leaf);font-size:14px;font-weight:700;cursor:pointer}
+.all.on{background:var(--leaf);color:var(--leaf-ink)}
+.ph{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.ph li{display:flex;align-items:center;gap:12px;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer}
+.ph li.on,.tt td.on,.g10 li.on{border-color:var(--leaf);background:var(--leaf-soft)}
+.ph p{flex:1;min-width:0;margin:0;line-height:1.4}
+.ph b{font-size:18.5px}
+.ph .rr,.ph .mn{display:block}
+.ph .rr{color:var(--leaf);font-weight:600}
+.lv{display:inline-block;margin:0 0 0 6px;padding:1px 9px;border-radius:999px;background:var(--soft);color:var(--muted);font-size:12.5px;font-weight:700;vertical-align:2px;white-space:nowrap}
+.lv.c{background:var(--sun-soft);color:var(--sun-ink)}
+.answer{display:flex;align-items:center;gap:14px;margin:12px 0;padding:16px 14px;border-radius:20px;background:var(--leaf-soft);cursor:pointer}
+.answer p{flex:1;min-width:0;margin:0}
+.answer b{display:block;font-size:clamp(28px,8.4vw,46px);line-height:1.25;color:var(--leaf)}
+.answer .rr{font-size:18px;font-weight:700;color:var(--ink)}
+.answer .spk{width:56px;height:56px;background:var(--card)}
+.talk{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.talk li{display:flex;align-items:center;gap:10px;max-width:88%;padding:9px 12px;border-radius:18px;background:var(--card);border:1px solid var(--line);cursor:pointer}
+.talk li.b{justify-self:end;background:var(--leaf-soft)}
+.talk li.on{border-color:var(--leaf)}
+.talk p{margin:0;flex:1;min-width:0;line-height:1.4}
+.talk b{font-size:17.5px}
+.talk .rr,.talk .mn{display:block;font-size:14.5px}
+.tips{margin:0;padding:0 0 0 20px}
+.tips li{margin:0 0 8px}
+.quiz{max-width:560px;padding:14px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.quiz>.btn{margin-top:4px}
+.q-head{margin:0 0 8px;font-weight:700}
+.q-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.q-opts.wide{grid-template-columns:1fr}
+.q-opts button{min-height:52px;padding:6px 10px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-weight:700;cursor:pointer}
+.q-opts button.good{border-color:var(--leaf);background:var(--leaf-soft)}
+.q-opts button.good::before{content:"✓ "}
+.q-opts button.bad{border-color:var(--rose);background:var(--rose-soft)}
+.q-opts button.bad::before{content:"✗ "}
+.q-opts button[disabled]{cursor:default}
+.q-msg{min-height:24px;margin:0 0 8px;font-weight:700}
+.q-score{font-size:22px;font-weight:800;margin:0 0 10px}
+.tq{margin:0 0 18px}
+/* numbers */
+.g10{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+@media (min-width:700px){.g10{grid-template-columns:repeat(10,minmax(0,1fr))}}
+.g10 button{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:76px;padding:4px 0;border:1px solid var(--line);border-radius:12px;background:var(--card);line-height:1.25;cursor:pointer}
+.g10 button.on{border-color:var(--leaf);background:var(--leaf-soft)}
+.g10 i{font-style:normal;font-size:13px;color:var(--muted)}
+.g10 b{font-size:20px}
+.g10 small{font-size:12.5px;color:var(--leaf);font-weight:700}
+.conv{padding:14px;border:2px solid var(--leaf);border-radius:20px;background:var(--card)}
+.conv .chip{min-height:44px}
+.conv input{width:100%;min-height:52px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:20px;font-weight:700}
+.conv .two{display:flex;gap:8px}
+.conv .two label{flex:1;font-size:14px;font-weight:700;color:var(--muted)}
+.conv select{display:block;width:100%;min-height:52px;margin:4px 0 0;padding:4px 10px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:18px;font-weight:700}
+.nline{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:10px 12px;border-radius:14px;background:var(--leaf-soft)}
+.nline p{flex:1;min-width:0;margin:0}
+.nline small{color:var(--muted);font-weight:700}
+.nline b{font-size:23px;line-height:1.35}
+#nout .meta,#nout .note{margin:10px 0 0}
+.two-col{display:grid;gap:10px}
+@media (min-width:620px){.two-col{grid-template-columns:1fr 1fr}}
+.two-col>div{padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.two-col h3{margin:0 0 6px;color:var(--leaf)}
+.two-col ul{margin:0;padding:0 0 0 18px}
+.two-col li{margin:0 0 5px}
+.tt{table-layout:fixed}
+.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt td[data-a]{cursor:pointer}
+.tt td b{display:block;font-size:17px}
+.tt tr.ten td{background:var(--soft)}
+@media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
+
+.rz{margin:14px 0 0;padding:14px;border:2px solid var(--leaf);border-radius:22px;background:var(--card);scroll-margin-top:8px}
+.rz label{display:block;margin:0 0 6px;font-weight:800}
+.rz textarea{display:block;width:100%;min-height:88px;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font:700 23px/1.4 "Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;resize:vertical}
+.rz textarea:focus{border-color:var(--leaf);outline:none}
+.rz textarea::placeholder{color:var(--muted);opacity:.75;font-weight:500}
+#rtry{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 0;font-size:14.500px;color:var(--muted)}
+#rtry .chip{min-height:42px;padding:4px 12px;font-size:15px}
+#rx{margin-left:auto;min-height:42px;padding:4px 14px}
+#ro:not(:empty){margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--line)}
+#ro p{margin:0}
+#ro .cap{font-size:14px;font-weight:700;color:var(--muted)}
+#ro .big{font-size:34px;line-height:1.25;font-weight:800;color:var(--leaf);overflow-wrap:anywhere;white-space:pre-wrap}
+#ro .big.long{font-size:22px;line-height:1.45}
+#ro>.rr{font-size:18px}
+.nr{color:var(--muted);overflow-wrap:anywhere}
+.nr b{color:var(--ink)}
+.sd{color:var(--rose);white-space:nowrap}
+#ro .mn2{font-size:17px;font-weight:700;overflow-wrap:anywhere}
+#ro .dim{font-weight:400;color:var(--muted)}
+#ro .actions{margin:10px 0 4px}
+#ro .actions .btn{min-height:46px;padding:6px 20px}
+#ro h3{margin:14px 0 6px;font-size:16px}
+.rw{margin:0}
+.rw .sd{font-weight:700}
+.rw .nr{display:block;font-size:14.500px}
+.un{margin:0 0 10px}
+.un .ty{display:block;margin:0 0 4px;font-weight:700;color:var(--muted)}
+.un .chip{flex-direction:column;align-items:flex-start;gap:0;min-height:52px;max-width:100%;padding:5px 14px;text-align:left}
+.un .chip b{font-size:20px;line-height:1.3}
+.un .chip small{max-width:230px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;font-weight:500}
+html:not(.voice) .vo{display:none}
+.lt td{vertical-align:middle}
+.lt td:first-child{width:46px;font-size:25px;font-weight:800;text-align:center}
+.lt td:nth-child(2){width:76px;font-weight:800;color:var(--leaf);white-space:nowrap}
+.lt .ex{display:inline-block;min-height:44px;padding:3px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer}
+.lt .ex b{display:flex;align-items:center;gap:6px;font-size:18px;line-height:1.25;white-space:nowrap}
+.lt .ex small{display:block;font-size:13px;color:var(--muted)}
+.lt .ex.on{border-color:var(--leaf);background:var(--leaf-soft)}
+.lt .ex .i{flex:none;width:16px;height:16px;fill:var(--leaf)}
+@media (max-width:479px){.lt th,.lt td{padding-left:5px;padding-right:5px}.lt td:first-child{width:36px;font-size:22px}.lt td:nth-child(2){width:58px}.lt .ex{padding:3px 7px}}
+@media (max-width:359px){.lt{font-size:14.500px}.lt th,.lt td{padding-left:3px;padding-right:3px}.lt td:nth-child(2){width:48px}.lt .ex{padding:3px 5px}.lt .ex small{overflow-wrap:anywhere}}
+.cp{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:5px}
+.cp button,.sy button{position:relative;width:100%;min-height:46px;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:21px;font-weight:700;cursor:pointer}
+.sy button small{display:block;font-size:11.500px;line-height:1.1;font-weight:500;color:var(--muted)}
+.cp .ok,.sy .ok{background:var(--leaf);color:var(--leaf-ink)}
+.cp .ok::after,.sy .ok::after{content:"✓";position:absolute;right:4px;top:1px;font-size:13px}
+.sy .ok small{color:inherit}
+.sy{min-width:640px;table-layout:fixed;border-collapse:separate;border-spacing:3px;border:0;background:none}
+.sy th,.sy td{padding:0;border:0;text-align:center}
+.sy th{position:static;font-size:16px;vertical-align:middle}
+.sy tr>th:first-child{position:sticky;left:0;z-index:1;width:36px;background:var(--bg)}
+.sy button{min-height:52px}
+.cg td:first-child{white-space:nowrap}
+.cg b{font-size:19px}
+.cg s{color:var(--muted)}
+.cg .sd{display:block}
+.tw{max-width:560px}.tw td{font-size:17px;vertical-align:middle}.tw b{display:inline-block;margin-right:8px;font-size:20px;white-space:nowrap}.tw .rr{font-weight:800}
+#rq .qk{margin:4px 0 12px;font-size:40px;font-weight:800;line-height:1.25;text-align:center}
+#rq .qr{margin:4px 0 12px;font-size:32px;font-weight:800;line-height:1.3;text-align:center;color:var(--leaf);overflow-wrap:anywhere}
+#rq .q-opts button{font-size:19px}
+.qa h3{margin:16px 0 4px}
+.qa p{max-width:76ch}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="spk" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.500 12zM14 3.230v2.060c2.890.860 5 3.540 5 6.710s-2.110 5.850-5 6.710v2.060c4.010-.910 7-4.490 7-8.770s-2.990-7.860-7-8.770z"/></symbol></svg>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="/"><img src="/hangul/icon.png" alt="" width="32" height="32">WordGarden</a>
+<nav class="langs" aria-label="Language"><a href="/korean-romanization/" hreflang="en" lang="en" aria-current="page">English</a><a href="/korean-romanization/tagalog/" hreflang="tl" lang="tl">Tagalog</a><a href="/korean-romanization/phien-am-tieng-han/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/korean-romanization/kiswahili/" hreflang="sw" lang="sw">Kiswahili</a></nav>
+</header>
+<main>
+<h1>Korean romanization converter</h1>
+<p class="lead">Paste Korean text to see how it is read, or type a word the way you hear it, like saranghae. You get the Hangul, the sound and the meaning of the most useful words.</p>
+<section class="js-only rz" id="convert"><label for="rt">Korean text or English letters</label>
+<textarea id="rt" rows="2" maxlength="3000" placeholder="안녕하세요 · saranghae" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+<p id="rtry"><span>Try:</span><button type="button" class="chip" data-t="안녕하세요">안녕하세요</button><button type="button" class="chip" data-t="한국어를 배우고 있어요">한국어를 배우고 있어요</button><button type="button" class="chip" data-t="saranghae">saranghae</button><button type="button" class="chip" data-t="kamsahamnida">kamsahamnida</button><button type="button" class="chip" data-t="oppa">oppa</button><button type="button" class="chip" data-t="hello">hello</button><button type="button" class="btn alt" id="rx" hidden>Delete</button></p>
+<div id="ro" aria-live="polite"></div>
+<p class="note" id="rnm" hidden><a data-h="/name/" href="/name/">Write a foreign name in Korean →</a></p></section>
+<p class="note js-only" style="margin-top:10px">This page shows how Korean is read. It is not a translator: only common words have a meaning here. <a href="/korean-keyboard/">No Korean keys? Use the online keyboard →</a></p>
+<nav class="jump"><a href="#chart">Letter chart</a><a href="#blocks">Letters to copy</a><a href="#sounds">Sound changes</a><a href="#spelling">Two spellings</a><a href="#quiz">Quiz</a><a href="#print">PDF</a></nav>
+<section id="chart"><h2>Hangul to English letters: the chart</h2><p>This is the official spelling, called Revised Romanization. Some consonants are written in another way at the end of a block.</p>
+<h3>Consonants</h3><table class="lt"><tr><th scope="col">Letter</th><th scope="col">Start / End</th><th scope="col">How it sounds</th><th scope="col">Example</th></tr>
+<tr><td lang="ko">ㄱ</td><td>g / k</td><td>between g and k</td><td><button type="button" class="ex" data-a="81cc171c29" aria-label="Listen: 고기"><b lang="ko">고기<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>gogi · meat</small></button></td></tr>
+<tr><td lang="ko">ㄴ</td><td>n</td><td>n</td><td><button type="button" class="ex" data-a="e6be6cc1c4" aria-label="Listen: 나무"><b lang="ko">나무<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>namu · tree, wood</small></button></td></tr>
+<tr><td lang="ko">ㄷ</td><td>d / t</td><td>between d and t</td><td><button type="button" class="ex" data-a="1e80503cf6" aria-label="Listen: 다리"><b lang="ko">다리<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>dari · leg</small></button></td></tr>
+<tr><td lang="ko">ㄹ</td><td>r / l</td><td>quick flap between r and l; “l” at the end</td><td><button type="button" class="ex" data-a="cd5e36be41" aria-label="Listen: 라디오"><b lang="ko">라디오<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>radio · radio</small></button></td></tr>
+<tr><td lang="ko">ㅁ</td><td>m</td><td>m</td><td><button type="button" class="ex" data-a="e39cf95be5" aria-label="Listen: 모자"><b lang="ko">모자<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>moja · hat, cap</small></button></td></tr>
+<tr><td lang="ko">ㅂ</td><td>b / p</td><td>between b and p</td><td><button type="button" class="ex" data-a="1fd21d36ae" aria-label="Listen: 바나나"><b lang="ko">바나나<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>banana · banana</small></button></td></tr>
+<tr><td lang="ko">ㅅ</td><td>s / t</td><td>s; “sh” before <span lang="ko">ㅣ</span></td><td><button type="button" class="ex" data-a="0c999ac67a" aria-label="Listen: 소"><b lang="ko">소<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>so · cow, cattle</small></button></td></tr>
+<tr><td lang="ko">ㅇ</td><td>– / ng</td><td>silent at the start; “ng” at the end</td><td><button type="button" class="ex" data-a="454d03d12b" aria-label="Listen: 아이"><b lang="ko">아이<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>ai · child, kid</small></button></td></tr>
+<tr><td lang="ko">ㅈ</td><td>j / t</td><td>between j and ch</td><td><button type="button" class="ex" data-a="7845d2413b" aria-label="Listen: 지도"><b lang="ko">지도<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>jido · map</small></button></td></tr>
+<tr><td lang="ko">ㅊ</td><td>ch / t</td><td>ch with a puff of air</td><td><button type="button" class="ex" data-a="063c240c2e" aria-label="Listen: 치마"><b lang="ko">치마<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>chima · skirt</small></button></td></tr>
+<tr><td lang="ko">ㅋ</td><td>k</td><td>k with a puff of air</td><td><button type="button" class="ex" data-a="577a6a761a" aria-label="Listen: 커피"><b lang="ko">커피<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>keopi · coffee</small></button></td></tr>
+<tr><td lang="ko">ㅌ</td><td>t</td><td>t with a puff of air</td><td><button type="button" class="ex" data-a="b44733c1d3" aria-label="Listen: 토마토"><b lang="ko">토마토<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>tomato · tomato</small></button></td></tr>
+<tr><td lang="ko">ㅍ</td><td>p</td><td>p with a puff of air</td><td><button type="button" class="ex" data-a="35cfbf00df" aria-label="Listen: 피아노"><b lang="ko">피아노<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>piano · piano</small></button></td></tr>
+<tr><td lang="ko">ㅎ</td><td>h / t</td><td>h</td><td><button type="button" class="ex" data-a="6b4ea46537" aria-label="Listen: 하늘"><b lang="ko">하늘<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>haneul · sky</small></button></td></tr>
+<tr><td lang="ko">ㄲ</td><td>kk / k</td><td>tense k, no puff of air (like “sky”)</td><td><button type="button" class="ex" data-a="88fb025e45" aria-label="Listen: 꿈"><b lang="ko">꿈<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>kkum · dream</small></button></td></tr>
+<tr><td lang="ko">ㄸ</td><td>tt</td><td>tense t, no puff of air (like “stop”)</td><td><button type="button" class="ex" data-a="1e2f01c2e9" aria-label="Listen: 딸기"><b lang="ko">딸기<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>ttalgi · strawberry</small></button></td></tr>
+<tr><td lang="ko">ㅃ</td><td>pp</td><td>tense p, no puff of air (like “spin”)</td><td><button type="button" class="ex" data-a="f13aeae490" aria-label="Listen: 빵"><b lang="ko">빵<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>ppang · bread</small></button></td></tr>
+<tr><td lang="ko">ㅆ</td><td>ss / t</td><td>tense s, sharp and hissy</td><td><button type="button" class="ex" data-a="9099c60953" aria-label="Listen: 쌀"><b lang="ko">쌀<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>ssal · rice (uncooked)</small></button></td></tr>
+<tr><td lang="ko">ㅉ</td><td>jj</td><td>tense j, no puff of air</td><td><button type="button" class="ex" data-a="e1081ca2d6" aria-label="Listen: 찌개"><b lang="ko">찌개<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>jjigae · stew</small></button></td></tr></table>
+<h3>Vowels</h3><table class="lt"><tr><th scope="col">Letter</th><th scope="col">Spelling</th><th scope="col">How it sounds</th><th scope="col">Example</th></tr>
+<tr><td lang="ko">ㅏ</td><td>a</td><td>“a” in “father”</td><td><button type="button" class="ex" data-a="df4b949af6" aria-label="Listen: 아기"><b lang="ko">아기<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>agi · baby</small></button></td></tr>
+<tr><td lang="ko">ㅑ</td><td>ya</td><td>“ya” in “yard”</td><td><button type="button" class="ex" data-a="74191afc8d" aria-label="Listen: 야구"><b lang="ko">야구<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>yagu · baseball</small></button></td></tr>
+<tr><td lang="ko">ㅓ</td><td>eo</td><td>like “u” in “sun”, but deeper and a bit rounder</td><td><button type="button" class="ex" data-a="dfb20f9dd7" aria-label="Listen: 어머니"><b lang="ko">어머니<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>eomeoni · mother</small></button></td></tr>
+<tr><td lang="ko">ㅕ</td><td>yeo</td><td>like “yu” in “young” (y + <span lang="ko">ㅓ</span>)</td><td><button type="button" class="ex" data-a="75a8cdfe11" aria-label="Listen: 여자"><b lang="ko">여자<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>yeoja · woman, female</small></button></td></tr>
+<tr><td lang="ko">ㅗ</td><td>o</td><td>“o” in “go”, lips rounded, no glide</td><td><button type="button" class="ex" data-a="b8542aceea" aria-label="Listen: 오이"><b lang="ko">오이<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>oi · cucumber</small></button></td></tr>
+<tr><td lang="ko">ㅛ</td><td>yo</td><td>“yo” in “yoga”</td><td><button type="button" class="ex" data-a="0e48d340cc" aria-label="Listen: 요리"><b lang="ko">요리<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>yori · cooking, dish, cuisine</small></button></td></tr>
+<tr><td lang="ko">ㅜ</td><td>u</td><td>“oo” in “moon”</td><td><button type="button" class="ex" data-a="3ad92933a5" aria-label="Listen: 우유"><b lang="ko">우유<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>uyu · milk</small></button></td></tr>
+<tr><td lang="ko">ㅠ</td><td>yu</td><td>“you”</td><td><button type="button" class="ex" data-a="5f961846c9" aria-label="Listen: 유리"><b lang="ko">유리<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>yuri · glass (material)</small></button></td></tr>
+<tr><td lang="ko">ㅡ</td><td>eu</td><td>like “oo”, but with lips spread flat</td><td><button type="button" class="ex" data-a="09d7e07dc9" aria-label="Listen: 그림"><b lang="ko">그림<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>geurim · picture, painting, drawing</small></button></td></tr>
+<tr><td lang="ko">ㅣ</td><td>i</td><td>“ee” in “see”</td><td><button type="button" class="ex" data-a="30475c6200" aria-label="Listen: 이름"><b lang="ko">이름<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>ireum · name</small></button></td></tr>
+<tr><td lang="ko">ㅐ</td><td>ae</td><td>“e” in “bed” (≈ <span lang="ko">ㅔ</span>)</td><td><button type="button" class="ex" data-a="1d2a348d0a" aria-label="Listen: 새"><b lang="ko">새<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>sae · bird</small></button></td></tr>
+<tr><td lang="ko">ㅒ</td><td>yae</td><td>“ye” in “yes” (≈ <span lang="ko">ㅖ</span>)</td><td><button type="button" class="ex" data-a="88c4ca7baa" aria-label="Listen: 얘기"><b lang="ko">얘기<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>yaegi · talk, chat, story</small></button></td></tr>
+<tr><td lang="ko">ㅔ</td><td>e</td><td>“e” in “bed”</td><td><button type="button" class="ex" data-a="e0617de0a9" aria-label="Listen: 게"><b lang="ko">게<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>ge · crab</small></button></td></tr>
+<tr><td lang="ko">ㅖ</td><td>ye</td><td>“ye” in “yes”</td><td><button type="button" class="ex" data-a="fbd4026d81" aria-label="Listen: 예"><b lang="ko">예<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>ye · yes (polite)</small></button></td></tr>
+<tr><td lang="ko">ㅘ</td><td>wa</td><td>wa (<span lang="ko">ㅗ</span> + <span lang="ko">ㅏ</span>)</td><td><button type="button" class="ex" data-a="8c1ed8a5b3" aria-label="Listen: 과일"><b lang="ko">과일<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>gwail · fruit</small></button></td></tr>
+<tr><td lang="ko">ㅙ</td><td>wae</td><td>“we” in “wet” (<span lang="ko">ㅗ</span> + <span lang="ko">ㅐ</span>)</td><td><button type="button" class="ex" data-a="a00cac12d5" aria-label="Listen: 돼지"><b lang="ko">돼지<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>dwaeji · pig</small></button></td></tr>
+<tr><td lang="ko">ㅚ</td><td>oe</td><td>“we” in “wet” (<span lang="ko">ㅗ</span> + <span lang="ko">ㅣ</span>)</td><td><button type="button" class="ex" data-a="a863754639" aria-label="Listen: 회사"><b lang="ko">회사<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>hoesa · company, firm</small></button></td></tr>
+<tr><td lang="ko">ㅝ</td><td>wo</td><td>like “wo” in “wonder”</td><td><button type="button" class="ex" data-a="789a2f79ac" aria-label="Listen: 원"><b lang="ko">원<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>won · won (Korean money)</small></button></td></tr>
+<tr><td lang="ko">ㅞ</td><td>we</td><td>“we” in “wet” (<span lang="ko">ㅜ</span> + <span lang="ko">ㅔ</span>)</td><td><button type="button" class="ex" data-a="77a3ba7d44" aria-label="Listen: 웨이터"><b lang="ko">웨이터<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>weiteo · waiter, server</small></button></td></tr>
+<tr><td lang="ko">ㅟ</td><td>wi</td><td>“wee” in “week”</td><td><button type="button" class="ex" data-a="f18382f4f8" aria-label="Listen: 귀"><b lang="ko">귀<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>gwi · ear</small></button></td></tr>
+<tr><td lang="ko">ㅢ</td><td>ui</td><td><span lang="ko">ㅡ</span> + <span lang="ko">ㅣ</span>, glided quickly</td><td><button type="button" class="ex" data-a="87cb08dfe5" aria-label="Listen: 의자"><b lang="ko">의자<svg class="i" aria-hidden="true"><use href="#spk"/></svg></b><small>uija · chair</small></button></td></tr></table></section>
+<section id="blocks"><h2>Korean letters to copy: <span lang="ko">가 나 다</span></h2><p>Each block is one consonant and one vowel. Tap a block to copy it.</p>
+<ul class="cp"><li><button type="button" data-c="ㄱ" lang="ko">ㄱ</button></li><li><button type="button" data-c="ㄴ" lang="ko">ㄴ</button></li><li><button type="button" data-c="ㄷ" lang="ko">ㄷ</button></li><li><button type="button" data-c="ㄹ" lang="ko">ㄹ</button></li><li><button type="button" data-c="ㅁ" lang="ko">ㅁ</button></li><li><button type="button" data-c="ㅂ" lang="ko">ㅂ</button></li><li><button type="button" data-c="ㅅ" lang="ko">ㅅ</button></li><li><button type="button" data-c="ㅇ" lang="ko">ㅇ</button></li><li><button type="button" data-c="ㅈ" lang="ko">ㅈ</button></li><li><button type="button" data-c="ㅊ" lang="ko">ㅊ</button></li><li><button type="button" data-c="ㅋ" lang="ko">ㅋ</button></li><li><button type="button" data-c="ㅌ" lang="ko">ㅌ</button></li><li><button type="button" data-c="ㅍ" lang="ko">ㅍ</button></li><li><button type="button" data-c="ㅎ" lang="ko">ㅎ</button></li><li><button type="button" data-c="ㄲ" lang="ko">ㄲ</button></li><li><button type="button" data-c="ㄸ" lang="ko">ㄸ</button></li><li><button type="button" data-c="ㅃ" lang="ko">ㅃ</button></li><li><button type="button" data-c="ㅆ" lang="ko">ㅆ</button></li><li><button type="button" data-c="ㅉ" lang="ko">ㅉ</button></li></ul><ul class="cp"><li><button type="button" data-c="ㅏ" lang="ko">ㅏ</button></li><li><button type="button" data-c="ㅑ" lang="ko">ㅑ</button></li><li><button type="button" data-c="ㅓ" lang="ko">ㅓ</button></li><li><button type="button" data-c="ㅕ" lang="ko">ㅕ</button></li><li><button type="button" data-c="ㅗ" lang="ko">ㅗ</button></li><li><button type="button" data-c="ㅛ" lang="ko">ㅛ</button></li><li><button type="button" data-c="ㅜ" lang="ko">ㅜ</button></li><li><button type="button" data-c="ㅠ" lang="ko">ㅠ</button></li><li><button type="button" data-c="ㅡ" lang="ko">ㅡ</button></li><li><button type="button" data-c="ㅣ" lang="ko">ㅣ</button></li><li><button type="button" data-c="ㅐ" lang="ko">ㅐ</button></li><li><button type="button" data-c="ㅒ" lang="ko">ㅒ</button></li><li><button type="button" data-c="ㅔ" lang="ko">ㅔ</button></li><li><button type="button" data-c="ㅖ" lang="ko">ㅖ</button></li><li><button type="button" data-c="ㅘ" lang="ko">ㅘ</button></li><li><button type="button" data-c="ㅙ" lang="ko">ㅙ</button></li><li><button type="button" data-c="ㅚ" lang="ko">ㅚ</button></li><li><button type="button" data-c="ㅝ" lang="ko">ㅝ</button></li><li><button type="button" data-c="ㅞ" lang="ko">ㅞ</button></li><li><button type="button" data-c="ㅟ" lang="ko">ㅟ</button></li><li><button type="button" data-c="ㅢ" lang="ko">ㅢ</button></li></ul><div class="scroll"><table class="sy"><tr><th></th><th scope="col" lang="ko">ㅏ</th><th scope="col" lang="ko">ㅑ</th><th scope="col" lang="ko">ㅓ</th><th scope="col" lang="ko">ㅕ</th><th scope="col" lang="ko">ㅗ</th><th scope="col" lang="ko">ㅛ</th><th scope="col" lang="ko">ㅜ</th><th scope="col" lang="ko">ㅠ</th><th scope="col" lang="ko">ㅡ</th><th scope="col" lang="ko">ㅣ</th></tr><tr><th scope="row" lang="ko">ㄱ</th><td><button type="button" data-c="가" lang="ko">가<small>ga</small></button></td><td><button type="button" data-c="갸" lang="ko">갸<small>gya</small></button></td><td><button type="button" data-c="거" lang="ko">거<small>geo</small></button></td><td><button type="button" data-c="겨" lang="ko">겨<small>gyeo</small></button></td><td><button type="button" data-c="고" lang="ko">고<small>go</small></button></td><td><button type="button" data-c="교" lang="ko">교<small>gyo</small></button></td><td><button type="button" data-c="구" lang="ko">구<small>gu</small></button></td><td><button type="button" data-c="규" lang="ko">규<small>gyu</small></button></td><td><button type="button" data-c="그" lang="ko">그<small>geu</small></button></td><td><button type="button" data-c="기" lang="ko">기<small>gi</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㄴ</th><td><button type="button" data-c="나" lang="ko">나<small>na</small></button></td><td><button type="button" data-c="냐" lang="ko">냐<small>nya</small></button></td><td><button type="button" data-c="너" lang="ko">너<small>neo</small></button></td><td><button type="button" data-c="녀" lang="ko">녀<small>nyeo</small></button></td><td><button type="button" data-c="노" lang="ko">노<small>no</small></button></td><td><button type="button" data-c="뇨" lang="ko">뇨<small>nyo</small></button></td><td><button type="button" data-c="누" lang="ko">누<small>nu</small></button></td><td><button type="button" data-c="뉴" lang="ko">뉴<small>nyu</small></button></td><td><button type="button" data-c="느" lang="ko">느<small>neu</small></button></td><td><button type="button" data-c="니" lang="ko">니<small>ni</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㄷ</th><td><button type="button" data-c="다" lang="ko">다<small>da</small></button></td><td><button type="button" data-c="댜" lang="ko">댜<small>dya</small></button></td><td><button type="button" data-c="더" lang="ko">더<small>deo</small></button></td><td><button type="button" data-c="뎌" lang="ko">뎌<small>dyeo</small></button></td><td><button type="button" data-c="도" lang="ko">도<small>do</small></button></td><td><button type="button" data-c="됴" lang="ko">됴<small>dyo</small></button></td><td><button type="button" data-c="두" lang="ko">두<small>du</small></button></td><td><button type="button" data-c="듀" lang="ko">듀<small>dyu</small></button></td><td><button type="button" data-c="드" lang="ko">드<small>deu</small></button></td><td><button type="button" data-c="디" lang="ko">디<small>di</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㄹ</th><td><button type="button" data-c="라" lang="ko">라<small>ra</small></button></td><td><button type="button" data-c="랴" lang="ko">랴<small>rya</small></button></td><td><button type="button" data-c="러" lang="ko">러<small>reo</small></button></td><td><button type="button" data-c="려" lang="ko">려<small>ryeo</small></button></td><td><button type="button" data-c="로" lang="ko">로<small>ro</small></button></td><td><button type="button" data-c="료" lang="ko">료<small>ryo</small></button></td><td><button type="button" data-c="루" lang="ko">루<small>ru</small></button></td><td><button type="button" data-c="류" lang="ko">류<small>ryu</small></button></td><td><button type="button" data-c="르" lang="ko">르<small>reu</small></button></td><td><button type="button" data-c="리" lang="ko">리<small>ri</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅁ</th><td><button type="button" data-c="마" lang="ko">마<small>ma</small></button></td><td><button type="button" data-c="먀" lang="ko">먀<small>mya</small></button></td><td><button type="button" data-c="머" lang="ko">머<small>meo</small></button></td><td><button type="button" data-c="며" lang="ko">며<small>myeo</small></button></td><td><button type="button" data-c="모" lang="ko">모<small>mo</small></button></td><td><button type="button" data-c="묘" lang="ko">묘<small>myo</small></button></td><td><button type="button" data-c="무" lang="ko">무<small>mu</small></button></td><td><button type="button" data-c="뮤" lang="ko">뮤<small>myu</small></button></td><td><button type="button" data-c="므" lang="ko">므<small>meu</small></button></td><td><button type="button" data-c="미" lang="ko">미<small>mi</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅂ</th><td><button type="button" data-c="바" lang="ko">바<small>ba</small></button></td><td><button type="button" data-c="뱌" lang="ko">뱌<small>bya</small></button></td><td><button type="button" data-c="버" lang="ko">버<small>beo</small></button></td><td><button type="button" data-c="벼" lang="ko">벼<small>byeo</small></button></td><td><button type="button" data-c="보" lang="ko">보<small>bo</small></button></td><td><button type="button" data-c="뵤" lang="ko">뵤<small>byo</small></button></td><td><button type="button" data-c="부" lang="ko">부<small>bu</small></button></td><td><button type="button" data-c="뷰" lang="ko">뷰<small>byu</small></button></td><td><button type="button" data-c="브" lang="ko">브<small>beu</small></button></td><td><button type="button" data-c="비" lang="ko">비<small>bi</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅅ</th><td><button type="button" data-c="사" lang="ko">사<small>sa</small></button></td><td><button type="button" data-c="샤" lang="ko">샤<small>sya</small></button></td><td><button type="button" data-c="서" lang="ko">서<small>seo</small></button></td><td><button type="button" data-c="셔" lang="ko">셔<small>syeo</small></button></td><td><button type="button" data-c="소" lang="ko">소<small>so</small></button></td><td><button type="button" data-c="쇼" lang="ko">쇼<small>syo</small></button></td><td><button type="button" data-c="수" lang="ko">수<small>su</small></button></td><td><button type="button" data-c="슈" lang="ko">슈<small>syu</small></button></td><td><button type="button" data-c="스" lang="ko">스<small>seu</small></button></td><td><button type="button" data-c="시" lang="ko">시<small>si</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅇ</th><td><button type="button" data-c="아" lang="ko">아<small>a</small></button></td><td><button type="button" data-c="야" lang="ko">야<small>ya</small></button></td><td><button type="button" data-c="어" lang="ko">어<small>eo</small></button></td><td><button type="button" data-c="여" lang="ko">여<small>yeo</small></button></td><td><button type="button" data-c="오" lang="ko">오<small>o</small></button></td><td><button type="button" data-c="요" lang="ko">요<small>yo</small></button></td><td><button type="button" data-c="우" lang="ko">우<small>u</small></button></td><td><button type="button" data-c="유" lang="ko">유<small>yu</small></button></td><td><button type="button" data-c="으" lang="ko">으<small>eu</small></button></td><td><button type="button" data-c="이" lang="ko">이<small>i</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅈ</th><td><button type="button" data-c="자" lang="ko">자<small>ja</small></button></td><td><button type="button" data-c="쟈" lang="ko">쟈<small>jya</small></button></td><td><button type="button" data-c="저" lang="ko">저<small>jeo</small></button></td><td><button type="button" data-c="져" lang="ko">져<small>jyeo</small></button></td><td><button type="button" data-c="조" lang="ko">조<small>jo</small></button></td><td><button type="button" data-c="죠" lang="ko">죠<small>jyo</small></button></td><td><button type="button" data-c="주" lang="ko">주<small>ju</small></button></td><td><button type="button" data-c="쥬" lang="ko">쥬<small>jyu</small></button></td><td><button type="button" data-c="즈" lang="ko">즈<small>jeu</small></button></td><td><button type="button" data-c="지" lang="ko">지<small>ji</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅊ</th><td><button type="button" data-c="차" lang="ko">차<small>cha</small></button></td><td><button type="button" data-c="챠" lang="ko">챠<small>chya</small></button></td><td><button type="button" data-c="처" lang="ko">처<small>cheo</small></button></td><td><button type="button" data-c="쳐" lang="ko">쳐<small>chyeo</small></button></td><td><button type="button" data-c="초" lang="ko">초<small>cho</small></button></td><td><button type="button" data-c="쵸" lang="ko">쵸<small>chyo</small></button></td><td><button type="button" data-c="추" lang="ko">추<small>chu</small></button></td><td><button type="button" data-c="츄" lang="ko">츄<small>chyu</small></button></td><td><button type="button" data-c="츠" lang="ko">츠<small>cheu</small></button></td><td><button type="button" data-c="치" lang="ko">치<small>chi</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅋ</th><td><button type="button" data-c="카" lang="ko">카<small>ka</small></button></td><td><button type="button" data-c="캬" lang="ko">캬<small>kya</small></button></td><td><button type="button" data-c="커" lang="ko">커<small>keo</small></button></td><td><button type="button" data-c="켜" lang="ko">켜<small>kyeo</small></button></td><td><button type="button" data-c="코" lang="ko">코<small>ko</small></button></td><td><button type="button" data-c="쿄" lang="ko">쿄<small>kyo</small></button></td><td><button type="button" data-c="쿠" lang="ko">쿠<small>ku</small></button></td><td><button type="button" data-c="큐" lang="ko">큐<small>kyu</small></button></td><td><button type="button" data-c="크" lang="ko">크<small>keu</small></button></td><td><button type="button" data-c="키" lang="ko">키<small>ki</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅌ</th><td><button type="button" data-c="타" lang="ko">타<small>ta</small></button></td><td><button type="button" data-c="탸" lang="ko">탸<small>tya</small></button></td><td><button type="button" data-c="터" lang="ko">터<small>teo</small></button></td><td><button type="button" data-c="텨" lang="ko">텨<small>tyeo</small></button></td><td><button type="button" data-c="토" lang="ko">토<small>to</small></button></td><td><button type="button" data-c="툐" lang="ko">툐<small>tyo</small></button></td><td><button type="button" data-c="투" lang="ko">투<small>tu</small></button></td><td><button type="button" data-c="튜" lang="ko">튜<small>tyu</small></button></td><td><button type="button" data-c="트" lang="ko">트<small>teu</small></button></td><td><button type="button" data-c="티" lang="ko">티<small>ti</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅍ</th><td><button type="button" data-c="파" lang="ko">파<small>pa</small></button></td><td><button type="button" data-c="퍄" lang="ko">퍄<small>pya</small></button></td><td><button type="button" data-c="퍼" lang="ko">퍼<small>peo</small></button></td><td><button type="button" data-c="펴" lang="ko">펴<small>pyeo</small></button></td><td><button type="button" data-c="포" lang="ko">포<small>po</small></button></td><td><button type="button" data-c="표" lang="ko">표<small>pyo</small></button></td><td><button type="button" data-c="푸" lang="ko">푸<small>pu</small></button></td><td><button type="button" data-c="퓨" lang="ko">퓨<small>pyu</small></button></td><td><button type="button" data-c="프" lang="ko">프<small>peu</small></button></td><td><button type="button" data-c="피" lang="ko">피<small>pi</small></button></td></tr>
+<tr><th scope="row" lang="ko">ㅎ</th><td><button type="button" data-c="하" lang="ko">하<small>ha</small></button></td><td><button type="button" data-c="햐" lang="ko">햐<small>hya</small></button></td><td><button type="button" data-c="허" lang="ko">허<small>heo</small></button></td><td><button type="button" data-c="혀" lang="ko">혀<small>hyeo</small></button></td><td><button type="button" data-c="호" lang="ko">호<small>ho</small></button></td><td><button type="button" data-c="효" lang="ko">효<small>hyo</small></button></td><td><button type="button" data-c="후" lang="ko">후<small>hu</small></button></td><td><button type="button" data-c="휴" lang="ko">휴<small>hyu</small></button></td><td><button type="button" data-c="흐" lang="ko">흐<small>heu</small></button></td><td><button type="button" data-c="히" lang="ko">히<small>hi</small></button></td></tr></table></div></section>
+<section id="sounds"><h2>Why is it not read letter by letter?</h2><p>Sounds that meet change each other. English letters follow the sound, so <span lang="ko">합니다</span> is written hamnida, not hapnida.</p>
+<ul class="ph cg"><li><button data-a="48d060e8be" type="button" class="spk js-only" aria-label="Listen: 한국어"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">한국어</b> <s>hangukeo</s> → <b class="rr">hangugeo</b><span class="mn">The last consonant moves to the next block. <small>· Korean language</small></span></p></li>
+<li><button data-a="fb81ba4065" type="button" class="spk js-only" aria-label="Listen: 합니다"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">합니다</b> <s>hapnida</s> → <b class="rr">hamnida</b><span class="mn"><span lang="ko">ㅂ</span> becomes <span lang="ko">ㅁ</span> before <span lang="ko">ㄴ</span>. <small>· do (polite ending)</small></span></p></li>
+<li><button data-a="afeae1b65f" type="button" class="spk js-only" aria-label="Listen: 연락"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">연락</b> <s>yeonrak</s> → <b class="rr">yeollak</b><span class="mn"><span lang="ko">ㄴ</span> becomes <span lang="ko">ㄹ</span> next to <span lang="ko">ㄹ</span>. <small>· contact</small></span></p></li>
+<li><button data-a="485feb8804" type="button" class="spk js-only" aria-label="Listen: 독립"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">독립</b> <s>dokrip</s> → <b class="rr">dongnip</b><span class="mn"><span lang="ko">ㄹ</span> becomes <span lang="ko">ㄴ</span>, then <span lang="ko">ㄱ</span> becomes <span lang="ko">ㅇ</span>. <small>· independence</small></span></p></li>
+<li><button data-a="97fcea52c2" type="button" class="spk js-only" aria-label="Listen: 좋다"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">좋다</b> <s>jotda</s> → <b class="rr">jota</b><span class="mn"><span lang="ko">ㅎ</span> and <span lang="ko">ㄷ</span> melt into <span lang="ko">ㅌ</span>. <small>· to be good</small></span></p></li>
+<li><button data-a="6c19d6f179" type="button" class="spk js-only" aria-label="Listen: 같이"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">같이</b> <s>gati</s> → <b class="rr">gachi</b><span class="mn"><span lang="ko">ㅌ</span> before <span lang="ko">이</span> becomes <span lang="ko">ㅊ</span>. <small>· together</small></span></p></li></ul>
+<p><a href="/korean-pronunciation/">All 10 sound rules, with sound and a quiz →</a></p></section>
+<section id="spelling"><h2>Is it kamsahamnida or gamsahamnida?</h2><p>Both are <span lang="ko">감사합니다</span>, “thank you”. South Korea has used the present spelling rules since 2000. Older books, family names and fans often write words in another way.</p>
+<table class="tw"><tr><th scope="col">Hangul · Official</th><th scope="col">Also seen</th></tr><tr><td><b lang="ko">감사합니다</b> <span class="rr">gamsahamnida</span></td><td>kamsahamnida</td></tr><tr><td><b lang="ko">언니</b> <span class="rr">eonni</span></td><td>unnie, unni</td></tr><tr><td><b lang="ko">누나</b> <span class="rr">nuna</span></td><td>noona</td></tr><tr><td><b lang="ko">형</b> <span class="rr">hyeong</span></td><td>hyung</td></tr><tr><td><b lang="ko">화이팅</b> <span class="rr">hwaiting</span></td><td>fighting</td></tr><tr><td><b lang="ko">김치</b> <span class="rr">gimchi</span></td><td>kimchi</td></tr><tr><td><b lang="ko">태권도</b> <span class="rr">taegwondo</span></td><td>taekwondo</td></tr><tr><td><b lang="ko">한글</b> <span class="rr">hangeul</span></td><td>hangul</td></tr><tr><td><b lang="ko">부산</b> <span class="rr">Busan</span></td><td>Pusan</td></tr><tr><td><b lang="ko">김</b> <span class="rr">Gim</span></td><td>Kim</td></tr><tr><td><b lang="ko">이</b> <span class="rr">I</span></td><td>Lee, Yi, Rhee</td></tr><tr><td><b lang="ko">박</b> <span class="rr">Bak</span></td><td>Park</td></tr><tr><td><b lang="ko">최</b> <span class="rr">Choe</span></td><td>Choi</td></tr></table></section>
+<section class="js-only" id="quiz"><h2>Quiz: how is it read?</h2><p>Look at the Korean word and choose the official spelling. Some questions go the other way. 10 questions a round.</p><div class="quiz" id="rq"><button type="button" class="btn" id="rq-start">Start</button></div></section>
+<section id="print"><h2>Romanization chart to print</h2><p>Three pages: all letters, the table from 가 to 히, and a reading test with answers.</p>
+<ul class="links"><li><a href="/korean-romanization/korean-romanization-chart.pdf" download data-ev="pdf">Korean romanization chart (PDF, 3 pages)</a></li></ul></section>
+<section id="questions" class="qa"><h2>Questions and answers</h2>
+<h3>Is this a Korean translator?</h3><p>No. It shows how Korean is read. To find the Korean for an English word, open <a href="/in-korean/">How do you say it in Korean?</a></p>
+<h3>Which spelling rules does this page follow?</h3><p>The Revised Romanization of Korean, the official system of South Korea since 2000. You see it on road signs and maps. The line “Read it like this” is a simple help for English speakers, not an official spelling.</p>
+<h3>How do I say eo and eu?</h3><p>eo (<span lang="ko">ㅓ</span>) is like the u in “sun”, but deeper. eu (<span lang="ko">ㅡ</span>) is like the oo in “moon” with your lips spread flat instead of round.</p>
+<h3>Why is <span lang="ko">ㄱ</span> sometimes g and sometimes k?</h3><p><span lang="ko">ㄱ</span>, <span lang="ko">ㄷ</span> and <span lang="ko">ㅂ</span> are soft sounds. They are written g, d, b before a vowel and k, t, p at the end of a block: <span lang="ko">고기</span> is gogi, but <span lang="ko">국</span> is guk.</p>
+<h3>How do I write my own name?</h3><p>Foreign names follow other rules. Use <a href="/name/">My name in Korean</a>.</p>
+<h3>Can I learn Korean with English letters only?</h3><p>It helps for your first words. But one spelling can stand for several Korean words, so learn <a href="/hangul/">the Korean alphabet</a> early. It has 24 basic letters.</p>
+<h3>Do you keep what I type?</h3><p>No. The text stays on this page and is not sent anywhere.</p></section>
+<p class="actions" style="margin-top:22px"><a class="btn" href="/korean-romanization/korean-romanization-chart.pdf" download data-ev="pdf">Korean romanization chart (PDF, 3 pages)</a> <button class="btn alt" type="button" id="share" hidden>Share</button></p>
+<p class="said" id="said" role="status"></p>
+<section class="cta">
+<h2>How many Korean words do you know?</h2>
+<p class="actions"><a class="btn" href="/test/korean/?c=romaja" data-ev="test">Free 2-minute word test</a> <a class="more" href="/words/korean/" data-ev="words">Korean word lists →</a></p>
+</section>
+<section class="cta">
+<h2>WordGarden: learn Korean words for free</h2>
+<p>WordGarden (<span lang="ko">워드가든</span>) is our free vocabulary app: 3,000 words for beginners and many more after that, with sound. No account, works offline, free with ads.</p>
+<p>On the first screen choose “English” as the language you speak, then choose “Korean”.</p>
+<p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.wordgarden.app&amp;referrer=utm_source%3Dromaja-en%26utm_campaign%3Dpage" data-ev="play">Get it on Google Play</a> <a class="btn alt" href="https://apps.apple.com/app/id6825913827?ct=romaja-en" data-ev="appstore">Download on the App Store</a></p>
+</section>
+<section>
+<h2>More free pages</h2>
+<ul class="links"><li><a href="/name/">My name in Korean</a></li><li><a href="/phrases/">100 Korean phrases</a></li><li><a href="/in-korean/">How do you say it in Korean? 1,000 words</a></li><li><a href="/kdrama-words/">200 words from K-dramas and K-pop</a></li><li><a href="/numbers/">Korean numbers</a></li><li><a href="/korean-keyboard/">Korean keyboard online</a></li><li><a href="/korean-pronunciation/">10 Korean pronunciation rules</a></li><li><a href="/write/">Korean handwriting practice</a></li><li><a href="/test-maker/english/">Vocabulary quiz maker (PDF)</a></li><li><a href="/hangul/">The Korean alphabet</a></li></ul>
+</section>
+</main>
+<footer>
+<p>© Joung Hun Park · WordGarden · <a href="/wordgarden-privacy/">Privacy policy</a></p>
+</footer>
+</div>
+<script>(function baseScript(cfg) {
+  var W = window.WG = { cfg: cfg }, root = document.documentElement
+  function $(id) { return document.getElementById(id) }
+  function ev(name) { try { window.wgEvent && window.wgEvent(name, cfg.page) } catch (x) {} }
+  function up(el, attr) { while (el && el.getAttribute) { if (el.getAttribute(attr) !== null) return el; el = el.parentNode } return null }
+  function make(tag, cls, text, lang) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; if (lang) e.lang = lang; return e }
+  var audio = null, slow = false, playing = null, queue = []
+  function stop() { queue = []; if (audio) { try { audio.pause() } catch (x) {} } if (playing) playing.classList.remove('on'); playing = null; var a = document.querySelectorAll('[data-all].on'); for (var i = 0; i < a.length; i++) { a[i].classList.remove('on'); a[i].textContent = a[i].getAttribute('data-label') } }
+  function play(file, el, done) {
+    if (!audio) audio = new Audio()
+    try { audio.pause() } catch (x) {}
+    if (playing) playing.classList.remove('on')
+    playing = el || null; if (el) el.classList.add('on')
+    audio.onended = function () { if (playing) playing.classList.remove('on'); playing = null; if (done) done() }
+    audio.onerror = audio.onended
+    audio.src = '/phrases/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
+    try { audio.preservesPitch = true } catch (x) {}
+    var p = audio.play(); if (p && p.catch) p.catch(function () {})
+  }
+  var synth = window.speechSynthesis, voice = null, waiting = []
+  function findVoice() { if (voice || !synth) return; var l = []; try { l = synth.getVoices() || [] } catch (x) {} for (var i = 0; i < l.length; i++) if (/^ko([-_]|$)/i.test(l[i].lang)) { voice = l[i]; root.classList.add('voice'); return } }
+  if (synth && window.SpeechSynthesisUtterance) { findVoice(); if (synth.addEventListener) synth.addEventListener('voiceschanged', findVoice); else synth.onvoiceschanged = findVoice; setTimeout(findVoice, 400); setTimeout(findVoice, 2000) }
+  function speak(text) { if (!voice) return; try { stop(); synth.cancel(); var u = new window.SpeechSynthesisUtterance(text); u.voice = voice; u.lang = voice.lang.replace('_', '-'); u.rate = slow ? 0.6 : 0.85; synth.speak(u) } catch (x) {} }
+  document.addEventListener('click', function (e) {
+    var a = up(e.target, 'data-a'), s = up(e.target, 'data-say'), v = up(e.target, 'data-ev'), all = up(e.target, 'data-all'), c = up(e.target, 'data-copy'), sl = up(e.target, 'data-slow')
+    if (v) ev(v.getAttribute('data-ev'))
+    if (sl) { slow = !slow; var b = document.querySelectorAll('[data-slow]'); for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', slow ? 'true' : 'false'); return }
+    if (c) { copy(c.getAttribute('data-copy'), function (ok) { if (!ok) return; var t = c.textContent; c.textContent = cfg.copiedText; setTimeout(function () { c.textContent = t }, 1500) }); return }
+    if (all) {
+      if (all.classList.contains('on')) { stop(); return }
+      stop(); all.classList.add('on'); all.setAttribute('data-label', all.textContent); all.textContent = cfg.stop
+      var box = $(all.getAttribute('data-all')), list = box.querySelectorAll('[data-a]'); queue = []; for (var k = 0; k < list.length; k++) if (list[k].offsetParent) queue.push(list[k])
+      ;(function next() { var n = queue.shift(); if (!n) { stop(); return } var r = n.getBoundingClientRect(); if (r.top < 60 || r.bottom > window.innerHeight - 90) n.scrollIntoView({ block: 'center', behavior: 'smooth' }); play(n.getAttribute('data-a'), n, function () { setTimeout(function () { if (all.classList.contains('on')) next() }, 700) }) })()
+      return
+    }
+    if (a) { stop(); play(a.getAttribute('data-a'), a); return }
+    if (s) speak(s.getAttribute('data-say'))
+  })
+  function oldCopy(text) { var t = document.createElement('textarea'), ok = false; t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.appendChild(t); t.select(); try { ok = document.execCommand('copy') } catch (x) {} document.body.removeChild(t); return ok }
+  function copy(text, done) { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true) }, function () { done(oldCopy(text)) }); else done(oldCopy(text)) }
+  var share = $('share'), said = $('said')
+  if (share) {
+    share.hidden = false
+    share.addEventListener('click', function () {
+      said.textContent = ''; ev('share')
+      function c() { copy(cfg.url, function (ok) { said.textContent = ok ? cfg.copied : cfg.url }) }
+      if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
+    })
+  }
+  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+})({"page":"romaja-en","url":"https://wordgardenapp.com/korean-romanization/?c=share","copied":"Link copied","copiedText":"Copied","stop":""})</script>
+<script>(function quizMaker(t) {
+  var W = window.WG, make = W.make
+  function mix(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var k = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[k]; a[k] = x } return a }
+  function button(cls, text, go) { var b = make('button', cls, text); b.type = 'button'; b.addEventListener('click', go); return b }
+  function line(r) { var li = make('li'), p = make('p'), s = make('button', 'spk'); if (r[0]) li.setAttribute('data-a', r[0]); s.type = 'button'; s.setAttribute('aria-label', t.listen + ': ' + r[1]); s.innerHTML = '<svg class="i" aria-hidden="true"><use href="#spk"/></svg>'; p.appendChild(make('b', '', r[1], r[3] || 'en')); if (r[2]) p.appendChild(make('span', 'mn', r[2])); if (r[0]) li.appendChild(s); li.appendChild(p); return li }
+  W.mix = mix; W.button = button; W.row = line
+  W.quiz = function (box) {
+    var list = [], turn = 0, good = 0, missed = [], used = false, more = null
+    function begin(l, m) { if (!used) { used = true; W.ev('start') } if (m) more = m; list = l; turn = good = 0; missed = []; ask() }
+    function end() {
+      box.appendChild(make('p', 'q-score', t.score.replace('{a}', good).replace('{b}', list.length)))
+      var p = make('p', 'actions'); p.style.marginTop = '12px'
+      if (missed.length) { var ul = make('ul', 'ph'), l = missed.slice(); box.appendChild(make('p', 'q-head', t.missed)); l.forEach(function (q) { ul.appendChild(line(q.row)) }); box.appendChild(ul); p.appendChild(button('btn', t.retry, function () { begin(mix(l)) })) }
+      if (more) p.appendChild(button(missed.length ? 'btn alt' : 'btn', t.more, function () { more() })); box.appendChild(p); W.ev('quiz')
+    }
+    function ask() {
+      box.textContent = ''; if (turn === list.length) { end(); return }
+      var q = list[turn], opts = make('div', 'q-opts' + (q.wide ? ' wide' : '')), msg = make('p', 'q-msg'), next = button('btn', t.next, function () { turn++; ask() })
+      msg.setAttribute('role', 'status'); next.hidden = true; box.appendChild(make('p', 'q-head', (turn + 1) + ' / ' + list.length)); (q.top || []).forEach(function (e) { box.appendChild(e) })
+      if (q.play) { var again = button('btn alt qplay', '▶ ' + t.again, function () { W.play(q.play, null) }); box.appendChild(again); if (q.auto) W.play(q.play, null) }
+      q.o.forEach(function (x) {
+        var b = button('', x[0], function () {
+          if (!next.hidden) return; for (var i = 0; i < opts.children.length; i++) { opts.children[i].disabled = true; if (opts.children[i].hasAttribute('data-ok')) opts.children[i].classList.add('good') }
+          if (x[2]) good++; else { b.classList.add('bad'); missed.push(q) } msg.textContent = (x[2] ? t.right + (q.tell ? ' ' : '') : t.wrong) + (q.tell || ''); next.hidden = false; if (q.say) W.play(q.say, null)
+        }); if (x[3]) b.lang = x[3]; if (x[1]) b.appendChild(make('small', '', x[1])); if (x[2]) b.setAttribute('data-ok', ''); opts.appendChild(b)
+      }); [opts, msg, next].forEach(function (x) { box.appendChild(x) })
+    }
+    return begin
+  }
+})({"listen":"Listen","right":"Right!","wrong":"Not quite. Right answer: ","next":"Next","score":"You got {a} of {b}.","missed":"What you missed","retry":"Try the missed ones again","more":"New questions","again":"Hear it again"})</script>
+<script>(function () { var G = (function () {
+const I = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', M = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'
+const F = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ']
+const IR = ['g', 'kk', 'n', 'd', 'tt', 'r', 'm', 'b', 'pp', 's', 'ss', '', 'j', 'jj', 'ch', 'k', 't', 'p', 'h']
+const MR = ['a', 'ae', 'ya', 'yae', 'eo', 'e', 'yeo', 'ye', 'o', 'wa', 'wae', 'oe', 'yo', 'u', 'wo', 'we', 'wi', 'yu', 'eu', 'ui', 'i']
+const FR = { '': '', ㄱ: 'k', ㄴ: 'n', ㄷ: 't', ㄹ: 'l', ㅁ: 'm', ㅂ: 'p', ㅇ: 'ng' }
+const PLAIN = { ㄲ: 'ㄱ', ㅋ: 'ㄱ', ㄳ: 'ㄱ', ㄺ: 'ㄱ', ㅅ: 'ㄷ', ㅆ: 'ㄷ', ㅈ: 'ㄷ', ㅊ: 'ㄷ', ㅌ: 'ㄷ', ㅎ: 'ㄷ', ㅍ: 'ㅂ', ㅄ: 'ㅂ', ㄿ: 'ㅂ', ㄵ: 'ㄴ', ㄶ: 'ㄴ', ㄼ: 'ㄹ', ㄽ: 'ㄹ', ㄾ: 'ㄹ', ㅀ: 'ㄹ', ㄻ: 'ㅁ' }
+const SPLIT = { ㄳ: ['ㄱ', 'ㅅ'], ㄵ: ['ㄴ', 'ㅈ'], ㄶ: ['ㄴ', 'ㅎ'], ㄺ: ['ㄹ', 'ㄱ'], ㄻ: ['ㄹ', 'ㅁ'], ㄼ: ['ㄹ', 'ㅂ'], ㄽ: ['ㄹ', 'ㅅ'], ㄾ: ['ㄹ', 'ㅌ'], ㄿ: ['ㄹ', 'ㅍ'], ㅀ: ['ㄹ', 'ㅎ'], ㅄ: ['ㅂ', 'ㅅ'] }
+const ASP = { ㄱ: 'ㅋ', ㄷ: 'ㅌ', ㅂ: 'ㅍ', ㅈ: 'ㅊ' }
+const or = (a, b) => (a === undefined ? b : a)
+const isSyl = (c) => c >= '가' && c <= '힣'
+const open = (c) => { const n = c.charCodeAt(0) - 0xac00; return { i: I[Math.floor(n / 588)], m: M[Math.floor((n % 588) / 28)], f: F[n % 28] } }
+const shut = (x) => String.fromCharCode(0xac00 + (I.indexOf(x.i) * 21 + M.indexOf(x.m)) * 28 + F.indexOf(x.f))
+const SPECIAL = [[/(서른|마흔|쉰|예순|일흔|여든|아흔)여(섯|덟)/g, (m, a, b) => a + '녀' + b, 'n'], [/맛있/g, '마싰', 'link'], [/멋있/g, '머싰', 'link'], [/맛없/g, '마덦', 'end'], [/멋없/g, '머덦', 'end'], [/할 일/g, '할 릴', 'n'], [/못 해/g, '모 태'], [/몇 월/g, '며 둴'], [/몇월/g, '며둴'], [/안팎/g, '안팍'], [/닭(?=[가-앃자-힣])/g, '닥'], [/흙(?=[가-앃자-힣])/g, '흑'], [/밟(?=[가-앃자-핗])/g, '밥'], [/넓(?=(죽|둥))/g, '넙']]
+const WORDS = `색*연필 담*요 식용*유 휘발*유 윤활*유 콩기름 물*약 알*약 구급*약 기침*약 두통*약 내복*약 소독*약 수면*약 꽃*잎 나뭇*잎 깻*잎 떡*잎 솔*잎 콩*잎 댓*잎 한*여름 올*여름 수학*여행 신혼*여행 영업*용 생활*용품 결막*염 장*염 관절*염 퇴직*연금 국민*연금 연말*연시 남존*여비 눈*여겨 맨*입 솜*이불 홑*이불 홑*잎 막*일 밭*일 잡*일 별*일 볼*일 웬*일 집안*일 궂은*일 예삿*일 부엌*일 앞*일 뒷*일 옛날*이야기 옛*이야기 뒷*이야기 낯*익 설*익 덧*입 어금*니 십*육 백*육 천*육 만*육 스물*여섯 스물*여덟 열*여섯 열*여덟 학*여울 직행*열차 급행*열차 서울*역 지하철*역 강남*역 부산*역 명동*역 시청*역 신촌*역 동대문*역 잠실*역 종착*역 용산*역 전철*역
+등산+로 상견+례 판단+력 표현+력 정신+력 생산+량 결단+력 공권+력 낙관+론 신문+로 이원+론 음운+론 입원+료 의견+란 임진+란 동원+령 추진+력 횡단+로 발전+량 통신+료
+첫인상>처딘상 첫월급>처둴급 첫아이>처다이 첫여름>천녀름 겉옷>거돋 헛웃음>허두슴 웃어른>우더른 윗옷>위돋 덧없>더덦 버릇없>버르덦 느닷없>느다덦 것없>거덦 끝없>끄덦 낮없>나덦 값어치>가버치 의붓아버지>의부다버지 팥알>파달 옆얼굴>여벌굴 무릎아래>무르바래 넋없>너겂 빛없>비덦`.split(/\s+/).map((x) => {
+  if (x.includes('>')) return x.split('>').concat('end')
+  const k = x.search(/[*+]/), c = x[k + 1]; if (k < 0) return [x, x]
+  const y = open(c); y.i = 'ㄴ'; return [x.replace(/[*+]/, ''), x.slice(0, k) + shut(y) + x.slice(k + 2), x[k] === '*' ? 'n' : 'ln']
+})
+const SEEK = new RegExp(WORDS.map((x) => x[0]).join('|'), 'g'), SAY = {}, WHY = {}; WORDS.forEach((x) => { SAY[x[0]] = x[1]; WHY[x[0]] = x[2] })
+const HARD = { ㄱ: 'ㄲ', ㄷ: 'ㄸ', ㅂ: 'ㅃ', ㅅ: 'ㅆ', ㅈ: 'ㅉ' }
+const VERB = /^(하(?=(다|고|는|지|면|며|니|게|여|던|자|세|십|시|려|기|거|겠|였|하|합|해|한|할|했))|합니|합시|해|했|한다|할(게|까|래))/
+function group(word, o) {
+  o = o || {}; const s = [...word].map((c) => (isSyl(c) ? open(c) : null)), log = (k, rule) => { if (o.log) o.log(k, rule, s.map(shut).join('')) }; if (s.some((x) => !x)) return word
+  for (let k = 0; k < s.length; k++) {
+    const a = s[k], b = s[k + 1], was = a.f
+    if (o.tense) { if (a.m === 'ㅢ' && a.i !== 'ㅇ') { a.m = 'ㅣ'; log(k, 'ui') } if (a.m === 'ㅕ' && 'ㅈㅉㅊ'.includes(a.i)) a.m = 'ㅓ' }
+    if (!b) { if (a.f) a.f = or(PLAIN[a.f], a.f); if (a.f !== 'ㄹ' && FR[a.f] === undefined) a.f = 'ㄷ'; if (a.f !== was) log(k, 'end'); continue }
+    if ((a.f === 'ㅌ' || a.f === 'ㄾ') && b.i === 'ㅇ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = a.f === 'ㄾ' ? 'ㄹ' : ''; log(k, 'ji'); continue }
+    if (a.f === 'ㄷ' && b.i === 'ㅇ' && b.m === 'ㅣ') { b.i = 'ㅈ'; a.f = ''; log(k, 'ji'); continue }
+    if (a.f === 'ㄷ' && b.i === 'ㅎ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = ''; log(k, 'ji'); continue }
+    if ('ㅎㄶㅀ'.includes(a.f) && a.f) {
+      const rest = a.f === 'ㄶ' ? 'ㄴ' : a.f === 'ㅀ' ? 'ㄹ' : ''
+      if (ASP[b.i]) { b.i = ASP[b.i]; a.f = rest; log(k, 'h'); continue }
+      if (b.i === 'ㅇ') { a.f = rest; if (rest) { b.i = rest; a.f = '' } log(k, 'h0'); continue }
+      if (b.i === 'ㅅ') { b.i = 'ㅆ'; a.f = rest; log(k, 'h'); continue }
+      if (b.i === 'ㄴ') { a.f = rest || 'ㄴ'; if (rest === 'ㄹ') b.i = 'ㄹ'; log(k, rest === 'ㄹ' ? 'l' : 'h0'); continue }
+      a.f = rest || 'ㄷ'
+    }
+    if (b.i === 'ㅎ' && a.f) {
+      const [keep, last] = or(SPLIT[a.f], ['', a.f]), l = or(PLAIN[last], last), stay = o.noun && 'ㄱㄷㅂ'.includes(l) && b.m !== 'ㅣ' && !(b.m === 'ㅕ' && (!b.f || b.f === 'ㅆ')) && !VERB.test(word.slice(k + 1))
+      if (!stay) {
+        if (last === 'ㅈ') { b.i = 'ㅊ'; a.f = keep; log(k, 'h'); continue }
+        if (ASP[l]) { b.i = ASP[l]; a.f = keep; log(k, 'h'); continue }
+      }
+    }
+    if (b.i === 'ㅇ' && a.f && a.f !== 'ㅇ') {
+      const [keep, last] = or(SPLIT[a.f], ['', a.f])
+      if (I.includes(last)) { b.i = o.tense && last === 'ㅅ' && keep ? 'ㅆ' : last; a.f = keep; log(k, 'link'); continue }
+    }
+    if (o.tense && HARD[b.i] && a.f && ('ㄱㄲㅋㄳㄺㄷㅅㅆㅈㅊㅌㅂㅍㄼㄿㅄㄵㄾ'.includes(a.f) || (a.f === 'ㄻ' && b.i !== 'ㅂ' && word[k + 1] !== '기')) && word[k] !== '덟') { b.i = HARD[b.i]; log(k, 'tense') }
+    if (a.f === 'ㄺ' && 'ㄱㄲ'.includes(b.i)) a.f = 'ㄹ'
+    a.f = a.f ? or(PLAIN[a.f], a.f) : ''
+    const mid = a.f
+    if (b.i === 'ㄹ' && 'ㅁㅇㄱㄷㅂ'.includes(a.f) && a.f) { b.i = 'ㄴ'; log(k, 'ln') }
+    if (a.f && 'ㄴㅁ'.includes(b.i)) a.f = or({ ㄱ: 'ㅇ', ㄷ: 'ㄴ', ㅂ: 'ㅁ' }[a.f], a.f)
+    if (a.f !== mid) log(k, 'nasal'); else if (mid !== was) log(k, 'end')
+    if (a.f === 'ㄹ' && b.i === 'ㄴ') { b.i = 'ㄹ'; log(k, 'l') }
+    if (a.f === 'ㄴ' && b.i === 'ㄹ') { a.f = 'ㄹ'; log(k, 'l') }
+  }
+  return s.map(shut).join('')
+}
+const before = (text, log) => { const why = []; let t = text.replace(SEEK, (m) => { why.push(WHY[m]); return SAY[m] }); if (log) why.forEach((w) => { if (w) log(-1, w, t) }); for (const [re, to, rule] of SPECIAL) { const was = t; t = t.replace(re, to); if (log && rule && t !== was) log(-1, rule, t) } return t }
+function said(text, o) {
+  return before(text).replace(/[가-힣]+/g, (w) => group(w, o))
+}
+function sound(text, words, log) {
+  let t = text; if (words) { if (!words.seek) { words.say = {}; words.forEach((x) => { const k = x.indexOf('^'), y = open(x[k + 1]); y.i = or(HARD[y.i], y.i); words.say[x.replace('^', '')] = x.slice(0, k) + shut(y) + x.slice(k + 2) }); words.seek = new RegExp(Object.keys(words.say).sort((a, b) => b.length - a.length).join('|'), 'g') } const was = t; t = t.replace(words.seek, (m) => words.say[m]); if (log && t !== was) log(-1, 'hard', t) }
+  return before(t, log).replace(/[가-힣]+/g, (w) => group(w, { tense: true, log }))
+}
+function rr(text, o) {
+  const t = said(text, o), out = []
+  let last = ''
+  for (const c of t) {
+    if (!isSyl(c)) { out.push(c); last = ''; continue }
+    const x = open(c); let i = IR[I.indexOf(x.i)]
+    if (x.i === 'ㄹ' && last === 'ㄹ') i = 'l'
+    const m = MR[M.indexOf(x.m)]
+    out.push(i + m + or(FR[x.f], 't')); last = x.f
+  }
+  return out.join('').replace(/[.?!]/g, '').replace(/\s+/g, ' ').trim()
+}
+const blocks = (word) => [...word].filter(isSyl).map((c) => { const x = open(c); return { c, rr: IR[I.indexOf(x.i)] + MR[M.indexOf(x.m)] + (x.f ? or(FR[or(PLAIN[x.f], x.f)], 't') : ''), parts: [x.i, x.m, x.f].filter(Boolean) } })
+
+var TENSE = '결^정 발^전 갈^등 일^정 실^수 결^석 출^석 일^상 열^심 일^주 출^장 설^사 발^생 필^수 출^신 칠^십 팔^십 일^등 실^습 절^대 실^신 솔^직 결^승 실^제 활^동 질^서 할^당 해열^제 출^시 실^시 결^제 일^당 멸^종 일^단 우울^증 조울^증 일^식 절^단 실^직 열^대 발^송 달^성 칠^순 팔^순 열^정 벌^점 별^도 별^장 설^정 물^질 열^사병 출^제 갈^증 불^신 홀^수 십일^조 결^심 설^득 철^도 신발^장 출^산 출^동 탈^수 출^생 절^실 월^등 실^질 질^적 혈^당 일^시 물^자 실^적 일^종 결^점 탈^진 출^세 질^식 일^생 골^동 걸^작 철^사 특별^시 일^사병 결^재 절^정 골^절 열^성 몰^두 돌^진 열^등 백열^등 형광^등 건물^주 조물^주 철^저 밀^집 걸^상 필^자 다혈^질 실^종 팔^자 시말^서 경찰^서 별^수 출^전 기술^직 발^달 철^수 결^단 일^제 결^실 일^석 부활^절 할^증 밀^접 질^주 발^신 절^제 월^장 뇌졸^중 실^상 영양실^조 실^정 결^집 갈^대 발^작 날^조 절^도 물^색 혈^세 몰^상식 질^색 활^성 몰^수 알^선 말^살 필^사 불^순 결^성 멸^시 결^산 발^상 물^정 발^진 밀^도 말^단 활^주 발^주 졸^속 열^중 밀^수 탈^세 탈^선 실^세 쟁탈^전 불^성실 불^식 발^동 발^족 백일^장 후일^담 필^두 구설^수 솔^선 열^세 실^재 필^적 출^두 실^사 몰^지각 결^속 실^증 설^전 실^소 밀^담 실^존 졸^작 출^소 굴^지 일^대기 실^족 별^세 말^세 철^석 갈^색 월^세 전^세집 율^적 술^적 골^적 돌^적 발^적 설^적 괄^적 헐^적 률^적 율^성 을^성 물^성 일^성 발^성 개발^자 기술^자 출발^지 건설^사 글^자 일^자리 발^자국 술^자리 술^집 물^속 물^수건 하늘^색 빨^대 겨울^잠 별^자리 술^잔 발^등 물^집 발^소리 말^소리 일^손 벌^집 말^대꾸 물^살 길^가 물^고기 발^가락 손^가락 칼^자루 말^재주 눈^동자 문^고리 산^새 신^바람 등^불 강^가 창^가 아침^밥 비빔^밥 점심^밥 용^돈 술^값 물^값 눈^빛 달^빛 불^빛 별^빛 밤^길 산^길 눈^길 손^등 손^바닥 발^바닥 방^바닥 땅^바닥 길^바닥 보름^달 초승^달 산^불 봄^비 오늘^밤 한밤^중 심^부름꾼 줄넘^기 팔^당 울^산 인^기 한^자 문^자 숫^자 성^격 인^격 엄^격 품^격 본^격 조^건 사^건 안^건 인^권 여^권 정^권 증^권 상품^권 안^과 내^과 외^과 치^과 소아^과 피부^과 평^가 물^가 대^가 장^점 단^점 문제^점 관^점 초^점 만^점 시^점 헌^법 문^법 민^법 형^법 요리^법 사용^법 맞춤^법 면허^증 신분^증 학생^증 등록^증 이번^주 껴안^다 끌어안^다 신^다 심^다 숨^다 넘^다 감^다 남^다 담^다 검^다 참^다 품^다 머금^다 더듬^다 다듬^다 삼^다 뿜^다 보듬^다 말미암^다 심^고 숨^고 넘^고 남^고 더듬^고 신^습 심^습 숨^습 넘^습 감^습 남^습 담^습 검^습 참^습 안^습'.split(' ')
+return { rr: rr, said: said, blocks: blocks, sound: function (t, log) { return sound(t, TENSE, log) } } })(), E = (function romajaEngine(rr, said) {
+  var I = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', M = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ', F = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ']
+  function open(c) { var n = c.charCodeAt(0) - 0xac00; return n < 0 || n > 11171 ? null : [Math.floor(n / 588), Math.floor((n % 588) / 28), n % 28] }
+  function shut(i, m, f) { return String.fromCharCode(0xac00 + (I.indexOf(i) * 21 + M.indexOf(m)) * 28 + F.indexOf(f)) }
+  var EN = 'ah eh yah yeh uh eh yuh yeh oh wah weh weh yoh oo wuh weh wee yoo eu eui ee'.split(' '), PL = 'a e ya ye o e yo ye o wa we we yo u wo we wi yu u ui i'.split(' '), VI = 'a e ya ye ơ ê yơ yê ô oa oe uê yô u uơ uê uy yu ư ưi i'.split(' ')
+  var ST = 'g kk n d tt r m b pp s ss  j jj ch k t p h'.split(' '), SV = 'k kk n t tt r m p pp x xx  ch chch ch’ k’ th p’ h'.split(' '), END = { 0: '', 1: 'k', 4: 'n', 7: 't', 8: 'l', 16: 'm', 17: 'p', 21: 'ng' }
+  function near(text, lang) {
+    return said(text).split(/\s+/).map(function (w) {
+      var out = [], last = null, i
+      for (i = 0; i < w.length; i++) {
+        var x = open(w.charAt(i)); if (!x) { last = null; continue }
+        var a = (lang === 'vi' ? SV : ST)[x[0]], v = (lang === 'en' ? EN : lang === 'vi' ? VI : PL)[x[1]], soft = last !== null && { 0: 1, 4: 1, 8: 1, 16: 1, 21: 1 }[last]
+        if (a === 'r' && last === 8) a = 'l'
+        if (lang === 'vi') { if (soft) a = { k: 'g', t: 'đ', p: 'b' }[a] || a; if (a === 'n' && v.charAt(0) === 'y') { a = 'nh'; v = v.slice(1) } if (a === 'l' && last !== 8) a = 'r' }
+        else if ((a === 's' || a === 'ss') && (x[1] === 20 || x[1] === 16)) a = 'sh'
+        out.push(a + v + END[x[2]]); last = x[2]
+      }
+      return out.join('-')
+    }).filter(Boolean).join('  ')
+  }
+  function table(s) { return s.split(' ').map(function (x) { x = x.split(':'); return [x[0], x[1] || '', +(x[2] || 0)] }) }
+  var A = table('kk:ㄲ gg:ㄲ:.3 g:ㄱ k:ㅋ k:ㄱ:.9 n:ㄴ tt:ㄸ dd:ㄸ:.3 d:ㄷ t:ㅌ t:ㄷ:.9 r:ㄹ l:ㄹ:.4 m:ㅁ pp:ㅃ bb:ㅃ:.3 b:ㅂ p:ㅍ p:ㅂ:.9 ph:ㅍ:.5 f:ㅍ:.6 v:ㅂ:.6 ss:ㅆ s:ㅅ sh:ㅅ:.3 jj:ㅉ tch:ㅉ:.5 j:ㅈ z:ㅈ:.6 ch:ㅊ ch:ㅈ:.9 c:ㅋ:.8 h:ㅎ :ㅇ')
+  var V = table('a:ㅏ ah:ㅏ:.7 ae:ㅐ ai:ㅐ:.8 ay:ㅐ:.8 ya:ㅑ yae:ㅒ eo:ㅓ eu:ㅡ e:ㅔ eh:ㅔ:.7 yeo:ㅕ ye:ㅖ you:ㅕ:.8 o:ㅗ oh:ㅗ:.7 o:ㅓ:.9 wa:ㅘ wae:ㅙ oe:ㅚ yo:ㅛ yo:ㅕ:.9 u:ㅜ oo:ㅜ:.4 ou:ㅜ:.8 wo:ㅝ weo:ㅝ:.4 we:ㅞ wi:ㅟ wee:ㅟ:.4 yu:ㅠ yoo:ㅠ:.4 yu:ㅕ:1.2 ui:ㅢ i:ㅣ ee:ㅣ:.4 y:ㅣ:1.4 u:ㅡ:1.1')
+  var Z = table(': ng:ㅇ k:ㄱ g:ㄱ:.4 n:ㄴ t:ㅅ d:ㄷ:.5 l:ㄹ r:ㄹ:.5 m:ㅁ p:ㅂ b:ㅂ:.4 s:ㅅ:.6')
+  function hangul(word, max) {
+    var s = word.toLowerCase().replace(/[^a-z]/g, ''), n = s.length, best = [], p, got = {}, out = []
+    if (!n || n > 40) return []
+    for (p = 0; p <= n; p++) best.push([])
+    best[0] = [['', 0, '', '']]
+    for (p = 0; p < n; p++) {
+      best[p].sort(function (x, y) { return x[1] - y[1] }); best[p] = best[p].slice(0, 14)
+      best[p].forEach(function (b) {
+        A.forEach(function (a) {
+          if (s.substr(p, a[0].length) !== a[0]) return
+          var q = p + a[0].length, extra = 0
+          if (!a[0] && b[2]) extra = b[2] === 'ng' ? -0.1 : 1.6
+          if (!a[0] && !b[2] && p) extra = b[3] === s.charAt(p) && /[oe]/.test(b[3]) ? 0.9 : 0.05
+          if (a[1] === 'ㄹ' && a[0] === 'l' && b[2] === 'l') extra = -0.4
+          V.forEach(function (v) {
+            if (s.substr(q, v[0].length) !== v[0]) return
+            var r = q + v[0].length
+            Z.forEach(function (z) {
+              if (s.substr(r, z[0].length) !== z[0]) return
+              var e = r + z[0].length, next = s.charAt(e), pay = b[1] + a[2] + v[2] + z[2] + extra + 0.01
+              if (z[0] === 'n' && next === 'g' && !/[aeiouwy]/.test(s.charAt(e + 1))) pay += 0.8
+              best[e].push([b[0] + shut(a[1], v[1], z[1]), pay, z[0], v[0]])
+            })
+          })
+        })
+      })
+    }
+    best[n].sort(function (x, y) { return x[1] - y[1] }).forEach(function (b) { if (!got[b[0]] && out.length < (max || 4) && b[1] < best[n][0][1] + 1.3) { got[b[0]] = 1; out.push(b[0]) } })
+    return out
+  }
+  function plain(s) { return s.toLowerCase().replace(/[^a-z]/g, '') }
+  function bone(s) {
+    return plain(s).replace(/tch|ch|jj|j|z/g, 'J').replace(/sh/g, 's').replace(/ph|f|v|pp|bb|p/g, 'b').replace(/kk|gg|ck|k|c|q/g, 'g').replace(/tt|dd|t/g, 'd').replace(/l/g, 'r').replace(/yeo|you/g, 'yo').replace(/weo/g, 'wo').replace(/wae|oe|wai/g, 'we').replace(/yae/g, 'ye').replace(/(^|[^e])ou/g, '$1u').replace(/eo|oh/g, 'o').replace(/eu|oo/g, 'u').replace(/ae|ai|ay|eh/g, 'e').replace(/ee/g, 'i').replace(/ah(?=$|[^aeiouwy])/g, 'a').replace(/(.)\1+/g, '$1')
+  }
+  function same(s) { return plain(s).replace(/gg/g, 'kk').replace(/dd/g, 'tt').replace(/bb/g, 'pp') }
+  function far(a, b) {
+    var i, j, d = [], x
+    for (j = 0; j <= b.length; j++) d.push(j)
+    for (i = 1; i <= a.length; i++) { x = d[0]; d[0] = i; for (j = 1; j <= b.length; j++) { var t = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, x + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1)); x = t } }
+    return d[b.length]
+  }
+  function index(list) { var m = {}, all = []; list.forEach(function (e, n) { [rr(e[0])].concat(e[3] ? e[3].split(' ') : []).forEach(function (r, i) { r = same(r); var k = bone(r), x = { e: e, r: r, k: k, n: n, own: i ? 0.5 : 0 }; all.push(x); (m[k] = m[k] || []).push(x) }) }); return { m: m, all: all } }
+  function find(text, ix, max) {
+    var s = same(text), k = bone(s), hit = (Object.prototype.hasOwnProperty.call(ix.m, k) ? ix.m[k] : []).map(function (x) { return [far(s, x.r) + x.own, x.n, x] }), got = {}, close = !hit.length
+    if (close && k.length > 5) ix.all.forEach(function (x) { if (Math.abs(x.k.length - k.length) < 2 && far(k, x.k) < 2) hit.push([3 + far(s, x.r), x.n, x]) })
+    hit.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1] })
+    return hit.filter(function (h) { var w = h[2].e[0].replace(/[^가-힣]/g, ''); if (got[w]) return false; got[w] = 1; return true }).slice(0, max || 4).map(function (h) { return { e: h[2].e, near: close } })
+  }
+  return { near: near, hangul: hangul, index: index, find: find, bone: bone, plain: plain }
+})(G.rr, G.said); (function romajaScript(G, E, X, T) {
+  var W = window.WG, $ = W.$, make = W.make, root = document.documentElement, t = $('rt'), out = $('ro'), told = {}
+  function once(n) { if (!told[n]) { told[n] = 1; W.ev(n) } }
+  function tidy(s) { return s.replace(/[^가-힣]/g, '') }
+  function fold(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/[^a-z0-9' ]+/g, ' ').replace(/^(to|po) | (po|ho)$/g, '').replace(/\s+/g, ' ').trim() }
+  function latin(s) { return s.replace(/[ŏŎ]/g, 'eo').replace(/[ŭŬ]/g, 'eu').replace(/đ/gi, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '') }
+  var near = {}, book = {}, means = {}, ix, asked = false, chosen = {}
+  function learn(list) {
+    list.forEach(function (k) {
+      var w = tidy(k[0]); if (!book[w]) book[w] = k
+      k[1].split(/[,;/(]/).forEach(function (m, i, a) { m = fold(m); if (m) (Object.prototype.hasOwnProperty.call(means, m) ? means[m] : (means[m] = [])).push([k, i ? 2 : a.length > 1 && !/^[^,;/]*\(/.test(k[1]) ? 1 : 0]) })
+    })
+  }
+  X.known.forEach(function (k) { near[tidy(k[0])] = k }); learn(X.known); ix = E.index(X.known)
+  function load() { if (asked || !window.fetch) return; asked = true; fetch(X.book).then(function (r) { return r.json() }).then(function (j) { var l = j.w.map(function (w) { return [w[0], w[1], ''] }); learn(l); ix = E.index(X.known.concat(l)); show() }).catch(function () {}) }
+  function known(w) {
+    w = tidy(w); if (book[w]) return book[w]
+    var m = /^([가-힣]{2,})(에서|에게|으로|하고|은|는|이|가|을|를|에|도|로|와|과|의|만)$/.exec(w); return m && book[m[1]] ? [m[1], book[m[1]][1], '', '', 1] : null
+  }
+  function speaker(ko, label) {
+    var k = near[tidy(ko)], b = make('button', 'spk' + (k && k[2] ? '' : ' vo')); b.type = 'button'; b.setAttribute('aria-label', T.listen + ': ' + (label || ko)); b.innerHTML = '<svg class="i" aria-hidden="true"><use href="#spk"/></svg>'
+    if (k && k[2]) b.setAttribute('data-a', k[2]); else b.setAttribute('data-say', ko); b.setAttribute('data-ev', 'play'); return b
+  }
+  function copier(text) { var b = make('button', 'btn', T.copy); b.type = 'button'; b.addEventListener('click', function () { W.copy(text, function (ok) { if (!ok) return; b.textContent = T.copied; setTimeout(function () { b.textContent = T.copy }, 1500) }) }); return b }
+  function hearer(ko) { var k = near[tidy(ko)], b = make('button', 'btn alt' + (k && k[2] ? '' : ' vo'), T.listen); b.type = 'button'; if (k && k[2]) b.setAttribute('data-a', k[2]); else b.setAttribute('data-say', ko); b.setAttribute('data-ev', 'play'); return b }
+  function add(tag, cls, text, lang) { var e = make(tag, cls, text, lang); out.appendChild(e); return e }
+  function buttons(text, ko) { var p = add('p', 'actions'); p.appendChild(copier(text)); p.appendChild(hearer(ko)) }
+  function letters(v) { return v.replace(/[가-힣]+(?: +[가-힣]+)*/g, function (s) { return G.rr(s) }) }
+  function tight(s) { return s.replace(/\S+/g, function (w) { return w.length < 27 ? w.replace(/-/g, '\u2011') : w }) }
+  function toLatin(v) {
+    var words = v.split(/\s+/).filter(function (w) { return /[가-힣]/.test(w) }), all = tidy(v), k = book[all] || (words.length === 1 ? known(v) : null), snd = G.sound(v.replace(/[^가-힣\s]/g, '')).replace(/\s+/g, ' ').trim(), seen = {}, spell = letters(v)
+    add('p', 'cap', T.toLatin); add('p', 'big' + (spell.length > 60 ? ' long' : ''), spell).id = 'rb'
+    if (snd.length < 41) { var n = add('p', 'nr', T.near + ' '); n.appendChild(make('b', '', tight(E.near(v, X.lang)))); if (tidy(snd) !== all) n.appendChild(make('span', 'sd', ' [' + snd + ']', 'ko')) }
+    if (k) { var m = add('p', 'mn2'); if (k[4]) { m.appendChild(make('b', '', k[0], 'ko')); m.appendChild(document.createTextNode(' = ')) } m.appendChild(document.createTextNode(k[1])) }
+    buttons(spell, v)
+    if (words.length < 2) return
+    add('h3', '', T.words); var ul = add('ul', 'ph rw')
+    words.forEach(function (w) {
+      w = w.replace(/^[^가-힣]+|[^가-힣]+$/g, ''); if (seen[w] || ul.children.length > 59) return; seen[w] = 1
+      var li = make('li'), p = make('p'), k = known(w), s = G.sound(w); li.appendChild(speaker(w)); p.appendChild(make('b', '', w, 'ko')); if (s !== w) p.appendChild(make('span', 'sd', ' [' + s + ']', 'ko'))
+      p.appendChild(make('span', 'rr', G.rr(w))); if (X.lang !== 'en') p.appendChild(make('span', 'nr', tight(E.near(w, X.lang)))); if (k) p.appendChild(make('span', 'mn', (k[4] ? k[0] + ' = ' : '') + k[1])); li.appendChild(p); ul.appendChild(li)
+    })
+  }
+  function answers(s) {
+    var l = [], seen = {}, f = fold(s), a = latin(s), hit = E.find(a, ix, 4), m = Object.prototype.hasOwnProperty.call(means, f) ? means[f].slice().sort(function (x, y) { return x[1] - y[1] }).map(function (x) { return x[0] }) : []
+    function put(ko, mean, how) { var w = tidy(ko); if (!w || seen[w] || l.length > 5) return; seen[w] = 1; l.push([ko, mean, how]) }
+    var foreign = /[^\x00-\x7fŏŎŭŬ]/.test(s.normalize('NFC'))
+    if (!foreign) hit.forEach(function (x) { if (!x.near) put(x.e[0], x.e[1], 'sound') })
+    m.slice(0, 3).forEach(function (x) { put(x[0], x[1], 'mean') })
+    if (!foreign) { hit.forEach(function (x) { if (x.near) put(x.e[0], x.e[1], 'near') }); if (!/\s/.test(s.trim())) E.hangul(a, 3).forEach(function (w) { put(w, book[w] ? book[w][1] : '', 'letters') }) }
+    return l
+  }
+  function toHangul(v) {
+    var parts = v.split(/([^\p{L}\p{M}'’-]+)/u), words = parts.filter(function (x, i) { return i % 2 === 0 && x }), whole = words.length > 1 ? answers(words.join(' ')).filter(function (x) { return x[2] === 'sound' || x[2] === 'mean' }) : [], units, bad = []
+    units = whole.length ? [[words.join(' '), whole]] : words.map(function (w) { return [w, answers(w)] })
+    units.forEach(function (u) { if (!u[1].length) bad.push(u[0]) })
+    var good = units.filter(function (u) { return u[1].length })
+    if (good.length) {
+      var picked = good.map(function (u) { var c = chosen[u[0]], l = u[1].filter(function (x) { return x[0] === c }); return l[0] || u[1][0] }), text = picked.map(function (x) { return x[0] }).join(' '), one = good.length === 1 ? picked[0] : null
+      add('p', 'cap', one && one[2] === 'mean' ? T.meant.replace('{w}', good[0][0]) : T.toHangul); add('p', 'big' + (text.length > 24 ? ' long' : ''), text, 'ko').id = 'rb'
+      add('p', 'rr', G.rr(text)); if (one && one[1]) add('p', 'mn2', one[1]); if (one && one[2] === 'letters' && !one[1]) add('p', 'mn2 dim', T.guess)
+      buttons(text, text)
+      var some = good.some(function (u) { return u[1].length > 1 }); if (some) add('h3', '', T.choose)
+      good.forEach(function (u, i) {
+        if (u[1].length < 2 && good.length < 2) return
+        var box = add('div', 'un'), p = make('p', 'chips'); if (good.length > 1) box.appendChild(make('span', 'ty', u[0]))
+        u[1].forEach(function (x) { var b = make('button', 'chip'); b.type = 'button'; b.setAttribute('aria-pressed', x === picked[i] ? 'true' : 'false'); b.appendChild(make('b', '', x[0], 'ko')); b.appendChild(make('small', '', x[1] || T.guess)); b.addEventListener('click', function () { chosen[u[0]] = x[0]; show(); var n = out.querySelectorAll('.un')[good.length > 1 ? i : 0]; n = n && n.querySelector('[aria-pressed=true]'); if (n) n.focus({ preventScroll: true }) }); p.appendChild(b) }); box.appendChild(p)
+      })
+    }
+    if (bad.length) add('p', 'note', T.none.replace('{w}', bad.join(', ')))
+  }
+  function show() {
+    var v = t.value; out.textContent = ''; $('rx').hidden = !v.trim(); $('rnm').hidden = true
+    if (/[가-힣]/.test(v)) toLatin(v); else if (/\p{L}/u.test(v.replace(/[ㄱ-ㅎㅏ-ㅣ]/g, ''))) { toHangul(v.slice(0, 300)); $('rnm').hidden = false; var n = $('rnm').querySelector('a'); n.href = n.getAttribute('data-h') + '#n=' + encodeURIComponent(v.trim().slice(0, 60)) }
+  }
+  var wait = 0
+  t.addEventListener('input', function () { if (t.value) { once('start'); load() } clearTimeout(wait); wait = setTimeout(show, t.value.length > 200 ? 200 : 30) })
+  $('rx').addEventListener('click', function () { t.value = ''; show(); t.focus() })
+  function put(s) { t.value = s; once('start'); load(); show() }
+  $('rtry').addEventListener('click', function (e) { var b = W.up(e.target, 'data-t'); if (b) put(b.getAttribute('data-t')) })
+  var q = ''; try { q = decodeURIComponent((location.hash.match(/[#&]t=([^&]*)/) || [])[1] || '').replace(/\+/g, ' ') } catch (x) {}
+  if (q) put(q.slice(0, 500)); else show()
+  document.addEventListener('click', function (e) { var b = W.up(e.target, 'data-c'); if (!b) return; var c = b.getAttribute('data-c'); W.copy(c, function (ok) { if (!ok) return; b.classList.add('ok'); setTimeout(function () { b.classList.remove('ok') }, 900) }); if (root.classList.contains('voice') && /[가-힣]/.test(c)) W.speak(c) })
+  var go = W.quiz($('rq'))
+  function round() {
+    go(W.mix(X.quiz).slice(0, 10).map(function (x, i) {
+      if (i % 3 === 2) { var seen = {}, o = [x]; seen[x[0]] = 1; W.mix(X.quiz).sort(function (a, b) { return Math.abs(a[0].length - x[0].length) - Math.abs(b[0].length - x[0].length) }).forEach(function (y) { if (o.length < 4 && !seen[y[0]] && y[1] !== x[1]) { seen[y[0]] = 1; o.push(y) } }); return { top: [make('p', 'qr', x[1])], say: x[3], o: W.mix(o).map(function (y) { return [y[0], '', y === x, 'ko'] }), tell: x[0] + ' = ' + x[2], row: [x[3], x[0], x[1] + ' · ' + x[2], 'ko'] } }
+      return { top: [make('p', 'qk', x[0], 'ko')], say: x[3], o: W.mix([[x[1], '', true, 'ko-Latn']].concat(W.mix(x[4]).slice(0, 3).map(function (y) { return [y, '', false, 'ko-Latn'] }))), tell: x[1] + ' = ' + x[2], row: [x[3], x[0], x[1] + ' · ' + x[2], 'ko'] }
+    }), round)
+  }
+  $('rq-start').addEventListener('click', round)
+  W.romaja = { answers: answers, put: put }
+})(G, E, {"lang":"en","book":"/words/korean/find.json","known":[["안녕하세요","Hello","d516de2359","annyonghaseyo anyeonghaseyo annyeonghasaeyo"],["안녕","Hi! / Bye! (to friends)","f31f675aa2"],["만나서 반가워요","Nice to meet you","04df02f728"],["잘 지냈어요","How have you been?","c2062f0027"],["네 잘 지냈어요","Yes, I've been well","81e6e964bd"],["안녕히 가세요","Goodbye. (to someone who is leaving)","6f065ed6b5"],["안녕히 계세요","Goodbye. (when you are leaving)","52ae4e812c"],["내일 봐요","See you tomorrow","c50ca8f736"],["안녕히 주무세요","Good night. (polite)","3bf6e51384"],["잘 자요","Good night. (to someone close)","26c65d1097"],["감사합니다","Thank you. (always safe)","1abaf09973","kamsahamnida kamsahabnida"],["고마워요","Thanks. (friendly)","32f422563f","gomawoyo kumawoyo komawoyo"],["정말 감사합니다","Thank you very much","4953cb5769"],["아니에요","Not at all. / You're welcome","6f7148b48b"],["죄송합니다","I'm sorry. (polite)","cc9404749d"],["미안해요","Sorry. (friendly)","0d453dcde6","mianheyo"],["괜찮아요","It's okay","8cf541f681","gwenchanayo kwenchanayo"],["실례합니다","Excuse me","d37742fb7d"],["잠깐만요","Just a moment","7c611425f3"],["천천히 하세요","Take your time","212223aa1b"],["네","Yes","8bc55e9404"],["아니요","No","7c4f88c316"],["맞아요","That's right","173119ba39"],["좋아요","Good. / I like it","a1768843f7"],["싫어요","I don't like it. / I don't want to","79e43101c8"],["알겠습니다","I understand. / Got it","ebb1a02b70"],["몰라요","I don't know","6e528bf506"],["이해가 안 돼요","I don't understand","6e4aeb9685"],["다시 한번 말해 주세요","Please say it again","c496d5cf6b"],["천천히 말해 주세요","Please speak slowly","b555b0eba5"],["이름이 뭐예요","What's your name? (to people of your age)","1e46afbfee"],["저는 민수예요","I'm Min-su","88bb8708e4"],["어디에서 왔어요","Where are you from?","b831d1fbb2"],["몇 살이에요","How old are you? (not to older people)","6a9a80d7d4"],["스물다섯 살이에요","I'm twenty-five","4cc74d99dd"],["한국어를 배우고 있어요","I'm learning Korean","0cbf50df20"],["한국어를 조금 해요","I speak a little Korean","0b9643ee1a"],["무슨 일을 하세요","What do you do for work?","d87032e6a1"],["취미가 뭐예요","What's your hobby?","6b2eb4a339"],["사랑해요","I love you","22a1775316","sarangheyo"],["좋아해요","I like you","a643f836b4"],["보고 싶어요","I miss you","be5506ea09","bogoshipoyo bogoshipeoyo"],["예뻐요","You're pretty. / It's pretty","4e3d8bb4bd"],["잘생겼어요","You're handsome","ce1a47077a"],["귀여워요","How cute!","bc26ebaec8"],["생일 축하해요","Happy birthday!","d991340235","saengilchukhahaeyo sengilchukahaeyo"],["축하해요","Congratulations!","32c9a8f4e5"],["새해 복 많이 받으세요","Happy New Year","d5fe1e4b93"],["파이팅","You can do it!","5e4725a373"],["배고파요","I'm hungry","d58f0766cf"],["메뉴판 주세요","The menu, please","df8b4a4826"],["이거 주세요","This one, please","7c5e0c77cc"],["물 좀 주세요","Some water, please","509c7ada93"],["안 맵게 해 주세요","Not spicy, please","fb600b5cea"],["맛있어요","It's delicious","75c94bae26"],["잘 먹겠습니다","Thank you for the food. (before eating)","082c149cb3"],["잘 먹었습니다","Thank you, that was good. (after eating)","5690eede4a"],["여기요","Excuse me! (calling the staff)","28a4de5c7f"],["계산해 주세요","The bill, please","96023e733d"],["얼마예요","How much is it?","aba35c6bdf"],["너무 비싸요","It's too expensive","daa5867971"],["깎아 주세요","Please give me a discount","2fcd564fd2"],["이거 있어요","Do you have this?","ccec126344"],["다른 색 있어요","Do you have another color?","0cd490c675"],["더 큰 거 있어요","Do you have a bigger one?","7e40e63510"],["입어 봐도 돼요","Can I try it on?","a29f420b73"],["카드 돼요","Can I pay by card?","0e8d473c87"],["봉투 주세요","A bag, please","ab8887d311"],["영수증 주세요","The receipt, please","47b3d69751"],["화장실이 어디예요","Where is the restroom?","0ffef3ae23"],["지하철역이 어디예요","Where is the subway station?","e3681884ef"],["여기로 가 주세요","Please take me here. (to a taxi driver)","13bc4b33de"],["여기서 내려 주세요","Please let me off here","7bcc3b0986"],["길을 잃었어요","I'm lost","bfcd5ca75d"],["여기에서 멀어요","Is it far from here?","d0c7d4cd12"],["몇 번 버스를 타요","Which bus do I take?","250efaf8fe"],["오른쪽으로 가세요","Go to the right","9d0fddeeb2"],["왼쪽으로 가세요","Go to the left","6e4aa81602"],["사진 좀 찍어 주세요","Could you take a photo, please?","26ec6273e7"],["처음 뵙겠습니다","How do you do? (first meeting, formal)","b9d762f2ad"],["잘 부탁드립니다","I look forward to working with you","b72dbb2ee6"],["수고하셨습니다","Good work today","41df15e4cf"],["어떻게 해요","How do I do this?","4213352e32"],["도와주세요","Please help me","e44da7273d"],["다 했어요","I'm finished","eb78e645a7"],["조금 쉬어도 돼요","Can I rest a little?","f89f297af0"],["오늘 몇 시에 끝나요","What time do we finish today?","926c7b82c4"],["늦어서 죄송합니다","I'm sorry I'm late","1a1bf53077"],["조심하세요","Be careful!","be62dcd852"],["살려 주세요","Help! (in danger)","1792011ec7"],["여기가 아파요","It hurts here","eefae64165"],["머리가 아파요","I have a headache","2a3fe5c62c"],["열이 있어요","I have a fever","cf9f9507aa"],["약국이 어디예요","Where is a pharmacy?","fd40688e8e"],["병원에 가고 싶어요","I want to go to the hospital","da3298d513"],["경찰을 불러 주세요","Please call the police","bb2c149146"],["지갑을 잃어버렸어요","I lost my wallet","d6da68d3dd"],["전화해 주세요","Please call me","62c67aa6b5"],["영어 할 수 있어요","Can you speak English?","27b0817a67"],["서울","Seoul"],["한국","Korea"],["부산","Busan"],["제주도","Jeju Island"],["인천","Incheon"],["대구","Daegu"],["강남","Gangnam"],["홍대","Hongdae"],["명동","Myeongdong"],["생일 축하합니다","Happy birthday (polite, as in the song)"],["잘 가요","Goodbye (to someone who leaves)"],["만나서","meeting (you)"],["내 이름은","my name is"],["오빠","older brother or older male friend","ad363e918c","oppa opa obba"],["언니","older sister or older female friend","9a728680cf","unnie eonni unni onni"],["누나","older sister or older female friend","f2d9b4f3d8","noona nuna"],["형","older brother or older male friend","8a7beace89","hyung hyeong"],["동생","younger brother or sister, or a younger friend","603b5bc3fa","dongsaeng dongseng"],["막내","the youngest in a family or in a group","a53e16e556","maknae magnae maknea"],["선배","someone who started before you at school, at work or on stage","3563f87d57","sunbae seonbae sunbaenim"],["후배","someone who started after you","c89d426570","hoobae hubae"],["아저씨","a middle-aged man","3b12682265","ahjussi ajusshi ajeossi ajossi"],["아줌마","a middle-aged woman","66e009fc8c","ahjumma ajumma ajuma"],["아가씨","miss, young lady","9c461162ce","agassi agasshi"],["할머니","grandmother","7f6340609a","halmeoni halmoni halmuni"],["할아버지","grandfather","789af6c5cc","harabeoji haraboji halaboji"],["엄마","mum","0239934a42","eomma omma umma"],["아빠","dad","a9cb54ec79","appa apa abba"],["어머니","mother, respectful","dfb20f9dd7","eomeoni omoni eomonim"],["아버지","father, respectful","30bff618d5","abeoji aboji abeonim"],["이모","aunt, the sister of your mother","4f45daf4d2","imo emo"],["삼촌","uncle","92dc54395d","samchon samchun"],["시어머니","mother-in-law, the mother of the husband","4363987bc8","sieomeoni shiomoni"],["며느리","daughter-in-law","916c770d54","myeoneuri myonuri"],["친구","friend, usually of the same age","ff55465292","chingu chinggu"],["남자 친구","boyfriend","d9ff36358d","namjachingu namjachingu namchin"],["여자 친구","girlfriend","5145de1e6a","yeojachingu yeojachingu yeochin"],["씨","Mr, Ms: comes after a name","f50aeae4f9","ssi shi sshi"],["님","a very respectful ending after a title: 선생님, 사장님, 형님","f6bcc14430","nim"],["너","you, only to friends and younger people","2894722df5","neo nuh noh"],["당신","you, between husband and wife","a1cb461a6a","dangsin dangshin"],["야","hey! For friends","c6809a87b6","ya yah"],["자기야","honey, darling","674a81301f","jagiya chagiya jagi chagi"],["여보","honey, darling","5f1f1fda91","yeobo yobo yeobbo"],["애기야","baby","6ed926c4ff","aegiya agiya agi"],["내 사랑","my love","c16a5fe677","naesarang"],["사랑해","I love you","383d506ded","saranghae saranghe salanghae"],["좋아해","I like you","69e3a08e1f","joahae johahae joahaeyo chuahae"],["보고 싶어","I miss you, literally “I want to see you”","fb27baad37","bogoshipo bogosipo bogosipeo pogoshipo"],["가지 마","don’t go","779a22f6af","gajima kajima kajimaa"],["첫사랑","first love","dbd440eb16","cheotsarang cheosarang"],["짝사랑","one-sided love","8237bb4603","jjaksarang jaksarang"],["고백","telling someone that you love them","dba6b8d5b3","gobaek gobek"],["썸","the time when two people like each other but are not a couple yet","c0955044fd","sseom some sum"],["소개팅","a blind date that friends set up","dd8b3b5cee","sogaeting sogeting"],["심쿵","“my heart went boom”: someone was suddenly so charming","74e16a8700","simkung shimkoong"],["스킨십","touching that shows closeness: holding hands, a hug","c713f13330","skinship seukinsip"],["뽀뽀","a little kiss, a peck","7ce37f48e6","ppoppo bobo popo"],["애교","acting cute with the voice, the face and little gestures","7137011e2c","aegyo egyo aegyeo"],["질투","jealousy","defce4ce13","jiltu jilto"],["운명","fate, destiny","dbb74ea53c","unmyeong unmyung"],["나랑 사귈래","do you want to go out with me?","d29f72803c","sagwillae narangsagwillae"],["결혼해 줄래","will you marry me?","331905829a","gyeolhonhaejullae kyeolhon"],["이혼","divorce","76cbabc1c0","ihon"],["헤어지자","let’s break up","f17d6a24d0","heeojija heojija"],["대박","wow, awesome","23c42122c7","daebak daebakk debak daebag"],["헐","OMG, no way","e648b2eed6","heol hol hul hur"],["진짜","really? for real?","26f563dd40","jinjja jinja chincha jincha"],["아이고","oh dear, oh my: when you are tired, sorry, hurt or surprised","be22b35efe","aigoo aigo aigu igoo"],["어머","oh my! Mostly women say it","a269fdf0ee","omo eomeo omona ommo"],["깜짝이야","you startled me!","3293fc5413","kkamjjagiya kamjagiya kkamjjak"],["아싸","yes! hooray!","20f0e02288","assa asa assah"],["아이씨","argh! You are annoyed","487c124204","aish aissi aishh"],["거짓말","a lie","07e902ac8c","geojitmal gojitmal geojimal"],["짱","the best","a515ba551f","jjang zzang jang"],["화이팅","you can do it! go!","7fe672bcce","hwaiting fighting paiting whaiting"],["안 돼","no! You must not, or it does not work","26fff94ae6","andwae andwe andwaeyo andway"],["그만해","stop it, that’s enough","c83bb35ab6","geumanhae gumanhe geuman"],["됐어","forget it","216c68a8ca","dwaesseo dwesso twaesseo"],["어떡해","what shall I do? oh no!","f859f8022b","ottoke eotteokae eotteoke otoke ottokae"],["제발","please! You are begging","2005a05e39","jebal chebal jaebal"],["세상에","my goodness!","337e632578","sesange sesange"],["말도 안 돼","no way, that makes no sense","22848c4859","maldoandwae maldoandwe"],["설마","it can’t be… surely not","6a9f38c69a","seolma solma"],["미쳤어","are you crazy?","6b826fd244","michyeosseo michosso michesso"],["무서워","I’m scared","a9dd3b655c","museowo musowo"],["힘들어","this is hard, I’m worn out","d1a0eb0a3e","himdeureo himduro"],["아파","it hurts","50c12c1fc4","apa appo"],["귀여워","so cute","bac180f09b","gwiyeowo kiyowo kyeowo kiyeopta"],["예뻐","pretty","0e44b5cd02","yeppeo yeppo yeppeuda yeppuda"],["잘생겼어","handsome","f6806601af","jalsaenggyeosseo jalsaengyeosseo"],["멋있어","cool, stylish","e117b3b193","meosisseo moshisso mosisso"],["답답해","so frustrating","8bd700e7a8","dapdapae tapdapae"],["억울해","it is unfair, I did nothing wrong","bd40c0b840","eogulhae ogurae"],["불쌍해","poor thing","b953746088","bulssanghae bulsanghae"],["여보세요","hello? Only on the phone","e483864f13","yeoboseyo yoboseyo yeobuseyo"],["고마워","thanks","360f82652c","gomawo komawo gomawoyo"],["축하해","congratulations","ba5900b42f","chukahae chukhahae chukahamnida"],["잘했어","well done","368680d65e","jalhaesseo jalhesso"],["미안해","sorry","91750b3099","mianhae mianhe mianeh mianhaeyo mianhamnida"],["괜찮아","it’s okay","6dbf1950a4","gwenchana gwaenchana kwenchana kenchana gwaenchanha"],["응","yeah, uh-huh","8dfcc56cb8","eung ung eo"],["아니","no","07444bc8d8","ani anya aniyo aniya"],["왜","why?","4336543fac","wae weh waeyo"],["뭐","what?","9e3aa8b417","mwo mo mwoya mworago"],["알았어","okay, got it","835e084501","arasso araseo arasseo arassoyo algesseumnida"],["몰라","I don’t know","5368c641f3","molla mola mollayo"],["가자","let’s go","c2f81e73c7","gaja kaja gajagaja"],["빨리","quickly, hurry up","02a021c929","ppalli palli palipali pallipalli"],["잠깐만","just a moment","4c8131d17c","jamkkanman chankaman jamkanman"],["하지 마","don’t do it, stop it","8675fa6954","hajima hajimaa hajimara"],["주세요","please give me","29ba6192ba","juseyo chuseyo juseo"],["배고파","I’m hungry","2a503dd1e0","baegopa begopa baegopayo"],["맛있어","delicious","5abc3da05b","masisseo mashisso masitta massisseoyo"],["잘 자","good night, sleep well","d443fd7c82","jalja chalja jalja"],["그래","okay, all right","40546da915","geurae kurae guerae"],["맞아","that’s right","11113051ee","maja majayo matta"],["싫어","I don’t want to","94f60783c6","sireo shiro silheo shireo"],["좋아","good! I like it","ed99234f3d","joa joa choa"],["비켜","out of my way!","85ee95bf73","bikyeo bikyo"],["걱정하지 마","don’t worry","96476e4af4","geokjeonghajima geokjeongma kokjonghajima"],["다녀오겠습니다","said when you leave the house: “I’m off, see you later”","7de64e46ff","danyeoogesseumnida"],["생일 축하해","happy birthday","fa253bb9ba","saengilchukahae saengilchukhahamnida saengilchukahamnida"],["건배","cheers!","32c4863200","geonbae gunbae konbae"],["선생님","teacher","f6bcc14430","seonsaengnim songsaengnim ssaem"],["사장님","boss, owner of a shop or a company","b07df38f7e","sajangnim sajang"],["대표님","head of a company, CEO","0648b6917d","daepyonim daepyo"],["회장님","chairman of a big company","b0783e2833","hoejangnim hwejangnim"],["팀장님","team leader at work","2db921e1b3","timjangnim teamjangnim"],["재벌","the family behind a giant company","24e21bd5bc","chaebol jaebeol jaebol chebol"],["갑질","when a powerful person bullies a weaker one","4dbc1d5e5b","gapjil gabjil"],["꼰대","an older person who lectures everybody","de375d27e7","kkondae kondae ggondae"],["회식","dinner and drinks with everyone from work","e01d9f9d7b","hoesik hwesik"],["야근","working late","bf06c713ef","yageun yagun"],["퇴근","leaving work for the day","1e3b79b7be","toegeun twegeun"],["알바","part-time job","3e43417cac","alba areubaiteu arbeit"],["눈치","reading the room: sensing what others feel without words","0b048e292e","nunchi noonchi"],["금수저","“gold spoon”: a child of a rich family","008f5836d1","geumsujeo goldspoon"],["흙수저","“dirt spoon”: a child of a poor family","3db33f2f9a","heuksujeo dirtspoon"],["왕따","someone who is left out and bullied","b26dc1b5c4","wangtta wangta"],["수능","the big university entrance exam in November","a23c300d2e","suneung sooneung"],["교복","school uniform","9e616a10f3","gyobok kyobok"],["아이돌","a singer whom an agency has trained, mostly in a group","661be344f2","idol aidol aidoru"],["연습생","a trainee: still learning, before the debut","b4addf73dc","trainee yeonseupsaeng yeonsupsaeng"],["데뷔","the first official stage","ae3a7476cb","debut debwi"],["컴백","new songs with new stages","81acee62f6","comeback keombaek"],["최애","your favourite member of a group, your bias","2c47d5be7d","bias choeae choiae"],["비주얼","the member who is known for their looks","9717a1d57e","visual bijueol"],["센터","the member in the middle of the stage","5f5bcb99c0","center centre senteo"],["리더","the member who speaks for the group","24277f3a1c","leader rideo"],["응원봉","the light that fans wave at a concert","08b158028b","lightstick eungwonbong"],["응원법","the words that fans shout during a song","202ca76e06","fanchant eungwonbeop"],["팬 사인회","an event where the stars sign for their fans","59d03662c2","fansign paensainhoe"],["직캠","a video that follows one member only","85d395105f","fancam jikcam jikkaem"],["셀카","a selfie","dad1ea53e4","selca selka selcas"],["사생팬","a “fan” who follows stars into their private life","758873acb5","sasaeng sasaengpaen sasaengfan"],["팬덤","all the fans of a star together","5c89bd1ac8","fandom paendeom"],["덕질","everything you do as a fan","4a8c5161b0","deokjil dukjil"],["입덕","the moment you become a fan","9dc7eb938a","ipdeok ibdeok"],["포카","a photo card from an album","141c05a39a","photocard poka pc"],["한류","the Korean Wave: the love of Korean dramas, songs and food around the world","8d9e837fc4","hallyu hanryu"],["치맥","fried chicken and beer","e9f84f957b","chimaek chimek"],["소주","clear Korean alcohol in small glasses","25b3b49c07","soju"],["라면","instant noodles","abc836fba3","ramyeon ramyun ramen"],["떡볶이","rice cakes in hot red sauce","b38319a375","tteokbokki topokki dukbokki"],["김밥","rice rolled in seaweed","517a111172","gimbap kimbap"],["삼겹살","grilled pork belly","895ad2c8bf","samgyeopsal samgyupsal"],["먹방","a show or video in which someone eats a lot","a960e7b804","mukbang meokbang mokbang"],["포장마차","a tent in the street with food and drinks","64d6aac847","pojangmacha pocha"],["노래방","karaoke room","c112460ee2","noraebang norebang"],["찜질방","hot bath house where you can also sleep","6f8c9e7d4c","jjimjilbang jimjilbang"],["편의점","convenience store","3882513e20","pyeonuijeom pyeonijeom"],["사극","a historical drama","05aed3b4b2","sageuk saeguk"],["전하","Your Majesty, to a king of Joseon","a293a85c24","jeonha cheonha jeona"],["폐하","Your Imperial Majesty, to an emperor","d3072de90e","pyeha paeha peha"],["마마","Your Highness, to a queen or a child of the king","222adfb677","mama"],["세자 저하","Your Highness the Crown Prince","137433e39f","jeoha sejajeoha"],["중전 마마","Her Majesty the Queen","deadd72c32","jungjeonmama joongjeon"],["공주","princess","d16e4e9bf6","gongju kongju"],["대감","sir, to a high minister","5916ba67ef","daegam taegam"],["나리","sir, to a nobleman or an officer","c8a1c8c541","nari nauri"],["도련님","young master","3103c8e039","doryeonnim doryunnim"],["양반","the noble class of Joseon","e9bd11f0b9","yangban"],["네 이놈","you rascal! how dare you! Old style","1d2487c4a6","neinom naeinom neyinom"],["성은이 망극하옵니다","thank you, Your Majesty: “your kindness has no end”","a3427d5765","manggeukhaomnida seongeunimanggeukhaomnida"],["통촉하여 주시옵소서","please think again, Your Majesty","43044684bf","tongchokhayeojusiopsoseo tongchok"],["한복","traditional Korean clothes","6ca6cfcb63","hanbok"],["형사","detective","5b40b23476","hyeongsa hyungsa"],["검사","prosecutor","9d73029727","geomsa gumsa"],["변호사","lawyer","87611f2655","byeonhosa byunhosa"],["범인","the culprit","da746758af","beomin bumin"],["복수","revenge","5c7d8c8485","boksu"],["비밀","secret","9d97036e2d","bimil"],["조심해","be careful","a3928cf38e","josimhae joshimhae joshimheyo"],["응급실","emergency room","cf6f6080bc","eunggeupsil"],["교통사고","traffic accident, a turning point in many dramas","69793f29ed","gyotongsago gyotongsago"],["기억 상실","loss of memory, an old favourite of drama writers","1e48099664","gieoksangsil gieoksangsil"],["출생의 비밀","“the secret of birth”: who are the real parents?","37fb0d26bb","chulsaenguibimil chulsaeng"],["조폭","gangster","3399f47af5","jopok jopog"],["바보","fool","03dd09bd55","babo paboya pabo baboya"],["미친","crazy, damn","","michin micheen"],["죽을래","“do you want to die?”","","jugeullae jukeullae jugeulle"],["닥쳐","shut up! Very rude","","dakchyeo dakcho takchyeo"],["씨발","a very strong swear word, like the F‑word","","shibal ssibal shipal sibal"],["아이","child","454d03d12b"],["하나","one","30d417c6cb"],["오리","duck","15e34c0cfc"],["호랑이","tiger","e1bffa78c7"],["오이","cucumber","b8542aceea"],["머리","head, hair","80fb7820d2"],["이마","forehead","f1139d9022"],["허리","waist","d4ade1d7d4"],["몸","body","29eab8b221"],["나라","country","346a43f26d"],["얼마","how much (price)","8de366d515"],["나이","age","b982e2d999"],["힘","strength","9e3a70ab01"],["노인","elderly person","a35f364157"],["밥","rice, meal","a847cf3eb0"],["집","house, home","c7cef0ca28"],["학교","school","d420afb7be"],["학생","student","caf332308e"],["가족","family","a464ea7645"],["강아지","puppy, dog","1bc7b385f9"],["고양이","cat","9e871f630b"],["나비","butterfly","528e8c61d9"],["새","bird","1d2a348d0a"],["바다","sea","da6fcbacad"],["비","rain","a321ce44a7"],["저녁","evening, dinner","2aa6c856c8"],["내일","tomorrow","c01e93be45"],["가방","bag","dfd1ed6bd3"],["모자","hat, cap","e39cf95be5"],["사랑","love","768d683ef9"],["바나나","banana","1fd21d36ae"],["시장","market","2a82286b2f"],["물","water","aea4984d28"],["커피","coffee","577a6a761a"],["누구","who","47e8ed24ae"],["오늘","today","6ea3a4eed2"],["한국어","the Korean language","48d060e8be"],["이름","name","30475c6200"],["우유","milk","3ad92933a5"],["토마토","tomato","b44733c1d3"],["포도","grapes","bd36aabb1e"],["나무","tree","e6be6cc1c4"],["하늘","sky","6b4ea46537"],["구름","cloud","41d5f62214"],["우산","umbrella","4fb286ba11"],["치마","skirt","063c240c2e"],["김치","kimchi","1807058de1"],["케이크","cake","0dfb810aaa"],["은행","bank","0989920da8"],["얼굴","face","c340fa25cf"],["여름","summer","79dc67c2a9"],["딸","daughter","ac7af370ae"],["딸기","strawberry","1e2f01c2e9"],["빵","bread","f13aeae490"],["토끼","rabbit","ee21a12aeb"],["어깨","shoulder","b0c77210e3"],["꽃","flower","e84dfcb479"],["시계","clock, watch","9cbe02bc78"],["계란","egg","c704633b3f"],["빨간색","red","c4e617b20b"],["날씨","weather","18347bf78d"],["쌀","rice (uncooked)","9099c60953"],["얘기","talk, story","88c4ca7baa"],["가끔","sometimes","9bb7646746"],["코끼리","elephant","a339fff4e7"],["사과","apple","e8e6a6d9c1"],["과일","fruit","8c1ed8a5b3"],["회사","company","a863754639"],["의사","doctor","99c6d0025c"],["귀","ear","f18382f4f8"],["돼지","pig","a00cac12d5"],["화장실","bathroom, toilet","616f4eccbd"],["병원","hospital","3d81d1e2ec"],["공원","park","0eb213ceec"],["영화","film, movie","bc1e08e111"],["과자","snack, cookie","ade48606e2"],["의자","chair","87cb08dfe5"],["쥐","mouse, rat","9918ae0872"],["교회","church","4c06ff4d03"],["월요일","Monday","6cd3fb384c"],["원숭이","monkey","389650706b"],["가위","scissors","fcc3b5c7bc"],["스웨터","sweater","2c261e8613"],["닭","chicken","0fd15aaa6b"],["여덟","eight","f8f83e084c"],["없다","to not have","fcac946f4e"],["읽다","to read","30ef29475b"],["앉다","to sit","ea1b868753"],["많다","many, a lot","6a91f90cd9"],["싫다","to dislike","879796fb7e"],["값","price","0c2e26cd6e"],["젊다","young","0a57c86e48"],["넓다","wide, spacious","0c9e3c8b67"],["맑다","clear, sunny","777bae77ef"],["짧다","short","84505d1fb8"],["흙","soil","9c62428ab9"],["닭고기","chicken (meat)","7331a41877"],["끓이다","to boil","377e97f140"],["끊다","to hang up, to quit","30a3388e2e"],["늙다","to grow old","7a90765fa7"]],"quiz":[["고기","gogi","meat","81cc171c29",["geogi","kkogi","gugi","kogi","gogeu","gokki"]],["나무","namu","tree, wood","e6be6cc1c4",["neomu","mamu","naemu","nanu","nameu","namo"]],["다리","dari","leg","1e80503cf6",["deori","ttari","daeri","tari","dareu","dani"]],["라디오","radio","radio","cd5e36be41",["reodio","nadio","raedio","rattio","radeuo","ratio"]],["모자","moja","hat, cap","e39cf95be5",["meoja","noja","muja","mocha","mojeo","mojja"]],["바나나","banana","banana","1fd21d36ae",["beonana","ppanana","baenana","panana","baneona","bamana"]],["소","so","cow, cattle","0c999ac67a",["seo","sso","su"]],["아이","ai","child, kid","454d03d12b",["eoi","aei","aeu","ae"]],["지도","jido","map","7845d2413b",["jeudo","chido","jedo","jjido","jideo","jitto"]],["치마","chima","skirt","063c240c2e",["cheuma","jima","chema","china","chimeo","chimae"]],["커피","keopi","coffee","577a6a761a",["kopi","geopi","kapi","keobi","keopeu","keope"]],["토마토","tomato","tomato","b44733c1d3",["teomato","domato","tumato","tonato","tomeoto","tomado"]],["피아노","piano","piano","35cfbf00df",["peuano","biano","peano","piamo","pieono","piaeno"]],["하늘","haneul","sky","6b4ea46537",["heoneul","aneul","haeneul","hameul","hanul","haneun"]],["꿈","kkum","dream","88fb025e45",["kkeum","gum","kkom","kkun","kkung"]],["딸기","ttalgi","strawberry","1e2f01c2e9",["tteolgi","dalgi","ttaelgi","ttangi","ttalgeu","ttalkki"]],["빵","ppang","bread","f13aeae490",["ppeong","bang","ppaeng","ppan"]],["쌀","ssal","rice (uncooked)","9099c60953",["sseol","sal","ssael","ssan"]],["찌개","jjigae","stew","e1081ca2d6",["jjeugae","jigae","jjegae","jjikkae","jjiga","jjikae"]],["아기","agi","baby","df4b949af6",["eogi","akki","aegi","aki","ageu","age"]],["야구","yagu","baseball","74191afc8d",["yeogu","yakku","yageu","yaku","yago"]],["어머니","eomeoni","mother","dfb20f9dd7",["omeoni","eoneoni","ameoni","eomeomi","eomoni","eomani"]],["여자","yeoja","woman, female","75a8cdfe11",["yoja","yeocha","yaja","yeojja","yeojeo","yeojae"]],["오이","oi","cucumber","b8542aceea",["eoi","ui","oeu","oe"]],["요리","yori","cooking, dish, cuisine","0e48d340cc",["yeori","yoni","yuri","yoreu","yore"]],["우유","uyu","milk","3ad92933a5",["euyu","oyu","uyo"]],["유리","yuri","glass (material)","5f961846c9",["yori","yuni","yureu","yure"]],["그림","geurim","picture, painting, drawing","09d7e07dc9",["gurim","kkeurim","girim","keurim","geureum","geunim"]],["이름","ireum","name","30475c6200",["eureum","ineum","ereum","ireun","irum","ireung"]],["새","sae","bird","1d2a348d0a",["sa","ssae","si"]],["얘기","yaegi","talk, chat, story","88c4ca7baa",["yagi","yaekki","yaegeu","yaeki","yaege"]],["게","ge","crab","e0617de0a9",["gi","kke","geo","ke"]],["과일","gwail","fruit","8c1ed8a5b3",["gwoil","kkwail","gwaeul","kwail","gwael","gwain"]],["돼지","dwaeji","pig","a00cac12d5",["dwaji","ttwaeji","dwaejeu","twaeji","dwaeje","dwaechi"]],["회사","hoesa","company, firm","a863754639",["hwisa","oesa","hosa","hoessa","hoeseo","hoesae"]],["원","won","won (Korean money)","789a2f79ac",["wan","wong","wom"]],["웨이터","weiteo","waiter, server","77a3ba7d44",["woiteo","weideo","weeuteo","weeteo","weito","weita"]],["귀","gwi","ear","f18382f4f8",["gui","kkwi","kwi"]],["의자","uija","chair","87cb08dfe5",["wija","uicha","ija","uijja","uijeo","uijae"]],["국","guk","soup","10d1798e80",["geuk","kkuk","gok","kuk","gung"]],["산","san","mountain","bbee66270e",["seon","ssan","saen","sang","sam"]],["옷","ot","clothes","2e3d0c9dc7",["eot","ok","ut"]],["물","mul","water","aea4984d28",["meul","nul","mol","mun"]],["밤","bam","night","573c58e3bf",["beom","ppam","baem","pam","ban","bang"]],["밥","bap","rice (cooked), meal","a847cf3eb0",["beop","ppap","baep","pap","bam"]],["강","gang","river","cbebe9e96a",["geong","kkang","gaeng","kang","gan"]],["음악","eumak","music","3b4549253b",["umak","eunak","imak","eungak","eumeok","eumang"]],["한국어","hangugeo","Korean language","48d060e8be",["hangukeo","heongugeo","angugeo","haengugeo","hanggugeo","hangeugeo"]],["합니다","hamnida","do (polite ending)","fb81ba4065",["hapnida","heomnida","amnida","haemnida","hamneuda","hammida"]],["연락","yeollak","contact","afeae1b65f",["yeonrak","yollak","yeongnak","yallak","yeomnak","yeolleok"]],["독립","dongnip","independence","485feb8804",["dokrip","deongnip","dungnip","tongnip","dongneup","dongnep"]],["같이","gachi","together","6c19d6f179",["gati","geochi","kkachi","gaechi","kachi","gateu"]],["엄마","eomma","mom","0239934a42",["omma","eonma","amma","eongma","eommeo","eomna"]],["할머니","halmeoni","grandmother","7f6340609a",["heolmeoni","almeoni","haelmeoni","hanmeoni","halmoni","halleoni"]],["이모","imo","aunt (mother’s sister)","4f45daf4d2",["eumo","ino","emo","imeo","imu"]],["하나","hana","one","30d417c6cb",["heona","ana","haena","hama","haneo","hanae"]],["오리","ori","duck","15e34c0cfc",["eori","oni","uri","oreu","ore"]],["호랑이","horangi","tiger","e1bffa78c7",["heorangi","orangi","hurangi","honangi","horeongi","horani"]],["머리","meori","head, hair","80fb7820d2",["mori","neori","mari","meoni","meoreu","meore"]],["이마","ima","forehead","f1139d9022",["euma","ina","ema","imeo","imae"]],["허리","heori","waist","d4ade1d7d4",["hori","eori","hari","heoni","heoreu","heore"]],["몸","mom","body","29eab8b221",["meom","nom","mum","mon","mong"]],["나라","nara","country","346a43f26d",["neora","mara","naera","nana","nareo","narae"]],["너","neo","you (casual)","2894722df5",["no","meo","na"]],["얼마","eolma","how much (price)","8de366d515",["olma","eonma","alma","eolla","eolmeo","eolmae"]],["나이","nai","age","b982e2d999",["neoi","mai","naei","naeu","nae"]],["힘","him","strength","9e3a70ab01",["heum","im","hem","hin","hing"]],["노인","noin","elderly person","a35f364157",["neoin","moin","nuin","noing","noeun","noim"]],["집","jip","house, home","c7cef0ca28",["jeup","chip","jep","jjip","jim"]],["학교","hakgyo","school","d420afb7be",["heokgyo","akgyo","haekgyo","hanggyo","hakgyeo","hakgyu"]],["학생","haksaeng","student","caf332308e",["heoksaeng","aksaeng","haeksaeng","hangsaeng","haksang","hakssaeng"]],["선생님","seonsaengnim","teacher","f6bcc14430",["sonsaengnim","sseonsaengnim","sansaengnim","seongsaengnim","seonsangnim","seomsaengnim"]],["아버지","abeoji","father","30bff618d5",["eobeoji","appeoji","aebeoji","apeoji","abeochi","abaji"]],["가족","gajok","family","a464ea7645",["geojok","kkajok","gaejok","kajok","gajeok","gachok"]],["강아지","gangaji","puppy, dog","1bc7b385f9",["geongaji","kkangaji","gaengaji","kangaji","gangeoji","ganaji"]],["고양이","goyangi","cat","9e871f630b",["geoyangi","kkoyangi","guyangi","koyangi","goyeongi","goyani"]],["나비","nabi","butterfly","528e8c61d9",["neobi","mabi","naebi","nappi","nabeu","napi"]],["바다","bada","sea","da6fcbacad",["beoda","ppada","baeda","pada","badeo","batta"]],["비","bi","rain","a321ce44a7",["beu","ppi","be","pi"]],["저녁","jeonyeok","evening, dinner","2aa6c856c8",["jonyeok","cheonyeok","janyeok","jjeonyeok","jeonyok","jeomyeok"]],["내일","naeil","tomorrow","c01e93be45",["nail","maeil","niil","naein","naeeul","naeel"]],["가방","gabang","bag","dfd1ed6bd3",["geobang","kkabang","gaebang","kabang","gabeong","gappang"]],["사랑","sarang","love","768d683ef9",["seorang","ssarang","saerang","sanang","sareong","saran"]],["시장","sijang","market","2a82286b2f",["seujang","ssijang","sejang","sichang","sijeong","sijjang"]],["친구","chingu","friend","ff55465292",["cheungu","jingu","chengu","chinggu","chingeu","chimgu"]],["누구","nugu","who","47e8ed24ae",["neugu","mugu","nogu","nukku","nugeu","nuku"]],["오늘","oneul","today","6ea3a4eed2",["eoneul","omeul","uneul","oneun","onul","onil"]],["포도","podo","grapes","bd36aabb1e",["peodo","bodo","pudo","potto","podeo","poto"]],["구름","gureum","cloud","41d5f62214",["geureum","kkureum","goreum","kureum","gurum","guneum"]],["우산","usan","umbrella","4fb286ba11",["eusan","ussan","osan","usang","useon","usam"]],["케이크","keikeu","cake","0dfb810aaa",["kiikeu","geikeu","keoikeu","keigeu","keeukeu","keekeu"]],["은행","eunhaeng","bank","0989920da8",["unhaeng","eunghaeng","inhaeng","eumhaeng","eunhang","eunaeng"]],["얼굴","eolgul","face","c340fa25cf",["olgul","eongul","algul","eolkkul","eolgeul","eolkul"]],["여름","yeoreum","summer","79dc67c2a9",["yoreum","yeoneum","yareum","yeoreun","yeorum","yeoreung"]],["아빠","appa","dad","a9cb54ec79",["eoppa","aba","aeppa","appeo","appae"]],["오빠","oppa","older brother (of a woman)","ad363e918c",["eoppa","oba","uppa","oppeo","oppae"]],["딸","ttal","daughter","ac7af370ae",["tteol","dal","ttael","ttan"]],["떡볶이","tteokbokki","spicy rice cakes","b38319a375",["tteokboki","ttokbokki","deokbokki","ttakbokki","tteongbokki","tteokbeokki"]],["토끼","tokki","rabbit","ee21a12aeb",["teokki","dokki","tukki","togi","tokkeu","tokke"]],["어깨","eokkae","shoulder","b0c77210e3",["okkae","eogae","akkae","eokka","eokki"]],["꽃","kkot","flower","e84dfcb479",["kkeot","got","kkut"]],["시계","sigye","clock, watch","9cbe02bc78",["seugye","ssigye","segye","sikkye","sigyeo","sikye"]],["계란","gyeran","egg","c704633b3f",["gyeoran","kkyeran","gyereon","kyeran","gyeraen","gyenan"]],["빨간색","ppalgansaek","red","c4e617b20b",["ppeolgansaek","balgansaek","ppaelgansaek","ppangansaek","ppalgeonsaek","ppalkkansaek"]],["날씨","nalssi","weather","18347bf78d",["neolssi","malssi","naelssi","nanssi","nalsseu","nalsi"]],["아저씨","ajeossi","middle-aged man, sir","3b12682265",["eojeossi","acheossi","aejeossi","ajjeossi","ajossi","ajeosi"]],["진짜","jinjja","really","1282678d87",["jeunjja","chinjja","jenjja","jjinjja","jinjjeo","jingjja"]],["빨리","ppalli","quickly","02a021c929",["ppalri","ppeolli","balli","ppaelli","ppalleu","ppalle"]],["가끔","gakkeum","sometimes","9bb7646746",["geokkeum","kkakkeum","gaekkeum","kakkeum","gakkum","gageum"]],["코끼리","kokkiri","elephant","a339fff4e7",["keokkiri","gokkiri","kukkiri","kogiri","kokkeuri","kokkini"]],["사과","sagwa","apple","e8e6a6d9c1",["seogwa","ssagwa","saegwa","sakkwa","sagwo","sakwa"]],["의사","uisa","doctor","99c6d0025c",["wisa","uissa","isa","uiseo","uisae"]],["화장실","hwajangsil","bathroom, toilet","616f4eccbd",["hwojangsil","wajangsil","hwajeongsil","hwachangsil","hwajaengsil","hwajjangsil"]],["병원","byeongwon","hospital","3d81d1e2ec",["byongwon","ppyeongwon","byangwon","pyeongwon","byeongwan","byeonwon"]],["공원","gongwon","park","0eb213ceec",["geongwon","kkongwon","gungwon","kongwon","gongwan","gonwon"]],["영화","yeonghwa","film, movie","bc1e08e111",["yonghwa","yeonhwa","yanghwa","yeongwa","yeonghwo"]],["과자","gwaja","snack, cookie","ade48606e2",["gwoja","kkwaja","gwajeo","kwaja","gwajae","gwacha"]],["쥐","jwi","mouse, rat","9918ae0872",["jui","chwi","jjwi"]],["교회","gyohoe","church","4c06ff4d03",["gyeohoe","kkyohoe","gyuhoe","kyohoe","gyohwi","gyooe"]],["월요일","woryoil","Monday","6cd3fb384c",["wolyoil","waryoil","wonyoil","woryeoil","woryoin","woryuil"]],["원숭이","wonsungi","monkey","389650706b",["wansungi","wongsungi","wonseungi","womsungi","wonsongi","wonssungi"]],["가위","gawi","scissors","fcc3b5c7bc",["geowi","kkawi","gaewi","kawi","gaui"]],["스웨터","seuweteo","sweater","2c261e8613",["suweteo","sseuweteo","siweteo","seuwedeo","seuwoteo","seuweto"]],["닭","dak","chicken","0fd15aaa6b",["dalk","deok","ttak","daek","tak"]],["여덟","yeodeol","eight","f8f83e084c",["yeodeolp","yodeol","yeotteol","yadeol","yeoteol","yeodol"]],["없다","eopda","to not have","fcac946f4e",["eopsda","opda","eoptta","apda","eopta","eopdeo"]],["읽다","ikda","to read","30ef29475b",["ilkda","eukda","iktta","ekda","ikta","ikdeo"]],["앉다","anda","to sit","ea1b868753",["anjda","eonda","antta","aenda","anta","andeo"]],["많다","manta","many, a lot","6a91f90cd9",["manhda","meonta","nanta","maenta","mantta","manteo"]],["싫다","silta","to dislike","879796fb7e",["silhda","seulta","ssilta","selta","siltta","silteo"]],["값","gap","price","0c2e26cd6e",["gaps","geop","kkap","gaep","kap"]],["젊다","jeomda","young","0a57c86e48",["jeolmda","jomda","cheomda","jamda","jjeomda","jeomdeo"]],["넓다","neolda","wide, spacious","0c9e3c8b67",["neolpda","nolda","meolda","nalda","neoltta","neoldeo"]],["맑다","makda","clear, sunny","777bae77ef",["malkda","meokda","nakda","maekda","maktta","makdeo"]],["짧다","jjalda","short","84505d1fb8",["jjalpda","jjeolda","jalda","jjaelda","jjaltta","jjaldeo"]],["흙","heuk","soil","9c62428ab9",["heulk","huk","euk","hik"]],["닭고기","dakgogi","chicken (meat)","7331a41877",["dalkgogi","deolgogi","ttalgogi","daelgogi","talgogi","dakgeogi"]],["괜찮아요","gwaenchanayo","it’s okay","786f541ed6",["gwaenchanhayo","gwanchanayo","kkwaenchanayo","gwaencheonayo","kwaenchanayo","gwaenchaenayo"]],["끓이다","kkeurida","to boil","377e97f140",["kkeulhida","kkurida","geurida","kkirida","kkeuritta","kkeureuda"]],["끊다","kkeunta","to hang up, to quit","30a3388e2e",["kkeunhda","kkunta","geunta","kkinta","kkeuntta","kkeunteo"]],["늙다","neukda","to grow old","7a90765fa7",["neulkda","nukda","meukda","nikda","neuktta","neukdeo"]]]}, {"listen":"Listen","copied":"Copied","copy":"Copy","toLatin":"In English letters","toHangul":"In Hangul","near":"Read it like this:","words":"Word by word","choose":"Not this one? Choose another spelling.","guess":"read by the letters","meant":"“{w}” in Korean","none":"This cannot be read as a Korean word in English letters: {w}."}) })()</script>
+<script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
+</body>
+</html>

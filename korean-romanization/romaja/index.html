@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>로마자 변환기: 한글을 국어의 로마자 표기법대로 영문으로 바꾸기</title>
+<meta name="description" content="한글을 넣으면 국어의 로마자 표기법에 맞는 영문 표기와 소리, 바뀌는 까닭까지 보여 줘요. 지명, 문화유산, 음식 이름, 행정 구역과 도로 이름의 붙임표도 알려 줘요. 무료예요.">
+<link rel="canonical" href="https://wordgardenapp.com/korean-romanization/romaja/">
+<link rel="icon" type="image/png" href="/hangul/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WordGarden">
+<meta property="og:url" content="https://wordgardenapp.com/korean-romanization/romaja/">
+<meta property="og:title" content="로마자 변환기: 한글을 국어의 로마자 표기법대로 영문으로 바꾸기">
+<meta property="og:description" content="한글을 넣으면 국어의 로마자 표기법에 맞는 영문 표기와 소리, 바뀌는 까닭까지 보여 줘요. 지명, 문화유산, 음식 이름, 행정 구역과 도로 이름의 붙임표도 알려 줘요. 무료예요.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://wordgardenapp.com/korean-romanization/og-ko.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="로마자 변환기">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://wordgardenapp.com/korean-romanization/romaja/#page","url":"https://wordgardenapp.com/korean-romanization/romaja/","name":"로마자 변환기: 한글을 국어의 로마자 표기법대로 영문으로 바꾸기","description":"한글을 넣으면 국어의 로마자 표기법에 맞는 영문 표기와 소리, 바뀌는 까닭까지 보여 줘요. 지명, 문화유산, 음식 이름, 행정 구역과 도로 이름의 붙임표도 알려 줘요. 무료예요.","inLanguage":"ko","isPartOf":{"@type":"WebSite","name":"WordGarden","url":"https://wordgardenapp.com/"},"primaryImageOfPage":"https://wordgardenapp.com/korean-romanization/og-ko.png","mainEntity":{"@id":"https://wordgardenapp.com/korean-romanization/romaja/#main"}},{"@type":"WebApplication","@id":"https://wordgardenapp.com/korean-romanization/romaja/#main","name":"로마자 변환기","description":"한글을 넣으면 국어의 로마자 표기법에 맞는 영문 표기와 소리, 바뀌는 까닭까지 보여 줘요. 지명, 문화유산, 음식 이름, 행정 구역과 도로 이름의 붙임표도 알려 줘요. 무료예요.","url":"https://wordgardenapp.com/korean-romanization/romaja/","inLanguage":["ko","en"],"applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"author":{"@type":"Person","name":"Joung Hun Park"}}]}</script>
+<style>
+:root{--bg:#f6f2e7;--card:#fffdf7;--soft:#efe9d8;--line:#e2dac3;--ink:#1f2b22;--muted:#526155;--leaf:#26763f;--leaf-ink:#fff;--leaf-soft:#dcefd9;--sun-soft:#f9ecc7;--sun-ink:#6b4700;--rose:#b3362b;--rose-soft:#fbe1dd;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1712;--card:#15231b;--soft:#1c2e24;--line:#2a4234;--ink:#edf4ec;--muted:#9eb5a3;--leaf:#7dd28a;--leaf-ink:#0e1712;--leaf-soft:#1f3a29;--sun-soft:#3a3318;--sun-ink:#f7d979;--rose:#ff9d92;--rose-soft:#46241f;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+:lang(ko){font-family:"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--leaf);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--leaf);outline-offset:2px}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:800;color:var(--ink);text-decoration:none}
+.brand img{width:32px;height:32px;border-radius:8px}
+.langs{display:flex;flex-wrap:wrap;gap:4px}
+.langs a{display:inline-flex;align-items:center;min-height:40px;padding:0 9px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted);font-size:13.5px;font-weight:700;text-decoration:none}
+.langs a[aria-current]{background:var(--leaf);border-color:var(--leaf);color:var(--leaf-ink)}
+.crumb{margin:12px 0 0;font-size:14px;font-weight:700}
+.crumb a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none}
+h1{font-size:26px;line-height:1.25;margin:18px 0 8px;text-wrap:balance}
+.crumb+h1{margin-top:4px}
+@media (min-width:700px){h1{font-size:36px}}
+h2{font-size:21px;line-height:1.3;margin:32px 0 8px;scroll-margin-top:10px}
+h3{font-size:16px;line-height:1.35;margin:18px 0 6px}
+p{margin:0 0 10px}
+.lead{max-width:68ch;font-size:16.5px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 20px;border:2px solid var(--leaf);border-radius:999px;background:var(--leaf);color:var(--leaf-ink);font-weight:700;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--leaf)}
+.said{margin:0 0 8px;color:var(--leaf);font-weight:700;overflow-wrap:anywhere}
+.said:empty{margin:0}
+.meta{color:var(--muted);font-size:14.5px;max-width:76ch}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.i{width:22px;height:22px;fill:currentColor;flex:none}
+.spk{position:relative;flex:none;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;margin:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--leaf);cursor:pointer}
+.say{position:relative;flex:none;display:none;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--leaf);cursor:pointer}
+.voice .say{display:inline-flex}
+html:not(.js) .js-only{display:none!important}
+.note{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:15px;max-width:82ch}
+.note.warn{background:var(--rose-soft)}
+.jump,.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.chips{margin:0 0 10px;align-items:center}
+.jump a,.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:14.5px;font-weight:700;text-decoration:none;cursor:pointer}
+.chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
+.rr{color:var(--muted);font-size:14.5px}
+.scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:700}
+td[lang=ko],td [lang=ko]{font-weight:700}
+.cta{margin:30px 0 0;padding:18px 16px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.cta h2{margin:0 0 8px;font-size:19px}
+.cta p{max-width:70ch}
+.cta p:last-child{margin:0}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (min-width:560px){.links{grid-template-columns:1fr 1fr}}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;padding:8px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-weight:700;text-decoration:none}
+.links a::after{content:"→";color:var(--leaf)}
+footer{margin:28px 0 0;padding:14px 0 28px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{margin:0 0 8px}
+footer a{display:inline-block;padding:6px 0}
+/* names */
+.nf{margin:14px 0 6px;padding:14px;border:2px solid var(--leaf);border-radius:20px;background:var(--card)}
+.nf label{display:block;margin:0 0 6px;font-weight:800}
+.nf .row{display:flex;flex-wrap:wrap;gap:8px}
+.nf input[type=text]{flex:1 1 220px;min-width:0;min-height:52px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:19px;font-weight:700}
+.nf input[type=text]:focus{border-color:var(--leaf);outline:none}
+.nf .btn{flex:1 1 160px}
+.nf .chips{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.nf .chip{min-height:40px;padding:0 12px;font-size:14px}
+.res{margin:12px 0 0;padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);scroll-margin-top:8px}
+.res h3{margin:18px 0 6px}
+.res>h3:first-child,.res>:first-child{margin-top:0}
+.big-name{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 10px;border-radius:16px;background:var(--leaf-soft);text-align:center}
+.big-name b{font-size:clamp(34px,11vw,60px);line-height:1.2;font-weight:800;color:var(--leaf)}
+.read{margin:8px 0 6px;text-align:center;font-size:17px;font-weight:700;color:var(--muted);white-space:pre-wrap}
+.res .chips{justify-content:center}
+.res .chip{font-size:19px}
+.blk{display:flex;flex-wrap:wrap;gap:6px}
+.b1{display:flex;flex-direction:column;align-items:center;min-width:66px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.b1 b{font-size:28px;line-height:1.25}
+.b1 .rr{font-weight:700;color:var(--leaf)}
+.b1 small{font-size:13px;color:var(--muted)}
+.hello{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--sun-soft);color:var(--sun-ink)}
+.hello p{flex:1;min-width:0;margin:0}
+.hello b{font-size:18px}
+.hello .rr{color:inherit}
+.hv td:nth-child(2),.hv td:nth-child(3){font-size:19px}
+.pic{margin:14px 0 0;padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);text-align:center}
+.pic h2{margin:0 0 10px;font-size:19px}
+.pic img{display:block;width:min(100%,340px);height:auto;margin:0 auto 12px;border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.16)}
+.pic .actions,.pic .chips{justify-content:center}
+.dots{display:flex;justify-content:center;gap:10px;margin:0 0 12px}
+.dot{width:44px;height:44px;padding:0;border:2px solid var(--line);border-radius:50%;cursor:pointer}
+.dot[aria-pressed=true]{border:4px solid var(--leaf)}
+.bf{padding:14px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.bf .row{display:grid;grid-template-columns:1fr 1.5fr 1.2fr;gap:8px;margin:0 0 10px}
+.bf label{font-size:14px;font-weight:700;color:var(--muted)}
+.bf select{display:block;width:100%;min-height:48px;margin:4px 0 0;padding:4px 8px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-weight:700}
+.bf .who{display:flex;gap:8px;margin:0 0 10px}
+.bf .who label{display:flex;flex:1;align-items:center;justify-content:center;gap:8px;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-size:16px;cursor:pointer}
+.bf .who input{width:20px;height:20px;accent-color:var(--leaf)}
+.bf .btn{width:100%}
+#kres{margin-top:12px}
+#kres .actions{justify-content:center}
+.mean-big{text-align:center;font-size:17px;font-weight:600}
+.han{font-weight:700}
+.nl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+@media (min-width:620px){.nl{grid-template-columns:repeat(3,1fr)}}
+.nl li>*{display:flex;flex-direction:column;width:100%;min-height:62px;height:100%;padding:7px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-align:left;text-decoration:none;line-height:1.35}
+.nl button,.nl a{cursor:pointer}
+.nl b{font-size:19px;color:var(--leaf)}
+.nl small{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.nl span{font-weight:700}
+.kn{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (min-width:620px){.kn{grid-template-columns:1fr 1fr}}
+/* sentences */
+.find{position:sticky;top:0;z-index:4;display:flex;gap:8px;padding:8px 0;background:var(--bg)}
+.find input{flex:1;min-width:0;min-height:48px;padding:6px 14px;border:2px solid var(--line);border-radius:999px;background:var(--card)}
+.find button{flex:none;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:999px;background:var(--card);font-weight:700;cursor:pointer}
+.find button[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
+.gh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:28px 0 8px}
+[data-group]{scroll-margin-top:72px}
+.gh h2{margin:0}
+.all{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--leaf);font-size:14px;font-weight:700;cursor:pointer}
+.all.on{background:var(--leaf);color:var(--leaf-ink)}
+.ph{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.ph li{display:flex;align-items:center;gap:12px;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer}
+.ph li.on,.tt td.on,.g10 li.on{border-color:var(--leaf);background:var(--leaf-soft)}
+.ph p{flex:1;min-width:0;margin:0;line-height:1.4}
+.ph b{font-size:18.5px}
+.ph .rr,.ph .mn{display:block}
+.ph .rr{color:var(--leaf);font-weight:600}
+.lv{display:inline-block;margin:0 0 0 6px;padding:1px 9px;border-radius:999px;background:var(--soft);color:var(--muted);font-size:12.5px;font-weight:700;vertical-align:2px;white-space:nowrap}
+.lv.c{background:var(--sun-soft);color:var(--sun-ink)}
+.answer{display:flex;align-items:center;gap:14px;margin:12px 0;padding:16px 14px;border-radius:20px;background:var(--leaf-soft);cursor:pointer}
+.answer p{flex:1;min-width:0;margin:0}
+.answer b{display:block;font-size:clamp(28px,8.4vw,46px);line-height:1.25;color:var(--leaf)}
+.answer .rr{font-size:18px;font-weight:700;color:var(--ink)}
+.answer .spk{width:56px;height:56px;background:var(--card)}
+.talk{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.talk li{display:flex;align-items:center;gap:10px;max-width:88%;padding:9px 12px;border-radius:18px;background:var(--card);border:1px solid var(--line);cursor:pointer}
+.talk li.b{justify-self:end;background:var(--leaf-soft)}
+.talk li.on{border-color:var(--leaf)}
+.talk p{margin:0;flex:1;min-width:0;line-height:1.4}
+.talk b{font-size:17.5px}
+.talk .rr,.talk .mn{display:block;font-size:14.5px}
+.tips{margin:0;padding:0 0 0 20px}
+.tips li{margin:0 0 8px}
+.quiz{max-width:560px;padding:14px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.quiz>.btn{margin-top:4px}
+.q-head{margin:0 0 8px;font-weight:700}
+.q-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.q-opts.wide{grid-template-columns:1fr}
+.q-opts button{min-height:52px;padding:6px 10px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-weight:700;cursor:pointer}
+.q-opts button.good{border-color:var(--leaf);background:var(--leaf-soft)}
+.q-opts button.good::before{content:"✓ "}
+.q-opts button.bad{border-color:var(--rose);background:var(--rose-soft)}
+.q-opts button.bad::before{content:"✗ "}
+.q-opts button[disabled]{cursor:default}
+.q-msg{min-height:24px;margin:0 0 8px;font-weight:700}
+.q-score{font-size:22px;font-weight:800;margin:0 0 10px}
+.tq{margin:0 0 18px}
+/* numbers */
+.g10{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+@media (min-width:700px){.g10{grid-template-columns:repeat(10,minmax(0,1fr))}}
+.g10 button{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:76px;padding:4px 0;border:1px solid var(--line);border-radius:12px;background:var(--card);line-height:1.25;cursor:pointer}
+.g10 button.on{border-color:var(--leaf);background:var(--leaf-soft)}
+.g10 i{font-style:normal;font-size:13px;color:var(--muted)}
+.g10 b{font-size:20px}
+.g10 small{font-size:12.5px;color:var(--leaf);font-weight:700}
+.conv{padding:14px;border:2px solid var(--leaf);border-radius:20px;background:var(--card)}
+.conv .chip{min-height:44px}
+.conv input{width:100%;min-height:52px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:20px;font-weight:700}
+.conv .two{display:flex;gap:8px}
+.conv .two label{flex:1;font-size:14px;font-weight:700;color:var(--muted)}
+.conv select{display:block;width:100%;min-height:52px;margin:4px 0 0;padding:4px 10px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:18px;font-weight:700}
+.nline{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:10px 12px;border-radius:14px;background:var(--leaf-soft)}
+.nline p{flex:1;min-width:0;margin:0}
+.nline small{color:var(--muted);font-weight:700}
+.nline b{font-size:23px;line-height:1.35}
+#nout .meta,#nout .note{margin:10px 0 0}
+.two-col{display:grid;gap:10px}
+@media (min-width:620px){.two-col{grid-template-columns:1fr 1fr}}
+.two-col>div{padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.two-col h3{margin:0 0 6px;color:var(--leaf)}
+.two-col ul{margin:0;padding:0 0 0 18px}
+.two-col li{margin:0 0 5px}
+.tt{table-layout:fixed}
+.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt td[data-a]{cursor:pointer}
+.tt td b{display:block;font-size:17px}
+.tt tr.ten td{background:var(--soft)}
+@media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
+
+.kr{margin:14px 0 0;padding:14px;border:2px solid var(--leaf);border-radius:22px;background:var(--card);scroll-margin-top:8px}
+.kr label{display:block;margin:0 0 6px;font-weight:800}
+.kr textarea{display:block;width:100%;height:62px;min-height:62px;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font:700 24px/1.4 "Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;resize:vertical}
+.kr textarea:focus{border-color:var(--leaf);outline:none}
+.kr textarea::placeholder{color:var(--muted);opacity:.75;font-weight:500}
+#ktry{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 0;color:var(--muted);font-size:14.500px}
+#ktry .chip,.ho .chip{min-height:42px;padding:4px 12px;font-size:15.500px}
+.ho{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+#kx{margin-left:auto;min-height:42px;padding:4px 14px}
+#ko:not(:empty){margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--line)}
+#ko p{margin:0}
+#ko .big{font-size:clamp(28px,8vw,38px);line-height:1.2;font-weight:800;color:var(--leaf);overflow-wrap:anywhere}
+#ko .big.long{font-size:23px;line-height:1.4}
+#ko .actions{margin:10px 0 6px}
+#ko .actions .btn{min-height:46px;padding:6px 22px}
+.snd b{font-size:20px;color:var(--rose)}
+#ko .st{padding:2px 0;font-size:15.500px}
+#ko .st b{font-size:18px;margin-right:4px;color:var(--rose)}
+#ko .st.q,#ko .st.q b{color:var(--muted)}
+.alt2{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:7px 0;border-top:1px dashed var(--line)}
+.dt>.alt2:first-child{border-top:0}
+.alt2 span{font-size:15px;color:var(--muted)}
+.alt2 b{font-size:19px}
+.alt2 .chip{min-height:42px;padding:4px 14px;font-size:14.500px}
+.wl{list-style:none;margin:8px 0 0;padding:0}
+.wl li{padding:9px 0;border-top:1px solid var(--line)}
+.hw b{font-size:20px;margin-right:6px}.hw span{font-size:18px;font-weight:700;color:var(--leaf)}
+.lts{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:6px;margin:0 0 10px;padding:0;list-style:none}
+.lts li{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 4px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.lts b{font-size:24px;line-height:1.2}.lts span{font-weight:700;color:var(--leaf)}
+.ex2{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 16px}
+.ex2 button{display:block;min-height:54px;padding:6px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer}
+.ex2 b{font-size:17px;margin-right:6px}.ex2 i{font-style:normal;color:var(--rose);font-size:15px}.ex2 span{display:block;font-weight:700;color:var(--leaf)}
+.kn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:7px}
+.kn button{display:block;width:100%;height:100%;min-height:62px;padding:8px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-align:left;cursor:pointer}
+.kn b{font-size:18px;margin-right:8px}.kn span{font-size:17px;font-weight:700;color:var(--leaf);overflow-wrap:anywhere}.kn small{display:block;font-size:14px;line-height:1.35;color:var(--muted)}
+#words input{width:100%;min-height:50px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-size:17px}
+#words h3{margin:16px 0 6px}
+#kq .qk{margin:4px 0 12px;font-size:42px;font-weight:800;line-height:1.25;text-align:center}
+#kq .q-opts button{font-size:19px;overflow-wrap:anywhere}
+.qa h3{margin:16px 0 4px}.qa p{max-width:76ch}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="spk" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.500 12zM14 3.230v2.060c2.890.860 5 3.540 5 6.710s-2.110 5.850-5 6.710v2.060c4.010-.910 7-4.490 7-8.770s-2.990-7.860-7-8.770z"/></symbol></svg>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="/"><img src="/hangul/icon.png" alt="" width="32" height="32">WordGarden</a>
+
+</header>
+<main>
+<h1>로마자 변환기</h1>
+<p class="lead">한글을 넣으면 ‘국어의 로마자 표기법’에 맞는 영문 표기를 바로 보여 줘요. 왜 그렇게 적는지도 한 단계씩 볼 수 있어요. 쓴 글은 어디에도 보내지 않아요.</p>
+<section class="js-only kr" id="tool"><label for="kt">한글 넣기</label>
+<textarea id="kt" rows="1" maxlength="500" placeholder="독립문" autocomplete="off" autocorrect="off" spellcheck="false"></textarea>
+<div class="ho" role="group" aria-label="대문자와 소문자"><button type="button" class="chip" data-h="cap" aria-pressed="true">첫 글자 대문자</button><button type="button" class="chip" data-h="low" aria-pressed="false">모두 소문자</button><button type="button" class="chip" data-h="up" aria-pressed="false">모두 대문자</button></div>
+<p id="ktry"><span>예:</span><button type="button" class="chip" data-t="독립문">독립문</button><button type="button" class="chip" data-t="경복궁">경복궁</button><button type="button" class="chip" data-t="신사동">신사동</button><button type="button" class="chip" data-t="떡볶이">떡볶이</button><button type="button" class="chip" data-t="종로 2가">종로 2가</button><button type="button" class="btn alt" id="kx" hidden>지우기</button></p>
+<p class="note warn" id="kl" hidden>한글을 넣어 주세요. 로마자를 한글로 바꾸고 싶으면 <a href="/korean-romanization/">영어로 된 변환기</a>를 쓰세요.</p>
+<div id="ko" aria-live="polite"></div></section>
+<nav class="jump"><a href="#letters">표기 표</a><a href="#rules">소리 규칙</a><a href="#hyphen">붙임표</a><a href="#words">자주 찾는 표기</a><a href="#quiz">퀴즈</a><a href="#print">인쇄</a></nav>
+<section id="letters"><h2>로마자 표기법 표</h2><h3>모음</h3><ul class="lts"><li><b>ㅏ</b><span lang="ko-Latn">a</span></li><li><b>ㅓ</b><span lang="ko-Latn">eo</span></li><li><b>ㅗ</b><span lang="ko-Latn">o</span></li><li><b>ㅜ</b><span lang="ko-Latn">u</span></li><li><b>ㅡ</b><span lang="ko-Latn">eu</span></li><li><b>ㅣ</b><span lang="ko-Latn">i</span></li><li><b>ㅐ</b><span lang="ko-Latn">ae</span></li><li><b>ㅔ</b><span lang="ko-Latn">e</span></li><li><b>ㅚ</b><span lang="ko-Latn">oe</span></li><li><b>ㅟ</b><span lang="ko-Latn">wi</span></li></ul><ul class="lts"><li><b>ㅑ</b><span lang="ko-Latn">ya</span></li><li><b>ㅕ</b><span lang="ko-Latn">yeo</span></li><li><b>ㅛ</b><span lang="ko-Latn">yo</span></li><li><b>ㅠ</b><span lang="ko-Latn">yu</span></li><li><b>ㅒ</b><span lang="ko-Latn">yae</span></li><li><b>ㅖ</b><span lang="ko-Latn">ye</span></li><li><b>ㅘ</b><span lang="ko-Latn">wa</span></li><li><b>ㅙ</b><span lang="ko-Latn">wae</span></li><li><b>ㅝ</b><span lang="ko-Latn">wo</span></li><li><b>ㅞ</b><span lang="ko-Latn">we</span></li><li><b>ㅢ</b><span lang="ko-Latn">ui</span></li></ul><h3>자음</h3><ul class="lts"><li><b>ㄱ</b><span lang="ko-Latn">g, k</span></li><li><b>ㄴ</b><span lang="ko-Latn">n</span></li><li><b>ㄷ</b><span lang="ko-Latn">d, t</span></li><li><b>ㄹ</b><span lang="ko-Latn">r, l</span></li><li><b>ㅁ</b><span lang="ko-Latn">m</span></li><li><b>ㅂ</b><span lang="ko-Latn">b, p</span></li><li><b>ㅅ</b><span lang="ko-Latn">s</span></li><li><b>ㅇ</b><span lang="ko-Latn">ng</span></li><li><b>ㅈ</b><span lang="ko-Latn">j</span></li><li><b>ㅊ</b><span lang="ko-Latn">ch</span></li><li><b>ㅋ</b><span lang="ko-Latn">k</span></li><li><b>ㅌ</b><span lang="ko-Latn">t</span></li><li><b>ㅍ</b><span lang="ko-Latn">p</span></li><li><b>ㅎ</b><span lang="ko-Latn">h</span></li></ul><ul class="lts"><li><b>ㄲ</b><span lang="ko-Latn">kk</span></li><li><b>ㄸ</b><span lang="ko-Latn">tt</span></li><li><b>ㅃ</b><span lang="ko-Latn">pp</span></li><li><b>ㅆ</b><span lang="ko-Latn">ss</span></li><li><b>ㅉ</b><span lang="ko-Latn">jj</span></li></ul>
+<ul class="tips"><li><b>ㄱ, ㄷ, ㅂ</b>은 모음 앞에서 g, d, b로, 자음 앞이나 낱말 끝에서 k, t, p로 적어요. 구미 Gumi, 옥천 Okcheon</li><li><b>ㄹ</b>은 모음 앞에서 r, 자음 앞이나 낱말 끝에서 l로 적어요. ㄹㄹ은 ll이에요. 구리 Guri, 임실 Imsil, 울릉 Ulleung</li><li><b>ㅢ</b>는 [ㅣ]로 소리 나도 ui로 적어요. 광희문 Gwanghuimun</li><li>지명과 사람 이름은 첫 글자를 대문자로 적어요. 부산 Busan</li></ul></section>
+<section id="rules"><h2>글자가 아니라 소리를 적어요</h2><p>로마자 표기법은 표준 발음을 따라요. 누르면 위에서 한 단계씩 볼 수 있어요.</p>
+<h3>자음이 서로 닮아요</h3><p>소리가 바뀌면 바뀐 소리대로 적어요.</p><div class="ex2"><button type="button" data-t="백마"><b>백마</b><i>[뱅마]</i><span lang="ko-Latn">Baengma</span></button><button type="button" data-t="신문로"><b>신문로</b><i>[신문노]</i><span lang="ko-Latn">Sinmunno</span></button><button type="button" data-t="종로"><b>종로</b><i>[종노]</i><span lang="ko-Latn">Jongno</span></button><button type="button" data-t="왕십리"><b>왕십리</b><i>[왕심니]</i><span lang="ko-Latn">Wangsimni</span></button><button type="button" data-t="별내"><b>별내</b><i>[별래]</i><span lang="ko-Latn">Byeollae</span></button><button type="button" data-t="신라"><b>신라</b><i>[실라]</i><span lang="ko-Latn">Silla</span></button></div>
+<h3>ㄴ이나 ㄹ이 덧나요</h3><p>사이에 끼어든 소리도 적어요.</p><div class="ex2"><button type="button" data-t="학여울"><b>학여울</b><i>[항녀울]</i><span lang="ko-Latn">Hangnyeoul</span></button><button type="button" data-t="알약"><b>알약</b><i>[알략]</i><span lang="ko-Latn">allyak</span></button></div>
+<h3>구개음화</h3><p>ㄷ, ㅌ이 ㅈ, ㅊ으로 바뀐 소리를 적어요.</p><div class="ex2"><button type="button" data-t="해돋이"><b>해돋이</b><i>[해도지]</i><span lang="ko-Latn">haedoji</span></button><button type="button" data-t="같이"><b>같이</b><i>[가치]</i><span lang="ko-Latn">gachi</span></button><button type="button" data-t="굳히다"><b>굳히다</b><i>[구치다]</i><span lang="ko-Latn">guchida</span></button></div>
+<h3>거센소리</h3><p>ㄱ, ㄷ, ㅂ, ㅈ이 ㅎ과 만나 ㅋ, ㅌ, ㅍ, ㅊ이 되면 그 소리대로 적어요.</p><div class="ex2"><button type="button" data-t="좋고"><b>좋고</b><i>[조코]</i><span lang="ko-Latn">joko</span></button><button type="button" data-t="놓다"><b>놓다</b><i>[노타]</i><span lang="ko-Latn">nota</span></button><button type="button" data-t="잡혀"><b>잡혀</b><i>[자펴]</i><span lang="ko-Latn">japyeo</span></button><button type="button" data-t="낳지"><b>낳지</b><i>[나치]</i><span lang="ko-Latn">nachi</span></button></div>
+<h3>이름과 명사 속의 ㅎ은 남겨요</h3><p>명사에서 ㄱ, ㄷ, ㅂ 뒤에 오는 ㅎ은 h로 밝혀 적어요.</p><div class="ex2"><button type="button" data-t="묵호"><b>묵호</b><i>[무코]</i><span lang="ko-Latn">Mukho</span></button><button type="button" data-t="집현전"><b>집현전</b><i>[지편전]</i><span lang="ko-Latn">Jiphyeonjeon</span></button><button type="button" data-t="북한산"><b>북한산</b><i>[부칸산]</i><span lang="ko-Latn">Bukhansan</span></button></div>
+<h3>된소리는 적지 않아요</h3><p>[압꾸정]으로 들려도 kk로 적지 않아요.</p><div class="ex2"><button type="button" data-t="압구정"><b>압구정</b><i>[압꾸정]</i><span lang="ko-Latn">Apgujeong</span></button><button type="button" data-t="낙동강"><b>낙동강</b><i>[낙똥강]</i><span lang="ko-Latn">Nakdonggang</span></button><button type="button" data-t="팔당"><b>팔당</b><i>[팔땅]</i><span lang="ko-Latn">Paldang</span></button><button type="button" data-t="울산"><b>울산</b><i>[울싼]</i><span lang="ko-Latn">Ulsan</span></button></div></section>
+<section id="hyphen"><h2>붙임표(-)는 언제 쓰나요?</h2>
+<h3>헷갈릴 때</h3><p>발음을 잘못 읽을 수 있을 때 넣어도 돼요. 꼭 넣어야 하는 것은 아니에요.</p><div class="ex2"><button type="button" data-t="중앙"><b>중앙</b><span lang="ko-Latn">Jung-ang</span></button><button type="button" data-t="반구대"><b>반구대</b><span lang="ko-Latn">Ban-gudae</span></button><button type="button" data-t="세운"><b>세운</b><span lang="ko-Latn">Se-un</span></button><button type="button" data-t="해운대"><b>해운대</b><span lang="ko-Latn">Hae-undae</span></button></div>
+<h3>행정 구역 앞</h3><p>도, 시, 군, 구, 읍, 면, 리, 동, 가 앞에는 꼭 넣어요. 붙임표 앞뒤에서 바뀌는 소리는 적지 않아요. 시, 군, 읍은 빼고 적어도 돼요.</p><div class="ex2"><button type="button" data-t="충청북도"><b>충청북도</b><span lang="ko-Latn">Chungcheongbuk-do</span></button><button type="button" data-t="의정부시"><b>의정부시</b><span lang="ko-Latn">Uijeongbu-si</span></button><button type="button" data-t="도봉구"><b>도봉구</b><span lang="ko-Latn">Dobong-gu</span></button><button type="button" data-t="당산동"><b>당산동</b><span lang="ko-Latn">Dangsan-dong</span></button><button type="button" data-t="봉천 1동"><b>봉천 1동</b><span lang="ko-Latn">Bongcheon 1(il)-dong</span></button><button type="button" data-t="종로 2가"><b>종로 2가</b><span lang="ko-Latn">Jongno 2(i)-ga</span></button></div>
+<h3>도로 이름</h3><p>대로, 로, 길 앞에 넣어요. 앞말 안에서 바뀐 소리는 적고, 붙임표 자리에서 바뀐 소리는 적지 않아요.</p><div class="ex2"><button type="button" data-t="강남대로"><b>강남대로</b><span lang="ko-Latn">Gangnam-daero</span></button><button type="button" data-t="가곡로"><b>가곡로</b><span lang="ko-Latn">Gagok-ro</span></button><button type="button" data-t="발산길"><b>발산길</b><span lang="ko-Latn">Balsan-gil</span></button><button type="button" data-t="대학로"><b>대학로</b><span lang="ko-Latn">Daehak-ro</span></button><button type="button" data-t="백마길"><b>백마길</b><span lang="ko-Latn">Baengma-gil</span></button></div>
+<h3>붙임표 없이</h3><p>산, 강, 섬, 궁, 절, 탑처럼 자연물과 문화유산, 건물 이름은 붙여 써요.</p><div class="ex2"><button type="button" data-t="남산"><b>남산</b><span lang="ko-Latn">Namsan</span></button><button type="button" data-t="독도"><b>독도</b><span lang="ko-Latn">Dokdo</span></button><button type="button" data-t="경복궁"><b>경복궁</b><span lang="ko-Latn">Gyeongbokgung</span></button><button type="button" data-t="불국사"><b>불국사</b><span lang="ko-Latn">Bulguksa</span></button><button type="button" data-t="독립문"><b>독립문</b><span lang="ko-Latn">Dongnimmun</span></button><button type="button" data-t="다보탑"><b>다보탑</b><span lang="ko-Latn">Dabotap</span></button></div>
+<h3>사람 이름</h3><p>성과 이름을 띄어 쓰고, 이름은 붙여 써요. 글자 사이에 붙임표를 넣어도 돼요. 이름 안에서 바뀌는 소리는 적지 않아요. 한복남 Han Boknam (Han Bok-nam), 홍빛나 Hong Bitna (Hong Bit-na)</p><p class="actions"><a class="btn alt" href="/name/english/">이름 영문 변환기 →</a></p></section>
+<section id="words"><h2>자주 찾는 로마자 표기 81개</h2><p class="js-only"><input id="q" type="search" placeholder="떡볶이, 한라산, palace …" aria-label="표기 찾기"></p>
+<div data-group><h3>지명</h3><ul class="kn"><li data-q="서울 seoul  "><button type="button" data-t="서울"><b>서울</b><span lang="ko-Latn">Seoul</span></button></li><li data-q="부산 busan  pusan은 옛 표기"><button type="button" data-t="부산"><b>부산</b><span lang="ko-Latn">Busan</span><small>Pusan은 옛 표기</small></button></li><li data-q="대구 daegu  taegu는 옛 표기"><button type="button" data-t="대구"><b>대구</b><span lang="ko-Latn">Daegu</span><small>Taegu는 옛 표기</small></button></li><li data-q="인천 incheon  inchon은 옛 표기"><button type="button" data-t="인천"><b>인천</b><span lang="ko-Latn">Incheon</span><small>Inchon은 옛 표기</small></button></li><li data-q="경주 gyeongju  kyongju는 옛 표기"><button type="button" data-t="경주"><b>경주</b><span lang="ko-Latn">Gyeongju</span><small>Kyongju는 옛 표기</small></button></li><li data-q="강릉 gangneung  "><button type="button" data-t="강릉"><b>강릉</b><span lang="ko-Latn">Gangneung</span></button></li><li data-q="제주도 jejudo jejudo island 행정 구역은 jeju-do"><button type="button" data-t="제주도"><b>제주도</b><span lang="ko-Latn">Jejudo</span><small lang="en">Jejudo Island</small><small>행정 구역은 Jeju-do</small></button></li><li data-q="독도 dokdo dokdo island "><button type="button" data-t="독도"><b>독도</b><span lang="ko-Latn">Dokdo</span><small lang="en">Dokdo Island</small></button></li><li data-q="울릉도 ulleungdo ulleungdo island "><button type="button" data-t="울릉도"><b>울릉도</b><span lang="ko-Latn">Ulleungdo</span><small lang="en">Ulleungdo Island</small></button></li><li data-q="여의도 yeouido  "><button type="button" data-t="여의도"><b>여의도</b><span lang="ko-Latn">Yeouido</span></button></li><li data-q="종로 jongno  "><button type="button" data-t="종로"><b>종로</b><span lang="ko-Latn">Jongno</span></button></li><li data-q="압구정 apgujeong  "><button type="button" data-t="압구정"><b>압구정</b><span lang="ko-Latn">Apgujeong</span></button></li><li data-q="동대문 dongdaemun  "><button type="button" data-t="동대문"><b>동대문</b><span lang="ko-Latn">Dongdaemun</span></button></li><li data-q="왕십리 wangsimni  "><button type="button" data-t="왕십리"><b>왕십리</b><span lang="ko-Latn">Wangsimni</span></button></li><li data-q="청량리 cheongnyangni  "><button type="button" data-t="청량리"><b>청량리</b><span lang="ko-Latn">Cheongnyangni</span></button></li><li data-q="선릉 seolleung  "><button type="button" data-t="선릉"><b>선릉</b><span lang="ko-Latn">Seolleung</span></button></li><li data-q="신림 sillim  "><button type="button" data-t="신림"><b>신림</b><span lang="ko-Latn">Sillim</span></button></li><li data-q="광안리 gwangalli gwangalli beach "><button type="button" data-t="광안리"><b>광안리</b><span lang="ko-Latn">Gwangalli</span><small lang="en">Gwangalli Beach</small></button></li><li data-q="해운대 haeundae haeundae beach "><button type="button" data-t="해운대"><b>해운대</b><span lang="ko-Latn">Haeundae</span><small lang="en">Haeundae Beach</small></button></li><li data-q="서울역 seoullyeok seoul station "><button type="button" data-t="서울역"><b>서울역</b><span lang="ko-Latn">Seoullyeok</span><small lang="en">Seoul Station</small></button></li></ul></div>
+<div data-group><h3>산·강</h3><ul class="kn"><li data-q="한라산 hallasan hallasan mountain "><button type="button" data-t="한라산"><b>한라산</b><span lang="ko-Latn">Hallasan</span><small lang="en">Hallasan Mountain</small></button></li><li data-q="설악산 seoraksan seoraksan mountain "><button type="button" data-t="설악산"><b>설악산</b><span lang="ko-Latn">Seoraksan</span><small lang="en">Seoraksan Mountain</small></button></li><li data-q="지리산 jirisan jirisan mountain "><button type="button" data-t="지리산"><b>지리산</b><span lang="ko-Latn">Jirisan</span><small lang="en">Jirisan Mountain</small></button></li><li data-q="북한산 bukhansan bukhansan mountain "><button type="button" data-t="북한산"><b>북한산</b><span lang="ko-Latn">Bukhansan</span><small lang="en">Bukhansan Mountain</small></button></li><li data-q="속리산 songnisan songnisan mountain "><button type="button" data-t="속리산"><b>속리산</b><span lang="ko-Latn">Songnisan</span><small lang="en">Songnisan Mountain</small></button></li><li data-q="남산 namsan namsan mountain "><button type="button" data-t="남산"><b>남산</b><span lang="ko-Latn">Namsan</span><small lang="en">Namsan Mountain</small></button></li><li data-q="한강 hangang hangang river "><button type="button" data-t="한강"><b>한강</b><span lang="ko-Latn">Hangang</span><small lang="en">Hangang River</small></button></li><li data-q="낙동강 nakdonggang nakdonggang river "><button type="button" data-t="낙동강"><b>낙동강</b><span lang="ko-Latn">Nakdonggang</span><small lang="en">Nakdonggang River</small></button></li><li data-q="섬진강 seomjingang seomjingang river "><button type="button" data-t="섬진강"><b>섬진강</b><span lang="ko-Latn">Seomjingang</span><small lang="en">Seomjingang River</small></button></li></ul></div>
+<div data-group><h3>문화유산</h3><ul class="kn"><li data-q="경복궁 gyeongbokgung gyeongbokgung palace "><button type="button" data-t="경복궁"><b>경복궁</b><span lang="ko-Latn">Gyeongbokgung</span><small lang="en">Gyeongbokgung Palace</small></button></li><li data-q="창덕궁 changdeokgung changdeokgung palace "><button type="button" data-t="창덕궁"><b>창덕궁</b><span lang="ko-Latn">Changdeokgung</span><small lang="en">Changdeokgung Palace</small></button></li><li data-q="덕수궁 deoksugung deoksugung palace "><button type="button" data-t="덕수궁"><b>덕수궁</b><span lang="ko-Latn">Deoksugung</span><small lang="en">Deoksugung Palace</small></button></li><li data-q="창경궁 changgyeonggung changgyeonggung palace "><button type="button" data-t="창경궁"><b>창경궁</b><span lang="ko-Latn">Changgyeonggung</span><small lang="en">Changgyeonggung Palace</small></button></li><li data-q="광화문 gwanghwamun gwanghwamun gate "><button type="button" data-t="광화문"><b>광화문</b><span lang="ko-Latn">Gwanghwamun</span><small lang="en">Gwanghwamun Gate</small></button></li><li data-q="숭례문 sungnyemun sungnyemun gate "><button type="button" data-t="숭례문"><b>숭례문</b><span lang="ko-Latn">Sungnyemun</span><small lang="en">Sungnyemun Gate</small></button></li><li data-q="독립문 dongnimmun dongnimmun gate "><button type="button" data-t="독립문"><b>독립문</b><span lang="ko-Latn">Dongnimmun</span><small lang="en">Dongnimmun Gate</small></button></li><li data-q="종묘 jongmyo jongmyo shrine "><button type="button" data-t="종묘"><b>종묘</b><span lang="ko-Latn">Jongmyo</span><small lang="en">Jongmyo Shrine</small></button></li><li data-q="불국사 bulguksa bulguksa temple "><button type="button" data-t="불국사"><b>불국사</b><span lang="ko-Latn">Bulguksa</span><small lang="en">Bulguksa Temple</small></button></li><li data-q="석굴암 seokguram seokguram grotto "><button type="button" data-t="석굴암"><b>석굴암</b><span lang="ko-Latn">Seokguram</span><small lang="en">Seokguram Grotto</small></button></li><li data-q="첨성대 cheomseongdae cheomseongdae observatory "><button type="button" data-t="첨성대"><b>첨성대</b><span lang="ko-Latn">Cheomseongdae</span><small lang="en">Cheomseongdae Observatory</small></button></li><li data-q="남한산성 namhansanseong namhansanseong fortress "><button type="button" data-t="남한산성"><b>남한산성</b><span lang="ko-Latn">Namhansanseong</span><small lang="en">Namhansanseong Fortress</small></button></li></ul></div>
+<div data-group><h3>음식</h3><ul class="kn"><li data-q="김치 gimchi spicy fermented cabbage kimchi를 더 많이 써요"><button type="button" data-t="김치"><b>김치</b><span lang="ko-Latn">gimchi</span><small lang="en">spicy fermented cabbage</small><small>kimchi를 더 많이 써요</small></button></li><li data-q="김밥 gimbap seaweed rice roll kimbap도 많이 써요"><button type="button" data-t="김밥"><b>김밥</b><span lang="ko-Latn">gimbap</span><small lang="en">seaweed rice roll</small><small>kimbap도 많이 써요</small></button></li><li data-q="떡볶이 tteokbokki spicy rice cakes "><button type="button" data-t="떡볶이"><b>떡볶이</b><span lang="ko-Latn">tteokbokki</span><small lang="en">spicy rice cakes</small></button></li><li data-q="비빔밥 bibimbap rice with vegetables and egg "><button type="button" data-t="비빔밥"><b>비빔밥</b><span lang="ko-Latn">bibimbap</span><small lang="en">rice with vegetables and egg</small></button></li><li data-q="불고기 bulgogi marinated grilled beef "><button type="button" data-t="불고기"><b>불고기</b><span lang="ko-Latn">bulgogi</span><small lang="en">marinated grilled beef</small></button></li><li data-q="삼겹살 samgyeopsal grilled pork belly "><button type="button" data-t="삼겹살"><b>삼겹살</b><span lang="ko-Latn">samgyeopsal</span><small lang="en">grilled pork belly</small></button></li><li data-q="삼계탕 samgyetang ginseng chicken soup "><button type="button" data-t="삼계탕"><b>삼계탕</b><span lang="ko-Latn">samgyetang</span><small lang="en">ginseng chicken soup</small></button></li><li data-q="갈비 galbi grilled ribs "><button type="button" data-t="갈비"><b>갈비</b><span lang="ko-Latn">galbi</span><small lang="en">grilled ribs</small></button></li><li data-q="닭갈비 dakgalbi spicy stir-fried chicken "><button type="button" data-t="닭갈비"><b>닭갈비</b><span lang="ko-Latn">dakgalbi</span><small lang="en">spicy stir-fried chicken</small></button></li><li data-q="냉면 naengmyeon cold noodles "><button type="button" data-t="냉면"><b>냉면</b><span lang="ko-Latn">naengmyeon</span><small lang="en">cold noodles</small></button></li><li data-q="칼국수 kalguksu knife-cut noodle soup "><button type="button" data-t="칼국수"><b>칼국수</b><span lang="ko-Latn">kalguksu</span><small lang="en">knife-cut noodle soup</small></button></li><li data-q="잡채 japchae stir-fried glass noodles "><button type="button" data-t="잡채"><b>잡채</b><span lang="ko-Latn">japchae</span><small lang="en">stir-fried glass noodles</small></button></li><li data-q="된장찌개 doenjangjjigae soybean paste stew "><button type="button" data-t="된장찌개"><b>된장찌개</b><span lang="ko-Latn">doenjangjjigae</span><small lang="en">soybean paste stew</small></button></li><li data-q="김치찌개 gimchijjigae kimchi stew "><button type="button" data-t="김치찌개"><b>김치찌개</b><span lang="ko-Latn">gimchijjigae</span><small lang="en">kimchi stew</small></button></li><li data-q="부대찌개 budaejjigae sausage stew "><button type="button" data-t="부대찌개"><b>부대찌개</b><span lang="ko-Latn">budaejjigae</span><small lang="en">sausage stew</small></button></li><li data-q="설렁탕 seolleongtang ox bone soup "><button type="button" data-t="설렁탕"><b>설렁탕</b><span lang="ko-Latn">seolleongtang</span><small lang="en">ox bone soup</small></button></li><li data-q="떡국 tteokguk rice cake soup "><button type="button" data-t="떡국"><b>떡국</b><span lang="ko-Latn">tteokguk</span><small lang="en">rice cake soup</small></button></li><li data-q="해물파전 haemulpajeon seafood green onion pancake "><button type="button" data-t="해물파전"><b>해물파전</b><span lang="ko-Latn">haemulpajeon</span><small lang="en">seafood green onion pancake</small></button></li><li data-q="족발 jokbal braised pig’s feet "><button type="button" data-t="족발"><b>족발</b><span lang="ko-Latn">jokbal</span><small lang="en">braised pig’s feet</small></button></li><li data-q="호떡 hotteok sweet filled pancake "><button type="button" data-t="호떡"><b>호떡</b><span lang="ko-Latn">hotteok</span><small lang="en">sweet filled pancake</small></button></li><li data-q="식혜 sikhye sweet rice drink "><button type="button" data-t="식혜"><b>식혜</b><span lang="ko-Latn">sikhye</span><small lang="en">sweet rice drink</small></button></li><li data-q="막걸리 makgeolli unrefined rice wine "><button type="button" data-t="막걸리"><b>막걸리</b><span lang="ko-Latn">makgeolli</span><small lang="en">unrefined rice wine</small></button></li><li data-q="고추장 gochujang red chili paste "><button type="button" data-t="고추장"><b>고추장</b><span lang="ko-Latn">gochujang</span><small lang="en">red chili paste</small></button></li><li data-q="된장 doenjang soybean paste "><button type="button" data-t="된장"><b>된장</b><span lang="ko-Latn">doenjang</span><small lang="en">soybean paste</small></button></li><li data-q="치맥 chimaek chicken and beer "><button type="button" data-t="치맥"><b>치맥</b><span lang="ko-Latn">chimaek</span><small lang="en">chicken and beer</small></button></li><li data-q="팥빙수 patbingsu shaved ice with red beans "><button type="button" data-t="팥빙수"><b>팥빙수</b><span lang="ko-Latn">patbingsu</span><small lang="en">shaved ice with red beans</small></button></li></ul></div>
+<div data-group><h3>문화</h3><ul class="kn"><li data-q="한글 hangeul the korean alphabet 영어 사전에는 hangul"><button type="button" data-t="한글"><b>한글</b><span lang="ko-Latn">hangeul</span><small lang="en">the Korean alphabet</small><small>영어 사전에는 Hangul</small></button></li><li data-q="한복 hanbok traditional korean clothes "><button type="button" data-t="한복"><b>한복</b><span lang="ko-Latn">hanbok</span><small lang="en">traditional Korean clothes</small></button></li><li data-q="한옥 hanok a traditional korean house "><button type="button" data-t="한옥"><b>한옥</b><span lang="ko-Latn">hanok</span><small lang="en">a traditional Korean house</small></button></li><li data-q="한류 hallyu the korean wave "><button type="button" data-t="한류"><b>한류</b><span lang="ko-Latn">hallyu</span><small lang="en">the Korean Wave</small></button></li><li data-q="태권도 taegwondo a korean martial art taekwondo를 더 많이 써요"><button type="button" data-t="태권도"><b>태권도</b><span lang="ko-Latn">taegwondo</span><small lang="en">a Korean martial art</small><small>taekwondo를 더 많이 써요</small></button></li><li data-q="씨름 ssireum korean wrestling "><button type="button" data-t="씨름"><b>씨름</b><span lang="ko-Latn">ssireum</span><small lang="en">Korean wrestling</small></button></li><li data-q="판소리 pansori traditional narrative singing "><button type="button" data-t="판소리"><b>판소리</b><span lang="ko-Latn">pansori</span><small lang="en">traditional narrative singing</small></button></li><li data-q="탈춤 talchum mask dance "><button type="button" data-t="탈춤"><b>탈춤</b><span lang="ko-Latn">talchum</span><small lang="en">mask dance</small></button></li><li data-q="사물놀이 samullori traditional percussion music "><button type="button" data-t="사물놀이"><b>사물놀이</b><span lang="ko-Latn">samullori</span><small lang="en">traditional percussion music</small></button></li><li data-q="강강술래 ganggangsullae a circle dance "><button type="button" data-t="강강술래"><b>강강술래</b><span lang="ko-Latn">ganggangsullae</span><small lang="en">a circle dance</small></button></li><li data-q="온돌 ondol underfloor heating "><button type="button" data-t="온돌"><b>온돌</b><span lang="ko-Latn">ondol</span><small lang="en">underfloor heating</small></button></li><li data-q="설날 seollal lunar new year’s day "><button type="button" data-t="설날"><b>설날</b><span lang="ko-Latn">Seollal</span><small lang="en">Lunar New Year’s Day</small></button></li><li data-q="추석 chuseok the korean harvest festival "><button type="button" data-t="추석"><b>추석</b><span lang="ko-Latn">Chuseok</span><small lang="en">the Korean harvest festival</small></button></li><li data-q="훈민정음 hunminjeongeum the first book on the korean alphabet "><button type="button" data-t="훈민정음"><b>훈민정음</b><span lang="ko-Latn">Hunminjeongeum</span><small lang="en">the first book on the Korean alphabet</small></button></li></ul></div>
+<p id="none" hidden>찾는 표기가 없어요. 위에 있는 칸에 한글을 넣어 보세요.</p></section>
+<section class="js-only" id="quiz"><h2>로마자 표기 퀴즈</h2><p>표기법에 맞는 것을 고르세요. 한 번에 10문제예요.</p><div class="quiz" id="kq"><button type="button" class="btn" id="kq-start">시작하기</button></div></section>
+<section id="print"><h2>인쇄해서 쓰는 로마자 표기법 표</h2><p>표와 규칙, 자주 쓰는 표기를 한 쪽에 모았어요. 둘째 쪽은 낱말 40개 시험지와 답이에요.</p>
+<ul class="links"><li><a href="/korean-romanization/romaja/romaja-pyogi.pdf" download data-ev="pdf">로마자 표기법 표와 시험지 (PDF, 2쪽)</a></li></ul></section>
+<section id="questions" class="qa"><h2>자주 묻는 질문</h2>
+<h3>김치는 gimchi인가요, kimchi인가요?</h3><p>표기법대로 적으면 gimchi예요. 그런데 kimchi는 세계 여러 나라에서 이미 쓰는 철자라서 메뉴판과 안내문에 더 많이 보여요. 태권도(taekwondo)도 그래요.</p>
+<h3>사람 이름도 여기서 바꾸면 되나요?</h3><p>이름은 규칙이 조금 달라요. 이름 안에서 바뀌는 소리는 적지 않고, 성은 Kim, Lee처럼 많이 쓰는 표기가 따로 있어요. <a href="/name/english/">이름 영문 변환기</a>에서 보세요.</p>
+<h3>된소리는 왜 안 적나요?</h3><p>표기법이 그렇게 정했어요. 압구정은 [압꾸정]으로 소리 나지만 Apgujeong이에요. 처음부터 ㄲ, ㄸ, ㅃ, ㅆ, ㅉ으로 쓴 글자는 그대로 적어요. 떡볶이 tteokbokki</p>
+<h3>Pusan, Taegu, Cheju는 틀린 표기인가요?</h3><p>2000년 7월에 지금의 표기법이 나오기 전에 쓰던 모양이에요. 지금은 Busan, Daegu, Jeju로 적어요. 회사와 단체 이름은 그동안 써 온 표기를 그대로 쓸 수 있어요.</p>
+<h3>컴퓨터 같은 외래어는요?</h3><p>영어에서 온 말은 원래 철자를 쓰세요. 컴퓨터는 computer예요.</p>
+<h3>영문 주소가 필요해요.</h3><p>이 쪽은 이름 하나하나의 표기를 알려 줘요. 집 주소 전체는 정부의 주소정보누리집(juso.go.kr)에서 찾아 그대로 옮겨 적는 것이 가장 안전해요.</p>
+<h3>어떤 기준을 따르나요?</h3><p>국어의 로마자 표기법(문화체육관광부 고시 제2014-42호)과 행정안전부의 도로 이름 표기 기준을 따라요. 이 쪽은 정부 사이트가 아니에요. 소리를 두 가지로 내는 낱말은 표준국어대사전에서 발음을 한 번 더 확인하세요.</p></section>
+<p class="actions" style="margin-top:22px"><a class="btn" href="/korean-romanization/romaja/romaja-pyogi.pdf" download data-ev="pdf">PDF 받기</a> <button class="btn alt" type="button" id="share" hidden>이 페이지 공유</button></p>
+<p class="said" id="said" role="status"></p>
+<section class="cta">
+<h2>영어 단어, 얼마나 알고 있나요?</h2>
+<p class="actions"><a class="btn" href="/test/?c=romaja" data-ev="test">2분 레벨 테스트 (무료)</a> <a class="more" href="/words/english/" data-ev="words">기초 영단어 1,764개 →</a></p>
+</section>
+<section class="cta">
+<h2>워드가든: 무료 영어 단어 앱</h2>
+<p>워드가든(WordGarden)은 무료 단어 앱이에요. 가입 없이 바로 쓰고, 인터넷이 없어도 공부할 수 있어요. 영어 단어 15,000개 이상을 7단계로 나눠 담았고, 잊을 때쯤 다시 물어봐요.</p>
+<p>광고로 운영하는 무료 앱이지만, 학습하는 동안에는 광고가 없어요.</p>
+<p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.wordgarden.app&amp;referrer=utm_source%3Dromaja-ko%26utm_campaign%3Dpage" data-ev="play">Google Play에서 받기</a> <a class="btn alt" href="https://apps.apple.com/app/id6825913827?ct=romaja-ko" data-ev="appstore">App Store에서 받기</a></p>
+</section>
+<section>
+<h2>다른 무료 페이지</h2>
+<ul class="links"><li><a href="/test-maker/">영어 단어 시험지 만들기 (PDF)</a></li><li><a href="/korean-keyboard/han-yeong/">한영타 변환기 (영타를 한글로)</a></li><li><a href="/english/">영어로 뭐라고 해요? (표현 모음)</a></li><li><a href="/english/tenses/">영어 12시제 표와 연습 문제</a></li><li><a href="/english/parts-of-speech/">영어 8품사 표와 단어 가족</a></li><li><a href="/english/prepositions/">영어 전치사 in, on, at (그림, 문제)</a></li><li><a href="/english/linking-words/">영어 접속사와 연결어 50개</a></li><li><a href="/english/comparatives/">영어 비교급과 최상급 만들기</a></li><li><a href="/english/conditionals/">영어 가정법 표와 연습 문제</a></li><li><a href="/english/synonyms-antonyms/">영어 유의어 반의어 표</a></li><li><a href="/english/pronunciation-symbols/">영어 발음 기호 표 (PDF)</a></li><li><a href="/english/irregular-verbs/">영어 불규칙 동사표 200개 (PDF)</a></li><li><a href="/english/short-phrases/">짧은 영어 문구 154개</a></li><li><a href="/special-characters/">특수문자 모음 (복사)</a></li><li><a href="/english/alphabet/">알파벳 순서와 쓰기 (PDF)</a></li><li><a href="/english/cursive/">영어 필기체 쓰기 (PDF)</a></li><li><a href="/name/english/">이름 영문 변환기</a></li><li><a href="/name/english-names/">영어 이름 추천 210개</a></li><li><a href="/words/english/">기초 영단어 1,764개 (PDF)</a></li><li><a href="/challenge/">14일 영어 단어 챌린지</a></li><li><a href="/anki/english/">Anki 영단어 덱 (음성 포함)</a></li></ul>
+</section>
+</main>
+<footer>
+<p>© Joung Hun Park · WordGarden · <a href="/wordgarden-privacy/">개인정보처리방침</a></p>
+</footer>
+</div>
+<script>(function baseScript(cfg) {
+  var W = window.WG = { cfg: cfg }, root = document.documentElement
+  function $(id) { return document.getElementById(id) }
+  function ev(name) { try { window.wgEvent && window.wgEvent(name, cfg.page) } catch (x) {} }
+  function up(el, attr) { while (el && el.getAttribute) { if (el.getAttribute(attr) !== null) return el; el = el.parentNode } return null }
+  function make(tag, cls, text, lang) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; if (lang) e.lang = lang; return e }
+  var audio = null, slow = false, playing = null, queue = []
+  function stop() { queue = []; if (audio) { try { audio.pause() } catch (x) {} } if (playing) playing.classList.remove('on'); playing = null; var a = document.querySelectorAll('[data-all].on'); for (var i = 0; i < a.length; i++) { a[i].classList.remove('on'); a[i].textContent = a[i].getAttribute('data-label') } }
+  function play(file, el, done) {
+    if (!audio) audio = new Audio()
+    try { audio.pause() } catch (x) {}
+    if (playing) playing.classList.remove('on')
+    playing = el || null; if (el) el.classList.add('on')
+    audio.onended = function () { if (playing) playing.classList.remove('on'); playing = null; if (done) done() }
+    audio.onerror = audio.onended
+    audio.src = '/phrases/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
+    try { audio.preservesPitch = true } catch (x) {}
+    var p = audio.play(); if (p && p.catch) p.catch(function () {})
+  }
+  var synth = window.speechSynthesis, voice = null, waiting = []
+  function findVoice() { if (voice || !synth) return; var l = []; try { l = synth.getVoices() || [] } catch (x) {} for (var i = 0; i < l.length; i++) if (/^ko([-_]|$)/i.test(l[i].lang)) { voice = l[i]; root.classList.add('voice'); return } }
+  if (synth && window.SpeechSynthesisUtterance) { findVoice(); if (synth.addEventListener) synth.addEventListener('voiceschanged', findVoice); else synth.onvoiceschanged = findVoice; setTimeout(findVoice, 400); setTimeout(findVoice, 2000) }
+  function speak(text) { if (!voice) return; try { stop(); synth.cancel(); var u = new window.SpeechSynthesisUtterance(text); u.voice = voice; u.lang = voice.lang.replace('_', '-'); u.rate = slow ? 0.6 : 0.85; synth.speak(u) } catch (x) {} }
+  document.addEventListener('click', function (e) {
+    var a = up(e.target, 'data-a'), s = up(e.target, 'data-say'), v = up(e.target, 'data-ev'), all = up(e.target, 'data-all'), c = up(e.target, 'data-copy'), sl = up(e.target, 'data-slow')
+    if (v) ev(v.getAttribute('data-ev'))
+    if (sl) { slow = !slow; var b = document.querySelectorAll('[data-slow]'); for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', slow ? 'true' : 'false'); return }
+    if (c) { copy(c.getAttribute('data-copy'), function (ok) { if (!ok) return; var t = c.textContent; c.textContent = cfg.copiedText; setTimeout(function () { c.textContent = t }, 1500) }); return }
+    if (all) {
+      if (all.classList.contains('on')) { stop(); return }
+      stop(); all.classList.add('on'); all.setAttribute('data-label', all.textContent); all.textContent = cfg.stop
+      var box = $(all.getAttribute('data-all')), list = box.querySelectorAll('[data-a]'); queue = []; for (var k = 0; k < list.length; k++) if (list[k].offsetParent) queue.push(list[k])
+      ;(function next() { var n = queue.shift(); if (!n) { stop(); return } var r = n.getBoundingClientRect(); if (r.top < 60 || r.bottom > window.innerHeight - 90) n.scrollIntoView({ block: 'center', behavior: 'smooth' }); play(n.getAttribute('data-a'), n, function () { setTimeout(function () { if (all.classList.contains('on')) next() }, 700) }) })()
+      return
+    }
+    if (a) { stop(); play(a.getAttribute('data-a'), a); return }
+    if (s) speak(s.getAttribute('data-say'))
+  })
+  function oldCopy(text) { var t = document.createElement('textarea'), ok = false; t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.appendChild(t); t.select(); try { ok = document.execCommand('copy') } catch (x) {} document.body.removeChild(t); return ok }
+  function copy(text, done) { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true) }, function () { done(oldCopy(text)) }); else done(oldCopy(text)) }
+  var share = $('share'), said = $('said')
+  if (share) {
+    share.hidden = false
+    share.addEventListener('click', function () {
+      said.textContent = ''; ev('share')
+      function c() { copy(cfg.url, function (ok) { said.textContent = ok ? cfg.copied : cfg.url }) }
+      if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
+    })
+  }
+  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+})({"page":"romaja-ko","url":"https://wordgardenapp.com/korean-romanization/romaja/?c=share","copied":"링크를 복사했어요","copiedText":"복사했어요","stop":""})</script>
+<script>(function quizMaker(t) {
+  var W = window.WG, make = W.make
+  function mix(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var k = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[k]; a[k] = x } return a }
+  function button(cls, text, go) { var b = make('button', cls, text); b.type = 'button'; b.addEventListener('click', go); return b }
+  function line(r) { var li = make('li'), p = make('p'), s = make('button', 'spk'); if (r[0]) li.setAttribute('data-a', r[0]); s.type = 'button'; s.setAttribute('aria-label', t.listen + ': ' + r[1]); s.innerHTML = '<svg class="i" aria-hidden="true"><use href="#spk"/></svg>'; p.appendChild(make('b', '', r[1], r[3] || 'en')); if (r[2]) p.appendChild(make('span', 'mn', r[2])); if (r[0]) li.appendChild(s); li.appendChild(p); return li }
+  W.mix = mix; W.button = button; W.row = line
+  W.quiz = function (box) {
+    var list = [], turn = 0, good = 0, missed = [], used = false, more = null
+    function begin(l, m) { if (!used) { used = true; W.ev('start') } if (m) more = m; list = l; turn = good = 0; missed = []; ask() }
+    function end() {
+      box.appendChild(make('p', 'q-score', t.score.replace('{a}', good).replace('{b}', list.length)))
+      var p = make('p', 'actions'); p.style.marginTop = '12px'
+      if (missed.length) { var ul = make('ul', 'ph'), l = missed.slice(); box.appendChild(make('p', 'q-head', t.missed)); l.forEach(function (q) { ul.appendChild(line(q.row)) }); box.appendChild(ul); p.appendChild(button('btn', t.retry, function () { begin(mix(l)) })) }
+      if (more) p.appendChild(button(missed.length ? 'btn alt' : 'btn', t.more, function () { more() })); box.appendChild(p); W.ev('quiz')
+    }
+    function ask() {
+      box.textContent = ''; if (turn === list.length) { end(); return }
+      var q = list[turn], opts = make('div', 'q-opts' + (q.wide ? ' wide' : '')), msg = make('p', 'q-msg'), next = button('btn', t.next, function () { turn++; ask() })
+      msg.setAttribute('role', 'status'); next.hidden = true; box.appendChild(make('p', 'q-head', (turn + 1) + ' / ' + list.length)); (q.top || []).forEach(function (e) { box.appendChild(e) })
+      if (q.play) { var again = button('btn alt qplay', '▶ ' + t.again, function () { W.play(q.play, null) }); box.appendChild(again); if (q.auto) W.play(q.play, null) }
+      q.o.forEach(function (x) {
+        var b = button('', x[0], function () {
+          if (!next.hidden) return; for (var i = 0; i < opts.children.length; i++) { opts.children[i].disabled = true; if (opts.children[i].hasAttribute('data-ok')) opts.children[i].classList.add('good') }
+          if (x[2]) good++; else { b.classList.add('bad'); missed.push(q) } msg.textContent = (x[2] ? t.right + (q.tell ? ' ' : '') : t.wrong) + (q.tell || ''); next.hidden = false; if (q.say) W.play(q.say, null)
+        }); if (x[3]) b.lang = x[3]; if (x[1]) b.appendChild(make('small', '', x[1])); if (x[2]) b.setAttribute('data-ok', ''); opts.appendChild(b)
+      }); [opts, msg, next].forEach(function (x) { box.appendChild(x) })
+    }
+    return begin
+  }
+})({"listen":"듣기","right":"맞았어요!","wrong":"아쉬워요. 정답: ","next":"다음","score":"{b}개 가운데 {a}개 맞았어요.","missed":"틀린 문제","retry":"틀린 것만 다시 풀기","more":"새 문제 풀기","again":"다시 듣기"})</script>
+<script>(function searchScript() {
+  var W = window.WG, q = W.$('q'); if (!q) return
+  var rows = document.querySelectorAll('[data-q]'), groups = document.querySelectorAll('[data-group]'), none = W.$('none'), plain = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd') }, told = false
+  var texts = []; for (var i = 0; i < rows.length; i++) texts.push(plain(rows[i].getAttribute('data-q')))
+  q.addEventListener('input', function () {
+    var w = plain(q.value.trim()), n = 0, i; for (i = 0; i < rows.length; i++) { var ok = !w || texts[i].indexOf(w) > -1; rows[i].hidden = !ok; if (ok) n++ }
+    for (i = 0; i < groups.length; i++) groups[i].hidden = !!w && !groups[i].querySelector('[data-q]:not([hidden])')
+    if (none) none.hidden = n > 0; if (!told && w.length > 1) { told = true; W.ev('reveal') }
+  })
+})()</script>
+<script>(function koScript(G, X, T, makeKo) {
+  var W = window.WG, $ = W.$, make = W.make, R = makeKo(G, X), t = $('kt'), out = $('ko'), told = {}, how = 'cap'
+  function once(n) { if (!told[n]) { told[n] = 1; W.ev(n) } }
+  function add(box, tag, cls, text, lang) { var e = make(tag, cls, text, lang); box.appendChild(e); return e }
+  function dress(s) { return how === 'cap' ? R.cap(s) : how === 'up' ? s.toUpperCase() : s.toLowerCase() }
+  function copier(box, s, cls) { var b = add(box, 'button', cls || 'btn', T.copy); b.type = 'button'; b.addEventListener('click', function () { W.copy(s, function (ok) { if (!ok) return; b.textContent = T.copied; setTimeout(function () { b.textContent = T.copy }, 1500) }) }) }
+  function steps(w) { var l = [], last = w; G.sound(w, function (k, rule, now) { if (now === last) return; last = now; if (rule === 'hard') rule = 'tense'; if (l.length && l[l.length - 1][0] === rule) l[l.length - 1][1] = now; else l.push([rule, now]) }); return l }
+  function more(box, label, r) { var p = add(box, 'p', 'alt2'); add(p, 'span', '', label); add(p, 'b', '', dress(r)).lang = 'ko-Latn'; copier(p, dress(r), 'chip') }
+  function detail(box, o, alone) {
+    var s = steps(o.core)
+    if (o.said !== o.core) { var p = add(box, 'p', 'snd'); p.appendChild(document.createTextNode('소리 ')); add(p, 'b', '', '[' + o.said + ']') }
+    s.forEach(function (x) { var q = add(box, 'p', 'st' + (T.quiet.indexOf(x[0]) >= 0 ? ' q' : '')); add(q, 'b', '', '→ ' + x[1]); q.appendChild(document.createTextNode(' ' + (T.why[x[0]] || ''))) })
+    if (o.hy) more(box, '헷갈릴 수 있으면 붙임표를 넣어도 돼요', o.hy)
+    o.more.forEach(function (x) { more(box, x[0], x[1]) })
+    if (o.known && o.known.en) { var e = add(box, 'p', 'alt2'); add(e, 'span', '', '영어로 풀면'); add(e, 'b', '', o.known.en, 'en') }
+    if (o.known && o.known.note) add(box, 'p', 'st', '많이 쓰는 철자: ' + o.known.note)
+    if (o.name && alone) { var n = add(box, 'p', 'st'); n.appendChild(document.createTextNode('사람 이름인가요? ')); var a = add(n, 'a', '', '이름 영문 변환기로 보기 →'); a.href = X.name + '#n=' + encodeURIComponent(o.name) }
+  }
+  function show() {
+    var v = t.value.slice(0, 500).trim(); t.style.height = '62px'; if (t.scrollHeight > 66) t.style.height = Math.min(t.scrollHeight + 4, 190) + 'px'; out.textContent = ''; $('kx').hidden = !t.value; $('kl').hidden = /[가-힣]/.test(v) || !/[A-Za-z]/.test(v); if (!/[가-힣]/.test(v)) return
+    var r = dress(R.line(v)), words = v.match(/[가-힣]+/g), seen = {}, n = 0
+    var g = add(out, 'p', 'big' + (r.length > 20 ? ' long' : ''), r); g.id = 'kb'; g.lang = 'ko-Latn'; copier(add(out, 'p', 'actions'), r)
+    if (words.length === 1 && v === words[0]) { detail(add(out, 'div', 'dt'), R.look(v), true); return }
+    var box = add(out, 'ul', 'wl')
+    words.forEach(function (w) { if (seen[w] || n >= 30) return; seen[w] = 1; n++; var o = R.look(w), li = add(box, 'li'), h = add(li, 'p', 'hw'); add(h, 'b', '', w); h.appendChild(document.createTextNode(' ')); add(h, 'span', '', dress(o.r)); detail(li, o, false) })
+  }
+  var wait = 0
+  t.addEventListener('input', function () { if (t.value) once('start'); clearTimeout(wait); wait = setTimeout(show, 30) })
+  function put(s) { t.value = s; once('start'); show() }
+  $('kx').addEventListener('click', function () { t.value = ''; show(); t.focus() })
+  document.addEventListener('click', function (e) {
+    var b = W.up(e.target, 'data-t'), h = W.up(e.target, 'data-h')
+    if (b) { put(b.getAttribute('data-t')); if (!$('tool').contains(b)) $('tool').scrollIntoView({ behavior: 'smooth' }) }
+    if (h) { how = h.getAttribute('data-h'); [].forEach.call(document.querySelectorAll('[data-h]'), function (x) { x.setAttribute('aria-pressed', x === h) }); show() }
+  })
+  var q = ''; try { q = decodeURIComponent((location.hash.match(/[#&]t=([^&]*)/) || [])[1] || '').replace(/\+/g, ' ') } catch (x) {}
+  if (q) put(q.slice(0, 500)); else show()
+  var go = W.quiz($('kq'))
+  function round() {
+    go(W.mix(X.quiz).slice(0, 10).map(function (x) { return { top: [make('p', 'qk', x[0])], o: W.mix([[x[1], '', true, 'ko-Latn']].concat(x[2].map(function (y) { return [y, '', false, 'ko-Latn'] }))), tell: x[0] + ' [' + x[3] + '] → ' + x[1], row: ['', x[0], x[1] + ' · [' + x[3] + ']', 'ko'] } }), round)
+  }
+  $('kq-start').addEventListener('click', round)
+  W.koroman = { put: put, R: R }
+})((function () {
+const I = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', M = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'
+const F = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ']
+const IR = ['g', 'kk', 'n', 'd', 'tt', 'r', 'm', 'b', 'pp', 's', 'ss', '', 'j', 'jj', 'ch', 'k', 't', 'p', 'h']
+const MR = ['a', 'ae', 'ya', 'yae', 'eo', 'e', 'yeo', 'ye', 'o', 'wa', 'wae', 'oe', 'yo', 'u', 'wo', 'we', 'wi', 'yu', 'eu', 'ui', 'i']
+const FR = { '': '', ㄱ: 'k', ㄴ: 'n', ㄷ: 't', ㄹ: 'l', ㅁ: 'm', ㅂ: 'p', ㅇ: 'ng' }
+const PLAIN = { ㄲ: 'ㄱ', ㅋ: 'ㄱ', ㄳ: 'ㄱ', ㄺ: 'ㄱ', ㅅ: 'ㄷ', ㅆ: 'ㄷ', ㅈ: 'ㄷ', ㅊ: 'ㄷ', ㅌ: 'ㄷ', ㅎ: 'ㄷ', ㅍ: 'ㅂ', ㅄ: 'ㅂ', ㄿ: 'ㅂ', ㄵ: 'ㄴ', ㄶ: 'ㄴ', ㄼ: 'ㄹ', ㄽ: 'ㄹ', ㄾ: 'ㄹ', ㅀ: 'ㄹ', ㄻ: 'ㅁ' }
+const SPLIT = { ㄳ: ['ㄱ', 'ㅅ'], ㄵ: ['ㄴ', 'ㅈ'], ㄶ: ['ㄴ', 'ㅎ'], ㄺ: ['ㄹ', 'ㄱ'], ㄻ: ['ㄹ', 'ㅁ'], ㄼ: ['ㄹ', 'ㅂ'], ㄽ: ['ㄹ', 'ㅅ'], ㄾ: ['ㄹ', 'ㅌ'], ㄿ: ['ㄹ', 'ㅍ'], ㅀ: ['ㄹ', 'ㅎ'], ㅄ: ['ㅂ', 'ㅅ'] }
+const ASP = { ㄱ: 'ㅋ', ㄷ: 'ㅌ', ㅂ: 'ㅍ', ㅈ: 'ㅊ' }
+const or = (a, b) => (a === undefined ? b : a)
+const isSyl = (c) => c >= '가' && c <= '힣'
+const open = (c) => { const n = c.charCodeAt(0) - 0xac00; return { i: I[Math.floor(n / 588)], m: M[Math.floor((n % 588) / 28)], f: F[n % 28] } }
+const shut = (x) => String.fromCharCode(0xac00 + (I.indexOf(x.i) * 21 + M.indexOf(x.m)) * 28 + F.indexOf(x.f))
+const SPECIAL = [[/(서른|마흔|쉰|예순|일흔|여든|아흔)여(섯|덟)/g, (m, a, b) => a + '녀' + b, 'n'], [/맛있/g, '마싰', 'link'], [/멋있/g, '머싰', 'link'], [/맛없/g, '마덦', 'end'], [/멋없/g, '머덦', 'end'], [/할 일/g, '할 릴', 'n'], [/못 해/g, '모 태'], [/몇 월/g, '며 둴'], [/몇월/g, '며둴'], [/안팎/g, '안팍'], [/닭(?=[가-앃자-힣])/g, '닥'], [/흙(?=[가-앃자-힣])/g, '흑'], [/밟(?=[가-앃자-핗])/g, '밥'], [/넓(?=(죽|둥))/g, '넙']]
+const WORDS = `색*연필 담*요 식용*유 휘발*유 윤활*유 콩기름 물*약 알*약 구급*약 기침*약 두통*약 내복*약 소독*약 수면*약 꽃*잎 나뭇*잎 깻*잎 떡*잎 솔*잎 콩*잎 댓*잎 한*여름 올*여름 수학*여행 신혼*여행 영업*용 생활*용품 결막*염 장*염 관절*염 퇴직*연금 국민*연금 연말*연시 남존*여비 눈*여겨 맨*입 솜*이불 홑*이불 홑*잎 막*일 밭*일 잡*일 별*일 볼*일 웬*일 집안*일 궂은*일 예삿*일 부엌*일 앞*일 뒷*일 옛날*이야기 옛*이야기 뒷*이야기 낯*익 설*익 덧*입 어금*니 십*육 백*육 천*육 만*육 스물*여섯 스물*여덟 열*여섯 열*여덟 학*여울 직행*열차 급행*열차 서울*역 지하철*역 강남*역 부산*역 명동*역 시청*역 신촌*역 동대문*역 잠실*역 종착*역 용산*역 전철*역
+등산+로 상견+례 판단+력 표현+력 정신+력 생산+량 결단+력 공권+력 낙관+론 신문+로 이원+론 음운+론 입원+료 의견+란 임진+란 동원+령 추진+력 횡단+로 발전+량 통신+료
+첫인상>처딘상 첫월급>처둴급 첫아이>처다이 첫여름>천녀름 겉옷>거돋 헛웃음>허두슴 웃어른>우더른 윗옷>위돋 덧없>더덦 버릇없>버르덦 느닷없>느다덦 것없>거덦 끝없>끄덦 낮없>나덦 값어치>가버치 의붓아버지>의부다버지 팥알>파달 옆얼굴>여벌굴 무릎아래>무르바래 넋없>너겂 빛없>비덦`.split(/\s+/).map((x) => {
+  if (x.includes('>')) return x.split('>').concat('end')
+  const k = x.search(/[*+]/), c = x[k + 1]; if (k < 0) return [x, x]
+  const y = open(c); y.i = 'ㄴ'; return [x.replace(/[*+]/, ''), x.slice(0, k) + shut(y) + x.slice(k + 2), x[k] === '*' ? 'n' : 'ln']
+})
+const SEEK = new RegExp(WORDS.map((x) => x[0]).join('|'), 'g'), SAY = {}, WHY = {}; WORDS.forEach((x) => { SAY[x[0]] = x[1]; WHY[x[0]] = x[2] })
+const HARD = { ㄱ: 'ㄲ', ㄷ: 'ㄸ', ㅂ: 'ㅃ', ㅅ: 'ㅆ', ㅈ: 'ㅉ' }
+const VERB = /^(하(?=(다|고|는|지|면|며|니|게|여|던|자|세|십|시|려|기|거|겠|였|하|합|해|한|할|했))|합니|합시|해|했|한다|할(게|까|래))/
+function group(word, o) {
+  o = o || {}; const s = [...word].map((c) => (isSyl(c) ? open(c) : null)), log = (k, rule) => { if (o.log) o.log(k, rule, s.map(shut).join('')) }; if (s.some((x) => !x)) return word
+  for (let k = 0; k < s.length; k++) {
+    const a = s[k], b = s[k + 1], was = a.f
+    if (o.tense) { if (a.m === 'ㅢ' && a.i !== 'ㅇ') { a.m = 'ㅣ'; log(k, 'ui') } if (a.m === 'ㅕ' && 'ㅈㅉㅊ'.includes(a.i)) a.m = 'ㅓ' }
+    if (!b) { if (a.f) a.f = or(PLAIN[a.f], a.f); if (a.f !== 'ㄹ' && FR[a.f] === undefined) a.f = 'ㄷ'; if (a.f !== was) log(k, 'end'); continue }
+    if ((a.f === 'ㅌ' || a.f === 'ㄾ') && b.i === 'ㅇ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = a.f === 'ㄾ' ? 'ㄹ' : ''; log(k, 'ji'); continue }
+    if (a.f === 'ㄷ' && b.i === 'ㅇ' && b.m === 'ㅣ') { b.i = 'ㅈ'; a.f = ''; log(k, 'ji'); continue }
+    if (a.f === 'ㄷ' && b.i === 'ㅎ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = ''; log(k, 'ji'); continue }
+    if ('ㅎㄶㅀ'.includes(a.f) && a.f) {
+      const rest = a.f === 'ㄶ' ? 'ㄴ' : a.f === 'ㅀ' ? 'ㄹ' : ''
+      if (ASP[b.i]) { b.i = ASP[b.i]; a.f = rest; log(k, 'h'); continue }
+      if (b.i === 'ㅇ') { a.f = rest; if (rest) { b.i = rest; a.f = '' } log(k, 'h0'); continue }
+      if (b.i === 'ㅅ') { b.i = 'ㅆ'; a.f = rest; log(k, 'h'); continue }
+      if (b.i === 'ㄴ') { a.f = rest || 'ㄴ'; if (rest === 'ㄹ') b.i = 'ㄹ'; log(k, rest === 'ㄹ' ? 'l' : 'h0'); continue }
+      a.f = rest || 'ㄷ'
+    }
+    if (b.i === 'ㅎ' && a.f) {
+      const [keep, last] = or(SPLIT[a.f], ['', a.f]), l = or(PLAIN[last], last), stay = o.noun && 'ㄱㄷㅂ'.includes(l) && b.m !== 'ㅣ' && !(b.m === 'ㅕ' && (!b.f || b.f === 'ㅆ')) && !VERB.test(word.slice(k + 1))
+      if (!stay) {
+        if (last === 'ㅈ') { b.i = 'ㅊ'; a.f = keep; log(k, 'h'); continue }
+        if (ASP[l]) { b.i = ASP[l]; a.f = keep; log(k, 'h'); continue }
+      }
+    }
+    if (b.i === 'ㅇ' && a.f && a.f !== 'ㅇ') {
+      const [keep, last] = or(SPLIT[a.f], ['', a.f])
+      if (I.includes(last)) { b.i = o.tense && last === 'ㅅ' && keep ? 'ㅆ' : last; a.f = keep; log(k, 'link'); continue }
+    }
+    if (o.tense && HARD[b.i] && a.f && ('ㄱㄲㅋㄳㄺㄷㅅㅆㅈㅊㅌㅂㅍㄼㄿㅄㄵㄾ'.includes(a.f) || (a.f === 'ㄻ' && b.i !== 'ㅂ' && word[k + 1] !== '기')) && word[k] !== '덟') { b.i = HARD[b.i]; log(k, 'tense') }
+    if (a.f === 'ㄺ' && 'ㄱㄲ'.includes(b.i)) a.f = 'ㄹ'
+    a.f = a.f ? or(PLAIN[a.f], a.f) : ''
+    const mid = a.f
+    if (b.i === 'ㄹ' && 'ㅁㅇㄱㄷㅂ'.includes(a.f) && a.f) { b.i = 'ㄴ'; log(k, 'ln') }
+    if (a.f && 'ㄴㅁ'.includes(b.i)) a.f = or({ ㄱ: 'ㅇ', ㄷ: 'ㄴ', ㅂ: 'ㅁ' }[a.f], a.f)
+    if (a.f !== mid) log(k, 'nasal'); else if (mid !== was) log(k, 'end')
+    if (a.f === 'ㄹ' && b.i === 'ㄴ') { b.i = 'ㄹ'; log(k, 'l') }
+    if (a.f === 'ㄴ' && b.i === 'ㄹ') { a.f = 'ㄹ'; log(k, 'l') }
+  }
+  return s.map(shut).join('')
+}
+const before = (text, log) => { const why = []; let t = text.replace(SEEK, (m) => { why.push(WHY[m]); return SAY[m] }); if (log) why.forEach((w) => { if (w) log(-1, w, t) }); for (const [re, to, rule] of SPECIAL) { const was = t; t = t.replace(re, to); if (log && rule && t !== was) log(-1, rule, t) } return t }
+function said(text, o) {
+  return before(text).replace(/[가-힣]+/g, (w) => group(w, o))
+}
+function sound(text, words, log) {
+  let t = text; if (words) { if (!words.seek) { words.say = {}; words.forEach((x) => { const k = x.indexOf('^'), y = open(x[k + 1]); y.i = or(HARD[y.i], y.i); words.say[x.replace('^', '')] = x.slice(0, k) + shut(y) + x.slice(k + 2) }); words.seek = new RegExp(Object.keys(words.say).sort((a, b) => b.length - a.length).join('|'), 'g') } const was = t; t = t.replace(words.seek, (m) => words.say[m]); if (log && t !== was) log(-1, 'hard', t) }
+  return before(t, log).replace(/[가-힣]+/g, (w) => group(w, { tense: true, log }))
+}
+function rr(text, o) {
+  const t = said(text, o), out = []
+  let last = ''
+  for (const c of t) {
+    if (!isSyl(c)) { out.push(c); last = ''; continue }
+    const x = open(c); let i = IR[I.indexOf(x.i)]
+    if (x.i === 'ㄹ' && last === 'ㄹ') i = 'l'
+    const m = MR[M.indexOf(x.m)]
+    out.push(i + m + or(FR[x.f], 't')); last = x.f
+  }
+  return out.join('').replace(/[.?!]/g, '').replace(/\s+/g, ' ').trim()
+}
+const blocks = (word) => [...word].filter(isSyl).map((c) => { const x = open(c); return { c, rr: IR[I.indexOf(x.i)] + MR[M.indexOf(x.m)] + (x.f ? or(FR[or(PLAIN[x.f], x.f)], 't') : ''), parts: [x.i, x.m, x.f].filter(Boolean) } })
+
+var TENSE = '결^정 발^전 갈^등 일^정 실^수 결^석 출^석 일^상 열^심 일^주 출^장 설^사 발^생 필^수 출^신 칠^십 팔^십 일^등 실^습 절^대 실^신 솔^직 결^승 실^제 활^동 질^서 할^당 해열^제 출^시 실^시 결^제 일^당 멸^종 일^단 우울^증 조울^증 일^식 절^단 실^직 열^대 발^송 달^성 칠^순 팔^순 열^정 벌^점 별^도 별^장 설^정 물^질 열^사병 출^제 갈^증 불^신 홀^수 십일^조 결^심 설^득 철^도 신발^장 출^산 출^동 탈^수 출^생 절^실 월^등 실^질 질^적 혈^당 일^시 물^자 실^적 일^종 결^점 탈^진 출^세 질^식 일^생 골^동 걸^작 철^사 특별^시 일^사병 결^재 절^정 골^절 열^성 몰^두 돌^진 열^등 백열^등 형광^등 건물^주 조물^주 철^저 밀^집 걸^상 필^자 다혈^질 실^종 팔^자 시말^서 경찰^서 별^수 출^전 기술^직 발^달 철^수 결^단 일^제 결^실 일^석 부활^절 할^증 밀^접 질^주 발^신 절^제 월^장 뇌졸^중 실^상 영양실^조 실^정 결^집 갈^대 발^작 날^조 절^도 물^색 혈^세 몰^상식 질^색 활^성 몰^수 알^선 말^살 필^사 불^순 결^성 멸^시 결^산 발^상 물^정 발^진 밀^도 말^단 활^주 발^주 졸^속 열^중 밀^수 탈^세 탈^선 실^세 쟁탈^전 불^성실 불^식 발^동 발^족 백일^장 후일^담 필^두 구설^수 솔^선 열^세 실^재 필^적 출^두 실^사 몰^지각 결^속 실^증 설^전 실^소 밀^담 실^존 졸^작 출^소 굴^지 일^대기 실^족 별^세 말^세 철^석 갈^색 월^세 전^세집 율^적 술^적 골^적 돌^적 발^적 설^적 괄^적 헐^적 률^적 율^성 을^성 물^성 일^성 발^성 개발^자 기술^자 출발^지 건설^사 글^자 일^자리 발^자국 술^자리 술^집 물^속 물^수건 하늘^색 빨^대 겨울^잠 별^자리 술^잔 발^등 물^집 발^소리 말^소리 일^손 벌^집 말^대꾸 물^살 길^가 물^고기 발^가락 손^가락 칼^자루 말^재주 눈^동자 문^고리 산^새 신^바람 등^불 강^가 창^가 아침^밥 비빔^밥 점심^밥 용^돈 술^값 물^값 눈^빛 달^빛 불^빛 별^빛 밤^길 산^길 눈^길 손^등 손^바닥 발^바닥 방^바닥 땅^바닥 길^바닥 보름^달 초승^달 산^불 봄^비 오늘^밤 한밤^중 심^부름꾼 줄넘^기 팔^당 울^산 인^기 한^자 문^자 숫^자 성^격 인^격 엄^격 품^격 본^격 조^건 사^건 안^건 인^권 여^권 정^권 증^권 상품^권 안^과 내^과 외^과 치^과 소아^과 피부^과 평^가 물^가 대^가 장^점 단^점 문제^점 관^점 초^점 만^점 시^점 헌^법 문^법 민^법 형^법 요리^법 사용^법 맞춤^법 면허^증 신분^증 학생^증 등록^증 이번^주 껴안^다 끌어안^다 신^다 심^다 숨^다 넘^다 감^다 남^다 담^다 검^다 참^다 품^다 머금^다 더듬^다 다듬^다 삼^다 뿜^다 보듬^다 말미암^다 심^고 숨^고 넘^고 남^고 더듬^고 신^습 심^습 숨^습 넘^습 감^습 남^습 담^습 검^습 참^습 안^습'.split(' ')
+return { rr: rr, said: said, blocks: blocks, sound: function (t, log) { return sound(t, TENSE, log) } } })(), {"units":{"도":"경기 강원 충청북 충청남 전라북 전라남 경상북 경상남 제주 황해 평안 함경","시":"수원 성남 의정부 안양 부천 광명 평택 동두천 안산 고양 과천 구리 남양주 오산 시흥 군포 의왕 하남 용인 파주 이천 안성 김포 화성 광주 양주 포천 여주 춘천 원주 강릉 동해 태백 속초 삼척 청주 충주 제천 천안 공주 보령 아산 서산 논산 계룡 당진 전주 군산 익산 정읍 남원 김제 목포 여수 순천 나주 광양 포항 경주 김천 안동 구미 영주 영천 상주 문경 경산 창원 진주 통영 사천 김해 밀양 거제 양산 제주 서귀포 서울 부산 대구 인천 대전 울산 세종","군":"기장 달성 군위 강화 옹진 울주 연천 가평 양평 홍천 횡성 영월 평창 정선 철원 화천 양구 인제 고성 양양 보은 옥천 영동 증평 진천 괴산 음성 단양 금산 부여 서천 청양 홍성 예산 태안 완주 진안 무주 장수 임실 순창 고창 부안 담양 곡성 구례 고흥 보성 화순 장흥 강진 해남 영암 무안 함평 영광 장성 완도 진도 신안 의성 청송 영양 영덕 청도 고령 성주 칠곡 예천 봉화 울진 울릉 의령 함안 창녕 남해 하동 산청 함양 거창 합천","구":"종로 중 용산 성동 광진 동대문 중랑 성북 강북 도봉 노원 은평 서대문 마포 양천 강서 구로 금천 영등포 동작 관악 서초 강남 송파 강동 서 동 남 북 영도 부산진 동래 해운대 사하 금정 연제 수영 사상 수성 달서 미추홀 연수 남동 부평 계양 광산 유성 대덕 장안 권선 팔달 영통 수정 중원 분당 만안 동안 상록 단원 덕양 일산동 일산서 처인 기흥 수지 상당 서원 흥덕 청원 동남 서북 완산 덕진 의창 성산 마산합포 마산회원 진해"},"words":["오리","배터리","개구리","다리","냉면","라면","운동","허리","자리","소리","화면","우리","요리","머리","코끼리","마리","빨리","바로","막걸리","도로","목소리","일자리","파리","뿌리","컵라면","수리","정리","사거리","대리","서로","독수리","앞으로","거리","진동","별로","멀리","마무리","차례로","자장면","짜장면","짬뽕면","반면","행동","가로","메모리","병아리","도토리","그대로","우동","따로","목도리","미리","프로","통로","동아리","물냉면","비빔냉면","지리","개나리","골목길","앞자리","판소리","유리","위로","사투리","장면","피로","해파리","감동","지름길","주로","스스로","고속도로","큰길","새로","잠자리","길거리","활동","줄거리","젤리","거꾸로","등산로","며느리","먹거리","꼬리","윤리","서리","아동","승리","눈길","자동","외동","모서리","옆구리","난로","대로","뒷면","교차로","울타리","노동","종아리","보리","수동","생리","경로","산길","과로","액세서리","진로","별자리","대머리","논리","난리","세로","관리","잔소리","앞면","공동","돗자리","팔다리","수면","칼로리","억지로","봉우리","냉동","단발머리","밤길","무리","원리","차라리","사다리","삼거리","권리","물리","산책로","고사리","갤러리","파동","둘레길","내면","겉면","근로","테두리","격리","비리","변동","메아리","너구리","체면","정면","측면","우회로","숙면","가장자리","항아리","추리","합동","심리","보따리","덩어리","국무총리","벽난로","협동","도면","연동","소동","총리","쫄면","칼국수면","쌀국수면","회로","양면","항로","선로","활주로","표면","이면","최면","도리","부리","고리","귀걸고리","귀고리","저고리","마당놀이","송사리","가오리","조리","분리","처리","편리","불리","유리컵","기리","광안리","외국으로","학교로","집으로","밖으로","안으로","옆으로","뒤로","아래로","오른쪽으로","왼쪽으로","하리","두루마리","잠수리","미꾸라지리","신동","이동","작동","충동","반동","격동","박동","거동","부동","피동","능동","율동","약동","하수로","미로","기로","수로","육로","폐로","산소리","손길","발길","물길","불길","꽃길","숲길","갈길","뱃길","바닷길"],"names":["고양이","강아지","지하철","공무원","소나기","위해서","하나도","소시지","연예인","어린이","소나무","장애인","어학원","옥수수","우주선","손수건","위아래","현미경","한동안","주유소","지하도","소문자","원산지","노선도","신호수","유권자","원자재","한의원","현지인","문화재","방한복","반지하","최소한","소화기","예초기","편도선","지원자","성수기","기다림","정수기","예정일","최대한","서명란","고지서","조수석","설문지","명세서","지정석","이미지","고용주","연기자","신세대","노동자","지원서","설명서","추천서","지휘자","배우자","명승지","지하수","선택지","현대인","조선소","지은이","지도자","유람선","반성문","이상형","지옥철","진열대","주문서","송아지","양동이","하수도","이민자","이용자","구성원","기중기","권태기","노하우","노숙자","모양새","민주화","주민세","편의상","지지자","반세기","인화성","지평선","손재주","소도시","선호도","민영화","손아래","예의상","성명서","민원인","용수철","소득세","오솔길","주재원","차세대","문화권","주동자","소유자","장기화","최우선","용의자","지지율","한의학","표준화","주도권","심정지","명문대","고소득","제도화","인지도","구세주","진정성","진정서","천문학","채무자","서정시","황무지","오남용","기자재","위정자","소수자","소유권","백지화"],"known":[{"ko":"서울","en":"","note":""},{"ko":"부산","en":"","note":"Pusan은 옛 표기"},{"ko":"대구","en":"","note":"Taegu는 옛 표기"},{"ko":"인천","en":"","note":"Inchon은 옛 표기"},{"ko":"경주","en":"","note":"Kyongju는 옛 표기"},{"ko":"강릉","en":"","note":""},{"ko":"제주도","en":"Jejudo Island","note":"행정 구역은 Jeju-do"},{"ko":"독도","en":"Dokdo Island","note":""},{"ko":"울릉도","en":"Ulleungdo Island","note":""},{"ko":"여의도","en":"","note":""},{"ko":"종로","en":"","note":""},{"ko":"압구정","en":"","note":""},{"ko":"동대문","en":"","note":""},{"ko":"왕십리","en":"","note":""},{"ko":"청량리","en":"","note":""},{"ko":"선릉","en":"","note":""},{"ko":"신림","en":"","note":""},{"ko":"광안리","en":"Gwangalli Beach","note":""},{"ko":"해운대","en":"Haeundae Beach","note":""},{"ko":"서울역","en":"Seoul Station","note":""},{"ko":"한라산","en":"Hallasan Mountain","note":""},{"ko":"설악산","en":"Seoraksan Mountain","note":""},{"ko":"지리산","en":"Jirisan Mountain","note":""},{"ko":"북한산","en":"Bukhansan Mountain","note":""},{"ko":"속리산","en":"Songnisan Mountain","note":""},{"ko":"남산","en":"Namsan Mountain","note":""},{"ko":"한강","en":"Hangang River","note":""},{"ko":"낙동강","en":"Nakdonggang River","note":""},{"ko":"섬진강","en":"Seomjingang River","note":""},{"ko":"경복궁","en":"Gyeongbokgung Palace","note":""},{"ko":"창덕궁","en":"Changdeokgung Palace","note":""},{"ko":"덕수궁","en":"Deoksugung Palace","note":""},{"ko":"창경궁","en":"Changgyeonggung Palace","note":""},{"ko":"광화문","en":"Gwanghwamun Gate","note":""},{"ko":"숭례문","en":"Sungnyemun Gate","note":""},{"ko":"독립문","en":"Dongnimmun Gate","note":""},{"ko":"종묘","en":"Jongmyo Shrine","note":""},{"ko":"불국사","en":"Bulguksa Temple","note":""},{"ko":"석굴암","en":"Seokguram Grotto","note":""},{"ko":"첨성대","en":"Cheomseongdae Observatory","note":""},{"ko":"남한산성","en":"Namhansanseong Fortress","note":""},{"ko":"김치","en":"spicy fermented cabbage","note":"kimchi를 더 많이 써요"},{"ko":"김밥","en":"seaweed rice roll","note":"kimbap도 많이 써요"},{"ko":"떡볶이","en":"spicy rice cakes","note":""},{"ko":"비빔밥","en":"rice with vegetables and egg","note":""},{"ko":"불고기","en":"marinated grilled beef","note":""},{"ko":"삼겹살","en":"grilled pork belly","note":""},{"ko":"삼계탕","en":"ginseng chicken soup","note":""},{"ko":"갈비","en":"grilled ribs","note":""},{"ko":"닭갈비","en":"spicy stir-fried chicken","note":""},{"ko":"냉면","en":"cold noodles","note":""},{"ko":"칼국수","en":"knife-cut noodle soup","note":""},{"ko":"잡채","en":"stir-fried glass noodles","note":""},{"ko":"된장찌개","en":"soybean paste stew","note":""},{"ko":"김치찌개","en":"kimchi stew","note":""},{"ko":"부대찌개","en":"sausage stew","note":""},{"ko":"설렁탕","en":"ox bone soup","note":""},{"ko":"떡국","en":"rice cake soup","note":""},{"ko":"해물파전","en":"seafood green onion pancake","note":""},{"ko":"족발","en":"braised pig’s feet","note":""},{"ko":"호떡","en":"sweet filled pancake","note":""},{"ko":"식혜","en":"sweet rice drink","note":""},{"ko":"막걸리","en":"unrefined rice wine","note":""},{"ko":"고추장","en":"red chili paste","note":""},{"ko":"된장","en":"soybean paste","note":""},{"ko":"치맥","en":"chicken and beer","note":""},{"ko":"팥빙수","en":"shaved ice with red beans","note":""},{"ko":"한글","en":"the Korean alphabet","note":"영어 사전에는 Hangul"},{"ko":"한복","en":"traditional Korean clothes","note":""},{"ko":"한옥","en":"a traditional Korean house","note":""},{"ko":"한류","en":"the Korean Wave","note":""},{"ko":"태권도","en":"a Korean martial art","note":"taekwondo를 더 많이 써요"},{"ko":"씨름","en":"Korean wrestling","note":""},{"ko":"판소리","en":"traditional narrative singing","note":""},{"ko":"탈춤","en":"mask dance","note":""},{"ko":"사물놀이","en":"traditional percussion music","note":""},{"ko":"강강술래","en":"a circle dance","note":""},{"ko":"온돌","en":"underfloor heating","note":""},{"ko":"설날","en":"Lunar New Year’s Day","note":""},{"ko":"추석","en":"the Korean harvest festival","note":""},{"ko":"훈민정음","en":"the first book on the Korean alphabet","note":""}],"name":"/name/english/","quiz":[["경주","Gyeongju",["Gyungju","Kyeongju","Gyongju"],"경주"],["강릉","Gangneung",["Gangreung","Kangneung","Gangnung"],"강능"],["종로","Jongno",["Jongro","Chongno","Jonglo"],"종노"],["압구정","Apgujeong",["Apkkujeong","Apgujung","Apgujong"],"압꾸정"],["청량리","Cheongnyangni",["Cheongryangri","Chungnyangni","Chongnyangni"],"청냥니"],["선릉","Seolleung",["Seonreung","Sulleung","Seollung"],"설릉"],["신림","Sillim",["Sinrim","Silrim","Shillim"],"실림"],["광안리","Gwangalli",["Gwanganri","Kwangalli","Gwangalri"],"광알리"],["서울역","Seoullyeok",["Seoulyeok","Suullyuk","Soullyok"],"서울력"],["한라산","Hallasan",["Hanrasan","Halrasan","Hanlasan"],"할라산"],["설악산","Seoraksan",["Seolaksan","Seorakssan","Suraksan"],"서락싼"],["경복궁","Gyeongbokgung",["Gyungbokgung","Kyeongbokgung","Gyongbokgung"],"경복꿍"],["창덕궁","Changdeokgung",["Changdukgung","Changdokgung","Jangdeokgung"],"창덕꿍"],["덕수궁","Deoksugung",["Deokssugung","Duksugung","Teoksugung"],"덕쑤궁"],["창경궁","Changgyeonggung",["Changgyunggung","Changgyonggung","Janggyeonggung"],"창경궁"],["독립문","Dongnimmun",["Dokripmun","Tongnimmun","Doklipmun"],"동님문"],["석굴암","Seokguram",["Seokgulam","Sukguram","Sokguram"],"석꾸람"],["첨성대","Cheomseongdae",["Chumsungdae","Chomsongdae","Cheomseongde"],"첨성대"],["떡볶이","tteokbokki",["tteokboki","tteokppokki","ttukbokki"],"떡뽀끼"],["삼겹살","samgyeopsal",["samgyeopssal","samgyupsal","samgyopsal"],"삼겹쌀"],["냉면","naengmyeon",["naengmyun","naengmyon","nengmyeon"],"냉면"],["잡채","japchae",["chapchae","japche","japjae"],"잡채"],["된장찌개","doenjangjjigae",["toenjangjjigae","doenjangjjige","dwenjangjjigae"],"된장찌개"],["설렁탕","seolleongtang",["seolreongtang","sullungtang","sollongtang"],"설렁탕"],["해물파전","haemulpajeon",["haemulpajun","haemulpajon","hemulpajeon"],"해물파전"],["막걸리","makgeolli",["makgeolri","makgulli","makgolli"],"막껄리"],["한류","hallyu",["hanryu","halryu","hanlyu"],"할류"],["강강술래","ganggangsullae",["ganggangsulrae","kanggangsullae","ganggangsulle"],"강강술래"],["설날","Seollal",["Seolnal","Sullal","Sollal"],"설랄"],["추석","Chuseok",["Chusuk","Chusok","Juseok"],"추석"],["훈민정음","Hunminjeongeum",["Hunminjungeum","Hunminjeongum","Hunminjongeum"],"훈민정음"],["백마","Baengma",["Baekma","Paengma","Bengma"],"뱅마"],["신문로","Sinmunno",["Sinmunro","Shinmunno","Sinmunlo"],"신문노"],["별내","Byeollae",["Byeolnae","Byullae","Pyeollae"],"별래"],["신라","Silla",["Sinra","Silra","Shilla"],"실라"],["학여울","Hangnyeoul",["Hakyeoul","Hangnyuul","Hangnyoul"],"항녀울"],["같이","gachi",["gati","kachi","gaji"],"가치"],["굳히다","guchida",["guthida","kuchida","gujida"],"구치다"],["잡혀","japyeo",["japhyeo","japyu","chapyeo"],"자펴"],["집현전","Jiphyeonjeon",["Jipyeonjeon","Jiphyunjun","Chiphyeonjeon"],"지편전"]]}, {"copy":"복사","copied":"복사했어요","why":{"nasal":"ㄱ, ㄷ, ㅂ이 콧소리 ㅇ, ㄴ, ㅁ으로 바뀌어요","l":"ㄴ이 ㄹ로 바뀌어 ㄹㄹ이 돼요","ln":"ㄹ이 ㄴ으로 바뀌어요","n":"ㄴ이 덧나요","ji":"구개음화","h":"ㅎ과 만나 거센소리가 돼요","h0":"ㅎ은 소리 나지 않아요","link":"받침이 다음 글자로 넘어가요","end":"받침은 대표 소리로 나요","tense":"된소리가 되지만 로마자에는 적지 않아요","hard":"된소리가 되지만 로마자에는 적지 않아요","ui":"[ㅣ]로 소리 나도 ui로 적어요"},"quiet":["tense","hard"]}, function koRoman(G, X) {
+  var units = {}, common = {}, known = {}, DIG = ['', '일', '이', '삼', '사', '오', '육', '칠', '팔', '구'], END = { 도: 'do', 시: 'si', 군: 'gun', 구: 'gu', 읍: 'eup', 면: 'myeon', 리: 'ri', 동: 'dong', 가: 'ga', 대로: 'daero', 로: 'ro', 길: 'gil' }, NOUN = { noun: true }
+  Object.keys(X.units).forEach(function (u) { X.units[u].split(' ').forEach(function (n) { units[n + u] = n; if (u === '시') units[n + '군'] = n; if (u === '군') units[n + '시'] = n }) })
+  X.words.concat(X.names).forEach(function (w) { common[w] = 1 }); X.known.forEach(function (k) { known[k.ko] = k })
+  function cap(s) { return s.replace(/(^|\s)([a-z])/g, function (m, a, b) { return a + b.toUpperCase() }) }
+  function base(w) { return G.rr(w, NOUN) }
+  function count(n) { n = Number(n); if (!(n > 0 && n < 1000)) return ''; var s = '', p = [[100, '백'], [10, '십']]; p.forEach(function (x) { var d = Math.floor(n / x[0]); n %= x[0]; if (d) s += (d > 1 ? DIG[d] : '') + x[1] }); return base(s + DIG[n]) }
+  function parts(w) { var s = G.said(w, NOUN), o = [], was = ''; for (var i = 0; i < s.length; i++) { var c = s.charAt(i), r = base(c), f = (c.charCodeAt(0) - 44032) % 28; if (was === 8 && /^r/.test(r)) r = 'l' + r.slice(1); o.push(r); was = f } return o }
+  function hyphen(w) {
+    var p = parts(w), s = p[0], any = false
+    for (var i = 1; i < p.length; i++) { var a = p[i - 1], b = p[i], two = a.slice(-1) + b.charAt(0); if ((/ng$/.test(a) && /^[aeiouwy]/.test(b)) || (/n$/.test(a) && /^g/.test(b)) || /^(ae|eo|eu|oe|ui)$/.test(two)) { s += '-'; any = true } s += b }
+    return any ? s : ''
+  }
+  function cut(w) { var m = w.match(/^([가-힣]+?)(대로|로|길|읍|면|리|동)$/); return m && !common[w] ? [m[1], m[2]] : null }
+  function look(w) {
+    var o = { w: w, core: w, r: base(w), hy: hyphen(w), more: [], known: known[w] || null }, m
+    if (units[w]) {
+      var u = w.slice(-1); o.place = true; o.core = w === '제주도' ? w : units[w]; o.r = base(units[w]) + '-' + END[u]; o.hy = ''
+      if (w === '제주도') { o.r = 'jejudo'; o.place = false; o.more.push(['행정 구역으로 적을 때', 'jeju-do']) } else if (u === '시' || u === '군') o.more.push(['‘' + u + '’를 빼고 적어도 돼요'.replace('를', u === '군' ? '을' : '를'), base(units[w])])
+    } else if ((m = w.match(/^([가-힣]{2,3})(특별시|광역시|특별자치시|특별자치도)$/))) { o.core = m[1]; o.r = base(m[1]) + (m[2] === '특별자치도' ? '-do' : '-si'); o.place = true; o.hy = ''; if (m[2] !== '특별자치도') o.more.push(['‘시’를 빼고 적어도 돼요', base(m[1])]) } else if ((m = cut(w))) o.more.push([/로|길/.test(m[1]) ? '도로 이름이라면' : '행정 구역 이름이라면', base(m[0]) + '-' + END[m[1]]])
+    if (!o.place && !o.known && !common[w] && /^[김이박최정강조윤장임한오서신권황안송류홍전유고문양손배백허남심노하곽성차주우구민나진지엄채원천방공현함변염여추소석선설마길연위표명기반라왕옥육인맹제모탁어은편용예][민수지영현준서연은희정우진호성훈재경미선혜숙자순옥철동석승태상인유하윤아나라빈원규용환기주혁찬한솔별슬예채소란람림린건근광권길남덕두래명무문범병복봉빛산새샘섭세시신안애양언여열완욱웅월율의이일임종중창천초춘충탁택평필학해향헌형화황효휘흥]{2}$/.test(w)) o.name = w
+    o.said = G.sound(o.core); return o
+  }
+  function line(t) {
+    var s = t.replace(/([가-힣]+)?( ?)(\d+)(동|가|리)(?![가-힣])/g, function (m, a, g, n, u) { var c = count(n); return c ? (a ? cap(base(a)) + ' ' : g) + n + '(' + c + ')-' + END[u] : m }).replace(/(\d+)번길(?![가-힣])/g, '$1beon-gil').replace(/(\d+)길(?![가-힣])/g, '$1-gil')
+    var many = /\d(beon)?-gil/.test(s)
+    return s.replace(/[가-힣]+/g, function (w) { var l = look(w), c = many && cut(w); return c && /로/.test(c[1]) ? base(c[0]) + '-' + END[c[1]] : l.r })
+  }
+  return { look: look, line: line, cap: cap, count: count, hyphen: hyphen, parts: parts }
+})</script>
+<script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
+</body>
+</html>

@@ -397,7 +397,7 @@ kbd{display:inline-flex;align-items:center;justify-content:center;min-width:23px
 </section>
 <section>
 <h2>Các trang miễn phí khác</h2>
-<ul class="links"><li><a href="/name/ten-tieng-han/">Tên tiếng Hàn của bạn</a></li><li><a href="/phrases/tieng-han/">100 câu giao tiếp tiếng Hàn</a></li><li><a href="/kdrama-words/tieng-viet/">200 từ trong phim Hàn và K-pop</a></li><li><a href="/numbers/so-dem-tieng-han/">Số đếm tiếng Hàn</a></li><li><a href="/write/luyen-viet-tieng-han/">Luyện viết chữ Hàn</a></li><li><a href="/test-maker/tieng-viet/">Tạo bài kiểm tra từ vựng (PDF)</a></li><li><a href="/hangul/tieng-viet/">Bảng chữ cái tiếng Hàn</a></li></ul>
+<ul class="links"><li><a href="/name/ten-tieng-han/">Tên tiếng Hàn của bạn</a></li><li><a href="/phrases/tieng-han/">100 câu giao tiếp tiếng Hàn</a></li><li><a href="/kdrama-words/tieng-viet/">200 từ trong phim Hàn và K-pop</a></li><li><a href="/numbers/so-dem-tieng-han/">Số đếm tiếng Hàn</a></li><li><a href="/korean-romanization/phien-am-tieng-han/">Phiên âm tiếng Hàn: chữ Hàn ↔ Latin</a></li><li><a href="/korean-pronunciation/quy-tac-phat-am-tieng-han/">10 quy tắc phát âm tiếng Hàn</a></li><li><a href="/write/luyen-viet-tieng-han/">Luyện viết chữ Hàn</a></li><li><a href="/test-maker/tieng-viet/">Tạo bài kiểm tra từ vựng (PDF)</a></li><li><a href="/hangul/tieng-viet/">Bảng chữ cái tiếng Hàn</a></li></ul>
 </section>
 </main>
 <footer>
@@ -658,54 +658,74 @@ const or = (a, b) => (a === undefined ? b : a)
 const isSyl = (c) => c >= '가' && c <= '힣'
 const open = (c) => { const n = c.charCodeAt(0) - 0xac00; return { i: I[Math.floor(n / 588)], m: M[Math.floor((n % 588) / 28)], f: F[n % 28] } }
 const shut = (x) => String.fromCharCode(0xac00 + (I.indexOf(x.i) * 21 + M.indexOf(x.m)) * 28 + F.indexOf(x.f))
-const SPECIAL = [[/(열|스물)여(섯|덟)/g, (m, a, b) => a + '려' + b], [/(서른|마흔|쉰|예순|일흔|여든|아흔)여(섯|덟)/g, (m, a, b) => a + '녀' + b], [/맛있/g, '마싰'], [/멋있/g, '머싰'], [/맛없/g, '마덦'], [/십육/g, '심뉵'], [/백육/g, '뱅뉵'], [/천육/g, '천뉵'], [/만육/g, '만뉵'], [/꽃잎/g, '꼰닙'], [/지하철역/g, '지하철력'], [/서울역/g, '서울력'], [/볼일/g, '볼릴'], [/할 일/g, '할 릴'], [/못 해/g, '모 태'], [/몇 월/g, '며 둴'], [/안팎/g, '안팍'], [/닭(?=[가-앃자-힣])/g, '닥'], [/흙(?=[가-앃자-힣])/g, '흑']]
-function group(word) {
-  const s = [...word].map((c) => (isSyl(c) ? open(c) : null)); if (s.some((x) => !x)) return word
+const SPECIAL = [[/(서른|마흔|쉰|예순|일흔|여든|아흔)여(섯|덟)/g, (m, a, b) => a + '녀' + b, 'n'], [/맛있/g, '마싰', 'link'], [/멋있/g, '머싰', 'link'], [/맛없/g, '마덦', 'end'], [/멋없/g, '머덦', 'end'], [/할 일/g, '할 릴', 'n'], [/못 해/g, '모 태'], [/몇 월/g, '며 둴'], [/몇월/g, '며둴'], [/안팎/g, '안팍'], [/닭(?=[가-앃자-힣])/g, '닥'], [/흙(?=[가-앃자-힣])/g, '흑'], [/밟(?=[가-앃자-핗])/g, '밥'], [/넓(?=(죽|둥))/g, '넙']]
+const WORDS = `색*연필 담*요 식용*유 휘발*유 윤활*유 콩기름 물*약 알*약 구급*약 기침*약 두통*약 내복*약 소독*약 수면*약 꽃*잎 나뭇*잎 깻*잎 떡*잎 솔*잎 콩*잎 댓*잎 한*여름 올*여름 수학*여행 신혼*여행 영업*용 생활*용품 결막*염 장*염 관절*염 퇴직*연금 국민*연금 연말*연시 남존*여비 눈*여겨 맨*입 솜*이불 홑*이불 홑*잎 막*일 밭*일 잡*일 별*일 볼*일 웬*일 집안*일 궂은*일 예삿*일 부엌*일 앞*일 뒷*일 옛날*이야기 옛*이야기 뒷*이야기 낯*익 설*익 덧*입 어금*니 십*육 백*육 천*육 만*육 스물*여섯 스물*여덟 열*여섯 열*여덟 학*여울 직행*열차 급행*열차 서울*역 지하철*역 강남*역 부산*역 명동*역 시청*역 신촌*역 동대문*역 잠실*역 종착*역 용산*역 전철*역
+등산+로 상견+례 판단+력 표현+력 정신+력 생산+량 결단+력 공권+력 낙관+론 신문+로 이원+론 음운+론 입원+료 의견+란 임진+란 동원+령 추진+력 횡단+로 발전+량 통신+료
+첫인상>처딘상 첫월급>처둴급 첫아이>처다이 첫여름>천녀름 겉옷>거돋 헛웃음>허두슴 웃어른>우더른 윗옷>위돋 덧없>더덦 버릇없>버르덦 느닷없>느다덦 것없>거덦 끝없>끄덦 낮없>나덦 값어치>가버치 의붓아버지>의부다버지 팥알>파달 옆얼굴>여벌굴 무릎아래>무르바래 넋없>너겂 빛없>비덦`.split(/\s+/).map((x) => {
+  if (x.includes('>')) return x.split('>').concat('end')
+  const k = x.search(/[*+]/), c = x[k + 1]; if (k < 0) return [x, x]
+  const y = open(c); y.i = 'ㄴ'; return [x.replace(/[*+]/, ''), x.slice(0, k) + shut(y) + x.slice(k + 2), x[k] === '*' ? 'n' : 'ln']
+})
+const SEEK = new RegExp(WORDS.map((x) => x[0]).join('|'), 'g'), SAY = {}, WHY = {}; WORDS.forEach((x) => { SAY[x[0]] = x[1]; WHY[x[0]] = x[2] })
+const HARD = { ㄱ: 'ㄲ', ㄷ: 'ㄸ', ㅂ: 'ㅃ', ㅅ: 'ㅆ', ㅈ: 'ㅉ' }
+const VERB = /^(하(?=(다|고|는|지|면|며|니|게|여|던|자|세|십|시|려|기|거|겠|였|하|합|해|한|할|했))|합니|합시|해|했|한다|할(게|까|래))/
+function group(word, o) {
+  o = o || {}; const s = [...word].map((c) => (isSyl(c) ? open(c) : null)), log = (k, rule) => { if (o.log) o.log(k, rule, s.map(shut).join('')) }; if (s.some((x) => !x)) return word
   for (let k = 0; k < s.length; k++) {
-    const a = s[k], b = s[k + 1]
-    if (!b) { if (a.f) a.f = or(PLAIN[a.f], a.f); if (a.f === 'ㄹ' || FR[a.f] !== undefined) continue; a.f = 'ㄷ'; continue }
-    if ((a.f === 'ㅌ' || a.f === 'ㄾ') && b.i === 'ㅇ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = a.f === 'ㄾ' ? 'ㄹ' : ''; continue }
-    if (a.f === 'ㄷ' && b.i === 'ㅇ' && b.m === 'ㅣ') { b.i = 'ㅈ'; a.f = ''; continue }
-    if (a.f === 'ㄷ' && b.i === 'ㅎ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = ''; continue }
+    const a = s[k], b = s[k + 1], was = a.f
+    if (o.tense) { if (a.m === 'ㅢ' && a.i !== 'ㅇ') { a.m = 'ㅣ'; log(k, 'ui') } if (a.m === 'ㅕ' && 'ㅈㅉㅊ'.includes(a.i)) a.m = 'ㅓ' }
+    if (!b) { if (a.f) a.f = or(PLAIN[a.f], a.f); if (a.f !== 'ㄹ' && FR[a.f] === undefined) a.f = 'ㄷ'; if (a.f !== was) log(k, 'end'); continue }
+    if ((a.f === 'ㅌ' || a.f === 'ㄾ') && b.i === 'ㅇ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = a.f === 'ㄾ' ? 'ㄹ' : ''; log(k, 'ji'); continue }
+    if (a.f === 'ㄷ' && b.i === 'ㅇ' && b.m === 'ㅣ') { b.i = 'ㅈ'; a.f = ''; log(k, 'ji'); continue }
+    if (a.f === 'ㄷ' && b.i === 'ㅎ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = ''; log(k, 'ji'); continue }
     if ('ㅎㄶㅀ'.includes(a.f) && a.f) {
       const rest = a.f === 'ㄶ' ? 'ㄴ' : a.f === 'ㅀ' ? 'ㄹ' : ''
-      if (ASP[b.i]) { b.i = ASP[b.i]; a.f = rest; continue }
-      if (b.i === 'ㅇ') { a.f = rest; if (rest) { b.i = rest; a.f = '' } continue }
-      if (b.i === 'ㅅ') { b.i = 'ㅆ'; a.f = rest; continue }
-      if (b.i === 'ㄴ') { a.f = rest || 'ㄴ'; if (rest === 'ㄹ') b.i = 'ㄹ'; continue }
+      if (ASP[b.i]) { b.i = ASP[b.i]; a.f = rest; log(k, 'h'); continue }
+      if (b.i === 'ㅇ') { a.f = rest; if (rest) { b.i = rest; a.f = '' } log(k, 'h0'); continue }
+      if (b.i === 'ㅅ') { b.i = 'ㅆ'; a.f = rest; log(k, 'h'); continue }
+      if (b.i === 'ㄴ') { a.f = rest || 'ㄴ'; if (rest === 'ㄹ') b.i = 'ㄹ'; log(k, rest === 'ㄹ' ? 'l' : 'h0'); continue }
       a.f = rest || 'ㄷ'
     }
     if (b.i === 'ㅎ' && a.f) {
-      const [keep, last] = or(SPLIT[a.f], ['', a.f]), l = or(PLAIN[last], last)
-      if (last === 'ㅈ') { b.i = 'ㅊ'; a.f = keep; continue }
-      if (ASP[l]) { b.i = ASP[l]; a.f = keep; continue }
+      const [keep, last] = or(SPLIT[a.f], ['', a.f]), l = or(PLAIN[last], last), stay = o.noun && 'ㄱㄷㅂ'.includes(l) && b.m !== 'ㅣ' && !(b.m === 'ㅕ' && (!b.f || b.f === 'ㅆ')) && !VERB.test(word.slice(k + 1))
+      if (!stay) {
+        if (last === 'ㅈ') { b.i = 'ㅊ'; a.f = keep; log(k, 'h'); continue }
+        if (ASP[l]) { b.i = ASP[l]; a.f = keep; log(k, 'h'); continue }
+      }
     }
     if (b.i === 'ㅇ' && a.f && a.f !== 'ㅇ') {
       const [keep, last] = or(SPLIT[a.f], ['', a.f])
-      if (I.includes(last)) { b.i = last; a.f = keep; continue }
+      if (I.includes(last)) { b.i = o.tense && last === 'ㅅ' && keep ? 'ㅆ' : last; a.f = keep; log(k, 'link'); continue }
     }
-    if (a.f === 'ㄺ' && b.i === 'ㄱ') a.f = 'ㄹ'
+    if (o.tense && HARD[b.i] && a.f && ('ㄱㄲㅋㄳㄺㄷㅅㅆㅈㅊㅌㅂㅍㄼㄿㅄㄵㄾ'.includes(a.f) || (a.f === 'ㄻ' && b.i !== 'ㅂ' && word[k + 1] !== '기')) && word[k] !== '덟') { b.i = HARD[b.i]; log(k, 'tense') }
+    if (a.f === 'ㄺ' && 'ㄱㄲ'.includes(b.i)) a.f = 'ㄹ'
     a.f = a.f ? or(PLAIN[a.f], a.f) : ''
-    if (b.i === 'ㄹ' && 'ㅁㅇㄱㄷㅂ'.includes(a.f) && a.f) b.i = 'ㄴ'
+    const mid = a.f
+    if (b.i === 'ㄹ' && 'ㅁㅇㄱㄷㅂ'.includes(a.f) && a.f) { b.i = 'ㄴ'; log(k, 'ln') }
     if (a.f && 'ㄴㅁ'.includes(b.i)) a.f = or({ ㄱ: 'ㅇ', ㄷ: 'ㄴ', ㅂ: 'ㅁ' }[a.f], a.f)
-    if (a.f === 'ㄹ' && b.i === 'ㄴ') b.i = 'ㄹ'
-    if (a.f === 'ㄴ' && b.i === 'ㄹ') a.f = 'ㄹ'
+    if (a.f !== mid) log(k, 'nasal'); else if (mid !== was) log(k, 'end')
+    if (a.f === 'ㄹ' && b.i === 'ㄴ') { b.i = 'ㄹ'; log(k, 'l') }
+    if (a.f === 'ㄴ' && b.i === 'ㄹ') { a.f = 'ㄹ'; log(k, 'l') }
   }
   return s.map(shut).join('')
 }
-function said(text) {
-  let t = text; for (const [re, to] of SPECIAL) t = t.replace(re, to)
-  return t.replace(/[가-힣]+/g, group)
+const before = (text, log) => { const why = []; let t = text.replace(SEEK, (m) => { why.push(WHY[m]); return SAY[m] }); if (log) why.forEach((w) => { if (w) log(-1, w, t) }); for (const [re, to, rule] of SPECIAL) { const was = t; t = t.replace(re, to); if (log && rule && t !== was) log(-1, rule, t) } return t }
+function said(text, o) {
+  return before(text).replace(/[가-힣]+/g, (w) => group(w, o))
 }
-function rr(text) {
-  const t = said(text), out = []
-  let before = ''
+function sound(text, words, log) {
+  let t = text; if (words) { if (!words.seek) { words.say = {}; words.forEach((x) => { const k = x.indexOf('^'), y = open(x[k + 1]); y.i = or(HARD[y.i], y.i); words.say[x.replace('^', '')] = x.slice(0, k) + shut(y) + x.slice(k + 2) }); words.seek = new RegExp(Object.keys(words.say).sort((a, b) => b.length - a.length).join('|'), 'g') } const was = t; t = t.replace(words.seek, (m) => words.say[m]); if (log && t !== was) log(-1, 'hard', t) }
+  return before(t, log).replace(/[가-힣]+/g, (w) => group(w, { tense: true, log }))
+}
+function rr(text, o) {
+  const t = said(text, o), out = []
+  let last = ''
   for (const c of t) {
-    if (!isSyl(c)) { out.push(c); before = ''; continue }
+    if (!isSyl(c)) { out.push(c); last = ''; continue }
     const x = open(c); let i = IR[I.indexOf(x.i)]
-    if (x.i === 'ㄹ' && before === 'ㄹ') i = 'l'
+    if (x.i === 'ㄹ' && last === 'ㄹ') i = 'l'
     const m = MR[M.indexOf(x.m)]
-    out.push(i + m + or(FR[x.f], 't')); before = x.f
+    out.push(i + m + or(FR[x.f], 't')); last = x.f
   }
   return out.join('').replace(/[.?!]/g, '').replace(/\s+/g, ' ').trim()
 }
