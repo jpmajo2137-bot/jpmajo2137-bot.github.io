@@ -891,6 +891,7 @@
    "en":{"eyebrow":"Free · no sign-up","h2":"Start here, no app needed","sub":"These free pages work right in your browser.","cards":[["2-minute Korean word test","Some of the words are fake. See how many Korean words you really know.","Start the test","/test/korean/"],
     ["14-day word challenge","10 Korean words a day for 14 days. Miss a day? Just carry on.","Start day 1","/challenge/korean/"],
     ["1,967 basic Korean words","Sorted into 16 topics, with example sentences and a free PDF.","See the lists","/words/korean/"],
+    ["How do you say it in Korean?","Type an English word and hear it in Korean. 1,000 words and phrases: days, colors, family, animals, food.","Search a word","/in-korean/"],
     ["My name in Korean","Type your name, see it in Hangul and save it as a picture. You can also get a real Korean name.","Write my name","/name/"],
     ["100 Korean phrases with sound","Hello, thank you, I love you and 97 more. Tap to listen, with a free PDF.","Hear them","/phrases/"],
     ["200 K-drama and K-pop words","Oppa, aigoo, daebak: what they mean and who says them to whom, with sound and a PDF.","See the words","/kdrama-words/"],

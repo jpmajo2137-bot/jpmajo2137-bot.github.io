@@ -372,7 +372,7 @@ footer a{display:inline-block;padding:6px 0}
 </section>
 <section>
 <h2>More free pages</h2>
-<ul class="links"><li><a href="/name/">My name in Korean</a></li><li><a href="/phrases/">100 Korean phrases</a></li><li><a href="/kdrama-words/">200 words from K-dramas and K-pop</a></li><li><a href="/write/">Korean handwriting practice</a></li><li><a href="/test-maker/english/">Vocabulary quiz maker (PDF)</a></li><li><a href="/hangul/">The Korean alphabet</a></li></ul>
+<ul class="links"><li><a href="/name/">My name in Korean</a></li><li><a href="/phrases/">100 Korean phrases</a></li><li><a href="/in-korean/">How do you say it in Korean? 1,000 words</a></li><li><a href="/kdrama-words/">200 words from K-dramas and K-pop</a></li><li><a href="/write/">Korean handwriting practice</a></li><li><a href="/test-maker/english/">Vocabulary quiz maker (PDF)</a></li><li><a href="/hangul/">The Korean alphabet</a></li></ul>
 </section>
 </main>
 <footer>
@@ -476,7 +476,7 @@ const or = (a, b) => (a === undefined ? b : a)
 const isSyl = (c) => c >= '가' && c <= '힣'
 const open = (c) => { const n = c.charCodeAt(0) - 0xac00; return { i: I[Math.floor(n / 588)], m: M[Math.floor((n % 588) / 28)], f: F[n % 28] } }
 const shut = (x) => String.fromCharCode(0xac00 + (I.indexOf(x.i) * 21 + M.indexOf(x.m)) * 28 + F.indexOf(x.f))
-const SPECIAL = [[/(열|스물)여(섯|덟)/g, (m, a, b) => a + '려' + b], [/(서른|마흔|쉰|예순|일흔|여든|아흔)여(섯|덟)/g, (m, a, b) => a + '녀' + b], [/맛있/g, '마싰'], [/멋있/g, '머싰'], [/맛없/g, '마덦'], [/십육/g, '심뉵'], [/백육/g, '뱅뉵'], [/천육/g, '천뉵'], [/만육/g, '만뉵'], [/꽃잎/g, '꼰닙'], [/지하철역/g, '지하철력'], [/서울역/g, '서울력'], [/볼일/g, '볼릴'], [/할 일/g, '할 릴'], [/못 해/g, '모 태'], [/몇 월/g, '며 둴'], [/안팎/g, '안팍']]
+const SPECIAL = [[/(열|스물)여(섯|덟)/g, (m, a, b) => a + '려' + b], [/(서른|마흔|쉰|예순|일흔|여든|아흔)여(섯|덟)/g, (m, a, b) => a + '녀' + b], [/맛있/g, '마싰'], [/멋있/g, '머싰'], [/맛없/g, '마덦'], [/십육/g, '심뉵'], [/백육/g, '뱅뉵'], [/천육/g, '천뉵'], [/만육/g, '만뉵'], [/꽃잎/g, '꼰닙'], [/지하철역/g, '지하철력'], [/서울역/g, '서울력'], [/볼일/g, '볼릴'], [/할 일/g, '할 릴'], [/못 해/g, '모 태'], [/몇 월/g, '며 둴'], [/안팎/g, '안팍'], [/닭(?=[가-앃자-힣])/g, '닥'], [/흙(?=[가-앃자-힣])/g, '흑']]
 function group(word) {
   const s = [...word].map((c) => (isSyl(c) ? open(c) : null)); if (s.some((x) => !x)) return word
   for (let k = 0; k < s.length; k++) {
