@@ -91,6 +91,19 @@ td.x b{color:var(--leaf)}
 body.hm tbody tr{cursor:pointer;-webkit-tap-highlight-color:transparent}
 body.hm tbody tr:not(.open) td.m span,body.hm tbody tr:not(.open) td.x .tr,body.hm .see li .m{color:transparent;background:var(--hide);border-radius:6px;-webkit-user-select:none;user-select:none}
 body.hm tbody tr:not(.open) td.m span+span{margin-top:3px}
+.find{margin:20px 0 0;max-width:560px}
+.find label{display:block;font-weight:700;margin:0 0 6px}
+.find input{width:100%;min-height:50px;padding:0 16px;border:2px solid var(--leaf);border-radius:14px;background:var(--card);color:var(--ink);font:inherit;font-size:17px}
+.hits{list-style:none;margin:8px 0 0;padding:0;max-width:560px}
+.hits li{border:1px solid var(--line);border-top:0;background:var(--card)}
+.hits li:first-child{border-top:1px solid var(--line);border-radius:14px 14px 0 0}
+.hits li:last-child{border-radius:0 0 14px 14px}
+.hits li:only-child{border-radius:14px}
+.hits a{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;padding:9px 14px;min-height:46px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.hits b{font-size:18px;color:var(--leaf)}
+.hits small{color:var(--muted);font-size:13.5px}
+.hits .none{padding:12px 14px;color:var(--muted)}
+.hits .none a{display:inline;padding:0;color:var(--leaf);text-decoration:underline;font-weight:700}
 .see h2{font-size:19px;margin:26px 0 8px}
 .see ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px}
 .see a{display:block;height:100%;padding:8px 12px;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none}
@@ -224,7 +237,7 @@ footer a{display:inline-block;padding:6px 0}
 </main>
 <nav class="wgmore" aria-label="다른 무료 페이지"><style>.wgmore{max-width:1040px;margin:28px auto 0;padding:0}.wgmore.out{padding:0 16px}.wgmore p{margin:0 0 8px;font-weight:700}.wgmore ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.wgmore a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--card,var(--surface));color:var(--leaf);font-weight:700;text-decoration:none}@media print{.wgmore{display:none}}</style><p>다른 무료 페이지</p><ul><li><a href="/test-maker/">영어 단어 시험지 만들기</a></li><li><a href="/english/">영어로 뭐라고 해요? (표현 모음)</a></li><li><a href="/name/english/">이름 영문 변환기</a></li><li><a href="/name/english-names/">영어 이름 추천 210개</a></li></ul></nav>
 <footer>
-<p>다른 단어장: <a href="/words/tieng-han/" hreflang="vi" lang="vi">Từ vựng tiếng Hàn</a> · <a href="/words/korean-tagalog/" hreflang="tl" lang="tl">Korean words in Tagalog</a> · <a href="/words/korean/" hreflang="en" lang="en">Basic Korean words</a> · <a href="/words/kiingereza/" hreflang="sw" lang="sw">English words in Swahili</a></p>
+<p>다른 단어장: <a href="/words/tieng-han/" hreflang="vi" lang="vi">Từ vựng tiếng Hàn</a> · <a href="/words/korean-tagalog/" hreflang="tl" lang="tl">Korean words in Tagalog</a> · <a href="/words/korean/" hreflang="en" lang="en">Basic Korean words</a> · <a href="/words/kikorea/" hreflang="sw" lang="sw">Korean words in Swahili</a> · <a href="/words/tieng-anh/" hreflang="vi" lang="vi">Từ vựng tiếng Anh</a> · <a href="/words/english-tagalog/" hreflang="tl" lang="tl">English words in Tagalog</a> · <a href="/words/kiingereza/" hreflang="sw" lang="sw">English words in Swahili</a></p>
 <p>© Joung Hun Park · WordGarden <span class="nw">· <a href="/wordgarden-privacy/">개인정보처리방침</a></span></p>
 </footer>
 </div>
