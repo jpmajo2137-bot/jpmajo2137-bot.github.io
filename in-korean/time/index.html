@@ -7,6 +7,9 @@
 <title>Time in Korean: How to Tell the Time with Audio + Tool</title>
 <meta name="description" content="How to tell the time in Korean: choose an hour and a minute and hear the answer. All hours and minutes with audio, a.m. and p.m., time words and a quiz.">
 <link rel="canonical" href="https://wordgardenapp.com/in-korean/time/">
+<link rel="alternate" hreflang="en" href="https://wordgardenapp.com/in-korean/time/">
+<link rel="alternate" hreflang="vi" href="https://wordgardenapp.com/tieng-han/gio/">
+<link rel="alternate" hreflang="x-default" href="https://wordgardenapp.com/in-korean/time/">
 <link rel="icon" type="image/png" href="/hangul/icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WordGarden">
@@ -217,6 +220,9 @@ footer a{display:inline-block;padding:6px 0}
 .tt tr.ten td{background:var(--soft)}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
+.wt td:has(.sw){padding-left:40px;text-indent:-31px}
+@media (max-width:519px){.wt td:has(.sw){padding-left:31px}}
+.wt td:has(.sw) small{text-indent:0}
 .wt{table-layout:fixed}
 .wt th:nth-child(1){width:34%}.wt th:nth-child(4),.wt td:nth-child(4){width:60px;text-align:center}
 .wt td{vertical-align:middle;padding:5px 9px}
@@ -264,7 +270,7 @@ main{word-break:keep-all}
 <div class="wrap">
 <header class="top">
 <a class="brand" href="/"><img src="/hangul/icon.png" alt="" width="32" height="32">WordGarden</a>
-
+<nav class="langs" aria-label="Language"><a href="/in-korean/time/" hreflang="en" lang="en" aria-current="page">English</a><a href="/tieng-han/gio/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
 </header>
 <main>
 <p class="crumb"><a href="/in-korean/">← How do you say it in Korean?</a></p>
@@ -463,26 +469,26 @@ main{word-break:keep-all}
     var d = W.make('div', 'answer' + (second ? ' second' : '')), p = W.make('p'), run = function () { W.chain(o.files, d) }
     p.appendChild(W.make('b', '', o.ko, 'ko')); p.appendChild(W.make('span', 'rr', o.rr)); if (o.en) p.appendChild(W.make('span', 'cn', o.en)); d.appendChild(p); d.appendChild(W.speaker(o.label, run)); d.addEventListener('click', run); return d
   }
-})();(function clockTool(part, C, T) {
+})();(function clockTool(part, C, T, time) {
   var W = window.WG, h = W.$('ch'), m = W.$('cm'), a = W.$('ca'), out = W.$('cout'), told = false, i, o, now = new Date()
   function opt(box, v, t) { o = document.createElement('option'); o.value = v; o.textContent = t; box.appendChild(o) }
   for (i = 1; i <= 12; i++) opt(h, i, i)
   for (i = 0; i < 60; i += 5) opt(m, i, (i < 10 ? '0' : '') + i)
-  opt(a, 0, 'a.m.'); opt(a, 1, 'p.m.')
+  opt(a, 0, T.am); opt(a, 1, T.pm)
   function set(x) { var hh = x.getHours(), mm = Math.floor(x.getMinutes() / 5) * 5; h.value = hh % 12 || 12; m.value = mm; a.value = hh > 11 ? 1 : 0 }
   function line(list, small) { return { ko: list.map(function (x) { return x[0] }).join(' '), rr: list.map(function (x) { return x[1] }).join(' '), files: list.map(function (x) { return x[2] }), label: T.listen, en: small } }
   function draw() {
-    var hour = +h.value % 12 + (+a.value ? 12 : 0), min = +m.value, word = part(hour), first = [C.half[+a.value], C.h[+h.value - 1]], daily = [word ? C.part[word] : C.half[+a.value], C.h[+h.value - 1]], en = h.value + ':' + (min < 10 ? '0' : '') + min + (+a.value ? ' p.m.' : ' a.m.')
-    if (hour % 12 === 0) { first = daily; word = '' ; en += hour ? ' (' + T.noon + ')' : ' (' + T.midnight + ')' }
+    var hour = +h.value % 12 + (+a.value ? 12 : 0), min = +m.value, word = part(hour), first = [C.half[+a.value], C.h[+h.value - 1]], daily = [word ? C.part[word] : C.half[+a.value], C.h[+h.value - 1]]
+    if (hour % 12 === 0) { first = daily; word = '' }
     if (min) first = first.concat([C.m[min / 5 - 1]])
     if (min) daily = daily.concat([min === 30 ? C.ban : C.m[min / 5 - 1]])
-    out.textContent = ''; out.appendChild(W.big(line(first, en)))
+    out.textContent = ''; out.appendChild(W.big(line(first, time(hour, min, T))))
     if (word || min === 30) out.appendChild(W.big(line(daily, T.daily), true))
   }
   function pick() { if (!told) { told = true; W.ev('start') } draw() }
   set(now); draw(); [h, m, a].forEach(function (x) { x.addEventListener('change', pick) })
   W.$('ct').addEventListener('click', function () { set(new Date()); pick() })
-})(function partOfDay(h) { return h === 0 || h > 20 ? '밤' : h < 6 ? '새벽' : h < 10 ? '아침' : h < 12 ? '' : h < 15 ? '낮' : h < 18 ? '' : '저녁' }, {"half":[["오전","ojeon","ca5971bf1c"],["오후","ohu","324d7af3cc"]],"h":[["한 시","han si","41917fa1cb"],["두 시","du si","ca25066a8e"],["세 시","se si","bb42c9eb87"],["네 시","ne si","de7833338d"],["다섯 시","daseot si","2b460d3bab"],["여섯 시","yeoseot si","f32d22ac34"],["일곱 시","ilgop si","7b3f663847"],["여덟 시","yeodeol si","42ea95172f"],["아홉 시","ahop si","797136d2e8"],["열 시","yeol si","e625111287"],["열한 시","yeolhan si","cd9401b00e"],["열두 시","yeoldu si","6ad8f10455"]],"m":[["오 분","o bun","e0aa88b505"],["십 분","sip bun","b6799db57a"],["십오 분","sibo bun","57f1d79be6"],["이십 분","isip bun","9749f2085b"],["이십오 분","isibo bun","d198c7cde2"],["삼십 분","samsip bun","6a470d5167"],["삼십오 분","samsibo bun","a44c66cb5b"],["사십 분","sasip bun","c8cdb0f695"],["사십오 분","sasibo bun","51914d4365"],["오십 분","osip bun","7e4ef11a71"],["오십오 분","osibo bun","35e22606ef"]],"ban":["반","ban","3d0d7d3d3e"],"part":{"밤":["밤","bam","573c58e3bf"],"새벽":["새벽","saebyeok","5a327ba297"],"아침":["아침","achim","944b0de9ef"],"낮":["낮","nat","e4fd3e4e52"],"저녁":["저녁","jeonyeok","2aa6c856c8"]}}, {"listen":"Listen","daily":"what you often hear","noon":"noon","midnight":"midnight"})</script>
+})(function partOfDay(h) { return h === 0 || h > 20 ? '밤' : h < 6 ? '새벽' : h < 10 ? '아침' : h < 12 ? '' : h < 15 ? '낮' : h < 18 ? '' : '저녁' }, {"half":[["오전","ojeon","ca5971bf1c"],["오후","ohu","324d7af3cc"]],"h":[["한 시","han si","41917fa1cb"],["두 시","du si","ca25066a8e"],["세 시","se si","bb42c9eb87"],["네 시","ne si","de7833338d"],["다섯 시","daseot si","2b460d3bab"],["여섯 시","yeoseot si","f32d22ac34"],["일곱 시","ilgop si","7b3f663847"],["여덟 시","yeodeol si","42ea95172f"],["아홉 시","ahop si","797136d2e8"],["열 시","yeol si","e625111287"],["열한 시","yeolhan si","cd9401b00e"],["열두 시","yeoldu si","6ad8f10455"]],"m":[["오 분","o bun","e0aa88b505"],["십 분","sip bun","b6799db57a"],["십오 분","sibo bun","57f1d79be6"],["이십 분","isip bun","9749f2085b"],["이십오 분","isibo bun","d198c7cde2"],["삼십 분","samsip bun","6a470d5167"],["삼십오 분","samsibo bun","a44c66cb5b"],["사십 분","sasip bun","c8cdb0f695"],["사십오 분","sasibo bun","51914d4365"],["오십 분","osip bun","7e4ef11a71"],["오십오 분","osibo bun","35e22606ef"]],"ban":["반","ban","3d0d7d3d3e"],"part":{"밤":["밤","bam","573c58e3bf"],"새벽":["새벽","saebyeok","5a327ba297"],"아침":["아침","achim","944b0de9ef"],"낮":["낮","nat","e4fd3e4e52"],"저녁":["저녁","jeonyeok","2aa6c856c8"]}}, {"listen":"Listen","daily":"what you often hear","noon":"noon","midnight":"midnight","am":"a.m.","pm":"p.m."}, function timeEn(h, m, T) { var x = (h % 12 || 12) + ':' + (m < 10 ? '0' : '') + m + (h > 11 ? ' p.m.' : ' a.m.'); return h % 12 ? x : x + ' (' + (h ? T.noon : T.midnight) + ')' })</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
 </body>
 </html>

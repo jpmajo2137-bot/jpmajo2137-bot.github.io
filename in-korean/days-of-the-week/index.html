@@ -7,6 +7,9 @@
 <title>Days of the Week in Korean: Monday to Sunday with Audio + Chart</title>
 <meta name="description" content="The seven days of the week in Korean with audio, easy pronunciation and a trick to remember them: moon, fire, water, tree, gold, earth and sun.">
 <link rel="canonical" href="https://wordgardenapp.com/in-korean/days-of-the-week/">
+<link rel="alternate" hreflang="en" href="https://wordgardenapp.com/in-korean/days-of-the-week/">
+<link rel="alternate" hreflang="vi" href="https://wordgardenapp.com/tieng-han/thu-trong-tuan/">
+<link rel="alternate" hreflang="x-default" href="https://wordgardenapp.com/in-korean/days-of-the-week/">
 <link rel="icon" type="image/png" href="/hangul/icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WordGarden">
@@ -217,6 +220,9 @@ footer a{display:inline-block;padding:6px 0}
 .tt tr.ten td{background:var(--soft)}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
+.wt td:has(.sw){padding-left:40px;text-indent:-31px}
+@media (max-width:519px){.wt td:has(.sw){padding-left:31px}}
+.wt td:has(.sw) small{text-indent:0}
 .wt{table-layout:fixed}
 .wt th:nth-child(1){width:34%}.wt th:nth-child(4),.wt td:nth-child(4){width:60px;text-align:center}
 .wt td{vertical-align:middle;padding:5px 9px}
@@ -264,7 +270,7 @@ main{word-break:keep-all}
 <div class="wrap">
 <header class="top">
 <a class="brand" href="/"><img src="/hangul/icon.png" alt="" width="32" height="32">WordGarden</a>
-
+<nav class="langs" aria-label="Language"><a href="/in-korean/days-of-the-week/" hreflang="en" lang="en" aria-current="page">English</a><a href="/tieng-han/thu-trong-tuan/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
 </header>
 <main>
 <p class="crumb"><a href="/in-korean/">← How do you say it in Korean?</a></p>
@@ -448,14 +454,14 @@ main{word-break:keep-all}
   function draw() {
     var w = new Date(+y.value, +m.value - 1, +d.value).getDay(), a = D.m[+m.value - 1], b = D.d[+d.value - 1], c = D.w[w]
     out.textContent = ''
-    out.appendChild(W.big({ ko: m.value + '월 ' + d.value + '일 ' + c[0], rr: a[1] + ' ' + b[1] + ' ' + c[1], en: T.days[w] + ', ' + d.value + ' ' + T.months[+m.value - 1] + ' ' + y.value, files: [a[2], b[2], c[2]], label: T.listen }))
+    out.appendChild(W.big({ ko: m.value + '월 ' + d.value + '일 ' + c[0], rr: a[1] + ' ' + b[1] + ' ' + c[1], en: T.line.replace('{w}', T.days[w]).replace('{d}', d.value).replace('{m}', T.months[+m.value - 1]).replace('{n}', m.value).replace('{y}', y.value), files: [a[2], b[2], c[2]], label: T.listen }))
     out.appendChild(W.make('p', 'meta', '')).appendChild(document.createTextNode(T.full + ' ')); out.lastChild.appendChild(W.make('b', '', a[0] + ' ' + b[0] + ' ' + c[0], 'ko'))
   }
   function pick(x) { if (!told) { told = true; W.ev('start') } if (x) days(); draw() }
   y.value = now.getFullYear(); m.value = now.getMonth() + 1; days(); d.value = now.getDate(); draw()
   m.addEventListener('change', function () { pick(1) }); y.addEventListener('change', function () { pick(1) }); d.addEventListener('change', function () { pick(0) })
   W.$('dt').addEventListener('click', function () { now = new Date(); y.value = now.getFullYear(); m.value = now.getMonth() + 1; days(); d.value = now.getDate(); pick(0) })
-})({"m":[["일월","irwol","f2afc36985"],["이월","iwol","01f683dc26"],["삼월","samwol","c9fa1aa046"],["사월","sawol","d7eec57279"],["오월","owol","7761999776"],["유월","yuwol","8018b84ec7"],["칠월","chirwol","a5b377035b"],["팔월","parwol","809bdf9cce"],["구월","guwol","1085b66f66"],["시월","siwol","a84f5d702f"],["십일월","sibirwol","4ad7125e34"],["십이월","sibiwol","92f19502c8"]],"d":[["일일","iril","0d6e60c7ea"],["이일","iil","b6da96fe9b"],["삼일","samil","7159afa418"],["사일","sail","a4ef448604"],["오일","oil","4783c05442"],["육일","yugil","337fd66d15"],["칠일","chiril","27ce17d5ad"],["팔일","paril","682620f670"],["구일","guil","cf9803a41a"],["십일","sibil","5b462cae9f"],["십일일","sibiril","d659d90527"],["십이일","sibiil","760308a5a5"],["십삼일","sipsamil","018dee0318"],["십사일","sipsail","44405f561e"],["십오일","siboil","c512989137"],["십육일","simnyugil","3dba817c6a"],["십칠일","sipchiril","bafd3a0648"],["십팔일","sipparil","9b46515efb"],["십구일","sipguil","a512c12d55"],["이십일","isibil","cd5f99bf2f"],["이십일일","isibiril","c7d030ea30"],["이십이일","isibiil","fdd247b1c0"],["이십삼일","isipsamil","2bd5f1f185"],["이십사일","isipsail","16dda327a9"],["이십오일","isiboil","cfaf26a29c"],["이십육일","isimnyugil","788334323f"],["이십칠일","isipchiril","a754190776"],["이십팔일","isipparil","072c06ae2f"],["이십구일","isipguil","be753c8528"],["삼십일","samsibil","2b67ab4c89"],["삼십일일","samsibiril","0d96a41d20"]],"w":[["일요일","iryoil","49a5bea990"],["월요일","woryoil","6cd3fb384c"],["화요일","hwayoil","386fcc723b"],["수요일","suyoil","916a96ba5f"],["목요일","mogyoil","265dc25969"],["금요일","geumyoil","0efe36adfd"],["토요일","toyoil","482360c75c"]]}, {"months":["January","February","March","April","May","June","July","August","September","October","November","December"],"days":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"listen":"Listen","full":"In letters:"})</script>
+})({"m":[["일월","irwol","f2afc36985"],["이월","iwol","01f683dc26"],["삼월","samwol","c9fa1aa046"],["사월","sawol","d7eec57279"],["오월","owol","7761999776"],["유월","yuwol","8018b84ec7"],["칠월","chirwol","a5b377035b"],["팔월","parwol","809bdf9cce"],["구월","guwol","1085b66f66"],["시월","siwol","a84f5d702f"],["십일월","sibirwol","4ad7125e34"],["십이월","sibiwol","92f19502c8"]],"d":[["일일","iril","0d6e60c7ea"],["이일","iil","b6da96fe9b"],["삼일","samil","7159afa418"],["사일","sail","a4ef448604"],["오일","oil","4783c05442"],["육일","yugil","337fd66d15"],["칠일","chiril","27ce17d5ad"],["팔일","paril","682620f670"],["구일","guil","cf9803a41a"],["십일","sibil","5b462cae9f"],["십일일","sibiril","d659d90527"],["십이일","sibiil","760308a5a5"],["십삼일","sipsamil","018dee0318"],["십사일","sipsail","44405f561e"],["십오일","siboil","c512989137"],["십육일","simnyugil","3dba817c6a"],["십칠일","sipchiril","bafd3a0648"],["십팔일","sipparil","9b46515efb"],["십구일","sipguil","a512c12d55"],["이십일","isibil","cd5f99bf2f"],["이십일일","isibiril","c7d030ea30"],["이십이일","isibiil","fdd247b1c0"],["이십삼일","isipsamil","2bd5f1f185"],["이십사일","isipsail","16dda327a9"],["이십오일","isiboil","cfaf26a29c"],["이십육일","isimnyugil","788334323f"],["이십칠일","isipchiril","a754190776"],["이십팔일","isipparil","072c06ae2f"],["이십구일","isipguil","be753c8528"],["삼십일","samsibil","2b67ab4c89"],["삼십일일","samsibiril","0d96a41d20"]],"w":[["일요일","iryoil","49a5bea990"],["월요일","woryoil","6cd3fb384c"],["화요일","hwayoil","386fcc723b"],["수요일","suyoil","916a96ba5f"],["목요일","mogyoil","265dc25969"],["금요일","geumyoil","0efe36adfd"],["토요일","toyoil","482360c75c"]]}, {"months":["January","February","March","April","May","June","July","August","September","October","November","December"],"days":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"listen":"Listen","full":"In letters:","line":"{w}, {d} {m} {y}"})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
 </body>
 </html>

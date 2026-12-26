@@ -217,6 +217,9 @@ footer a{display:inline-block;padding:6px 0}
 .tt tr.ten td{background:var(--soft)}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
+.wt td:has(.sw){padding-left:40px;text-indent:-31px}
+@media (max-width:519px){.wt td:has(.sw){padding-left:31px}}
+.wt td:has(.sw) small{text-indent:0}
 .wt{table-layout:fixed}
 .wt th:nth-child(1){width:34%}.wt th:nth-child(4),.wt td:nth-child(4){width:60px;text-align:center}
 .wt td{vertical-align:middle;padding:5px 9px}
