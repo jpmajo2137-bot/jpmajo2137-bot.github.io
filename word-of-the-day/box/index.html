@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<title>Word of the day</title>
+<style>
+:root{--card:#fffdf7;--line:#e2dac3;--ink:#1f2b22;--muted:#526155;--leaf:#26763f;--soft:#dcefd9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:transparent;color:var(--ink);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+:lang(ko){font-family:"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;word-break:keep-all}
+.b{display:flex;flex-direction:column;height:290px;margin:1px;padding:12px 14px 6px;border:2px solid var(--leaf);border-radius:18px;background:var(--card);overflow:hidden}
+p{margin:0}
+.h{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--muted);line-height:1.25}
+.h img{width:24px;height:24px;border-radius:6px}
+.t{display:flex;align-items:center;gap:10px;margin:8px 0 0}
+#w{font-size:31px;font-weight:800;line-height:1.2;color:var(--leaf);overflow-wrap:anywhere}
+#r{color:var(--muted);font-weight:600}
+#r:empty,#n:empty{display:none}
+#m{margin:3px 0 0;font-size:17px;font-weight:700;line-height:1.3}
+.s{flex:1;margin:8px 0 0;padding:8px 10px;border-radius:12px;background:var(--soft);overflow:auto}
+.s span{display:block}
+#n{color:var(--muted);font-size:14px}
+button{flex:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--leaf);font-size:18px;cursor:pointer}
+a{display:inline-flex;align-items:center;min-height:44px;color:var(--leaf);font-weight:800}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="b"><p class="h"><img src="/hangul/icon.png" alt="" width="24" height="24"><span id="h"></span></p>
+<p class="t"><span id="w"></span><span id="r"></span><button type="button" id="a" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.500 3A4.500 4.500 0 0 0 14 7.970v8.050A4.500 4.500 0 0 0 16.500 12z"/></svg></button></p>
+<p id="m"></p><p class="s"><span id="e"></span><span id="n"></span></p>
+<p><a id="l" href="/word-of-the-day/" target="_blank" rel="noopener"></a></p></div>
+<script>window.WG={cfg:{page:'wd-box'}};(function dailyBox(D, C) {
+  var id = location.hash.slice(1), p = D[id] || D.en, now = new Date(), $ = function (x) { return document.getElementById(x) }, no = 0, audio = null; if (!D[id]) id = 'en'
+  function show() {
+    now = new Date(); if (C.no(now) === no) return; no = C.no(now); var x = C.md(C.of(now)), q = new XMLHttpRequest()
+    q.open('GET', '/word-of-the-day/' + 'data/' + id + '-' + (x[0] < 9 ? '0' : '') + (x[0] + 1) + '.json?v=' + p.v[x[0]])
+    q.onload = function () { var r = null; try { r = JSON.parse(q.responseText)[x[1] - 1] } catch (e) {} if (!r) return; $('w').textContent = r.w; $('w').lang = p.k; $('r').textContent = r.r || ''; $('m').textContent = r.m; $('e').textContent = r.e; $('e').lang = p.k; $('n').textContent = r.n || ''; $('a').hidden = false; $('a').onclick = function () { if (!audio) audio = new Audio(); audio.src = '/phrases/a/' + r.s + '.mp3'; var y = audio.play(); if (y && y.catch) y.catch(function () {}) } }; q.send()
+  }
+  document.documentElement.lang = p.l; $('h').textContent = p.h; $('a').setAttribute('aria-label', p.listen); $('l').textContent = p.more + ' \u2192'; $('l').href = p.url + '?c=box'; show(); setInterval(show, 60000); document.addEventListener('visibilitychange', function () { if (!document.hidden) show() })
+})({"en":{"l":"en","k":"en","h":"Word of the day","more":"Quiz and more","listen":"Listen","url":"https://wordgardenapp.com/word-of-the-day/","v":["2eabe62e","4c30e66f","372a89d8","84b1d733","f5cd100a","0bcc1536","eec3fdb5","933fa8d4","0d4244d9","555415de","baaa18c1","9153b16b"]},"korean":{"l":"en","k":"ko","h":"Korean word of the day","more":"Quiz and more","listen":"Listen","url":"https://wordgardenapp.com/word-of-the-day/korean/","v":["6b173304","064cadb4","c25ed19f","b1866cb2","2500dfa5","b672f35e","8de2cf37","274e0dee","a5f22429","c917c239","b3d43817","0862423d"]},"yeongeo":{"l":"ko","k":"en","h":"오늘의 영단어","more":"문제 풀러 가기","listen":"듣기","url":"https://wordgardenapp.com/word-of-the-day/yeongeo/","v":["99a0229c","9f6425cd","aa700363","72d38d99","dba47052","f010eff1","689c5239","f53f4899","6b2a528d","534d6555","34565c96","863c67b5"]},"tienganh":{"l":"vi","k":"en","h":"Mỗi ngày một từ tiếng Anh","more":"Làm câu hỏi","listen":"Nghe","url":"https://wordgardenapp.com/word-of-the-day/tieng-anh/","v":["4d62790a","c70ea939","10267d32","36b2ccff","a1f23fcb","bbe1d901","1af774d9","8edd31c0","29c76192","55861b04","1804a69b","e910f6ac"]},"tienghan":{"l":"vi","k":"ko","h":"Mỗi ngày một từ tiếng Hàn","more":"Làm câu hỏi","listen":"Nghe","url":"https://wordgardenapp.com/word-of-the-day/tieng-han/","v":["8fe1def3","fc0cbb03","b53154cd","605df927","ee39f95f","9ef0cce3","631846e5","94b05979","362187ae","55fea6ff","42a47779","188099a9"]},"tagalogenglish":{"l":"tl","k":"en","h":"English word of the day","more":"Sagutin ang mga tanong","listen":"Pakinggan","url":"https://wordgardenapp.com/word-of-the-day/tagalog-english/","v":["5b90e343","495b8909","9dfdd054","bb4ec67c","9f9f4284","dea3e4af","4a26940b","fab9f00c","6d892784","1824dbb7","78582092","6901941e"]},"tagalogkorean":{"l":"tl","k":"ko","h":"Korean word of the day","more":"Sagutin ang mga tanong","listen":"Pakinggan","url":"https://wordgardenapp.com/word-of-the-day/tagalog-korean/","v":["037e0063","e0a8f308","5435eb0e","732ffad6","46e4fc84","9a6b5046","57fbd69a","71f7b212","68ec8097","2689012e","a289babf","64d46a2b"]},"kiingereza":{"l":"sw","k":"en","h":"Neno la Kiingereza la leo","more":"Jibu maswali","listen":"Sikiliza","url":"https://wordgardenapp.com/word-of-the-day/kiingereza/","v":["42942252","030a0b39","a35ad9b8","0f3bc238","e39034fc","378d5623","0334046d","e36710a6","6610bcf2","785440c1","89f8cc9c","843e2cde"]},"kikorea":{"l":"sw","k":"ko","h":"Neno la Kikorea la leo","more":"Jibu maswali","listen":"Sikiliza","url":"https://wordgardenapp.com/word-of-the-day/kikorea/","v":["9e37a3a4","8e47d49e","3e16a86f","fe429df8","91ca7378","a1a1fe6c","b57e7362","31029611","02cd4a38","7bde683d","d8c19328","3c185311"]}},(function dailyCore() {
+  var LEN = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31], BACK = [1, 3, 7, 15, 35]
+  function at(m, d) { var n = d - 1, i; for (i = 0; i < m; i++) n += LEN[i]; return n }
+  function of(x) { return at(x.getMonth(), x.getDate()) }
+  function md(i) { var m = 0; while (i >= LEN[m]) i -= LEN[m++]; return [m, i + 1] }
+  function back(x, n) { return new Date(x.getFullYear(), x.getMonth(), x.getDate() - n) }
+  function no(x) { return Math.round((Date.UTC(x.getFullYear(), x.getMonth(), x.getDate()) - Date.UTC(2026, 11, 27)) / 864e5) }
+  function from(n) { return new Date(2026, 11, 27 + n) }
+  function code(i) { var x = md(i); return (x[0] < 9 ? '0' : '') + (x[0] + 1) + '-' + (x[1] < 10 ? '0' : '') + x[1] }
+  function read(h) { var x = /d=(\d\d)-(\d\d)/.exec(h || ''); if (!x || +x[1] < 1 || +x[1] > 12 || +x[2] < 1 || +x[2] > LEN[+x[1] - 1]) return -1; return at(+x[1] - 1, +x[2]) }
+
+  function random(seed) { var a = seed >>> 0; return function () { a = (a + 0x6D2B79F5) >>> 0; var t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296 } }
+  function parts(s) { return s.toLowerCase().split(/[,;/()]+/).map(function (x) { return x.trim() }).filter(Boolean) }
+  function clash(a, b) {
+    if (a.w === b.w || a.m === b.m) return true
+    var x = parts(a.m), y = parts(b.m), i, j, w
+    for (i = 0; i < x.length; i++) for (j = 0; j < y.length; j++) if (x[i] === y[j] || (x[i].length > 1 && y[j].length > 1 && (x[i].indexOf(y[j]) >= 0 || y[j].indexOf(x[i]) >= 0))) return true
+    w = function (u, v) { return (' ' + u.m.toLowerCase().replace(/[^a-z\u00c0-\u1eff\uac00-\ud7a3]+/g, ' ') + ' ').indexOf(' ' + v.w.toLowerCase() + ' ') >= 0 }
+    return w(a, b) || w(b, a)
+  }
+  function quiz(x, L, gap) {
+    var n = no(x), r = random(n * 7919 + 17), out = [], used = {}
+    BACK.forEach(function (b, q) {
+      var i = of(back(x, b)), a = L[i], k = (((q * 3 + n) % 4) + 4) % 4, o = [], tries, j, c, same
+      if (k === 3 && !gap(i)) k = q % 2
+      used[i] = 1
+      for (tries = 0; o.length < 2 && tries < 600; tries++) {
+        j = of(back(x, 1 + Math.floor(r() * (tries < 200 ? 60 : 365)))); c = L[j]; same = tries < 400 ? c.p === a.p : true
+        if (used[j] || !same || (tries < 500 && c.t === a.t) || clash(a, c) || (o[0] !== undefined && (o[0] === j || clash(L[o[0]], c)))) continue
+        o.push(j)
+      }
+      o.splice(Math.floor(r() * 3), 0, i); out.push({ i: i, k: k, o: o, n: b })
+    })
+    return out
+  }
+  function row(runs, today) { var d = runs[today] === undefined ? today - 1 : today, n = 0; while (runs[d] !== undefined) { n++; d-- } return n }
+  return { LEN: LEN, BACK: BACK, at: at, of: of, md: md, back: back, no: no, from: from, code: code, read: read, clash: clash, quiz: quiz, row: row }
+})())</script>
+<script src="/wg-count.js" defer></script>
+</body>
+</html>
