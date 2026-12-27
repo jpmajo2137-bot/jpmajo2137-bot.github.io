@@ -283,6 +283,7 @@ footer a{display:inline-block;padding:6px 0}
 .st{margin:0 0 10px;padding:0 0 0 24px}.st li{margin:0 0 8px;padding-left:4px}.st li::marker{font-weight:800;color:var(--leaf)}.st b{color:var(--leaf)}
 .pq~.pq{margin-top:10px}
 .ck textarea{display:block;width:100%;min-height:200px;margin:0;padding:12px 14px;border:2px solid var(--leaf);border-radius:18px;background:var(--card);color:inherit;font:inherit;font-size:17.5px;line-height:1.65;resize:vertical}
+@media (max-width:520px){.ck textarea{height:190px;min-height:150px}}
 .ck textarea::placeholder{color:var(--muted);opacity:1}
 .ck [hidden]{display:none!important}
 .ck label.vh2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -541,6 +542,8 @@ footer a{display:inline-block;padding:6px 0}
   })
   T.addEventListener('input', function () { typed(); counts(); keep(); $('csaid').textContent = ''; if (on) { clearTimeout(timer); timer = setTimeout(show, 450) } })
   T.addEventListener('paste', function () { setTimeout(function () { if (/[가-힣]/.test(T.value)) start() }, 60) })
+  var view = window.visualViewport, tall = view ? view.height : 0
+  if (view) view.addEventListener('resize', function () { var more = view.height - tall, r; tall = view.height; if (more < 120 || (view.scale || 1) > 1.1 || on || !/[가-힣]/.test(T.value)) return; start(); r = $('cm').getBoundingClientRect(); if (r.bottom > window.innerHeight - 90) to($('cr'), false) })
   try { if (!T.value && sessionStorage.getItem(KEY)) T.value = sessionStorage.getItem(KEY) } catch (x) {}
   old = T.value; counts(); try { if (/\S/.test(T.value) && (/[?&]c=count/.test(location.search) || sessionStorage.getItem(KEY + '-on'))) start() } catch (x) {}
   W.kc = { look: look, check: function (s) { look(''); return K.check(s) }, state: function () { return { on: on, done: done, back: back.length, now: now } } }

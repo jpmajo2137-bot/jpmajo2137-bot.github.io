@@ -14,18 +14,19 @@
   var own = d.querySelector('a[data-ev="' + (ios ? 'appstore' : 'play') + '"]')
   if (!own) return
   var css = d.createElement('style')
-  css.textContent = '#wgbar{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:10px;padding:9px 6px 9px 10px;border-radius:16px;background:#1d4a30;color:#fff;box-shadow:0 6px 24px rgba(0,0,0,.28);transform:translateY(140%);visibility:hidden;transition:transform .25s,visibility .25s}' +
-    '#wgbar.on{transform:none;visibility:visible}#wgbar img{width:38px;height:38px;border-radius:9px;flex:none}#wgbar p{margin:0;flex:1;min-width:0;font-size:13px;line-height:1.3;color:#dcefd9}#wgbar b{display:block;font-size:14.5px;color:#fff}' +
+  css.textContent = '#wgbar{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:50;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}#wgbar div{display:flex;align-items:center;gap:10px;padding:9px 6px 9px 10px;border-radius:16px;background:#1d4a30;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.28)}' +
+    '#wgbar.on{opacity:1;visibility:visible}#wgbar img{width:38px;height:38px;border-radius:9px;flex:none}#wgbar p{margin:0;flex:1;min-width:0;font-size:13px;line-height:1.3;color:#dcefd9}#wgbar b{display:block;font-size:14.5px;color:#fff}' +
     '#wgbar a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;background:#ffd968;color:#1f2b22;font-weight:800;font-size:14.5px;text-decoration:none;white-space:nowrap}' +
     '#wgbar button{flex:none;width:36px;height:44px;margin:0;padding:0;border:0;background:none;color:#dcefd9;font-size:20px;line-height:1}@media print{#wgbar{display:none}}@media (prefers-reduced-motion:reduce){#wgbar{transition:none}}'
-  var bar = d.createElement('div')
+  /* the green card stands inside and the line fades in: Safari on newer iPhones paints its own bar in the colour of a fixed element that touches the edge of the screen */
+  var bar = d.createElement('div'), card = d.createElement('div')
   bar.id = 'wgbar'; bar.lang = lang; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', t[0])
   var img = d.createElement('img'), p = d.createElement('p'), b = d.createElement('b'), a = d.createElement('a'), x = d.createElement('button')
   img.src = '/words/icon.png'; img.alt = ''; img.width = img.height = 38
   b.textContent = t[0]; p.appendChild(b); p.appendChild(d.createTextNode(t[1]))
   a.href = own.href; a.textContent = t[2]; a.setAttribute('data-ev', own.getAttribute('data-ev'))
   x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', t[3])
-  bar.appendChild(img); bar.appendChild(p); bar.appendChild(a); bar.appendChild(x)
+  card.appendChild(img); card.appendChild(p); card.appendChild(a); card.appendChild(x); bar.appendChild(card)
   var ready = false, inView = false, closed = false
   function show() { bar.classList.toggle('on', ready && !inView && !closed) }
   x.onclick = function () { closed = true; show() }

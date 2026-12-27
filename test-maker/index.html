@@ -265,6 +265,7 @@ footer a{display:inline-block;padding:6px 0}
 .qa h3{margin:16px 0 4px}
 #sprintbox{display:none}
 @media print{html.printing .wrap{display:none!important}html.printing,html.printing body{background:#fff}#sprintbox{display:block}#sprintbox .sheet{width:210mm;height:296mm;border:0;border-radius:0;box-shadow:none;page-break-after:always;break-after:page}#sprintbox .sheet:last-child{page-break-after:auto;break-after:auto}}
+@media print{@supports (font:-apple-system-body) and (-webkit-appearance:none){#sprintbox .sheet{height:285mm}html.ltr #sprintbox .sheet{height:256mm}}}
 @page{size:A4;margin:0}
 </style>
 <script>document.documentElement.className='js'</script>
@@ -651,7 +652,7 @@ look for ~을 찾다
     var box = $('qsaved'), l = store('lists') || []; box.textContent = ''; box.hidden = !l.length; if (!l.length) return; box.appendChild(W.make('span', '', t.saved))
     l.forEach(function (x, i) { var b = W.make('button', 'chip', x.name + ' (' + x.n + ')'); b.type = 'button'; b.onclick = function () { $('qw').value = x.text; $('qt').value = x.name; at = 0; view() }; box.appendChild(b); var d = W.make('button', 'del', '\u00d7'); d.type = 'button'; d.setAttribute('aria-label', t.del + ': ' + x.name); d.onclick = function () { var a = store('lists') || []; a.splice(i, 1); store('lists', a); saved() }; box.appendChild(d) })
   }
-  function paper() { var p = plan(), h = $('sprintbox'); if (!p.length) return false; if (!h) { h = W.make('div', 'pr'); h.id = 'sprintbox'; document.body.appendChild(h) } h.innerHTML = p.map(svg).join(''); document.documentElement.classList.add('printing'); return true }
+  function paper() { var p = plan(), h = $('sprintbox'); if (!p.length) return false; if (!h) { h = W.make('div', 'pr'); h.id = 'sprintbox'; document.body.appendChild(h) } h.innerHTML = p.map(svg).join(''); document.documentElement.classList.add('printing'); if (/-(US|CA|MX|PH|CL|CO|VE|PR)$/i.test(navigator.language || '')) document.documentElement.classList.add('ltr'); return true }
   var act = {
     fill: function () { dict(function () { var by = {}, n = 0; book.topics.forEach(function (x) { x[1].forEach(function (r) { r[0].split(' / ').forEach(function (w) { by[Q.plain(w)] = r[1] }) }) }); var l = rows().map(function (r) { if (!r[1] && by[Q.plain(r[0])]) { n++; return [r[0], by[Q.plain(r[0])]] } return r }); $('qw').value = text(l); view(); note(t.filled.replace('{n}', n) + (l.some(function (r) { return !r[1] }) ? ' ' + t.notAll : '')) }) },
     clear: function () { $('qw').value = ''; note(''); at = 0; store('quiz-' + t.lang, null); view(); $('qw').focus() },

@@ -276,6 +276,7 @@ footer a{display:inline-block;padding:6px 0}
 .sheet text{white-space:pre;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
 #sprintbox{display:none}
 @media print{html.printing .wrap{display:none!important}html.printing,html.printing body{background:#fff}#sprintbox{display:block}#sprintbox .sheet{width:210mm;height:296mm;page-break-after:always;break-after:page}#sprintbox .sheet:last-child{page-break-after:auto;break-after:auto}}
+@media print{@supports (font:-apple-system-body) and (-webkit-appearance:none){#sprintbox .sheet{height:285mm}html.ltr #sprintbox .sheet{height:256mm}}}
 @page{size:A4;margin:0}
 
 .cw .board{overflow-x:auto;padding:2px;border:0;border-radius:6px;background:none;touch-action:manipulation;margin:0 auto;scroll-margin-top:4px}
@@ -740,7 +741,7 @@ remember = the opposite of forget"></textarea>
     var b = pdf(pages), u = new Uint8Array(b.length), i, a = document.createElement('a'); for (i = 0; i < b.length; i++) u[i] = b.charCodeAt(i)
     a.href = URL.createObjectURL(new Blob([u], { type: 'application/pdf' })); a.download = String(name).replace(/[\\\/:*?"<>|#]/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf'; document.body.appendChild(a); a.click(); document.body.removeChild(a)
   }
-  function paper(pages) { var h = document.getElementById('sprintbox'); if (!h) { h = document.createElement('div'); h.id = 'sprintbox'; document.body.appendChild(h) } h.innerHTML = pages.map(svg).join(''); document.documentElement.classList.add('printing') }
+  function paper(pages) { var h = document.getElementById('sprintbox'); if (!h) { h = document.createElement('div'); h.id = 'sprintbox'; document.body.appendChild(h) } h.innerHTML = pages.map(svg).join(''); document.documentElement.classList.add('printing'); if (/-(US|CA|MX|PH|CL|CO|VE|PR)$/i.test(navigator.language || '')) document.documentElement.classList.add('ltr') }
   function code(h, own) { var e = /&r$/.test(h[1]) ? 2 : 0, m = window.WGQ.qr(own ? [['b', h[0] + '#w='], ['a', h[1].slice(2, h[1].length - e)]].concat(e ? [['b', '&r']] : []) : [['b', h.join('#')]]); return m && m.length <= 121 ? m : null }
   return { PW: PW, PH: PH, INK: INK, LINE: LINE, wide: wide, fit: fit, code: code, svg: svg, pdf: pdf, save: save, paper: paper }
 })("en")</script>

@@ -276,6 +276,7 @@ footer a{display:inline-block;padding:6px 0}
 .sheet text{white-space:pre;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
 #sprintbox{display:none}
 @media print{html.printing .wrap{display:none!important}html.printing,html.printing body{background:#fff}#sprintbox{display:block}#sprintbox .sheet{width:210mm;height:296mm;page-break-after:always;break-after:page}#sprintbox .sheet:last-child{page-break-after:auto;break-after:auto}}
+@media print{@supports (font:-apple-system-body) and (-webkit-appearance:none){#sprintbox .sheet{height:285mm}html.ltr #sprintbox .sheet{height:256mm}}}
 @page{size:A4;margin:0}
 
 .nb{white-space:nowrap}
