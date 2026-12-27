@@ -975,7 +975,7 @@
     ["Mỗi ngày một từ tiếng Anh","Một từ mỗi ngày kèm nghĩa, câu ví dụ và phát âm. Tìm từ sinh nhật của bạn và in lịch từ vựng miễn phí.","Từ của hôm nay","/word-of-the-day/tieng-anh/"],
     ["Lô tô và bingo","In vé lô tô 1–90, rồi để điện thoại quay số và đọc số thay bạn. Có cả bingo từ vựng tiếng Hàn và tiếng Anh cho lớp học.","Mở lô tô","/bingo/lo-to/"],
     ["3000 từ vựng tiếng Anh","Xếp theo 16 chủ đề, có nghĩa tiếng Việt, câu ví dụ và PDF miễn phí.","Xem danh sách","/words/tieng-anh/"],
-    ["Từ này tiếng Anh là gì?","Cảm ơn, chúc mừng sinh nhật, kế toán, măng cụt: gõ tiếng Việt, xem tiếng Anh và nghe đọc.","Tra từ","/tieng-anh/"],
+    ["Từ này tiếng Anh là gì?","Tết, lì xì, kế toán, nồi cơm điện: gõ tiếng Việt, xem tiếng Anh, phiên âm và nghe đọc.","Tra từ","/tieng-anh/"],
     ["12 thì và câu điều kiện","Gõ một động từ để xem đủ 12 thì. Có công thức, dấu hiệu, 150 câu bài tập và PDF kèm đáp án.","Xem bảng thì","/tieng-anh/12-thi-trong-tieng-anh/"],
     ["Chuyển câu chủ động sang bị động","Gõ một câu tiếng Anh để xem câu bị động và từng bước chuyển. Có công thức các thì, 80 câu bài tập và PDF kèm đáp án.","Thử chuyển câu","/tieng-anh/cau-bi-dong/"],
     ["Giới từ và câu so sánh","In, on hay at? Gõ thời gian hoặc nơi chốn để biết ngay. Có 26 hình, 120 câu bài tập và PDF kèm đáp án.","Xem giới từ","/tieng-anh/gioi-tu/"],
