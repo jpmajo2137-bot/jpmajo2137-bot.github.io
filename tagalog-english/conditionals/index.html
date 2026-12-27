@@ -504,7 +504,7 @@ details.key li{margin:0 0 4px;break-inside:avoid;font-weight:700;overflow-wrap:a
 </section>
 <section>
 <h2>Iba pang libreng page</h2>
-<ul class="links"><li><a href="/tagalog-english/salawikain/">111 salawikain na may kahulugan (PDF)</a></li><li><a href="/tagalog-english/synonyms-antonyms/">Synonyms and antonyms with Tagalog (PDF)</a></li><li><a href="/tagalog-english/tenses/">12 verb tenses with Tagalog (PDF)</a></li><li><a href="/tagalog-english/parts-of-speech/">8 parts of speech with Tagalog (PDF)</a></li><li><a href="/tagalog-english/comparatives/">Comparatives and superlatives (PDF)</a></li><li><a href="/tagalog-english/prepositions/">Prepositions: in, on, at (PDF)</a></li><li><a href="/tagalog-english/conjunctions/">Conjunctions at transitional words (PDF)</a></li><li><a href="/tagalog-english/passive-voice/">Active and passive voice (PDF)</a></li><li><a href="/tagalog-english/relative-clauses/">Relative pronouns: who, which, whose (PDF)</a></li><li><a href="/tagalog-english/irregular-verbs/">Irregular verbs with Tagalog meaning</a></li><li><a href="/tagalog-english/idioms/">100 idioms with Tagalog meaning (PDF)</a></li><li><a href="/tagalog-english/figures-of-speech/">Figures of speech with Tagalog (PDF)</a></li><li><a href="/words/english-tagalog/">3,000 English words sa Tagalog (PDF)</a></li><li><a href="/test/tagalog-english/">English word test</a></li><li><a href="/challenge/tagalog-english/">14-araw na word challenge</a></li><li><a href="/test-maker/tagalog/">Vocabulary quiz maker (PDF)</a></li><li><a href="/name/tagalog/">Pangalan ko sa Korean</a></li><li><a href="/words/korean-tagalog/">Mga salitang Korean (PDF)</a></li></ul>
+<ul class="links"><li><a href="/tagalog-english/salawikain/">111 salawikain na may kahulugan (PDF)</a></li><li><a href="/tagalog-english/synonyms-antonyms/">Synonyms and antonyms with Tagalog (PDF)</a></li><li><a href="/tagalog-english/tenses/">12 verb tenses with Tagalog (PDF)</a></li><li><a href="/tagalog-english/parts-of-speech/">8 parts of speech with Tagalog (PDF)</a></li><li><a href="/tagalog-english/comparatives/">Comparatives and superlatives (PDF)</a></li><li><a href="/tagalog-english/prepositions/">Prepositions: in, on, at (PDF)</a></li><li><a href="/tagalog-english/conjunctions/">Conjunctions at transitional words (PDF)</a></li><li><a href="/tagalog-english/passive-voice/">Active and passive voice (PDF)</a></li><li><a href="/tagalog-english/relative-clauses/">Relative pronouns: who, which, whose (PDF)</a></li><li><a href="/tagalog-english/subject-verb-agreement/">Subject-verb agreement: is o are (PDF)</a></li><li><a href="/tagalog-english/irregular-verbs/">Irregular verbs with Tagalog meaning</a></li><li><a href="/tagalog-english/idioms/">100 idioms with Tagalog meaning (PDF)</a></li><li><a href="/tagalog-english/figures-of-speech/">Figures of speech with Tagalog (PDF)</a></li><li><a href="/words/english-tagalog/">3,000 English words sa Tagalog (PDF)</a></li><li><a href="/test/tagalog-english/">English word test</a></li><li><a href="/challenge/tagalog-english/">14-araw na word challenge</a></li><li><a href="/test-maker/tagalog/">Vocabulary quiz maker (PDF)</a></li><li><a href="/name/tagalog/">Pangalan ko sa Korean</a></li><li><a href="/words/korean-tagalog/">Mga salitang Korean (PDF)</a></li></ul>
 </section>
 </main>
 <footer>
@@ -633,7 +633,7 @@ details.key li{margin:0 0 4px;break-inside:avoid;font-weight:700;overflow-wrap:a
   var STATIVE = ' be know like love hate want need believe understand belong own seem mean prefer contain consist cost deserve exist matter possess recognize resemble suppose agree disagree dislike doubt envy fear remember forget realize wish adore include involve lack owe sound '
   function has(o, k) { return Object.prototype.hasOwnProperty.call(o, k) }
   for (var b in IRR) if (has(IRR, b)) IRR[b].split(' ').forEach(function (f) { if (!has(BACK, f) && !has(IRR, f)) BACK[f] = b })
-  function irr(v) { if (has(IRR, v)) return IRR[v].split(' '); var m = /^(re|un|over|under|mis|out|fore|with|up)(.{2,})$/.exec(v); return m && v !== 'relay' && has(IRR, m[2]) ? IRR[m[2]].split(' ').map(function (f) { return m[1] + f }) : null }
+  function irr(v) { if (has(IRR, v)) return IRR[v].split(' '); var m = /^(re|un|over|under|mis|out|fore|with|up)(.{2,})$/.exec(v); return m && !/^(relay|missing|resting|reswing)$/.test(v) && has(IRR, m[2]) ? IRR[m[2]].split(' ').map(function (f) { return m[1] + f }) : null }
   function twice(v) { return D.indexOf(' ' + v + ' ') > -1 || /^(?:[^aeiou]|qu)*[aeiou][^aeiouwxy]$/.test(v) }
   function stem(v) { return /[^s]ic$/.test(v) ? v + 'k' : twice(v) ? v + v.charAt(v.length - 1) : v }
   function s(v) {
@@ -647,10 +647,11 @@ details.key li{margin:0 0 4px;break-inside:avoid;font-weight:700;overflow-wrap:a
   function pp(v) { var i = irr(v); return i ? i[1] : reg(v) }
   function known(v) { return has(KNOWN, v) || !!irr(v) || v === 'be' || v === 'have' || v === 'do' }
   function base(w) {
-    if (known(w)) return w; if (has(BACK, w)) return BACK[w]
-    var l = [], m; if ((m = /^(.+)ies$/.exec(w)) || (m = /^(.+)ied$/.exec(w))) l.push(m[1] + 'y'); if ((m = /^(.+)ying$/.exec(w))) l.push(m[1] + 'ie')
+    if (w === 'saw') return 'see'; if (w === 'found') return 'find'; if (known(w)) return w; if (has(BACK, w)) return BACK[w]
+    var l = [], m = /^(re|un|over|under|mis|out|fore|with|up)(.{2,})$/.exec(w); if (m && has(BACK, m[2]) && !/^(be|have)$/.test(BACK[m[2]]) && !/^(resent|relent)$/.test(w)) return m[1] + BACK[m[2]]
+    m = null; if ((m = /^(.+)ies$/.exec(w)) || (m = /^(.+)ied$/.exec(w))) l.push(m[1] + 'y'); if ((m = /^(.+)ying$/.exec(w))) l.push(m[1] + 'ie')
     if ((m = /^(.+?)(?:ing|ed)$/.exec(w))) l.push(m[1] + 'e', m[1], m[1].replace(/(.)\1$/, '$1'), m[1].replace(/ck$/, 'c')); if ((m = /^(.+)es$/.exec(w))) l.push(m[1]); if ((m = /^(.+)s$/.exec(w))) l.push(m[1])
-    for (var i = 0; i < l.length; i++) if (l[i].length > 1 && known(l[i])) return l[i]; return w
+    for (var t = 0; t < 3; t++) for (var i = 0; i < l.length; i++) { var v = l[i]; if (v.length > 1 && known(v) && (t || has(KNOWN, v) || has(IRR, v)) && (t > 1 || s(v) === w || ing(v) === w || reg(v) === w)) return v } return w
   }
   function read(text) {
     var t = text.replace(/[^A-Za-z' -]/g, ' ').replace(/\s+/g, ' ').trim().replace(/^(to|i|you|he|she|it|we|they) (?=\S)/i, ''), i = t.indexOf(' '), w = (i < 0 ? t : t.slice(0, i)).toLowerCase(), rest = i < 0 ? '' : t.slice(i + 1), v = base(w)

@@ -589,7 +589,7 @@ details.key li{margin:0 0 4px;break-inside:avoid;font-weight:700;overflow-wrap:a
 </section>
 <section>
 <h2>다른 무료 페이지</h2>
-<ul class="links"><li><a href="/english/synonyms-antonyms/">영어 유의어와 반의어 156개 (PDF)</a></li><li><a href="/english/conditionals/">영어 가정법과 조건문 (PDF)</a></li><li><a href="/english/parts-of-speech/">영어 8품사 한눈에 보기 (PDF)</a></li><li><a href="/english/comparatives/">비교급과 최상급 만들기 (PDF)</a></li><li><a href="/english/prepositions/">전치사 in, on, at (PDF)</a></li><li><a href="/english/linking-words/">접속사와 연결어 50개 (PDF)</a></li><li><a href="/english/passive-voice/">수동태 만들기와 연습 문제 (PDF)</a></li><li><a href="/english/relative-pronouns/">관계대명사로 두 문장 잇기 (PDF)</a></li><li><a href="/test-maker/">영어 단어 시험지 만들기 (PDF)</a></li><li><a href="/korean-keyboard/han-yeong/">한영타 변환기 (영타를 한글로)</a></li><li><a href="/korean-romanization/romaja/">로마자 변환기 (로마자 표기법)</a></li><li><a href="/english/">영어로 뭐라고 해요? (표현 모음)</a></li><li><a href="/english/pronunciation-symbols/">영어 발음 기호 표 (PDF)</a></li><li><a href="/english/irregular-verbs/">영어 불규칙 동사표 200개 (PDF)</a></li><li><a href="/english/short-phrases/">짧은 영어 문구 154개</a></li><li><a href="/special-characters/">특수문자 모음 (복사)</a></li><li><a href="/english/alphabet/">알파벳 순서와 쓰기 (PDF)</a></li><li><a href="/english/cursive/">영어 필기체 쓰기 (PDF)</a></li><li><a href="/name/english/">이름 영문 변환기</a></li><li><a href="/name/english-names/">영어 이름 추천 210개</a></li><li><a href="/words/english/">기초 영단어 1,764개 (PDF)</a></li><li><a href="/challenge/">14일 영어 단어 챌린지</a></li><li><a href="/anki/english/">Anki 영단어 덱 (음성 포함)</a></li></ul>
+<ul class="links"><li><a href="/english/synonyms-antonyms/">영어 유의어와 반의어 156개 (PDF)</a></li><li><a href="/english/conditionals/">영어 가정법과 조건문 (PDF)</a></li><li><a href="/english/parts-of-speech/">영어 8품사 한눈에 보기 (PDF)</a></li><li><a href="/english/comparatives/">비교급과 최상급 만들기 (PDF)</a></li><li><a href="/english/prepositions/">전치사 in, on, at (PDF)</a></li><li><a href="/english/linking-words/">접속사와 연결어 50개 (PDF)</a></li><li><a href="/english/passive-voice/">수동태 만들기와 연습 문제 (PDF)</a></li><li><a href="/english/relative-pronouns/">관계대명사로 두 문장 잇기 (PDF)</a></li><li><a href="/english/subject-verb-agreement/">주어와 동사 수일치 (PDF)</a></li><li><a href="/test-maker/">영어 단어 시험지 만들기 (PDF)</a></li><li><a href="/korean-keyboard/han-yeong/">한영타 변환기 (영타를 한글로)</a></li><li><a href="/korean-romanization/romaja/">로마자 변환기 (로마자 표기법)</a></li><li><a href="/english/">영어로 뭐라고 해요? (표현 모음)</a></li><li><a href="/english/pronunciation-symbols/">영어 발음 기호 표 (PDF)</a></li><li><a href="/english/irregular-verbs/">영어 불규칙 동사표 200개 (PDF)</a></li><li><a href="/english/short-phrases/">짧은 영어 문구 154개</a></li><li><a href="/special-characters/">특수문자 모음 (복사)</a></li><li><a href="/english/alphabet/">알파벳 순서와 쓰기 (PDF)</a></li><li><a href="/english/cursive/">영어 필기체 쓰기 (PDF)</a></li><li><a href="/name/english/">이름 영문 변환기</a></li><li><a href="/name/english-names/">영어 이름 추천 210개</a></li><li><a href="/words/english/">기초 영단어 1,764개 (PDF)</a></li><li><a href="/challenge/">14일 영어 단어 챌린지</a></li><li><a href="/anki/english/">Anki 영단어 덱 (음성 포함)</a></li></ul>
 </section>
 </main>
 <footer>
@@ -714,7 +714,7 @@ details.key li{margin:0 0 4px;break-inside:avoid;font-weight:700;overflow-wrap:a
   var STATIVE = ' be know like love hate want need believe understand belong own seem mean prefer contain consist cost deserve exist matter possess recognize resemble suppose agree disagree dislike doubt envy fear remember forget realize wish adore include involve lack owe sound '
   function has(o, k) { return Object.prototype.hasOwnProperty.call(o, k) }
   for (var b in IRR) if (has(IRR, b)) IRR[b].split(' ').forEach(function (f) { if (!has(BACK, f) && !has(IRR, f)) BACK[f] = b })
-  function irr(v) { if (has(IRR, v)) return IRR[v].split(' '); var m = /^(re|un|over|under|mis|out|fore|with|up)(.{2,})$/.exec(v); return m && v !== 'relay' && has(IRR, m[2]) ? IRR[m[2]].split(' ').map(function (f) { return m[1] + f }) : null }
+  function irr(v) { if (has(IRR, v)) return IRR[v].split(' '); var m = /^(re|un|over|under|mis|out|fore|with|up)(.{2,})$/.exec(v); return m && !/^(relay|missing|resting|reswing)$/.test(v) && has(IRR, m[2]) ? IRR[m[2]].split(' ').map(function (f) { return m[1] + f }) : null }
   function twice(v) { return D.indexOf(' ' + v + ' ') > -1 || /^(?:[^aeiou]|qu)*[aeiou][^aeiouwxy]$/.test(v) }
   function stem(v) { return /[^s]ic$/.test(v) ? v + 'k' : twice(v) ? v + v.charAt(v.length - 1) : v }
   function s(v) {
@@ -728,10 +728,11 @@ details.key li{margin:0 0 4px;break-inside:avoid;font-weight:700;overflow-wrap:a
   function pp(v) { var i = irr(v); return i ? i[1] : reg(v) }
   function known(v) { return has(KNOWN, v) || !!irr(v) || v === 'be' || v === 'have' || v === 'do' }
   function base(w) {
-    if (known(w)) return w; if (has(BACK, w)) return BACK[w]
-    var l = [], m; if ((m = /^(.+)ies$/.exec(w)) || (m = /^(.+)ied$/.exec(w))) l.push(m[1] + 'y'); if ((m = /^(.+)ying$/.exec(w))) l.push(m[1] + 'ie')
+    if (w === 'saw') return 'see'; if (w === 'found') return 'find'; if (known(w)) return w; if (has(BACK, w)) return BACK[w]
+    var l = [], m = /^(re|un|over|under|mis|out|fore|with|up)(.{2,})$/.exec(w); if (m && has(BACK, m[2]) && !/^(be|have)$/.test(BACK[m[2]]) && !/^(resent|relent)$/.test(w)) return m[1] + BACK[m[2]]
+    m = null; if ((m = /^(.+)ies$/.exec(w)) || (m = /^(.+)ied$/.exec(w))) l.push(m[1] + 'y'); if ((m = /^(.+)ying$/.exec(w))) l.push(m[1] + 'ie')
     if ((m = /^(.+?)(?:ing|ed)$/.exec(w))) l.push(m[1] + 'e', m[1], m[1].replace(/(.)\1$/, '$1'), m[1].replace(/ck$/, 'c')); if ((m = /^(.+)es$/.exec(w))) l.push(m[1]); if ((m = /^(.+)s$/.exec(w))) l.push(m[1])
-    for (var i = 0; i < l.length; i++) if (l[i].length > 1 && known(l[i])) return l[i]; return w
+    for (var t = 0; t < 3; t++) for (var i = 0; i < l.length; i++) { var v = l[i]; if (v.length > 1 && known(v) && (t || has(KNOWN, v) || has(IRR, v)) && (t > 1 || s(v) === w || ing(v) === w || reg(v) === w)) return v } return w
   }
   function read(text) {
     var t = text.replace(/[^A-Za-z' -]/g, ' ').replace(/\s+/g, ' ').trim().replace(/^(to|i|you|he|she|it|we|they) (?=\S)/i, ''), i = t.indexOf(' '), w = (i < 0 ? t : t.slice(0, i)).toLowerCase(), rest = i < 0 ? '' : t.slice(i + 1), v = base(w)
