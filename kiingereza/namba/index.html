@@ -234,6 +234,7 @@ footer a{display:inline-block;padding:6px 0}
 .wt tr.on td{background:var(--leaf-soft)}
 .wt .spk{width:40px;height:40px}
 .wt .ab{white-space:nowrap;font-weight:700}
+@media(max-width:350px){.wt b{font-size:15.5px}.wt td:nth-child(2){padding-left:8px;padding-right:2px}}
 .wt.m td:first-child{width:auto;white-space:nowrap}
 .sws{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7px}
 @media (min-width:620px){.sws{grid-template-columns:repeat(3,1fr)}}
@@ -368,7 +369,7 @@ footer a{display:inline-block;padding:6px 0}
 </section>
 <section>
 <h2>Kurasa nyingine za bure</h2>
-<ul class="links"><li><a href="/word-search/kiingereza/">Mchezo: tafuta maneno ya Kiingereza</a></li><li><a href="/crossword/kiingereza/">Crossword ya Kiingereza</a></li><li><a href="/jumbled-words/kiingereza/">Panga herufi: mchezo wa Kiingereza</a></li><li><a href="/dictation/kiingereza/">Imla ya Kiingereza: sikiliza na uandike</a></li><li><a href="/spelling-words/kiingereza/">Maneno 300 yenye tahajia ngumu (jaribio)</a></li><li><a href="/unscramble/kiingereza/">Tafuta maneno kwa herufi zako</a></li><li><a href="/kiingereza/">Hii inaitwaje kwa Kiingereza?</a></li><li><a href="/kiingereza/irregular-verbs/">Irregular verbs 200 kwa Kiswahili (PDF)</a></li><li><a href="/test/kiingereza/">Kipimo cha msamiati wa Kiingereza</a></li><li><a href="/words/kiingereza/">Maneno 1,764 ya Kiingereza (PDF)</a></li><li><a href="/test-maker/kiswahili/">Tengeneza jaribio la maneno (PDF)</a></li><li><a href="/challenge/kiingereza/">Changamoto ya siku 14: Kiingereza</a></li><li><a href="/phrases/kiswahili/">Sentensi 100 za Kikorea</a></li><li><a href="/name/kiswahili/">Jina langu kwa Kikorea</a></li></ul>
+<ul class="links"><li><a href="/word-search/kiingereza/">Mchezo: tafuta maneno ya Kiingereza</a></li><li><a href="/crossword/kiingereza/">Crossword ya Kiingereza</a></li><li><a href="/jumbled-words/kiingereza/">Panga herufi: mchezo wa Kiingereza</a></li><li><a href="/hangman/kiingereza/">Hangman ya Kiingereza: kisia neno</a></li><li><a href="/dictation/kiingereza/">Imla ya Kiingereza: sikiliza na uandike</a></li><li><a href="/spelling-words/kiingereza/">Maneno 300 yenye tahajia ngumu (jaribio)</a></li><li><a href="/unscramble/kiingereza/">Tafuta maneno kwa herufi zako</a></li><li><a href="/kiingereza/">Hii inaitwaje kwa Kiingereza?</a></li><li><a href="/kiingereza/irregular-verbs/">Irregular verbs 200 kwa Kiswahili (PDF)</a></li><li><a href="/test/kiingereza/">Kipimo cha msamiati wa Kiingereza</a></li><li><a href="/words/kiingereza/">Maneno 1,764 ya Kiingereza (PDF)</a></li><li><a href="/test-maker/kiswahili/">Tengeneza jaribio la maneno (PDF)</a></li><li><a href="/challenge/kiingereza/">Changamoto ya siku 14: Kiingereza</a></li><li><a href="/phrases/kiswahili/">Sentensi 100 za Kikorea</a></li><li><a href="/name/kiswahili/">Jina langu kwa Kikorea</a></li></ul>
 </section>
 </main>
 <footer>
@@ -428,7 +429,7 @@ footer a{display:inline-block;padding:6px 0}
 })({"page":"kz-namba","url":"https://wordgardenapp.com/kiingereza/namba/?c=share","copied":"Kiungo kimenakiliwa","copiedText":"Imenakiliwa","stop":""})</script>
 <script>(function englishVoice(t) {
   var W = window.WG, make = W.make, synth = window.speechSynthesis, voice = null, root = document.documentElement
-  function find() { if (voice || !synth) return; var l = [], best = 0; try { l = synth.getVoices() || [] } catch (x) {} for (var i = 0; i < l.length; i++) { var s = /^en[-_]us/i.test(l[i].lang) ? 3 : /^en[-_]gb/i.test(l[i].lang) ? 2 : /^en/i.test(l[i].lang) ? 1 : 0; if (s > best) { best = s; voice = l[i] } } if (voice) root.classList.add('envoice') }
+  function find() { if (voice || !synth) return; var l = [], best = 0; try { l = synth.getVoices() || [] } catch (x) {} for (var i = 0; i < l.length; i++) { var s = /^en[-_]us/i.test(l[i].lang) ? 3 : /^en[-_]gb/i.test(l[i].lang) ? 2 : /^en/i.test(l[i].lang) ? 1 : 0; if (s && l[i].localService) s += 3; if (s > best) { best = s; voice = l[i] } } if (voice) root.classList.add('envoice') }
   if (synth && window.SpeechSynthesisUtterance) { find(); if (synth.addEventListener) synth.addEventListener('voiceschanged', find); else synth.onvoiceschanged = find; setTimeout(find, 400); setTimeout(find, 2000) }
   document.addEventListener('click', function (e) { var b = W.up(e.target, 'data-en'); if (!b || !voice) return; try { W.stop(); synth.cancel(); var u = new window.SpeechSynthesisUtterance(b.getAttribute('data-en')); u.voice = voice; u.lang = voice.lang.replace('_', '-'); u.rate = 0.9; synth.speak(u) } catch (x) {} })
   W.line = function (box, o) {
