@@ -921,6 +921,7 @@
     ["12 verb tenses at conditionals","Mag-type ng verb para makita ang 12 tenses. May Tagalog, audio, 150 exercises at PDF na may sagot.","Aralin ang tenses","/tagalog-english/tenses/"],
     ["Active to passive voice converter","I-type ang active sentence para makita ang passive at ang tatlong hakbang. May Tagalog, 80 exercises at PDF na may sagot.","Subukan ang converter","/tagalog-english/passive-voice/"],
     ["Prepositions at comparatives","In, on o at? Mag-type ng oras o lugar para malaman agad. May 26 larawan, 120 exercises at PDF na may sagot.","Aralin ang prepositions","/tagalog-english/prepositions/"],
+    ["Ano sa English?","Sayang, kilig, diskarte, ampalaya, bayaw: i-type ang salitang Tagalog at pakinggan ang English nito.","Maghanap ng salita","/in-english/"],
     ["200 irregular verbs","go, went, gone: may kahulugan sa Tagalog, audio, quiz at PDF na may test.","Tingnan ang verbs","/tagalog-english/irregular-verbs/"],
     ["100 English idioms","break the ice, hit the books: may kahulugan sa Tagalog, halimbawa, quiz at PDF worksheet.","Tingnan ang idioms","/tagalog-english/idioms/"],
     ["Figures of speech","Simile, metaphor, irony at 17 pa: may Tagalog, 60 halimbawa at quiz.","Aralin ang mga ito","/tagalog-english/figures-of-speech/"],
