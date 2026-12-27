@@ -709,7 +709,7 @@ footer a{display:inline-block;padding:6px 0}
 </section>
 <section>
 <h2>More free pages</h2>
-<ul class="links"><li><a href="/dictation/">Spelling at dictation: listen and write</a></li><li><a href="/jumbled-words/">Jumbled words (word scramble)</a></li><li><a href="/hangman/">Flower hangman (word guessing game)</a></li><li><a href="/unscramble/">Unscramble letters (anagram solver)</a></li><li><a href="/crossword/">Crossword puzzles for English learners</a></li><li><a href="/word-search/">Word search puzzles</a></li><li><a href="/test-maker/english/">Vocabulary quiz maker (PDF)</a></li><li><a href="/cursive/">Cursive worksheets with your own words</a></li><li><a href="/alphabet/">Name tracing worksheets</a></li><li><a href="/hangul/">The Korean alphabet</a></li><li><a href="/in-korean/">How do you say it in Korean?</a></li></ul>
+<ul class="links"><li><a href="/dictation/">Spelling at dictation: listen and write</a></li><li><a href="/jumbled-words/">Jumbled words (word scramble)</a></li><li><a href="/hangman/">Flower hangman (word guessing game)</a></li><li><a href="/unscramble/">Unscramble letters (anagram solver)</a></li><li><a href="/crossword/">Crossword puzzles for English learners</a></li><li><a href="/games/">Five word games, new every day</a></li><li><a href="/word-search/">Word search puzzles</a></li><li><a href="/test-maker/english/">Vocabulary quiz maker (PDF)</a></li><li><a href="/cursive/">Cursive worksheets with your own words</a></li><li><a href="/alphabet/">Name tracing worksheets</a></li><li><a href="/hangul/">The Korean alphabet</a></li><li><a href="/in-korean/">How do you say it in Korean?</a></li></ul>
 </section>
 </main>
 <footer>
@@ -935,6 +935,11 @@ footer a{display:inline-block;padding:6px 0}
   K.store = store; K.mmss = mmss
   K.clock = { start: function () { if (run) return; run = true; timer = setInterval(function () { if (document.hidden) return; clock++; show() }, 1000) }, stop: function () { run = false; clearInterval(timer) }, reset: function () { K.clock.stop(); clock = 0; show() }, now: function () { return clock } }
   K.streak = function (day) { var k = t.key, o = store(k) || { last: 0, run: 0 }; if (o.last !== day) { o.run = o.last === day - 1 ? o.run + 1 : 1; o.last = day; store(k, o) } return o.run }
+  K.log = function (day) {
+    var o = store('log') || {}, a = (o[day] || '').split(' ').filter(Boolean), g = $('gall'), k, n = 0, i; if (a.indexOf(t.key) < 0) a.push(t.key); o[day] = a.join(' '); for (k in o) if (+k < window.WGG.today() - 60) delete o[k]; store('log', o)
+    if (!g || !t.hub) return; for (i = 0; i < a.length; i++) if (a[i].slice(3) === t.key.slice(3)) n++; g.firstChild.firstChild.textContent = t.all5.replace('{n}', n); g.firstChild.href = t.hub + '?c=' + t.key.slice(0, 2) + (day === window.WGG.today() ? '' : '#d=' + day); g.hidden = false
+  }
+  K.log.off = function () { var g = $('gall'); if (g) g.hidden = true }
   function find() { var l = []; try { l = window.speechSynthesis.getVoices() || [] } catch (x) {} for (var i = 0; i < l.length; i++) if (/^en([-_]|$)/i.test(l[i].lang) && (!eng || /en[-_]US/i.test(l[i].lang))) eng = l[i] }
   if (!D.ko && window.speechSynthesis) { find(); setTimeout(find, 900) }
   K.say = function (w, el, always) {
