@@ -572,7 +572,7 @@ html:not(.voice) .vo{display:none}
 <h3>내가 쓴 글도 배경화면으로 만들 수 있어요?</h3><p>네. ‘내 글로 카드와 배경화면 만들기’에서 글을 쓰고, 크기를 ‘휴대폰 배경화면’으로 바꾸면 돼요. 쓴 글은 저장하지 않고, 저희 쪽으로 보내지도 않아요.</p>
 <h3>배경화면은 어떻게 바꿔요?</h3><p>배경화면 그림을 휴대폰에 저장한 뒤 사진첩에서 열고, 공유 단추나 더보기 메뉴에서 ‘배경화면으로 사용’이나 ‘배경화면으로 설정’을 고르세요. 이름은 휴대폰마다 조금 달라요.</p>
 <h3>무료인가요?</h3><p>네. 저장, 보내기, 글 바꾸기가 모두 무료예요. 회원 가입도 필요 없어요.</p></section>
-<section id="others"><h2>다른 카드도 있어요</h2><ul class="more-cards"><li><a href="/cards/saehae/"><img src="/cards/bg/t/bok.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>새해 인사말과 새해 카드</span></a></li><li><a href="/cards/saengil/"><img src="/cards/bg/t/cake.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>생일 축하 문구와 생일 카드</span></a></li><li><a href="/cards/achim/"><img src="/cards/bg/t/coffee.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>요일별 아침 인사 이미지와 인사말</span></a></li><li><a href="/cards/jeonyeok/"><img src="/cards/bg/t/moon.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>저녁 인사말과 잘 자요 카드</span></a></li></ul></section>
+<section id="others"><h2>다른 카드도 있어요</h2><ul class="more-cards"><li><a href="/cards/saehae/"><img src="/cards/bg/t/bok.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>새해 인사말과 새해 카드</span></a></li><li><a href="/cards/saengil/"><img src="/cards/bg/t/cake.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>생일 축하 문구와 생일 카드</span></a></li><li><a href="/cards/achim/"><img src="/cards/bg/t/coffee.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>요일별 아침 인사 이미지와 인사말</span></a></li><li><a href="/cards/jeonyeok/"><img src="/cards/bg/t/moon.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>저녁 인사말과 잘 자요 카드</span></a></li><li><a href="/cards/sarang/"><img src="/cards/bg/t/cats.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>사랑 글귀와 고백 카드</span></a></li><li><a href="/cards/ginyeomil/"><img src="/cards/bg/t/age.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>기념일 계산기와 축하 카드</span></a></li></ul></section>
 <p class="actions" style="margin-top:22px"><button class="btn alt" type="button" id="share" hidden>이 페이지 공유</button></p>
 <p class="said" id="said" role="status"></p>
 <section class="cta">
@@ -847,7 +847,8 @@ html:not(.voice) .vo{display:none}
   function grow() { big.rows = Math.min(6, Math.max(2, big.value.split('\n').length, Math.ceil(big.value.length / 22))) }
   function load(k, a, b, n) { first(); if (n && num) num.value = n; choose(k); big.value = a; small.value = b || ''; grow(); draw() }
   function wordLine() { var s = day.line.replace('{w}', function () { return word.w }).replace('{m}', function () { return word.m }); if (s.length > 52) s = word.w + ' = ' + word.m; return s.length > 60 ? word.w : s }
-  function key() { var i, x; for (i = 0; i < pick.options.length; i++) { x = pick.options[i].value; if (x !== 'x' && late((x.charAt(0) === 'c' ? D.c[x.slice(1)][1] : D.q[x.slice(1)])) === big.value) { pick.value = x; return } } pick.value = 'x' }
+  function bare(s) { return s.replace(/\s+/g, ' ').replace(/[.!]$/, '') }
+  function key() { var i, x, b = bare(big.value); for (i = 0; i < pick.options.length; i++) { x = pick.options[i].value; if (x !== 'x' && bare(late(x.charAt(0) === 'c' ? D.c[x.slice(1)][1] : D.q[x.slice(1)])) === b) { pick.value = x; return } } pick.value = 'x' }
   all('.mks button', box).forEach(function (b) { b.addEventListener('click', function () { choose(b.getAttribute('data-s')); later() }) })
   sizes.forEach(function (b) { b.addEventListener('click', function () { size(b.getAttribute('data-z') === '1'); later() }) })
   pick.addEventListener('change', function () { var v = pick.value, k = v.slice(1); if (v === 'x') { big.value = ''; small.value = ''; big.focus() } else if (v.charAt(0) === 'c') { big.value = late(D.c[k][1]); small.value = late(D.c[k][2] || '') } else { big.value = late(D.q[k]); small.value = '' } grow(); later() })
@@ -855,7 +856,8 @@ html:not(.voice) .vo{display:none}
   ;[small, to, from].concat(num || []).forEach(function (e) { e.addEventListener('input', later) })
   if (up) up.addEventListener('change', later)
   doc.addEventListener('click', function (e) {
-    var c = W.up(e.target, 'data-mk'), x = W.up(e.target, 'data-tx'), o = word && W.up(e.target, 'data-word') && D.c[todays]
+    var c = W.up(e.target, 'data-mk'), x = W.up(e.target, 'data-tx'), o = word && W.up(e.target, 'data-word') && D.c[todays], j = W.up(e.target, 'data-put')
+    if (j) { j = JSON.parse(j.getAttribute('data-put')); size(0); load(j[0], j[1], j[2], j[3]); key() }
     if (o) { load(o[0], late(o[1]), wordLine(), o[3]); key() }
     if (c) { var d = D.c[c.getAttribute('data-mk')]; size(c.getAttribute('data-tall')); load(d[0], late(d[1]), late(d[2] || ''), d[3]); key() }
     if (x) {
