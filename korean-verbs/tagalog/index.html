@@ -1060,7 +1060,7 @@ const blocks = (word) => [...word].filter(isSyl).map((c) => { const x = open(c);
 
 return { rr: rr, said: said, blocks: blocks } })(),function findRows(rows, typed) {
   var q = typed.toLowerCase().replace(/[’‘]/g, "'").replace(/[?.!,"“”]/g, ' ').replace(/\s+/g, ' ').trim()
-  q = q.replace(/^(how (do|to|can|would) ((you|i|we|u) )?(say|write|spell) |what('s| is) |the word for |say )/, '').replace(/ (in|into|to) (korean|hangul|hangeul|korea)$/, '').replace(/^(the|a|an|to|my) (?=.{2})/, '').trim()
+  q = q.replace(/^(how (do|to|can|would) ((you|i|we|u) )?(say|write|spell) |what('s| is) |the word for |say )/, '').replace(/ (in|into|to) (korean|hangul|hangeul|korea)$/, '').replace(/^(the|a|an|to|my) (?=.{2})/, '').replace(/\b(ok|okey)\b/g, 'okay').trim()
   if (!q) return []
   var got = score(q)
   if (got.length || q.indexOf(' ') < 0) return give(got)
@@ -1077,12 +1077,13 @@ return { rr: rr, said: said, blocks: blocks } })(),function findRows(rows, typed
   function score(q) {
     var im = q.replace(/^(i am|i'm|im) /, "i'm "), hits = [], flat = q.replace(/[ -]/g, '')
     rows.forEach(function (r, i) {
-      if (!r.c) { var e = r[0].toLowerCase().replace(/[’‘]/g, "'").replace(/[“”]/g, ''), l = e + (r[5] ? ', ' + r[5] : ''); r.c = [e.replace(/[?.!,]/g, ' ').replace(/\s+/g, ' ').trim(), l, l.replace(/\(.*?\)/g, '').split(/, | or /).map(function (x) { return x.trim() }), ' ' + l.replace(/[(),]/g, ' '), r[2].replace(/[ -]/g, '')] }
+      if (!r.c) { var e = r[0].toLowerCase().replace(/[’‘]/g, "'").replace(/[“”]/g, ''), l = e + (r[5] ? ', ' + r[5] : ''); r.c = [e.replace(/[?.!,]/g, ' ').replace(/\s+/g, ' ').trim(), l, l.replace(/\(.*?\)/g, '').split(/, | or /).map(function (x) { return x.trim() }), ' ' + l.replace(/[(),?!.;:]/g, ' ') + ' ', r[2].replace(/[ -]/g, ''), r[6] === 2 ? r[5].split(', ') : r[6] ? [r[5]] : []] }
       var plain = r.c[0], all = r.c[1], parts = r.c[2], s = 9
-      if (plain === q || plain === im || r[1] === typed.trim() || (r[6] && r[5] === q)) s = 0
+      if (plain === q || plain === im || r[1] === typed.trim() || r.c[5].indexOf(q) > -1) s = 0
       else if (parts.indexOf(q) > -1 || parts.indexOf(im) > -1 || parts.indexOf('the ' + q) > -1) s = 1
       else if (parts.some(function (x) { return x === "i'm " + q || x === 'it is ' + q || x === "it's " + q || x === 'to ' + q })) s = 2
-      else if (r.c[3].indexOf(' ' + q) > -1) s = 3
+      else if (r.c[3].indexOf(' ' + q + ' ') > -1) s = 3
+      else if (r.c[3].indexOf(' ' + q) > -1) s = 3.5
       else if (r.c[4] && r.c[4] === flat) s = 2
       else if (/[가-힣]/.test(q) && r[1].indexOf(q) > -1) s = 3
       else if (flat.length > 2 && r.c[4].indexOf(flat) === 0) s = 4
@@ -1090,6 +1091,7 @@ return { rr: rr, said: said, blocks: blocks } })(),function findRows(rows, typed
       if (s < 9) hits.push([s, i, r])
     })
     hits.sort(function (a, b) { return a[0] - b[0] || a[1] - b[1] })
+    if (hits.length && hits[0][0] < 3 && hits[0][2].c[4] !== flat) hits = hits.filter(function (x) { return x[0] < (q.length < 4 ? 3.5 : 4) })
     var seen = {}, inKo = /[가-힣]/.test(q); hits = hits.filter(function (x) { var k = x[2][1].replace(/[?.! ]/g, '') + (inKo || x[2][2].replace(/[ -]/g, '') === flat ? '|' + x[2][0].split(/[,(]/)[0] : ''); if (seen[k]) return false; seen[k] = 1; return true }); return hits
   }
 },KVD,KVT);(function kverbQuiz(K, D, t) {
