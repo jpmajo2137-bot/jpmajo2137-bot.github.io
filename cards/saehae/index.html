@@ -250,6 +250,9 @@ html:not(.mkr) .mk{display:none!important}
 .mkf select{-webkit-appearance:none;appearance:none;padding-right:34px;text-overflow:ellipsis;background:var(--bg) linear-gradient(45deg,transparent 50%,var(--muted) 50%) calc(100% - 20px) 50%/7px 7px no-repeat;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(-45deg,transparent 50%,var(--muted) 50%);background-position:calc(100% - 20px) 50%,calc(100% - 13px) 50%;background-size:7px 7px}
 .mkf :focus{border-color:var(--leaf);outline:none}
 .mkn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+.mkf .mku{display:flex;align-items:center;gap:10px;min-height:44px;margin:6px 0 0;font-weight:400;cursor:pointer}
+.mkf .mku input{flex:none;display:inline-block;width:22px;min-width:22px;height:22px;min-height:0;margin:0;padding:0;accent-color:var(--leaf)}
+.mkf .mka input{max-width:130px}
 .mkf .meta{margin:10px 0 12px}
 .mkf .actions{margin:0 0 10px}
 .mkf .actions .btn{flex:1 1 140px}
@@ -270,6 +273,10 @@ html:not(.mkr) .mk{display:none!important}
 html:not(.voice) .vo{display:none}
 #texts h3{margin:24px 0 8px;font-size:18px;scroll-margin-top:10px}
 .dyt td:first-child{white-space:nowrap}
+.dyt small{color:var(--muted)}
+.more-cards{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.more-cards a{display:flex;align-items:center;gap:14px;padding:8px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font-weight:600;line-height:1.35;text-decoration:none}
+.more-cards img{flex:none;width:64px;height:80px;border-radius:10px}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -308,6 +315,7 @@ html:not(.voice) .vo{display:none}
 <div class="mkb"><h3>그림 고르기</h3><div class="mks" role="group" aria-label="그림 고르기"><button type="button" data-s="bok" aria-pressed="false" aria-label="복주머니" title="복주머니"><img src="/cards/bg/t/bok.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="sunrise" aria-pressed="false" aria-label="해돋이" title="해돋이"><img src="/cards/bg/t/sunrise.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="magpie" aria-pressed="false" aria-label="까치" title="까치"><img src="/cards/bg/t/magpie.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="year" aria-pressed="false" aria-label="숫자 풍선" title="숫자 풍선"><img src="/cards/bg/t/year-2027.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="sheep" aria-pressed="false" aria-label="양" title="양"><img src="/cards/bg/t/sheep.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="frame" aria-pressed="false" aria-label="전통 무늬" title="전통 무늬"><img src="/cards/bg/t/frame.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="kite" aria-pressed="false" aria-label="연" title="연"><img src="/cards/bg/t/kite.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="night" aria-pressed="false" aria-label="불꽃놀이" title="불꽃놀이"><img src="/cards/bg/t/night.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="soup" aria-pressed="false" aria-label="떡국" title="떡국"><img src="/cards/bg/t/soup.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="blossom" aria-pressed="false" aria-label="매화" title="매화"><img src="/cards/bg/t/blossom.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="lantern" aria-pressed="false" aria-label="청사초롱" title="청사초롱"><img src="/cards/bg/t/lantern.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="simple" aria-pressed="false" aria-label="단정한 카드" title="단정한 카드"><img src="/cards/bg/t/simple.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="winter" aria-pressed="false" aria-label="눈 마을" title="눈 마을"><img src="/cards/bg/t/winter.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="clock" aria-pressed="false" aria-label="자정 시계" title="자정 시계"><img src="/cards/bg/t/clock.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="balloon" aria-pressed="false" aria-label="풍선" title="풍선"><img src="/cards/bg/t/balloon.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="flowers" aria-pressed="false" aria-label="꽃밭" title="꽃밭"><img src="/cards/bg/t/flowers.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="party" aria-pressed="false" aria-label="선물" title="선물"><img src="/cards/bg/t/party.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="town" aria-pressed="false" aria-label="도시 불꽃놀이" title="도시 불꽃놀이"><img src="/cards/bg/t/town.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button><button type="button" data-s="beach-dhow" aria-pressed="false" aria-label="바다" title="바다"><img src="/cards/bg/t/beach-dhow.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"></button></div>
 <div class="mkg"><div class="mkv"><img id="cd-im" src="/cards/saehae/saehae-insa-card-bok-2027.jpg" alt="만드는 카드 미리 보기: 새해 복 많이 받으세요" width="1080" height="1350" loading="lazy" decoding="async"></div>
 <div class="mkf"><div class="mkn"><label>받는 사람<input type="text" id="cd-to" maxlength="24" autocomplete="off"></label><label>보내는 사람<input type="text" id="cd-from" maxlength="24" autocomplete="off"></label></div>
+<label class="mku"><input type="checkbox" id="cd-up"><span>받는 사람 이름을 큰 글로 쓰기</span></label>
 <label for="cd-pick">인사말</label><select id="cd-pick"><option value="c0">새해 복 많이 받으세요</option><option value="c1">건강하고 행복한 새해 보내세요</option><option value="c2">좋은 소식만 가득하길 바랍니다</option><option value="c4">포근하고 따뜻한 한 해 보내세요</option><option value="c5">謹賀 新年</option><option value="c6">바라는 일 모두 이루세요</option><option value="c7">올해도 잘 부탁드립니다</option><option value="c8">떡국 맛있게 드시고 새해 복 많이 받으세요</option><option value="c9">새해 복 많이 받아!</option><option value="c10">꽃길만 걷는 한 해 보내세요</option><option value="c11">Happy New Year!</option><option value="c12">올 한 해 고마웠습니다</option><option value="c13">올해도 네가 제일 좋아</option><option value="c14">웃을 일이 더 많은 새해</option><option value="q0">새해 복 많이 받으세요.</option><option value="q1">건강하고 행복한 새해 보내세요.</option><option value="q2">올해도 잘 부탁드립니다.</option><option value="q3">새해에는 좋은 일만 가득하길 바랍니다.</option><option value="q4">바라는 일 모두 이루는 한 해 보내세요.</option><option value="q5">웃을 일이 더 많은 새해이길 바랍니다.</option><option value="q6">새해에도 늘 건강하게 지내세요.</option><option value="q7">따뜻하고 평안한 새해 맞으세요.</option><option value="q8">하루하루가 선물 같은 한 해이길 바랄게요.</option><option value="q9">꽃길만 걷는 한 해 보내세요.</option><option value="x">직접 쓰기</option></select>
 <label for="cd-big">큰 글</label><textarea id="cd-big" rows="2" maxlength="220" spellcheck="false"></textarea>
 <label for="cd-small">작은 글</label><input type="text" id="cd-small" maxlength="60" autocomplete="off">
@@ -417,6 +425,7 @@ html:not(.voice) .vo{display:none}
 <li data-g><div class="gb" data-a="a70881dcbf"><button type="button" class="spk js-only" aria-label="듣기: Happy New Year! May this year bring you good health, peace a"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">Happy New Year! May this year bring you good health, peace and joy. Thank you for being part of my life.</span><span class="mn">새해 복 많이 받아! 올해 건강과 평안과 기쁨이 가득하길 바라. 내 곁에 있어 줘서 고마워.</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Happy New Year! May this year bring you good health, peace and joy. Thank you for being part of my life.">복사</button><a class="chip mk" href="#make" data-tx>카드로</a></p></li>
 </ul>
 <p style="margin:8px 0 0"><a class="more" href="/english/happy-new-year/">‘새해 복 많이 받으세요’ 영어로 더 보기 →</a></p></section>
+<section id="others"><h2>다른 카드도 있어요</h2><ul class="more-cards"><li><a href="/cards/saengil/"><img src="/cards/bg/t/cake.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>생일 축하 문구와 생일 카드</span></a></li></ul></section>
 <section id="days"><h2>새해는 무슨 해, 설날은 며칠?</h2>
 <div class="scroll"><table class="dyt"><thead><tr><th>연도</th><th>해 이름</th><th>띠</th><th>설날</th></tr></thead><tbody><tr><td>2027년</td><td>정미년</td><td>양</td><td>2월 7일 (일)</td></tr><tr><td>2028년</td><td>무신년</td><td>원숭이</td><td>1월 27일 (목)</td></tr><tr><td>2029년</td><td>기유년</td><td>닭</td><td>2월 13일 (화)</td></tr><tr><td>2030년</td><td>경술년</td><td>개</td><td>2월 3일 (일)</td></tr></tbody></table></div>
 <p>2027년 설날은 한국에서는 2월 7일이고, 중국과 베트남에서는 2월 6일이에요. 나라마다 시각이 달라서 하루 차이가 나요. 2028년에도 한국 설날이 하루 늦어요.</p></section>
@@ -514,6 +523,9 @@ html:not(.voice) .vo{display:none}
     all('[data-s="year"] img').forEach(function (i) { i.src = late(i.getAttribute('src')) })
     all('#cd-pick option').forEach(function (o) { o.textContent = late(o.textContent) })
   }
+  var Y = Math.max(2027, now.getFullYear() + (now.getMonth() > 9 ? 1 : 0))
+  all('[data-yr]').forEach(function (e) { e.textContent = Y })
+  all('[data-born]').forEach(function (e) { e.textContent = Y - e.getAttribute('data-born') })
   var can = false
   try { can = window.matchMedia('(pointer:coarse)').matches && !!window.File && !!n.canShare && n.canShare({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] }) } catch (x) {}
   function give(file) { return n.share({ files: [file] }) }
@@ -530,7 +542,7 @@ html:not(.voice) .vo{display:none}
   var box = $('make'), im = $('cd-im')
   if (!box || !window.Promise || !window.URL || !URL.createObjectURL || !doc.createElement('canvas').toBlob) return
   doc.documentElement.classList.add('mkr')
-  var big = $('cd-big'), small = $('cd-small'), to = $('cd-to'), from = $('cd-from'), save = $('cd-save'), send = $('cd-send'), pick = $('cd-pick'), scene = D.c[0][0], round = 0, timer = 0, used = false, canvas = null, url = null, blob = null, pictures = {}, fonts = {}
+  var big = $('cd-big'), small = $('cd-small'), to = $('cd-to'), from = $('cd-from'), save = $('cd-save'), send = $('cd-send'), pick = $('cd-pick'), num = $('cd-age'), up = $('cd-up'), scene = D.c[0][0], round = 0, timer = 0, used = false, canvas = null, url = null, blob = null, pictures = {}, fonts = {}
   var MAX = { jua: 150, mont: 128, puff: 140 }, HIGH = { jua: 1.14, mont: 1.2, puff: 1.14 }, SMALL = { jua: 60, mont: 48, puff: 52 }, FILE = { jua: 'BMJua-Regular.otf', mont: 'Montserrat-Bold.otf', puff: 'DynaPuff-SemiBold.ttf' }
   var REST = '"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic","Helvetica Neue",Roboto,Arial,sans-serif'
   function kind(text) { return /[\u1100-\u11ff\u3131-\u318e\uac00-\ud7a3]/.test(text) ? 'jua' : t.font }
@@ -588,12 +600,39 @@ html:not(.voice) .vo{display:none}
     })
     return b
   }
+  function years() { return scene === 'age' && num ? num.value.replace(/\D/g, '').slice(0, 3) : '' }
+  function candles(g, s) {
+    var k = s.length, size = k > 2 ? 236 : 290, mid = 964 - size * 0.36, top = 949 - size * 0.72, c = doc.createElement('canvas'), h, i, j
+    if (!k) return
+    function at(n) { return 540 + (n - (k - 1) / 2) * size * 0.662 }
+    function digits(q, wide, colour) {
+      q.font = font('jua', size); q.textAlign = 'center'; q.textBaseline = 'alphabetic'; q.lineJoin = 'round'; q.lineWidth = wide; q.strokeStyle = q.fillStyle = colour
+      var m = q.measureText('0'), base = mid + (m.fontBoundingBoxAscent && m.fontBoundingBoxDescent !== undefined ? (m.fontBoundingBoxAscent - m.fontBoundingBoxDescent) / 2 : size * 0.36)
+      for (j = 0; j < k; j++) { q.strokeText(s.charAt(j), at(j), base); q.fillText(s.charAt(j), at(j), base) }
+    }
+    c.width = 1080; c.height = 968; h = c.getContext('2d'); digits(h, 12, '#ffffff')
+    h.globalCompositeOperation = 'source-atop'; h.fillStyle = '#ff8fa9'; h.rotate(38 * Math.PI / 180); for (i = -1; i < 36; i++) h.fillRect(i * 44, -800, 22, 1700)
+    g.save(); g.beginPath(); g.rect(0, 0, 1080, 968); g.clip(); digits(g, 30, '#d9557a'); g.drawImage(c, 0, 0); g.restore()
+    function drop(a, b, c1, colour) { g.fillStyle = colour; g.beginPath(); g.moveTo(0, a); g.bezierCurveTo(b[0], b[1], b[2], b[3], 0, c1); g.bezierCurveTo(-b[2], b[3], -b[0], b[1], 0, a); g.fill() }
+    for (i = 0; i < k; i++) {
+      g.strokeStyle = '#5b4636'; g.lineWidth = 6; g.beginPath(); g.moveTo(at(i), top); g.lineTo(at(i), top - 18); g.stroke()
+      g.save(); g.translate(at(i), top - 22); g.scale(1.1, 1.1); g.globalAlpha = 0.32; g.fillStyle = '#ffd76a'; g.beginPath(); g.arc(0, -16, 40, 0, 7); g.fill(); g.globalAlpha = 1; drop(-50, [20, -26, 16, 6], 6, '#ff9d2e'); drop(-26, [10, -13, 8, 4], 4, '#fff2b0'); g.restore()
+    }
+  }
+  function main() { return big.value.trim() || (up && up.checked ? to.value : '') }
   function paint(bg) {
     canvas = canvas || doc.createElement('canvas'); canvas.width = 1080; canvas.height = 1350
-    var g = canvas.getContext('2d'), s = D.s[scene], words = big.value.replace(/\r/g, '').replace(/[ \t]+$/gm, '').trim(), line = small.value.trim(), f = kind(words), fs = kind(line), size = SMALL[fs], room = s[4] - s[3]
-    g.drawImage(bg, 0, 0, 1080, 1350); g.textBaseline = 'alphabetic'
+    var g = canvas.getContext('2d'), s = D.s[scene], words = big.value.replace(/\r/g, '').replace(/[ \t]+$/gm, '').trim(), line = small.value.trim(), a = to.value.trim(), b = from.value.trim(), f = kind(main()), fs = kind(line), size = SMALL[fs], room = s[4] - s[3], flat = ''
+    if (a && up && up.checked) {
+      if (!words) words = a
+      else if (words.toLowerCase().indexOf(a.toLowerCase().replace(/[\s,.!~]+$/, ''))) { a += (/[,.!?~:\u2026]$/.test(a) ? '' : ',') + '\n'; if (/\n/.test(words)) flat = a + words.replace(/\s*\n\s*/g, ' '); words = a + words }
+      a = ''
+    }
+    g.drawImage(bg, 0, 0, 1080, 1350); candles(g, years()); g.textBaseline = 'alphabetic'
     if (line) { g.font = font(fs, size); while (g.measureText(line).width > 940 && size > 24) { size -= 1; g.font = font(fs, size) } }
-    var under = line ? size * 1.24 + (words ? 24 : 0) : 0, r = words ? fit(g, words, f, room - under) : { size: 0, lines: [], high: 0 }, high = r.lines.length * r.size * r.high, at = s[3] + (s[5] ? Math.max(0, (room - high - under) / 2) : 0)
+    var under = line ? size * 1.24 + (words ? 24 : 0) : 0, r = words ? fit(g, words, f, room - under) : { size: 0, lines: [], high: 0 }, r2 = flat && fit(g, flat, f, room - under), high, at
+    if (r2 && r2.size > r.size) r = r2
+    high = r.lines.length * r.size * r.high; at = s[3] + (s[5] ? Math.max(0, (room - high - under) / 2) : 0)
     function put(text, size, mid) {
       var m = g.measureText(text), up = m.fontBoundingBoxAscent && m.fontBoundingBoxDescent !== undefined ? (m.fontBoundingBoxAscent - m.fontBoundingBoxDescent) / 2 : size * 0.36
       if (s[2]) { g.shadowColor = s[2]; g.shadowBlur = 26; g.shadowOffsetY = 4; g.fillText(text, 540, mid + up); g.shadowBlur = 3; g.shadowOffsetY = 1 }
@@ -601,39 +640,40 @@ html:not(.voice) .vo{display:none}
     }
     g.textAlign = 'center'; g.fillStyle = s[0]; g.font = font(f, r.size || 10); r.lines.forEach(function (x, i) { put(x, r.size, at + (i + 0.5) * r.size * r.high) })
     if (line) { g.fillStyle = s[1]; g.font = font(fs, size); put(line, size, at + high + (words ? 24 : 0) + size * 0.62) }
-    var a = to.value.trim(), b = from.value.trim(), right = s[8] === 'right', names, px = 46, wide = right ? 440 : 920
+    var right = s[8] === 'right', names, px = 46, wide = right ? 440 : 920
     a = a && t.a.replace('{n}', a); b = b && t.b.replace('{n}', b); names = right ? [a, b].filter(Boolean) : [[a, b].filter(Boolean).join(' \u00b7 ')].filter(Boolean)
     function pen() { g.font = '700 ' + px + 'px -apple-system,BlinkMacSystemFont,' + REST }
     pen(); while (px > 22 && names.some(function (x) { return g.measureText(x).width > wide })) { px -= 2; pen() }
     g.textAlign = s[8]; g.fillStyle = s[9]; names.forEach(function (x, i) { g.fillText(x, s[6], s[7] - (names.length - 1 - i) * px * 1.3) })
-    W.card = { size: Math.round(r.size), lines: r.lines, names: names, scene: scene, font: f, bottom: Math.round(at + high + under), end: s[4] }
+    W.card = { size: Math.round(r.size), lines: r.lines, names: names, scene: scene, font: f, bottom: Math.round(at + high + under), end: s[4], age: years() }
   }
   function draw() {
-    var mine = ++round, need = [picture(scene), letters(kind(big.value))]; if (small.value.trim()) need.push(letters(kind(small.value)))
+    var mine = ++round, need = [picture(scene), letters(kind(main()))]; if (small.value.trim()) need.push(letters(kind(small.value))); if (years()) need.push(letters('jua'))
     box.setAttribute('data-wait', '1')
     Promise.all(need).then(function (x) {
       if (mine !== round) return
       paint(x[0])
       canvas.toBlob(function (b) {
         if (!b || mine !== round) return
-        var old = url; blob = b; url = URL.createObjectURL(b); im.src = url; im.alt = t.preview + ': ' + big.value.replace(/\s+/g, ' ').trim(); save.href = url; save.setAttribute('download', t.file + '.jpg'); if (old) setTimeout(function () { URL.revokeObjectURL(old) }, 4000)
+        var old = url; blob = b; url = URL.createObjectURL(b); im.src = url; im.alt = t.preview + ': ' + big.value.replace(/\s+/g, ' ').trim() + (years() ? ', ' + years() : ''); save.href = url; save.setAttribute('download', t.file + '.jpg'); if (old) setTimeout(function () { URL.revokeObjectURL(old) }, 4000)
         box.removeAttribute('data-wait'); box.setAttribute('data-done', mine)
       }, 'image/jpeg', 0.92)
     }, function () { box.removeAttribute('data-wait') })
   }
   function first() { if (!used) { used = true; W.ev('start') } }
   function later() { first(); clearTimeout(timer); timer = setTimeout(draw, 250) }
-  function choose(k) { scene = k; all('.mks button', box).forEach(function (b) { var on = b.getAttribute('data-s') === k; b.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) { var r = b.parentNode, x = b.offsetLeft - r.offsetLeft - (r.clientWidth - b.offsetWidth) / 2; try { r.scrollTo({ left: x, behavior: 'smooth' }) } catch (z) { r.scrollLeft = x } } }) }
+  function choose(k) { scene = k; if (num) num.parentNode.hidden = k !== 'age'; all('.mks button', box).forEach(function (b) { var on = b.getAttribute('data-s') === k; b.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) { var r = b.parentNode, x = b.offsetLeft - r.offsetLeft - (r.clientWidth - b.offsetWidth) / 2; try { r.scrollTo({ left: x, behavior: 'smooth' }) } catch (z) { r.scrollLeft = x } } }) }
   function grow() { big.rows = Math.min(6, Math.max(2, big.value.split('\n').length, Math.ceil(big.value.length / 22))) }
-  function load(k, a, b) { first(); choose(k); big.value = a; small.value = b || ''; grow(); draw() }
+  function load(k, a, b, n) { first(); if (n && num) num.value = n; choose(k); big.value = a; small.value = b || ''; grow(); draw() }
   function key() { var i, x; for (i = 0; i < pick.options.length; i++) { x = pick.options[i].value; if (x !== 'x' && late((x.charAt(0) === 'c' ? D.c[x.slice(1)][1] : D.q[x.slice(1)])) === big.value) { pick.value = x; return } } pick.value = 'x' }
   all('.mks button', box).forEach(function (b) { b.addEventListener('click', function () { choose(b.getAttribute('data-s')); later() }) })
   pick.addEventListener('change', function () { var v = pick.value, k = v.slice(1); if (v === 'x') { big.value = ''; small.value = ''; big.focus() } else if (v.charAt(0) === 'c') { big.value = late(D.c[k][1]); small.value = late(D.c[k][2] || '') } else { big.value = late(D.q[k]); small.value = '' } grow(); later() })
   big.addEventListener('input', function () { grow(); key(); later() })
-  ;[small, to, from].forEach(function (e) { e.addEventListener('input', later) })
+  ;[small, to, from].concat(num || []).forEach(function (e) { e.addEventListener('input', later) })
+  if (up) up.addEventListener('change', later)
   doc.addEventListener('click', function (e) {
     var c = W.up(e.target, 'data-mk'), x = W.up(e.target, 'data-tx')
-    if (c) { var d = D.c[c.getAttribute('data-mk')]; load(d[0], late(d[1]), late(d[2] || '')); key() }
+    if (c) { var d = D.c[c.getAttribute('data-mk')]; load(d[0], late(d[1]), late(d[2] || ''), d[3]); key() }
     if (x) {
       var li = W.up(x, 'data-g'), text = li.querySelector('.gq').textContent, mean = li.getAttribute('data-m') || '', s = D.s[scene]
       load(text.length > 60 && s[4] - s[3] < 600 ? (D.s.simple ? 'simple' : scene) : scene, text, mean); key()
