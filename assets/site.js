@@ -873,7 +873,7 @@
 
   /* free-tools:start */
   var FREE = {"ko":{"eyebrow":"무료 · 가입 없음","h2":"앱 없이 바로 해 보세요","sub":"이 웹사이트에서 바로 됩니다. 결과도 바로 나와요.","cards":[["2분 영어 단어 테스트","가짜 단어가 섞여 있어요. 내가 아는 영어 단어가 몇 개쯤인지 알려 드려요.","테스트 시작","/test/"],
-    ["새해 인사말과 새해 카드","가족, 직장, 친구에게 보낼 새해 인사 문구를 골라 복사하세요. 이름을 넣은 카드도 바로 만들어 보낼 수 있고, 설날에도 쓸 수 있어요.","새해 카드 만들기","/cards/saehae/"],
+    ["카드 만들기","생일, 감사, 축하, 응원까지. 그림과 문구를 고르고 이름과 내 사진을 넣어 바로 보내세요. 가입 없이 무료예요.","카드 만들기","/cards/mandeulgi/"],
     ["14일 단어 챌린지","하루 10개씩 14일이면 140개. 빠진 날이 있어도 이어서 하면 돼요.","1일차 시작","/challenge/"],
     ["타자 연습","한글과 영어 낱말, 문장, 긴 글, 속도 재기까지. 한글 낱말을 치면 영어로 어떻게 말하는지 들려줘요. 떨어지는 낱말을 치는 꽃비 게임도 있어요.","타자 연습 시작","/typing/hangul/"],
     ["오늘의 단어 게임 5가지","단어 찾기, 십자말풀이, 섞인 글자 맞추기, 꽃잎 행맨, 받아쓰기. 게임 하나를 끝낼 때마다 꽃잎이 한 장씩 피어요. 매일 새 문제가 나와요.","오늘의 게임","/games/yeongeo/"],
@@ -896,7 +896,7 @@
     ["영어 이름 추천 210개","내 이름과 소리가 비슷한 영어 이름을 찾고, 뜻과 발음도 확인하세요.","이름 고르기","/name/english-names/"],
     ["외국인 직원과 보는 현장 한국어","366단어와 안전 포스터예요. 베트남어, 필리핀어, 영어 뜻이 있어요.","자료 보기","/eps/korea/"]],"all":"무료 페이지 모두 보기"},
    "en":{"eyebrow":"Free · no sign-up","h2":"Start here, no app needed","sub":"These free pages work right in your browser.","cards":[["2-minute Korean word test","Some of the words are fake. See how many Korean words you really know.","Start the test","/test/korean/"],
-    ["New Year cards in Korean","Copy a Korean New Year greeting with its meaning, or write a card with names and send it. Good for 1 January and for Seollal.","Make a card","/cards/new-year/"],
+    ["Make a card in Korean","Birthday, thank you, love or good luck. Choose a picture and a Korean message, add names or your own photo, and send it.","Make a card","/cards/"],
     ["14-day word challenge","10 Korean words a day for 14 days. Miss a day? Just carry on.","Start day 1","/challenge/korean/"],
     ["Typing practice","Key lessons, words, sentences, a speed test and a game with falling words. English and Korean words are read out loud, and you do not need a Korean keyboard.","Start typing","/typing/"],
     ["Daily Korean word games","Word search, crossword, word scramble, hangman and dictation in Hangul. Each game you finish opens one petal of the flower. New every day.","Today's games","/games/korean/"],
@@ -920,8 +920,8 @@
     ["Name tracing worksheets","Type a name and print a tracing sheet in grey or dotted letters, with the alphabet A to Z.","Make a sheet","/alphabet/"],
     ["Korean Anki decks with sound","140 basic words and 366 words for work, with example sentences. Free to download.","Get the decks","/anki/"]],"all":"See all free pages"},
    "fil":{"eyebrow":"Libre · walang sign-up","h2":"Subukan dito, kahit wala pang app","sub":"Gumagana agad sa browser mo ang mga pahinang ito.","cards":[["2-minutong Korean word test","May mga pekeng salitang nakahalo. Alamin kung ilang salitang Korean ang alam mo.","Simulan ang test","/test/tagalog-korean/"],
-    ["Bagong Taon greetings at card","Kopyahin ang pagbati sa Tagalog, English o Korean, o gumawa ng card na may pangalan at ipadala ito.","Gumawa ng card","/cards/bagong-taon/"],
-    ["2-minutong English word test","Alamin kung ilang salitang English ang alam mo.","Simulan ang test","/test/tagalog-english/"],
+    ["Free greeting card maker","Birthday, monthsary, thank you o congratulations. Pumili ng larawan at mensahe, lagyan ng pangalan at photo mo, tapos ipadala.","Gumawa ng card","/cards/card-maker/"],
+    ["2-minute English word test","Alamin kung ilang salitang English ang alam mo.","Simulan ang test","/test/tagalog-english/"],
     ["Typing test at practice","English, Tagalog o Korean: mga key, salita, pangungusap, speed test at laro. May tunog ang mga salita sa English at Korean.","Magsimula","/typing/tagalog-english/"],
     ["Limang word game araw-araw","Word search, crossword, jumbled words, hangman at spelling. Bawat larong matapos mo ay nagbubukas ng isang petal ng bulaklak. Bago araw-araw.","Mga laro ngayon","/games/tagalog-english/"],
     ["English word of the day","Isang salita bawat araw, may Tagalog, pangungusap at bigkas. Hanapin ang birthday word mo at i-print ang libreng word calendar.","Salita ngayong araw","/word-of-the-day/tagalog-english/"],
@@ -952,7 +952,7 @@
     ["Korean numbers 1–100","Dalawang set ng numero na may audio, at converter para sa presyo, oras at edad.","Aralin ang mga numero","/numbers/tagalog/"],
     ["Korean sa trabaho (EPS-TOPIK)","366 salita para sa trabaho, may libreng PDF. Hindi opisyal na listahan.","Tingnan ang mga salita","/eps/tagalog/"]],"all":"Tingnan ang lahat ng libreng pahina"},
    "sw":{"eyebrow":"Bure · bila kujisajili","h2":"Anza hapa, hata bila programu","sub":"Kurasa hizi zinafanya kazi moja kwa moja kwenye kivinjari chako.","cards":[["Jaribio la Kiingereza la dakika 2","Kuna maneno ya uongo ndani yake. Jua unajua maneno mangapi ya Kiingereza.","Anza jaribio","/test/kiingereza/"],
-    ["Ujumbe na kadi za Mwaka Mpya","Nakili ujumbe wa Kiswahili au Kiingereza, au tengeneza kadi yenye majina na uitume.","Tengeneza kadi","/cards/mwaka-mpya/"],
+    ["Tengeneza kadi bure","Siku ya kuzaliwa, hongera, asante au mapenzi. Chagua picha na maneno, weka jina na picha yako, kisha utume kadi.","Tengeneza kadi","/cards/tengeneza-kadi/"],
     ["Jaribio la Kikorea la dakika 2","Jua unajua maneno mangapi ya Kikorea.","Anza jaribio","/test/kikorea/"],
     ["Changamoto ya siku 14","Maneno 10 ya Kiingereza kila siku kwa siku 14.","Anza siku ya 1","/challenge/kiingereza/"],
     ["Mazoezi ya kuchapa","Kiingereza, Kiswahili au Kikorea: vitufe, maneno, sentensi, kupima kasi na mchezo. Maneno ya Kiingereza na Kikorea yana sauti.","Anza kuchapa","/typing/kiingereza/"],
@@ -974,7 +974,7 @@
     ["Mazoezi ya kuandika Kikorea","Fuatisha herufi za Kikorea kwa kidole, kagua mpangilio wa mistari na uchapishe karatasi za bure.","Andika Kikorea","/write/kiswahili/"],
     ["Nambari za Kikorea 1–100","Seti mbili za nambari zenye sauti, na kigeuzi cha bei, saa na umri.","Jifunze nambari","/numbers/kiswahili/"]],"all":"Tazama kurasa zote za bure"},
    "vi":{"eyebrow":"Miễn phí · không cần đăng ký","h2":"Thử ngay, chưa cần tải ứng dụng","sub":"Các trang này dùng được ngay trên trình duyệt.","cards":[["Kiểm tra vốn từ tiếng Hàn trong 2 phút","Có vài từ giả trộn vào. Xem bạn thật sự biết bao nhiêu từ tiếng Hàn.","Bắt đầu","/test/tieng-han/"],
-    ["Lời chúc và thiệp năm mới","Chép lời chúc năm mới, lời chúc Tết, hoặc tự làm tấm thiệp có tên người nhận rồi gửi đi.","Làm thiệp","/cards/nam-moi/"],
+    ["Tạo thiệp online miễn phí","Sinh nhật, cảm ơn, 8/3, chúc thi tốt. Chọn hình và lời chúc, ghi tên, thêm ảnh của bạn rồi gửi đi.","Làm thiệp","/cards/tao-thiep/"],
     ["Kiểm tra vốn từ tiếng Anh trong 2 phút","Xem bạn biết bao nhiêu từ tiếng Anh.","Bắt đầu","/test/tieng-anh/"],
     ["Luyện gõ 10 ngón","Tiếng Việt, tiếng Anh hoặc tiếng Hàn: từng phím, từ, câu, đo tốc độ và game gõ từ đang rơi. Từ tiếng Anh và tiếng Hàn có âm thanh.","Luyện gõ","/typing/tieng-viet/"],
     ["5 game từ vựng mỗi ngày","Tìm từ, giải ô chữ, ghép chữ, hangman và nghe viết. Xong mỗi trò, bông hoa nở thêm một cánh. Có cả tiếng Hàn và tiếng Anh.","Game hôm nay","/games/tieng-han/"],
@@ -1005,6 +1005,31 @@
     ["Tạo bài kiểm tra từ vựng","Dán từ và nghĩa, có ngay đề và đáp án để in, hoặc link để làm bài trên điện thoại.","Tạo đề","/test-maker/tieng-viet/"],
     ["Số đếm tiếng Hàn 1–100","Số Hán Hàn và số thuần Hàn có phát âm, kèm công cụ đổi giá tiền, giờ và tuổi.","Học số đếm","/numbers/so-dem-tieng-han/"],
     ["Tiếng Hàn đi làm (EPS-TOPIK)","366 từ cho công việc, có PDF miễn phí. Danh sách không chính thức.","Xem từ vựng","/eps/tieng-viet/"]],"all":"Xem tất cả trang miễn phí"}}
+  var SEASON = {"ko":[[1115,210,"새해 인사말과 연하장","가족, 직장 동료, 친구에게 보낼 새해 인사 문구를 골라 복사하세요. 이름을 넣은 카드도 바로 만들어 보낼 수 있고, 설날에도 쓸 수 있어요.","새해 카드 만들기","/cards/saehae/"],
+    [211,215,"밸런타인데이 카드와 사랑 글귀","초콜릿과 함께 보낼 말을 고르고, 두 사람의 이름을 넣어 카드로 만드세요.","사랑 카드 만들기","/cards/sarang/"],
+    [310,314,"화이트데이 카드와 사랑 글귀","사탕과 함께 보낼 말을 고르고, 두 사람의 이름을 넣어 카드로 만드세요.","사랑 카드 만들기","/cards/sarang/"],
+    [425,508,"어버이날 문구와 카네이션 카드","부모님께 드릴 짧은 문구와 편지, 용돈 봉투에 쓸 말까지. 부모님 사진을 넣은 카드도 만들 수 있어요.","어버이날 카드 만들기","/cards/eobeoinal/"],
+    [509,515,"스승의 날 감사 문구와 카드","선생님께 드릴 감사 인사와 편지를 골라 복사하거나 카드로 만드세요.","감사 카드 만들기","/cards/gamsa/"],
+    [1025,1120,"수능 응원 문구와 응원 카드","시험을 앞둔 사람에게 보낼 짧은 응원과 힘이 되는 말을 모았어요. 이름을 넣은 카드도 만들어 보세요.","응원 카드 만들기","/cards/eungwon/"]],
+   "en":[[1115,210,"New Year cards in Korean","Copy a Korean New Year greeting with its meaning, or write a card with names and send it. Good for 1 January and for Seollal.","Make a card","/cards/new-year/"],
+    [211,215,"Love cards in Korean","Short Korean love messages with their meanings, for Valentine’s Day and White Day. Add both names and send the card.","Make a card","/cards/korean-love/"],
+    [425,514,"Mother’s Day cards in Korean","Thank Mom and Dad in Korean. Every line comes with its meaning, and you can add your own photo.","Make a card","/cards/mothers-day-in-korean/"]],
+   "fil":[[1115,107,"New Year greetings at card","Kopyahin ang pagbati sa Tagalog, English o Korean, o gumawa ng card na may pangalan at ipadala ito.","Gumawa ng card","/cards/bagong-taon/"],
+    [205,214,"Valentine’s messages at card","Pumili ng maikling mensahe para sa mahal mo, ilagay ang pangalan ninyong dalawa at ipadala ang card.","Gumawa ng card","/cards/valentines-day/"],
+    [401,425,"Graduation messages at card","Pagbati para sa graduation, moving up at pagpasa sa board exam. Lagyan ng pangalan at photo ang card.","Gumawa ng card","/cards/congratulations/"],
+    [426,516,"Mother’s Day messages at card","Mga mensahe para kay Mama, kay Lola at sa asawa mo. Lagyan ng photo ninyong dalawa ang card.","Gumawa ng card","/cards/mothers-day/"],
+    [610,621,"Father’s Day messages at card","Mga maikling mensahe para kay Papa. Lagyan ng pangalan at photo ang card at ipadala agad.","Gumawa ng card","/cards/mothers-day/"],
+    [920,1006,"Teachers’ Day messages at card","Pasalamatan ang teacher mo. Pumili ng mensahe, ilagay ang pangalan at ipadala ang card.","Gumawa ng card","/cards/thank-you/"]],
+   "sw":[[1115,107,"Ujumbe na kadi za Mwaka Mpya","Nakili ujumbe wa Kiswahili au Kiingereza, au tengeneza kadi yenye majina na uitume.","Tengeneza kadi","/cards/mwaka-mpya/"],
+    [205,214,"SMS za mapenzi na kadi za Valentine","Chagua ujumbe mfupi wa mapenzi, weka majina yenu wawili kwenye kadi na uitume.","Tengeneza kadi","/cards/mapenzi/"],
+    [425,516,"Ujumbe na kadi za Siku ya Mama","Mtumie Mama ujumbe mfupi wa shukrani au kadi yenye picha yenu wawili.","Tengeneza kadi","/cards/mama/"],
+    [1010,1114,"Ujumbe wa kila la heri kwa mtihani","Mtie moyo mwanafunzi anayefanya mtihani. Chagua ujumbe, weka jina lake kwenye kadi na uitume.","Tengeneza kadi","/cards/kila-la-heri/"]],
+   "vi":[[1115,210,"Lời chúc và thiệp năm mới","Sao chép lời chúc năm mới, lời chúc Tết, hoặc tự làm tấm thiệp có tên người nhận rồi gửi đi.","Làm thiệp","/cards/nam-moi/"],
+    [211,214,"Lời chúc và thiệp Valentine","Chọn một câu ngắn cho người ấy, ghi tên hai người lên thiệp rồi gửi đi.","Làm thiệp","/cards/valentine/"],
+    [220,308,"Lời chúc và thiệp 8/3","Lời chúc cho mẹ, bà, vợ, người yêu và cô giáo. Thêm ảnh của bạn vào thiệp rồi gửi đi.","Làm thiệp","/cards/8-3/"],
+    [601,630,"Lời chúc và thiệp mùa thi","Câu chúc ngắn cho người sắp thi. Ghi tên lên thiệp rồi gửi đi trước giờ vào phòng thi.","Làm thiệp","/cards/thi-tot/"],
+    [1005,1020,"Lời chúc và thiệp 20/10","Lời chúc cho mẹ, bà, vợ, người yêu và cô giáo. Thêm ảnh của bạn vào thiệp rồi gửi đi.","Làm thiệp","/cards/8-3/"],
+    [1101,1120,"Lời cảm ơn thầy cô và thiệp 20/11","Chọn lời cảm ơn thầy cô, ghi tên lên thiệp rồi gửi đi nhân ngày 20/11.","Làm thiệp","/cards/cam-on/"]]}
   function renderFree() {
     var f = FREE[state.lang]
     if (!f || !$('free-grid')) return
@@ -1012,7 +1037,10 @@
     $('free-h2').textContent = f.h2
     $('free-sub').textContent = f.sub
     if ($('free-all-h')) $('free-all-h').textContent = f.all
-    $('free-grid').innerHTML = f.cards.map(function (c) {
+    // the card of the season stands in the second place
+    var now = new Date(), md = (now.getMonth() + 1) * 100 + now.getDate(), cards = f.cards.slice()
+    ;(SEASON[state.lang] || []).forEach(function (c) { if (c[0] <= c[1] ? md >= c[0] && md <= c[1] : md >= c[0] || md <= c[1]) cards.splice(1, 0, c.slice(2)) })
+    $('free-grid').innerHTML = cards.map(function (c) {
       return '<a class="free-card" href="' + c[3] + '?c=home"><h3>' + escapeHtml(c[0]) + '</h3><p>' + escapeHtml(c[1]) + '</p><span class="free-go">' + escapeHtml(c[2]) + '</span></a>'
     }).join('')
   }
