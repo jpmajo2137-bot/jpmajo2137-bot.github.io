@@ -264,7 +264,14 @@ main{word-break:keep-all}
 .conv>.chip{margin-top:10px}
 #dres{margin-top:10px}
 .cq .answer b{font-size:clamp(23px,6.6vw,36px)}
-.pict{margin:0}.pict img{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;border:1px solid var(--line)}.pict figcaption{margin:8px 0 12px;font-size:15px;color:var(--muted)}</style>
+.pict{margin:0}.pict img{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;border:1px solid var(--line)}.pict figcaption{margin:8px 0 12px;font-size:15px;color:var(--muted)}
+.mcards ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mcards a{display:block}
+.mcards img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.mcards p{margin:4px 0 0}
+.mcards p a{display:inline-flex}
+@media (min-width:700px){.mcards ul{grid-template-columns:repeat(3,190px)}}
+</style>
 <script>document.documentElement.className='js'</script>
 </head>
 <body>
@@ -290,6 +297,13 @@ main{word-break:keep-all}
 <tr data-a="49a5bea990"><td>Sunday<small><span lang="ko">일</span> is the sun (日)</small></td><td><b lang="ko">일요일</b></td><td class="rr">iryoil</td><td class="js-only"><button type="button" class="spk js-only" aria-label="Listen: 일요일"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
 </tbody></table>
 <p class="js-only" style="margin:10px 0 0"><button type="button" class="chip" data-slow aria-pressed="false">Slow</button></p></section>
+<section class="mcards"><h2>A Korean card for every day</h2>
+<ul>
+<li><a href="/cards/good-morning/"><img src="/cards/good-morning/korean-good-morning-card-monday.jpg" alt="Korean Monday card: 활기찬 월요일 보내세요, a steaming cup of coffee and a croissant" width="1080" height="1350" loading="lazy" decoding="async"></a></li>
+<li><a href="/cards/good-morning/"><img src="/cards/good-morning/korean-good-morning-card-friday.jpg" alt="Korean Friday card: 선물 같은 금요일이에요, gift boxes with ribbons" width="1080" height="1350" loading="lazy" decoding="async"></a></li>
+<li><a href="/cards/good-morning/"><img src="/cards/good-morning/korean-good-morning-card-sunday.jpg" alt="Korean Sunday card: 평온한 일요일 보내세요, a picnic basket on the grass" width="1080" height="1350" loading="lazy" decoding="async"></a></li>
+</ul>
+<p><a class="more" href="/cards/good-morning/">See the cards for Monday to Sunday →</a></p></section>
 <section><div class="gh"><h2>Today, tomorrow, next week</h2><button type="button" class="all js-only" data-all="l-2">▶ Play all</button></div>
 <table class="wt" id="l-2"><thead><tr><th>English</th><th>Korean</th><th>Say it</th><th class="js-only"><span class="vh">Listen</span></th></tr></thead><tbody>
 <tr data-a="6ea3a4eed2"><td>today</td><td><b lang="ko">오늘</b></td><td class="rr">oneul</td><td class="js-only"><button type="button" class="spk js-only" aria-label="Listen: 오늘"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
@@ -354,7 +368,7 @@ main{word-break:keep-all}
 </section>
 <section>
 <h2>More free pages</h2>
-<ul class="links"><li><a href="/name/">My name in Korean</a></li><li><a href="/phrases/">100 Korean phrases</a></li><li><a href="/cards/new-year/">New Year cards and greetings in Korean</a></li><li><a href="/cards/birthday/">Birthday messages and cards in Korean</a></li><li><a href="/in-korean/">How do you say it in Korean? 1,000 words</a></li><li><a href="/korean-verbs/">Korean verb conjugator</a></li><li><a href="/korean-particles/">Korean particles</a></li><li><a href="/korean-honorifics/">Korean honorifics</a></li><li><a href="/kdrama-words/">200 words from K-dramas and K-pop</a></li><li><a href="/numbers/">Korean numbers</a></li><li><a href="/korean-keyboard/">Korean keyboard online</a></li><li><a href="/typing/korean/">Korean typing practice</a></li><li><a href="/korean-romanization/">Hangul to English letters and back</a></li><li><a href="/korean-pronunciation/">10 Korean pronunciation rules</a></li><li><a href="/write/">Korean handwriting practice</a></li><li><a href="/word-of-the-day/korean/">Korean word of the day</a></li><li><a href="/games/korean/">Korean word games: 5 new games a day</a></li><li><a href="/dictation/korean/">Korean dictation: listen and write Hangul</a></li><li><a href="/word-search/korean/">Korean word search puzzles</a></li><li><a href="/crossword/korean/">Korean crossword puzzles</a></li><li><a href="/jumbled-words/korean/">Korean word scramble (build Hangul)</a></li><li><a href="/hangman/korean/">Korean hangman (Hangul blocks)</a></li><li><a href="/bingo/korean/">Korean bingo cards (print, with voice)</a></li><li><a href="/test-maker/english/">Vocabulary quiz maker (PDF)</a></li><li><a href="/hangul/">The Korean alphabet</a></li></ul>
+<ul class="links"><li><a href="/name/">My name in Korean</a></li><li><a href="/phrases/">100 Korean phrases</a></li><li><a href="/cards/new-year/">New Year cards and greetings in Korean</a></li><li><a href="/cards/birthday/">Birthday messages and cards in Korean</a></li><li><a href="/cards/good-morning/">Good morning messages and cards in Korean</a></li><li><a href="/in-korean/">How do you say it in Korean? 1,000 words</a></li><li><a href="/korean-verbs/">Korean verb conjugator</a></li><li><a href="/korean-particles/">Korean particles</a></li><li><a href="/korean-honorifics/">Korean honorifics</a></li><li><a href="/kdrama-words/">200 words from K-dramas and K-pop</a></li><li><a href="/numbers/">Korean numbers</a></li><li><a href="/korean-keyboard/">Korean keyboard online</a></li><li><a href="/typing/korean/">Korean typing practice</a></li><li><a href="/korean-romanization/">Hangul to English letters and back</a></li><li><a href="/korean-pronunciation/">10 Korean pronunciation rules</a></li><li><a href="/write/">Korean handwriting practice</a></li><li><a href="/word-of-the-day/korean/">Korean word of the day</a></li><li><a href="/games/korean/">Korean word games: 5 new games a day</a></li><li><a href="/dictation/korean/">Korean dictation: listen and write Hangul</a></li><li><a href="/word-search/korean/">Korean word search puzzles</a></li><li><a href="/crossword/korean/">Korean crossword puzzles</a></li><li><a href="/jumbled-words/korean/">Korean word scramble (build Hangul)</a></li><li><a href="/hangman/korean/">Korean hangman (Hangul blocks)</a></li><li><a href="/bingo/korean/">Korean bingo cards (print, with voice)</a></li><li><a href="/test-maker/english/">Vocabulary quiz maker (PDF)</a></li><li><a href="/hangul/">The Korean alphabet</a></li></ul>
 </section>
 </main>
 <footer>

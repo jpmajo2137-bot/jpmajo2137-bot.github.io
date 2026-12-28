@@ -439,7 +439,7 @@ html:not(.voice) .vo{display:none}
 <li data-g><div class="gb" data-a="8d42fe1990"><button type="button" class="spk js-only" aria-label="Pakinggan: 생일 축하해요! 선물이에요."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="ko">생일 축하해요! 선물이에요.</span><span class="rr">saengil chukahaeyo seonmurieyo</span><span class="mn">Happy birthday! May regalo ako sa iyo.</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="생일 축하해요! 선물이에요.">Kopyahin</button><a class="chip mk" href="#make" data-tx>Gawing card</a></p></li>
 </ul>
 <p style="margin:8px 0 0"><a class="more" href="/in-korean/tagalog/happy-birthday/">Happy birthday sa Korean: bigkas at mga halimbawa →</a></p></section>
-<section id="others"><h2>Iba pang card</h2><ul class="more-cards"><li><a href="/cards/bagong-taon/"><img src="/cards/bg/t/year-2027.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>New Year greetings + cards</span></a></li></ul></section>
+<section id="others"><h2>Iba pang card</h2><ul class="more-cards"><li><a href="/cards/bagong-taon/"><img src="/cards/bg/t/year-2027.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>New Year greetings + cards</span></a></li><li><a href="/cards/magandang-umaga/"><img src="/cards/bg/t/coffee.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Good morning messages at cards</span></a></li><li><a href="/cards/magandang-gabi/"><img src="/cards/bg/t/moon.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Good night messages at cards</span></a></li></ul></section>
 <section id="days"><h2>Mga espesyal na birthday sa Pilipinas</h2>
 <div class="scroll"><table class="dyt"><thead><tr><th>Birthday</th><th>Bakit espesyal</th></tr></thead><tbody><tr><td>1st birthday</td><td>Unang kaarawan ni baby; may mga pamilyang isinasabay ito sa binyag</td></tr><tr><td>7th birthday</td><td>Children’s party na may mga laro sa maraming pamilya</td></tr><tr><td>18th birthday</td><td>Debut ng mga babae, na may 18 roses at 18 candles</td></tr><tr><td>21st birthday</td><td>Debut naman ng mga lalaki sa ilang pamilya</td></tr><tr><td>60th birthday</td><td>Senior citizen na at puwede nang kumuha ng senior citizen ID</td></tr></tbody></table></div>
 <p>Sa card maker, piliin ang cake na may numero at isulat ang edad. Lalabas ito bilang mga kandila.</p></section>
@@ -541,12 +541,42 @@ html:not(.voice) .vo{display:none}
   var Y = Math.max(2027, now.getFullYear() + (now.getMonth() > 9 ? 1 : 0))
   all('[data-yr]').forEach(function (e) { e.textContent = Y })
   all('[data-born]').forEach(function (e) { e.textContent = Y - e.getAttribute('data-born') })
+  var day = t.day, week = $('week'), word = null, todays = 0, shown = ''
+  function weekday(k) {
+    all('.wkd', week).forEach(function (e) { e.classList[+e.getAttribute('data-d') === k ? 'add' : 'remove']('now') })
+    all('#wk-c a').forEach(function (a) { var on = +a.getAttribute('data-w') === k; a.classList[on ? 'add' : 'remove']('on'); if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current') })
+  }
+  function asked(go) { var h = /^#w-([1-7])$/.exec(location.hash); if (!h) return false; weekday(h[1] - 1); if (go) setTimeout(function () { $('w-' + h[1]).scrollIntoView() }, 0); return true }
+  function newDay(first) {
+    var d = first ? now : new Date(), no = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5, k = (no + 3) % 7, w = Math.floor((no + 3) / 7), key = String(no), i, s, name = '', other = '', box = $('td-w')
+    if (key === shown) return
+    shown = key; todays = day.c ? day.c[k][w % day.c[k].length] : day.f[k] !== undefined ? day.f[k] : day.n[(no + w) % day.n.length]
+    i = doc.querySelector('.cdl .cb [data-mk="' + todays + '"]').parentNode.parentNode.querySelector('img'); s = i.getAttribute('src')
+    $('td-im').src = s; $('td-im').alt = i.alt; $('td-a').href = s; $('td-s').href = s; $('td-m').setAttribute('data-mk', todays)
+    try { name = d.toLocaleDateString(day.l, { weekday: 'long', month: 'long', day: 'numeric' }); other = d.toLocaleDateString(day.o, { weekday: 'long' }) } catch (x) {}
+    $('td-d').textContent = name; $('td-o').textContent = other
+    if (week && !(first && asked(true))) weekday(k)
+    function none() { word = null; box.hidden = true }
+    if (!window.fetch) { none(); return }
+    fetch('/word-of-the-day/data/' + day.w + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '.json').then(function (r) { if (!r.ok) throw new Error(); return r.json() }).then(function (l) {
+      var x = l[d.getDate() - 1], b = $('td-p'); if (key !== shown) return
+      word = x; $('td-q').textContent = x.w; $('td-n').textContent = x.m; if ($('td-r')) $('td-r').textContent = x.r || ''
+      $('td-g').setAttribute('data-a', x.s); b.setAttribute('aria-label', b.getAttribute('aria-label').split(':')[0] + ': ' + x.w); box.hidden = false
+    }).catch(none)
+  }
+  if (day) {
+    if (week) {
+      week.classList.add('one'); window.addEventListener('hashchange', function () { asked() })
+      $('wk-c').addEventListener('click', function (e) { var a = W.up(e.target, 'data-w'); if (!a) return; e.preventDefault(); weekday(+a.getAttribute('data-w')); try { history.replaceState(null, '', a.getAttribute('href')) } catch (x) {} })
+    }
+    newDay(true); doc.addEventListener('visibilitychange', function () { if (!doc.hidden) newDay() })
+  }
   var can = false
   try { can = window.matchMedia('(pointer:coarse)').matches && !!window.File && !!n.canShare && n.canShare({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] }) } catch (x) {}
   function give(file) { return n.share({ files: [file] }) }
-  if (can) all('.cdl a[data-card]').forEach(function (a) {
-    var got = null
-    function get() { return got || (got = fetch(a.href).then(function (r) { return r.blob() }).then(function (b) { return new File([b], a.href.split('/').pop(), { type: 'image/jpeg' }) })) }
+  if (can) all('.cdl a[data-card],#td-s').forEach(function (a) {
+    var got = null, of = ''
+    function get() { if (of !== a.href) { got = null; of = a.href } return got || (got = fetch(a.href).then(function (r) { return r.blob() }).then(function (b) { return new File([b], a.href.split('/').pop(), { type: 'image/jpeg' }) })) }
     a.textContent = a.getAttribute('data-card'); a.addEventListener('touchstart', get, { passive: true })
     a.addEventListener('click', function (e) { e.preventDefault(); get().then(give).catch(function (x) { got = null; if (!x || x.name !== 'AbortError') location.href = a.href }) })
   })
@@ -680,6 +710,7 @@ html:not(.voice) .vo{display:none}
   function choose(k) { scene = k; if (num) num.parentNode.hidden = k !== 'age'; all('.mks button', box).forEach(function (b) { var on = b.getAttribute('data-s') === k; b.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) { var r = b.parentNode, x = b.offsetLeft - r.offsetLeft - (r.clientWidth - b.offsetWidth) / 2; try { r.scrollTo({ left: x, behavior: 'smooth' }) } catch (z) { r.scrollLeft = x } } }) }
   function grow() { big.rows = Math.min(6, Math.max(2, big.value.split('\n').length, Math.ceil(big.value.length / 22))) }
   function load(k, a, b, n) { first(); if (n && num) num.value = n; choose(k); big.value = a; small.value = b || ''; grow(); draw() }
+  function wordLine() { var s = day.line.replace('{w}', function () { return word.w }).replace('{m}', function () { return word.m }); if (s.length > 52) s = word.w + ' = ' + word.m; return s.length > 60 ? word.w : s }
   function key() { var i, x; for (i = 0; i < pick.options.length; i++) { x = pick.options[i].value; if (x !== 'x' && late((x.charAt(0) === 'c' ? D.c[x.slice(1)][1] : D.q[x.slice(1)])) === big.value) { pick.value = x; return } } pick.value = 'x' }
   all('.mks button', box).forEach(function (b) { b.addEventListener('click', function () { choose(b.getAttribute('data-s')); later() }) })
   pick.addEventListener('change', function () { var v = pick.value, k = v.slice(1); if (v === 'x') { big.value = ''; small.value = ''; big.focus() } else if (v.charAt(0) === 'c') { big.value = late(D.c[k][1]); small.value = late(D.c[k][2] || '') } else { big.value = late(D.q[k]); small.value = '' } grow(); later() })
@@ -687,7 +718,8 @@ html:not(.voice) .vo{display:none}
   ;[small, to, from].concat(num || []).forEach(function (e) { e.addEventListener('input', later) })
   if (up) up.addEventListener('change', later)
   doc.addEventListener('click', function (e) {
-    var c = W.up(e.target, 'data-mk'), x = W.up(e.target, 'data-tx')
+    var c = W.up(e.target, 'data-mk'), x = W.up(e.target, 'data-tx'), o = word && W.up(e.target, 'data-word') && D.c[todays]
+    if (o) { load(o[0], late(o[1]), wordLine(), o[3]); key() }
     if (c) { var d = D.c[c.getAttribute('data-mk')]; load(d[0], late(d[1]), late(d[2] || ''), d[3]); key() }
     if (x) {
       var li = W.up(x, 'data-g'), text = li.querySelector('.gq').textContent, mean = li.getAttribute('data-m') || '', s = D.s[scene]

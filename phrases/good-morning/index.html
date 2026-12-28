@@ -221,7 +221,14 @@ footer a{display:inline-block;padding:6px 0}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
-.pict{margin:0}.pict img{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;border:1px solid var(--line)}.pict figcaption{margin:8px 0 12px;font-size:15px;color:var(--muted)}</style>
+.pict{margin:0}.pict img{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;border:1px solid var(--line)}.pict figcaption{margin:8px 0 12px;font-size:15px;color:var(--muted)}
+.mcards ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mcards a{display:block}
+.mcards img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.mcards p{margin:4px 0 0}
+.mcards p a{display:inline-flex}
+@media (min-width:700px){.mcards ul{grid-template-columns:repeat(3,190px)}}
+</style>
 <script>document.documentElement.className='js'</script>
 </head>
 <body>
@@ -246,6 +253,13 @@ footer a{display:inline-block;padding:6px 0}
 <li data-a="503030a384"><button type="button" class="spk js-only" aria-label="Listen"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">잘 잤어요?</b><span class="lv p">polite</span><span class="rr">jal jasseoyo</span><span class="mn">“Did you sleep well?”, to people close to you.</span></p></li>
 <li data-a="bbd61fe1f9"><button type="button" class="spk js-only" aria-label="Listen"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">식사하셨어요?</b><span class="lv p">polite</span><span class="rr">siksahasyeosseoyo</span><span class="mn">“Have you eaten?” A kind hello around lunch or dinner time.</span></p></li>
 <li data-a="5510be96c6"><button type="button" class="spk js-only" aria-label="Listen"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">좋은 저녁 보내세요</b><span class="lv p">polite</span><span class="rr">joeun jeonyeok bonaeseyo</span><span class="mn">“Have a good evening.” When you part in the evening.</span></p></li></ul></section>
+<section class="mcards"><h2>Send it as a card</h2>
+<ul>
+<li><a href="/cards/good-morning/"><img src="/cards/good-morning/korean-good-morning-card-joheun-achim.jpg" alt="Korean good morning card: 좋은 아침이에요, a steaming cup of coffee and a croissant" width="1080" height="1350" loading="lazy" decoding="async"></a></li>
+<li><a href="/cards/good-morning/"><img src="/cards/good-morning/korean-good-morning-card-jal-jasseo.jpg" alt="Korean good morning card: 잘 잤어? 보고 싶었어, a happy puppy" width="1080" height="1350" loading="lazy" decoding="async"></a></li>
+<li><a href="/cards/good-morning/"><img src="/cards/good-morning/korean-good-morning-card-joheun-haru.jpg" alt="Korean good morning card: 좋은 하루 보내세요, a cat at the window at sunrise" width="1080" height="1350" loading="lazy" decoding="async"></a></li>
+</ul>
+<p><a class="more" href="/cards/good-morning/">More good morning cards in Korean, with a name →</a></p></section>
 <section class="pics"><h2>Save it as a picture</h2>
 <figure class="pict"><a href="/phrases/good-morning/good-morning-in-korean.png"><img src="/phrases/good-morning/good-morning-in-korean.png" alt="Good morning, good afternoon, good evening in Korean: 좋은 아침이에요 (joeun achimieyo) = Good morning; 안녕하세요 (annyeonghaseyo) = Morning, afternoon and evening.; 좋은 아침 (joeun achim) = Morning!" width="1080" height="1350" loading="lazy" decoding="async"></a>
 <figcaption>On a phone, press and hold the picture to save it.</figcaption></figure>
@@ -282,7 +296,7 @@ footer a{display:inline-block;padding:6px 0}
 </section>
 <section>
 <h2>More free pages</h2>
-<ul class="links"><li><a href="/name/">My name in Korean</a></li><li><a href="/phrases/">100 Korean phrases</a></li><li><a href="/cards/new-year/">New Year cards and greetings in Korean</a></li><li><a href="/cards/birthday/">Birthday messages and cards in Korean</a></li><li><a href="/in-korean/">How do you say it in Korean? 1,000 words</a></li><li><a href="/korean-verbs/">Korean verb conjugator</a></li><li><a href="/korean-particles/">Korean particles</a></li><li><a href="/korean-honorifics/">Korean honorifics</a></li><li><a href="/kdrama-words/">200 words from K-dramas and K-pop</a></li><li><a href="/numbers/">Korean numbers</a></li><li><a href="/korean-keyboard/">Korean keyboard online</a></li><li><a href="/typing/korean/">Korean typing practice</a></li><li><a href="/korean-romanization/">Hangul to English letters and back</a></li><li><a href="/korean-pronunciation/">10 Korean pronunciation rules</a></li><li><a href="/write/">Korean handwriting practice</a></li><li><a href="/word-of-the-day/korean/">Korean word of the day</a></li><li><a href="/games/korean/">Korean word games: 5 new games a day</a></li><li><a href="/dictation/korean/">Korean dictation: listen and write Hangul</a></li><li><a href="/word-search/korean/">Korean word search puzzles</a></li><li><a href="/crossword/korean/">Korean crossword puzzles</a></li><li><a href="/jumbled-words/korean/">Korean word scramble (build Hangul)</a></li><li><a href="/hangman/korean/">Korean hangman (Hangul blocks)</a></li><li><a href="/bingo/korean/">Korean bingo cards (print, with voice)</a></li><li><a href="/test-maker/english/">Vocabulary quiz maker (PDF)</a></li><li><a href="/hangul/">The Korean alphabet</a></li></ul>
+<ul class="links"><li><a href="/name/">My name in Korean</a></li><li><a href="/phrases/">100 Korean phrases</a></li><li><a href="/cards/new-year/">New Year cards and greetings in Korean</a></li><li><a href="/cards/birthday/">Birthday messages and cards in Korean</a></li><li><a href="/cards/good-morning/">Good morning messages and cards in Korean</a></li><li><a href="/in-korean/">How do you say it in Korean? 1,000 words</a></li><li><a href="/korean-verbs/">Korean verb conjugator</a></li><li><a href="/korean-particles/">Korean particles</a></li><li><a href="/korean-honorifics/">Korean honorifics</a></li><li><a href="/kdrama-words/">200 words from K-dramas and K-pop</a></li><li><a href="/numbers/">Korean numbers</a></li><li><a href="/korean-keyboard/">Korean keyboard online</a></li><li><a href="/typing/korean/">Korean typing practice</a></li><li><a href="/korean-romanization/">Hangul to English letters and back</a></li><li><a href="/korean-pronunciation/">10 Korean pronunciation rules</a></li><li><a href="/write/">Korean handwriting practice</a></li><li><a href="/word-of-the-day/korean/">Korean word of the day</a></li><li><a href="/games/korean/">Korean word games: 5 new games a day</a></li><li><a href="/dictation/korean/">Korean dictation: listen and write Hangul</a></li><li><a href="/word-search/korean/">Korean word search puzzles</a></li><li><a href="/crossword/korean/">Korean crossword puzzles</a></li><li><a href="/jumbled-words/korean/">Korean word scramble (build Hangul)</a></li><li><a href="/hangman/korean/">Korean hangman (Hangul blocks)</a></li><li><a href="/bingo/korean/">Korean bingo cards (print, with voice)</a></li><li><a href="/test-maker/english/">Vocabulary quiz maker (PDF)</a></li><li><a href="/hangul/">The Korean alphabet</a></li></ul>
 </section>
 </main>
 <footer>
