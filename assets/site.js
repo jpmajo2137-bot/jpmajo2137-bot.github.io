@@ -961,6 +961,7 @@
     ["Tengeneza kadi za bingo","Bingo kwa maneno yako, maneno ya Kiingereza au nambari. Chapisha kadi au zifungue kwenye simu. Sauti inataja maneno.","Tengeneza bingo","/bingo/kiingereza/"],
     ["Maneno 1,764 ya Kiingereza","Katika mada 16, yenye mifano na PDF ya bure.","Tazama orodha","/words/kiingereza/"],
     ["Hii inaitwaje kwa Kiingereza?","Pole, karibu, shemeji, iliki, saa moja asubuhi: tafuta neno la Kiswahili, usikie Kiingereza chake.","Tafuta neno","/kiingereza/"],
+    ["Swahili words in English","Managu, terere, omena, iliki, kunguni: andika neno la Kiswahili, usikie jina lake la Kiingereza. Maelezo ni kwa Kiingereza rahisi.","Tafuta neno","/swahili-in-english/"],
     ["Irregular verbs 200","go, went, gone: maana kwa Kiswahili, sauti, maswali na PDF yenye jaribio.","Tazama vitenzi","/kiingereza/irregular-verbs/"],
     ["Tengeneza jaribio la maneno","Bandika maneno yako, upate karatasi ya jaribio na majibu ya kuchapisha, au kiungo cha kufanya kwa simu.","Tengeneza jaribio","/test-maker/kiswahili/"],
     ["Hangul: alfabeti ya Kikorea","Herufi 24 za msingi na sauti zake, pamoja na maswali mafupi.","Jifunze Hangul","/hangul/kiswahili/"],
