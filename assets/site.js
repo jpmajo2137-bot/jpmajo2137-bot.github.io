@@ -926,6 +926,7 @@
    "fil":{"eyebrow":"Libre · walang sign-up","h2":"Subukan dito, kahit wala pang app","sub":"Gumagana agad sa browser mo ang mga pahinang ito.","cards":[["2-minutong Korean word test","May mga pekeng salitang nakahalo. Alamin kung ilang salitang Korean ang alam mo.","Simulan ang test","/test/tagalog-korean/"],
     ["Korean practice test","40 na tanong sa pagbasa na parang TOPIK I, may sagot, paliwanag sa Tagalog at PDF.","Sagutan ang test","/korean-practice-test/tagalog/"],
     ["Magbasa ng Korean o English story","3 maikling kabanata na may Tagalog translation. I-tap ang salita para makita ang kahulugan, tapos sagutin ang mga tanong.","Basahin ang kuwento","/korean-stories/tagalog/"],
+    ["Mga pabula na may aral","Ang Pagong at ang Matsing at iba pang maiikling pabula sa Tagalog at English, may buod, mga tanong at larawang puwedeng kulayan.","Basahin ang mga pabula","/pabula/"],
     ["Bugtong na may sagot","62 bugtong na may paliwanag at English. Hulaan muna, saka i-tap ang sagot. May 60 English riddles din.","Hulaan ang bugtong","/bugtong/"],
     ["Free greeting card maker","Birthday, monthsary, thank you o congratulations. Pumili ng larawan at mensahe, lagyan ng pangalan at photo mo, tapos ipadala.","Gumawa ng card","/cards/card-maker/"],
     ["2-minute English word test","Alamin kung ilang salitang English ang alam mo.","Simulan ang test","/test/tagalog-english/"],
