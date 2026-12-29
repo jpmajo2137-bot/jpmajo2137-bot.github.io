@@ -3,6 +3,8 @@
 (function (w, d) {
   var ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), droid = /Android/.test(ua)
   if (!ios && !droid) return
+  /* Safari on the iPhone shows Apple's own line with the app at the top (meta apple-itunes-app): one line is enough. The browsers inside other apps do not show it. */
+  if (ios && d.querySelector('meta[name=apple-itunes-app]') && /Version\/[\d.]+ .*Safari\//.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|GSA\//.test(ua)) return
   var T = {
     vi: ['Vườn Từ', 'Miễn phí, hỏi lại đúng lúc sắp quên', 'Tải app', 'Đóng'],
     tl: ['Hardin ng Salita', 'Libre, may balik-aral sa tamang oras', 'I-install', 'Isara'],
@@ -13,6 +15,17 @@
   var lang = (d.documentElement.lang || 'en').slice(0, 2).toLowerCase(), t = T[lang == 'fi' ? 'tl' : lang] || T.en
   var own = d.querySelector('a[data-ev="' + (ios ? 'appstore' : 'play') + '"]')
   if (!own) return
+  /* Android: Chrome can show Google Play's own small install window on top of the page. It offers this by itself (event "beforeinstallprompt") when the page has a manifest that names the app.
+     Until then, and in every other browser, the buttons stay what they are: links to Google Play. */
+  if (droid && 'onbeforeinstallprompt' in w && !d.querySelector('link[rel=manifest]')) {
+    var offer = null, man = d.createElement('link'); man.rel = 'manifest'; man.href = '/app.webmanifest'
+    w.addEventListener('beforeinstallprompt', function (e) { if (!e.platforms || e.platforms.indexOf('play') < 0) return; e.preventDefault(); offer = e })
+    d.addEventListener('click', function (e) {
+      var k = offer && !e.defaultPrevented && e.target.closest && e.target.closest('a[data-ev="play"]'); if (!k) return
+      var o = offer, r; offer = null; try { r = o.prompt(); e.preventDefault(); if (r && r.then) r.then(null, function () { w.location.href = k.href }) /* no window: on to the store */ } catch (x) {}
+    })
+    d.head.appendChild(man)
+  }
   var css = d.createElement('style')
   css.textContent = '#wgbar{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:50;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}#wgbar div{display:flex;align-items:center;gap:10px;padding:9px 6px 9px 10px;border-radius:16px;background:#1d4a30;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.28)}' +
     '#wgbar.on{opacity:1;visibility:visible}#wgbar img{width:38px;height:38px;border-radius:9px;flex:none}#wgbar p{margin:0;flex:1;min-width:0;font-size:13px;line-height:1.3;color:#dcefd9}#wgbar b{display:block;font-size:14.5px;color:#fff}' +
