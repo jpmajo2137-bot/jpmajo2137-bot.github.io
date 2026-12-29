@@ -411,7 +411,7 @@ remember = kumbuka"></textarea>
     playing = el || null; if (el) el.classList.add('on')
     audio.onended = function () { if (playing) playing.classList.remove('on'); playing = null; if (done) done() }
     audio.onerror = audio.onended
-    audio.src = '/phrases/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
+    audio.src = '/wordgarden-sounds/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
     try { audio.preservesPitch = true } catch (x) {}
     var p = audio.play(); if (p && p.catch) p.catch(function () {})
   }

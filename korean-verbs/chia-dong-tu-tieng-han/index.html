@@ -637,7 +637,7 @@ html:not(.voice) .vo{display:none}
     playing = el || null; if (el) el.classList.add('on')
     audio.onended = function () { if (playing) playing.classList.remove('on'); playing = null; if (done) done() }
     audio.onerror = audio.onended
-    audio.src = '/phrases/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
+    audio.src = '/wordgarden-sounds/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
     try { audio.preservesPitch = true } catch (x) {}
     var p = audio.play(); if (p && p.catch) p.catch(function () {})
   }
@@ -1014,7 +1014,7 @@ function group(word, o) {
       const rest = a.f === 'ㄶ' ? 'ㄴ' : a.f === 'ㅀ' ? 'ㄹ' : ''
       if (ASP[b.i]) { b.i = ASP[b.i]; a.f = rest; log(k, 'h'); continue }
       if (b.i === 'ㅇ') { a.f = rest; if (rest) { b.i = rest; a.f = '' } log(k, 'h0'); continue }
-      if (b.i === 'ㅅ') { b.i = 'ㅆ'; a.f = rest; log(k, 'h'); continue }
+      if (b.i === 'ㅅ') { b.i = o.tense ? 'ㅆ' : 'ㅅ'; a.f = rest; log(k, 'h'); continue }
       if (b.i === 'ㄴ') { a.f = rest || 'ㄴ'; if (rest === 'ㄹ') b.i = 'ㄹ'; log(k, rest === 'ㄹ' ? 'l' : 'h0'); continue }
       a.f = rest || 'ㄷ'
     }
@@ -1092,7 +1092,7 @@ return { rr: rr, said: said, blocks: blocks } })(),function findRowsVi(rows, typ
   function score(q, max, marked) {
     var b = bare(q), plain = q === b && !marked, inKo = /[가-힣]/.test(q), flat = b.replace(/[ -]/g, ''), cq = core(q), cb = coreBare(b), hits = []
     rows.forEach(function (r, i) {
-      if (!r.c) { var l = r[0] + (r[5] ? ', ' + r[5] : ''), y = l.replace(/\([^)]*\)/g, '').split(/, | \/ |\? /).map(low), z = low(l), d = y.map(bare); r.c = [y, low(r[0].replace(/\([^)]*\)/g, '')), d, y.map(core), d.map(coreBare), r[2].replace(/[ -]/g, ''), ' ' + z + ' ', ' ' + bare(z) + ' ', low(r[0]), (r[6] === 2 ? r[5].split(', ') : [r[5] || '']).map(low)] }
+      if (!r.c) { var l = r[0] + (r[5] ? ', ' + r[5] : ''), y = l.replace(/\([^)]*\)/g, '').split(/, | \/ |\? /).map(low), z = low(l), d = y.map(bare); r.c = [y, low(r[0].replace(/\([^)]*\)/g, '')), d, y.map(core), d.map(coreBare), r[2].replace(/[ ,-]/g, ''), ' ' + z + ' ', ' ' + bare(z) + ' ', low(r[0]), (r[6] === 2 ? r[5].split(', ') : [r[5] || '']).map(low)] }
       var c = r.c, parts = c[0], bp = c[2], s = 9
       if (inKo) { if (r[1].replace(/[?.!]/g, '') === typed.trim().replace(/[?.!]/g, '')) s = 0; else if (r[1].indexOf(q) > -1) s = 3 }
       else if (c[1] === q || c[8] === q || (r[6] && c[9].indexOf(q) > -1)) s = 0

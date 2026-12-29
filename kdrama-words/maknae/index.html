@@ -237,6 +237,10 @@ footer a{display:inline-block;padding:6px 0}
 @media (min-width:760px){.dw .ph{grid-template-columns:1fr 1fr}}
 .w2{display:grid;gap:10px;margin:12px 0}
 .w2 .answer{margin:0}
+.far summary{display:flex;align-items:center;min-height:44px;font-weight:700;cursor:pointer;color:var(--leaf)}
+.far summary::before{content:"＋";margin-right:8px}
+.far[open] summary::before{content:"－"}
+.far .chips{margin-top:4px}
 @media (min-width:620px){.w2{grid-template-columns:1fr 1fr}}
 .pict{margin:0}.pict img{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;border:1px solid var(--line)}.pict figcaption{margin:8px 0 12px;font-size:15px;color:var(--muted)}</style>
 <script>document.documentElement.className='js'</script>
@@ -287,7 +291,8 @@ footer a{display:inline-block;padding:6px 0}
 <section><h2>Words that go with it</h2>
 <p class="chips"><a class="chip" href="/kdrama-words/dongsaeng/">dongsaeng&nbsp;<span lang="ko">동생</span></a><a class="chip" href="/kdrama-words/hyung/">hyung&nbsp;<span lang="ko">형</span></a><a class="chip" href="/kdrama-words/unnie/">unnie&nbsp;<span lang="ko">언니</span></a><a class="chip" href="/kdrama-words/bias/">bias&nbsp;<span lang="ko">최애</span></a></p></section>
 <section><h2>More words</h2>
-<p class="chips"><a class="chip" href="/kdrama-words/oppa/">oppa</a><a class="chip" href="/kdrama-words/noona/">noona</a><a class="chip" href="/kdrama-words/sunbae/">sunbae</a><a class="chip" href="/kdrama-words/ahjussi/">ahjussi</a><a class="chip" href="/kdrama-words/ahjumma/">ahjumma</a><a class="chip" href="/kdrama-words/eomma-appa/">eomma</a><a class="chip" href="/kdrama-words/aegyo/">aegyo</a><a class="chip" href="/kdrama-words/daebak/">daebak</a><a class="chip" href="/kdrama-words/aigoo/">aigoo</a><a class="chip" href="/kdrama-words/omo/">omo</a><a class="chip" href="/kdrama-words/jagiya/">jagiya</a><a class="chip" href="/kdrama-words/yeobo/">yeobo</a><a class="chip" href="/kdrama-words/jinjja/">jinjja</a><a class="chip" href="/kdrama-words/heol/">heol</a><a class="chip" href="/kdrama-words/ottoke/">ottoke</a><a class="chip" href="/kdrama-words/andwae/">andwae</a><a class="chip" href="/kdrama-words/gwenchana/">gwenchana</a><a class="chip" href="/kdrama-words/yeoboseyo/">yeoboseyo</a><a class="chip" href="/kdrama-words/jebal/">jebal</a><a class="chip" href="/kdrama-words/juseyo/">juseyo</a><a class="chip" href="/kdrama-words/chaebol/">chaebol</a><a class="chip" href="/kdrama-words/selca/">selca</a><a class="chip" href="/kdrama-words/mukbang/">mukbang</a><a class="chip" href="/kdrama-words/sasaeng/">sasaeng</a></p>
+<p class="chips"><a class="chip" href="/kdrama-words/oppa/">oppa</a><a class="chip" href="/kdrama-words/noona/">noona</a><a class="chip" href="/kdrama-words/sunbae/">sunbae</a><a class="chip" href="/kdrama-words/ahjussi/">ahjussi</a><a class="chip" href="/kdrama-words/ahjumma/">ahjumma</a><a class="chip" href="/kdrama-words/eomma-appa/">eomma</a></p>
+<details class="far"><summary>Show 18 more words</summary><p class="chips"><a class="chip" href="/kdrama-words/aegyo/">aegyo</a><a class="chip" href="/kdrama-words/daebak/">daebak</a><a class="chip" href="/kdrama-words/aigoo/">aigoo</a><a class="chip" href="/kdrama-words/omo/">omo</a><a class="chip" href="/kdrama-words/jagiya/">jagiya</a><a class="chip" href="/kdrama-words/yeobo/">yeobo</a><a class="chip" href="/kdrama-words/jinjja/">jinjja</a><a class="chip" href="/kdrama-words/heol/">heol</a><a class="chip" href="/kdrama-words/ottoke/">ottoke</a><a class="chip" href="/kdrama-words/andwae/">andwae</a><a class="chip" href="/kdrama-words/gwenchana/">gwenchana</a><a class="chip" href="/kdrama-words/yeoboseyo/">yeoboseyo</a><a class="chip" href="/kdrama-words/jebal/">jebal</a><a class="chip" href="/kdrama-words/juseyo/">juseyo</a><a class="chip" href="/kdrama-words/chaebol/">chaebol</a><a class="chip" href="/kdrama-words/selca/">selca</a><a class="chip" href="/kdrama-words/mukbang/">mukbang</a><a class="chip" href="/kdrama-words/sasaeng/">sasaeng</a></p></details>
 <p><a class="more" href="/kdrama-words/">All 200 words →</a></p></section>
 <p class="actions" style="margin-top:22px"><button class="btn alt" type="button" id="share" hidden>Share</button></p>
 <p class="said" id="said" role="status"></p>
@@ -328,7 +333,7 @@ footer a{display:inline-block;padding:6px 0}
     playing = el || null; if (el) el.classList.add('on')
     audio.onended = function () { if (playing) playing.classList.remove('on'); playing = null; if (done) done() }
     audio.onerror = audio.onended
-    audio.src = '/phrases/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
+    audio.src = '/wordgarden-sounds/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
     try { audio.preservesPitch = true } catch (x) {}
     var p = audio.play(); if (p && p.catch) p.catch(function () {})
   }
