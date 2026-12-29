@@ -396,7 +396,7 @@ html:not(.voice) .vo{visibility:hidden}
 </section>
 <section>
 <h2>More free pages</h2>
-<ul class="links"><li><a href="/timetable/">School timetable maker</a></li><li><a href="/challenge/korean/">14-day Korean word challenge</a></li><li><a href="/words/korean/">Korean word lists</a></li><li><a href="/cards/korean-quotes/">Korean quotes</a></li><li><a href="/numbers/">Korean numbers</a></li><li><a href="/word-of-the-day/korean/">Korean word of the day</a></li><li><a href="/test/korean/">2-minute Korean word test</a></li></ul>
+<ul class="links"><li><a href="/timetable/">School timetable maker</a></li><li><a href="/certificate/">Certificate maker</a></li><li><a href="/challenge/korean/">14-day Korean word challenge</a></li><li><a href="/words/korean/">Korean word lists</a></li><li><a href="/cards/korean-quotes/">Korean quotes</a></li><li><a href="/numbers/">Korean numbers</a></li><li><a href="/word-of-the-day/korean/">Korean word of the day</a></li><li><a href="/test/korean/">2-minute Korean word test</a></li></ul>
 </section>
 </main>
 <footer>
@@ -819,8 +819,12 @@ html:not(.voice) .vo{visibility:hidden}
     })
   }
   function paper(src, z) { if (safari && z === 'l') turned(src).then(function (x) { sheet(x, x === src ? 'l' : 'p') }); else sheet(src, z) }
+  var place = null
+  function back() { if (place === null) return; if (!doc.documentElement.classList.contains('ttp')) { place = null; return } if (Math.abs(window.pageYOffset - place) > 3) window.scrollTo(0, place); setTimeout(back, 400) }
+  function toPaper() { place = safari ? window.pageYOffset : null; if (safari) setTimeout(back, 400); try { window.print() } catch (x) {} }
+  ;['touchstart', 'mousedown', 'wheel', 'keydown'].forEach(function (x) { window.addEventListener(x, function () { place = null }, { passive: true, capture: true }) })
   function sheet(src, z) {
-    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; try { window.print() } catch (x) {} }
+    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; toPaper() }
     p.className = 'z' + z; $('ps').textContent = '@page{size:' + (z === 'l' ? 'landscape' : 'portrait') + ';margin:0}'
     doc.documentElement.classList.add('ttp'); i.src = src; if (i.decode) i.decode().then(go, go); setTimeout(go, 1500)
   }
@@ -908,6 +912,7 @@ html:not(.voice) .vo{visibility:hidden}
     x = mine && G.unpack(mine); s = x || clone(X.first); whole(); if (x) later()
   }
   window.addEventListener('hashchange', begin)
+  window.addEventListener('pageshow', function (e) { if (e.persisted) [50, 600].forEach(function (n) { setTimeout(whole, n) }) })
   begin()
 })({"u":{"preview":"Preview of your planner","linked":"Link copied. It opens exactly this planner.","fail":"The picture did not load. Check your internet connection and try again.","cls":{"name":"Class name","days":"Days","from":"From","to":"To","room":"Room (optional)","add":"Add this class","save":"Save changes","edit":"Edit","del":"Delete","wrong":"The end has to be later than the start.","need":"Type a class name and choose a day."},"time":"Time","what":"Activity"},"first":{"t":"My Daily Plan","r":"","f":0,"u":0,"g":"friends","z":"p","k":1,"e":[]},"ex":[{"t":"My Holiday Plan","r":"Read ten pages a day","f":0,"u":0,"g":"friends","z":"p","k":1,"e":[[450,"@up"],[480,"@bf"],[520,"@rea"],[560,"@hw"],[610,"@play"],[720,"@lun"],[780,"@nap"],[840,"@free"],[930,"@sn"],[960,"@ex"],[1020,"@cho"],[1080,"@din"],[1140,"@fam"],[1230,"@bath"],[1260,"@sleep"]]},{"t":"나의 하루","r":"하루에 단어 열 개","f":0,"u":2,"g":"snow","z":"p","k":1,"e":[[420,"@up"],[450,"@bf"],[510,"@sch"],[930,"@sn"],[960,"@hw"],[1050,"@ex"],[1110,"@din"],[1170,"@wor"],[1200,"@free"],[1290,"@bath"],[1320,"@sleep"]]},{"t":"Exam Study Plan","r":"50 minutes on, 10 minutes off","f":1,"u":0,"g":"note","z":"p","k":1,"e":[[420,"@up"],[450,"@bf"],[480,"@rev"],[600,"@rest"],[630,"@stu"],[750,"@lun"],[810,"@stu"],[930,"@ex"],[990,"@rev"],[1110,"@din"],[1170,"@wor"],[1200,"@rev"],[1275,"@free"],[1335,"@bath"],[1365,"@sleep"]]}],"name":"daily-planner","typ":{"up":450,"bath":465,"bf":480,"go":510,"sch":540,"lun":720,"nap":780,"sn":930,"hw":960,"stu":1140,"rev":1185,"wor":1200,"rea":1230,"ex":1020,"play":810,"cho":1050,"free":1170,"tv":1260,"fam":1125,"work":840,"rest":630,"pack":1290,"din":1080,"sleep":1320}})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>

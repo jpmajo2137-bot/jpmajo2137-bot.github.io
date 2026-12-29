@@ -382,7 +382,7 @@ html:not(.voice) .vo{visibility:hidden}
 <h3>동그라미 말고 표로도 돼요?</h3><p>네. ‘모양’에서 ‘목록’을 고르면 시각과 할 일이 한 줄씩 적힌 표가 돼요. 할 일이 많은 날에는 목록이 읽기 쉬워요.</p>
 <h3>칸이 좁아서 글자가 작아요.</h3><p>20분보다 짧은 일은 칸이 아주 좁아져요. 일어나기와 씻기처럼 이어지는 일은 한 줄로 묶어 보세요.</p>
 <h3>평일과 주말을 따로 만들 수 있어요?</h3><p>네. 하나를 만들어 저장하고, 제목과 시각을 바꿔 한 장 더 저장하세요.</p>
-<h3>다음에 이어서 고칠 수 있어요?</h3><p>네. 같은 기기의 같은 브라우저로 이 쪽을 열면 마지막 계획표가 그대로 나와요. 다른 기기에서는 ‘링크 복사’로 만든 링크를 여세요.</p></section>
+<h3>다음에 이어서 고칠 수 있어요?</h3><p>네. 같은 기기의 같은 브라우저로 이 페이지를 열면 마지막 계획표가 그대로 나와요. 다른 기기에서는 ‘링크 복사’로 만든 링크를 여세요.</p></section>
 <p class="actions" style="margin-top:22px"><button class="btn alt" type="button" id="share" hidden>이 페이지 공유</button></p>
 <p class="said" id="said" role="status"></p>
 <section class="cta">
@@ -397,7 +397,7 @@ html:not(.voice) .vo{visibility:hidden}
 </section>
 <section>
 <h2>다른 무료 페이지</h2>
-<ul class="links"><li><a href="/timetable/siganpyo/">시간표 만들기</a></li><li><a href="/challenge/">14일 영단어 챌린지</a></li><li><a href="/words/english/">영어 단어장</a></li><li><a href="/test-maker/">영어 단어 시험지 만들기</a></li><li><a href="/games/yeongeo/">영어 단어 게임</a></li><li><a href="/cards/jwaumyeong/">좌우명 카드</a></li><li><a href="/word-of-the-day/yeongeo/">오늘의 영어 단어</a></li><li><a href="/test/">2분 영어 단어 테스트</a></li></ul>
+<ul class="links"><li><a href="/timetable/siganpyo/">시간표 만들기</a></li><li><a href="/certificate/sangjang/">칭찬 상장 만들기</a></li><li><a href="/challenge/">14일 영단어 챌린지</a></li><li><a href="/words/english/">영어 단어장</a></li><li><a href="/test-maker/">영어 단어 시험지 만들기</a></li><li><a href="/games/yeongeo/">영어 단어 게임</a></li><li><a href="/cards/jwaumyeong/">좌우명 카드</a></li><li><a href="/word-of-the-day/yeongeo/">오늘의 영어 단어</a></li><li><a href="/test/">2분 영어 단어 테스트</a></li></ul>
 </section>
 </main>
 <footer>
@@ -820,8 +820,12 @@ html:not(.voice) .vo{visibility:hidden}
     })
   }
   function paper(src, z) { if (safari && z === 'l') turned(src).then(function (x) { sheet(x, x === src ? 'l' : 'p') }); else sheet(src, z) }
+  var place = null
+  function back() { if (place === null) return; if (!doc.documentElement.classList.contains('ttp')) { place = null; return } if (Math.abs(window.pageYOffset - place) > 3) window.scrollTo(0, place); setTimeout(back, 400) }
+  function toPaper() { place = safari ? window.pageYOffset : null; if (safari) setTimeout(back, 400); try { window.print() } catch (x) {} }
+  ;['touchstart', 'mousedown', 'wheel', 'keydown'].forEach(function (x) { window.addEventListener(x, function () { place = null }, { passive: true, capture: true }) })
   function sheet(src, z) {
-    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; try { window.print() } catch (x) {} }
+    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; toPaper() }
     p.className = 'z' + z; $('ps').textContent = '@page{size:' + (z === 'l' ? 'landscape' : 'portrait') + ';margin:0}'
     doc.documentElement.classList.add('ttp'); i.src = src; if (i.decode) i.decode().then(go, go); setTimeout(go, 1500)
   }
@@ -909,6 +913,7 @@ html:not(.voice) .vo{visibility:hidden}
     x = mine && G.unpack(mine); s = x || clone(X.first); whole(); if (x) later()
   }
   window.addEventListener('hashchange', begin)
+  window.addEventListener('pageshow', function (e) { if (e.persisted) [50, 600].forEach(function (n) { setTimeout(whole, n) }) })
   begin()
 })({"u":{"preview":"계획표 미리 보기","linked":"링크를 복사했어요. 링크를 열면 이 계획표가 그대로 나와요.","fail":"그림을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 해 보세요.","cls":{"name":"수업 이름","days":"요일","from":"시작","to":"끝","room":"강의실 (안 써도 돼요)","add":"수업 넣기","save":"고친 내용 저장","edit":"고치기","del":"지우기","wrong":"끝나는 시각은 시작보다 늦어야 해요.","need":"수업 이름을 쓰고 요일을 고르세요."},"time":"시각","what":"할 일"},"first":{"t":"생활계획표","r":"","f":0,"u":0,"g":"bear","z":"p","k":1,"e":[]},"ex":[{"t":"나의 겨울방학 계획표","r":"밥 먹고 바로 이 닦기","f":0,"u":0,"g":"snow","z":"p","k":1,"e":[[450,"@up"],[480,"@bf"],[520,"@rea"],[560,"@hw"],[610,"@play"],[720,"@lun"],[780,"@pia"],[840,"@free"],[930,"@sn"],[960,"@dra"],[1020,"@tv"],[1080,"@din"],[1140,"@fam"],[1200,"@dia"],[1230,"@wash"],[1260,"@sleep"]]},{"t":"알찬 방학 계획표","r":"하루에 영어 단어 열 개!","f":0,"u":0,"g":"friends","z":"p","k":1,"e":[[450,"@up"],[480,"@bf"],[510,"@wor"],[540,"@stu"],[630,"@rest"],[660,"@rea"],[720,"@lun"],[780,"@aca"],[900,"@sn"],[930,"@ex"],[1020,"@hw"],[1080,"@din"],[1140,"@free"],[1230,"@dia"],[1260,"@wash"],[1290,"@sleep"]]},{"t":"중학생 방학 계획표","r":"휴대폰은 할 일을 끝내고","f":0,"u":0,"g":"sea","z":"p","k":1,"e":[[480,"@up"],[510,"@bf"],[540,"@wor"],[570,"@stu"],[660,"@rest"],[690,"@stu"],[750,"@lun"],[810,"@free"],[900,"@aca"],[1080,"@din"],[1140,"@hw"],[1230,"@ex"],[1290,"@rea"],[1320,"@wash"],[1350,"@sleep"]]},{"t":"겨울방학 공부 계획","r":"오늘 할 일은 오늘 끝내기","f":1,"u":0,"g":"note","z":"p","k":1,"e":[[420,"@up"],[450,"@bf"],[480,"@wor"],[510,"@stu"],[600,"@rest"],[630,"@stu"],[720,"@lun"],[780,"@stu"],[900,"@ex"],[960,"@aca"],[1110,"@din"],[1170,"@hw"],[1290,"@free"],[1350,"@wash"],[1380,"@sleep"]]}],"name":"saenghwal-gyehoekpyo","typ":{"up":450,"wash":465,"bf":480,"go":510,"sch":540,"lun":720,"sn":930,"hw":960,"stu":1140,"wor":1200,"rea":1230,"aca":840,"ex":1020,"play":780,"free":1170,"tv":1110,"pia":900,"dra":990,"dia":1260,"help":1050,"fam":1125,"rest":630,"pack":1275,"din":1080,"sleep":1320}})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>

@@ -397,7 +397,7 @@ html:not(.voice) .vo{visibility:hidden}
 </section>
 <section>
 <h2>Iba pang libreng page</h2>
-<ul class="links"><li><a href="/timetable/class-schedule-maker/">Class schedule maker</a></li><li><a href="/challenge/tagalog-korean/">14-day Korean word challenge</a></li><li><a href="/kdrama-words/tagalog/">K-drama words in Tagalog</a></li><li><a href="/cards/motto-in-life/">Motto in life</a></li><li><a href="/word-of-the-day/tagalog-korean/">Korean word of the day</a></li><li><a href="/words/korean-tagalog/">Korean words in Tagalog</a></li><li><a href="/test/tagalog-korean/">2-minute Korean word test</a></li></ul>
+<ul class="links"><li><a href="/timetable/class-schedule-maker/">Class schedule maker</a></li><li><a href="/certificate/recognition/">Certificate of recognition</a></li><li><a href="/challenge/tagalog-korean/">14-day Korean word challenge</a></li><li><a href="/kdrama-words/tagalog/">K-drama words in Tagalog</a></li><li><a href="/cards/motto-in-life/">Motto in life</a></li><li><a href="/word-of-the-day/tagalog-korean/">Korean word of the day</a></li><li><a href="/words/korean-tagalog/">Korean words in Tagalog</a></li><li><a href="/test/tagalog-korean/">2-minute Korean word test</a></li></ul>
 </section>
 </main>
 <footer>
@@ -820,8 +820,12 @@ html:not(.voice) .vo{visibility:hidden}
     })
   }
   function paper(src, z) { if (safari && z === 'l') turned(src).then(function (x) { sheet(x, x === src ? 'l' : 'p') }); else sheet(src, z) }
+  var place = null
+  function back() { if (place === null) return; if (!doc.documentElement.classList.contains('ttp')) { place = null; return } if (Math.abs(window.pageYOffset - place) > 3) window.scrollTo(0, place); setTimeout(back, 400) }
+  function toPaper() { place = safari ? window.pageYOffset : null; if (safari) setTimeout(back, 400); try { window.print() } catch (x) {} }
+  ;['touchstart', 'mousedown', 'wheel', 'keydown'].forEach(function (x) { window.addEventListener(x, function () { place = null }, { passive: true, capture: true }) })
   function sheet(src, z) {
-    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; try { window.print() } catch (x) {} }
+    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; toPaper() }
     p.className = 'z' + z; $('ps').textContent = '@page{size:' + (z === 'l' ? 'landscape' : 'portrait') + ';margin:0}'
     doc.documentElement.classList.add('ttp'); i.src = src; if (i.decode) i.decode().then(go, go); setTimeout(go, 1500)
   }
@@ -909,6 +913,7 @@ html:not(.voice) .vo{visibility:hidden}
     x = mine && G.unpack(mine); s = x || clone(X.first); whole(); if (x) later()
   }
   window.addEventListener('hashchange', begin)
+  window.addEventListener('pageshow', function (e) { if (e.persisted) [50, 600].forEach(function (n) { setTimeout(whole, n) }) })
   begin()
 })({"u":{"preview":"Preview ng planner","linked":"Nakopya na ang link. Pagbukas nito, lalabas ang planner na ito.","fail":"Hindi nag-load ang picture. Tingnan ang internet connection mo at subukan ulit.","cls":{"name":"Pangalan ng subject","days":"Araw","from":"Simula","to":"Tapos","room":"Room (optional)","add":"Idagdag ang klase","save":"I-save ang binago","edit":"Baguhin","del":"Burahin","wrong":"Dapat mas huli ang tapos kaysa sa simula.","need":"I-type ang subject at pumili ng araw."},"time":"Oras","what":"Gagawin"},"first":{"t":"Daily Planner","r":"","f":0,"u":0,"g":"flowers","z":"p","k":1,"e":[]},"ex":[{"t":"My School Day","r":"Sleep before 9 PM","f":0,"u":0,"g":"friends","z":"p","k":1,"e":[[320,"@up"],[340,"@bath"],[360,"@bf"],[390,"@go"],[420,"@sch"],[930,"@home"],[960,"@sn"],[990,"@hw"],[1050,"@free"],[1110,"@din"],[1155,"@fam"],[1200,"@pack"],[1220,"@sleep"]]},{"t":"My Study Schedule","r":"10 new words a day","f":0,"u":0,"g":"sky","z":"p","k":1,"e":[[300,"@up"],[320,"@bath"],[340,"@bf"],[370,"@go"],[405,"@sch"],[930,"@home"],[975,"@rest"],[1005,"@hw"],[1095,"@din"],[1140,"@rev"],[1190,"@wor"],[1210,"@free"],[1240,"@pack"],[1260,"@sleep"]]},{"t":"My Weekend","r":"Chores first, phone later","f":0,"u":0,"g":"sea","z":"p","k":1,"e":[[420,"@up"],[450,"@bf"],[480,"@cho"],[570,"@stu"],[660,"@wor"],[690,"@rest"],[720,"@lun"],[780,"@nap"],[840,"@rev"],[930,"@ex"],[990,"@bath"],[1020,"@kdr"],[1110,"@din"],[1170,"@fam"],[1290,"@sleep"]]},{"t":"Review Schedule","r":"50 minutes on, 10 minutes off","f":1,"u":0,"g":"note","z":"p","k":1,"e":[[330,"@up"],[345,"@ex"],[375,"@bath"],[390,"@bf"],[420,"@rev"],[540,"@rest"],[555,"@rev"],[690,"@lun"],[750,"@nap"],[780,"@stu"],[900,"@sn"],[920,"@rev"],[1050,"@free"],[1110,"@din"],[1170,"@rea"],[1230,"@free"],[1290,"@sleep"]]}],"name":"study-planner","typ":{"up":330,"bath":345,"bf":360,"go":390,"sch":420,"onl":540,"home":910,"lun":720,"nap":780,"work":840,"sn":930,"rest":960,"hw":990,"cho":1020,"ex":1050,"din":1110,"fam":1140,"stu":1155,"rev":1185,"wor":1215,"rea":1230,"free":1245,"kdr":1260,"pack":1275,"sleep":1305}})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>

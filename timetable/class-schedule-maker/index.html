@@ -401,7 +401,7 @@ html:not(.voice) .vo{visibility:hidden}
 </section>
 <section>
 <h2>Iba pang libreng page</h2>
-<ul class="links"><li><a href="/timetable/study-planner/">Study planner maker</a></li><li><a href="/cards/card-maker/">Greeting card maker</a></li><li><a href="/in-korean/tagalog/">Tagalog words in Korean</a></li><li><a href="/name/tagalog/">Pangalan mo sa Korean</a></li><li><a href="/bingo/tagalog-english/">Bingo card maker</a></li><li><a href="/cursive/">Cursive letters A to Z</a></li><li><a href="/challenge/tagalog-korean/">14-day Korean word challenge</a></li><li><a href="/test/tagalog-korean/">2-minute Korean word test</a></li></ul>
+<ul class="links"><li><a href="/timetable/study-planner/">Study planner maker</a></li><li><a href="/certificate/recognition/">Certificate of recognition</a></li><li><a href="/cards/card-maker/">Greeting card maker</a></li><li><a href="/in-korean/tagalog/">Tagalog words in Korean</a></li><li><a href="/name/tagalog/">Pangalan mo sa Korean</a></li><li><a href="/bingo/tagalog-english/">Bingo card maker</a></li><li><a href="/cursive/">Cursive letters A to Z</a></li><li><a href="/challenge/tagalog-korean/">14-day Korean word challenge</a></li><li><a href="/test/tagalog-korean/">2-minute Korean word test</a></li></ul>
 </section>
 </main>
 <footer>
@@ -824,8 +824,12 @@ html:not(.voice) .vo{visibility:hidden}
     })
   }
   function paper(src, z) { if (safari && z === 'l') turned(src).then(function (x) { sheet(x, x === src ? 'l' : 'p') }); else sheet(src, z) }
+  var place = null
+  function back() { if (place === null) return; if (!doc.documentElement.classList.contains('ttp')) { place = null; return } if (Math.abs(window.pageYOffset - place) > 3) window.scrollTo(0, place); setTimeout(back, 400) }
+  function toPaper() { place = safari ? window.pageYOffset : null; if (safari) setTimeout(back, 400); try { window.print() } catch (x) {} }
+  ;['touchstart', 'mousedown', 'wheel', 'keydown'].forEach(function (x) { window.addEventListener(x, function () { place = null }, { passive: true, capture: true }) })
   function sheet(src, z) {
-    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; try { window.print() } catch (x) {} }
+    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; toPaper() }
     p.className = 'z' + z; $('ps').textContent = '@page{size:' + (z === 'l' ? 'landscape' : 'portrait') + ';margin:0}'
     doc.documentElement.classList.add('ttp'); i.src = src; if (i.decode) i.decode().then(go, go); setTimeout(go, 1500)
   }
@@ -913,6 +917,7 @@ html:not(.voice) .vo{visibility:hidden}
     x = mine && G.unpack(mine); s = x || clone(X.first); whole(); if (x) later()
   }
   window.addEventListener('hashchange', begin)
+  window.addEventListener('pageshow', function (e) { if (e.persisted) [50, 600].forEach(function (n) { setTimeout(whole, n) }) })
   begin()
 })({"u":{"preview":"Preview ng schedule","linked":"Nakopya na ang link. Pagbukas nito, lalabas ang schedule na ito.","fail":"Hindi nag-load ang picture. Tingnan ang internet connection mo at subukan ulit.","cls":{"name":"Pangalan ng subject","days":"Araw","from":"Simula","to":"Tapos","room":"Room (optional)","add":"Idagdag ang klase","save":"I-save ang binago","edit":"Baguhin","del":"Burahin","wrong":"Dapat mas huli ang tapos kaysa sa simula.","need":"I-type ang subject at pumili ng araw."},"erase":"Pambura","empty":"walang laman","cell":"{d}, period {n}","none":"wala","after":"pagkatapos ng period {n}"},"first":{"t":"My Class Schedule","m":0,"d":5,"p":8,"L":5,"h":0,"a":450,"b":45,"c":0,"e":60,"u":0,"g":"flowers","z":"p","k":1,"n":0,"x":[],"l":[],"B":2,"R":15},"ex":[{"t":"Grade 5 Class Schedule","m":0,"d":5,"p":8,"L":5,"h":1,"a":450,"b":45,"c":0,"e":60,"u":0,"g":"friends","z":"p","k":1,"n":0,"x":["@math","@math","@math","@math","@math","","","@eng","@eng","@eng","@eng","@eng","","","@sci","@sci","@sci","@sci","@sci","","","@fil","@fil","@fil","@fil","@fil","","","@ap","@ap","@ap","@ap","@ap","","","@epp","@epp","@epp","@epp","@epp","","","@mapeh","@mapeh","@mapeh","@mapeh","@mapeh","","","@gmrc","@gmrc","@gmrc","@gmrc","@hom","",""],"l":[],"B":2,"R":15},{"t":"Grade 8 Schedule","m":0,"d":5,"p":8,"L":5,"h":1,"a":420,"b":45,"c":0,"e":60,"u":0,"g":"sky","z":"p","k":1,"n":0,"x":["@sci","@sci","@sci","@sci","@sci","","","@math","@math","@math","@math","@math","","","@eng","@eng","@eng","@eng","@eng","","","@fil","@fil","@fil","@fil","@fil","","","@ap","@tle","@ap","@tle","@ap","","","@tle","@mapeh","@tle","@mapeh","@ict","","","@mapeh","@ap","@mapeh","@ap","@res","","","@val","@hom","@val","@club","@val","",""],"l":[],"B":2,"R":15},{"t":"1st Sem Schedule","m":1,"d":5,"p":6,"L":4,"h":0,"a":540,"b":40,"c":10,"e":50,"u":0,"g":"space","z":"w","k":1,"n":0,"x":[],"l":[["Math in the Modern World",21,450,510,"Rm 204"],["Purposive Communication",10,540,630,"CAS 301"],["Statistics",17,600,690,"Lab 2"],["Ethics",10,780,870,"AB 105"],["PATHFit 1",4,780,900,"Gym"],["NSTP",32,480,660,"Field"]],"B":0,"R":20}],"name":"class-schedule","groups":[["Elementary","math sci eng fil ap maka lan rl gmrc epp mapeh hom lib"],["JHS","math sci eng fil ap val tle mapeh ict res hom club"],["SHS","gma gsc com lcs phs pre sta bio che phy acc eco pil peh res imm hom"],["Iba pa","mus art kor kow stu grp rev tut"]]})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>

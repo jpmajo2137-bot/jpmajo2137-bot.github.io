@@ -400,7 +400,7 @@ html:not(.voice) .vo{visibility:hidden}
 </section>
 <section>
 <h2>Kurasa nyingine za bure</h2>
-<ul class="links"><li><a href="/timetable/ratiba-ya-kujisomea/">Ratiba ya kujisomea</a></li><li><a href="/cards/tengeneza-kadi/">Tengeneza kadi</a></li><li><a href="/test-maker/kiswahili/">Tengeneza jaribio la maneno</a></li><li><a href="/bingo/kiingereza/">Tengeneza kadi za bingo</a></li><li><a href="/challenge/kiingereza/">Changamoto ya siku 14 ya maneno</a></li><li><a href="/word-of-the-day/kiingereza/">Neno la Kiingereza la leo</a></li><li><a href="/words/kiingereza/">Maneno ya Kiingereza kwa mada</a></li><li><a href="/test/kiingereza/">Jaribio la Kiingereza la dakika 2</a></li></ul>
+<ul class="links"><li><a href="/timetable/ratiba-ya-kujisomea/">Ratiba ya kujisomea</a></li><li><a href="/certificate/">Tengeneza cheti</a></li><li><a href="/cards/tengeneza-kadi/">Tengeneza kadi</a></li><li><a href="/test-maker/kiswahili/">Tengeneza jaribio la maneno</a></li><li><a href="/bingo/kiingereza/">Tengeneza kadi za bingo</a></li><li><a href="/challenge/kiingereza/">Changamoto ya siku 14 ya maneno</a></li><li><a href="/word-of-the-day/kiingereza/">Neno la Kiingereza la leo</a></li><li><a href="/words/kiingereza/">Maneno ya Kiingereza kwa mada</a></li><li><a href="/test/kiingereza/">Jaribio la Kiingereza la dakika 2</a></li></ul>
 </section>
 </main>
 <footer>
@@ -823,8 +823,12 @@ html:not(.voice) .vo{visibility:hidden}
     })
   }
   function paper(src, z) { if (safari && z === 'l') turned(src).then(function (x) { sheet(x, x === src ? 'l' : 'p') }); else sheet(src, z) }
+  var place = null
+  function back() { if (place === null) return; if (!doc.documentElement.classList.contains('ttp')) { place = null; return } if (Math.abs(window.pageYOffset - place) > 3) window.scrollTo(0, place); setTimeout(back, 400) }
+  function toPaper() { place = safari ? window.pageYOffset : null; if (safari) setTimeout(back, 400); try { window.print() } catch (x) {} }
+  ;['touchstart', 'mousedown', 'wheel', 'keydown'].forEach(function (x) { window.addEventListener(x, function () { place = null }, { passive: true, capture: true }) })
   function sheet(src, z) {
-    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; try { window.print() } catch (x) {} }
+    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; toPaper() }
     p.className = 'z' + z; $('ps').textContent = '@page{size:' + (z === 'l' ? 'landscape' : 'portrait') + ';margin:0}'
     doc.documentElement.classList.add('ttp'); i.src = src; if (i.decode) i.decode().then(go, go); setTimeout(go, 1500)
   }
@@ -912,6 +916,7 @@ html:not(.voice) .vo{visibility:hidden}
     x = mine && G.unpack(mine); s = x || clone(X.first); whole(); if (x) later()
   }
   window.addEventListener('hashchange', begin)
+  window.addEventListener('pageshow', function (e) { if (e.persisted) [50, 600].forEach(function (n) { setTimeout(whole, n) }) })
   begin()
 })({"u":{"preview":"Mwonekano wa ratiba","linked":"Kiungo kimenakiliwa. Kikifunguliwa kitaonyesha ratiba hii.","fail":"Picha haikufunguka. Angalia intaneti yako kisha ujaribu tena.","cls":{"name":"Jina la somo","days":"Siku","from":"Kuanza","to":"Kumaliza","room":"Chumba (si lazima)","add":"Ongeza somo hili","save":"Hifadhi mabadiliko","edit":"Badilisha","del":"Futa","wrong":"Saa ya kumaliza lazima iwe baada ya saa ya kuanza.","need":"Andika jina la somo na uchague siku."},"erase":"Kifutio","empty":"tupu","cell":"{d}, kipindi cha {n}","none":"hakuna","after":"baada ya kipindi cha {n}"},"first":{"t":"Ratiba ya vipindi","m":0,"d":5,"p":8,"L":6,"h":0,"a":480,"b":40,"c":0,"e":60,"u":0,"g":"savanna","z":"l","k":1,"n":0,"x":[],"l":[],"B":3,"R":20},"ex":[{"t":"Ratiba ya Darasa la 5","m":0,"d":5,"p":8,"L":6,"h":1,"a":480,"b":40,"c":0,"e":60,"u":0,"g":"savanna","z":"p","k":1,"n":0,"x":["@mat","@eng","@mat","@swa","@mat","","","@eng","@mat","@swa","@eng","@swa","","","@swa","@sci","@eng","@mat","@sci","","","@sci","@swa","@jam","@hma","@eng","","","@jam","@kil","@sci","@jam","@din","","","@hma","@jam","@kil","@sci","@muz","","","@san","@kom","@mic","@san","@mak","","","@mic","@mak","@mic","@din","@usa","",""],"l":[],"B":3,"R":20},{"t":"Ratiba ya Kidato cha 2","m":0,"d":5,"p":8,"L":6,"h":1,"a":480,"b":40,"c":0,"e":60,"u":0,"g":"sky","z":"p","k":1,"n":0,"x":["@mat","@eng","@fiz","@mat","@kem","","","@mat","@eng","@fiz","@mat","@kem","","","@kem","@bio","@eng","@swa","@his","","","@swa","@bio","@mat","@eng","@geo","","","@his","@geo","@swa","@bio","@hma","","","@his","@geo","@kom","@bio","@din","","","@mar","@mab","@kom","@kuj","@mic","","","@klu","@mab","@mak","@kuj","@mic","",""],"l":[],"B":3,"R":20},{"t":"Ratiba ya Muhula wa 1","m":1,"d":5,"p":6,"L":4,"h":0,"a":540,"b":40,"c":10,"e":50,"u":0,"g":"space","z":"w","k":1,"n":0,"x":[],"l":[["Uhasibu",5,480,600,"LT 2"],["Takwimu",10,600,720,"B 104"],["Uchumi",17,660,780,"LT 1"],["Mawasiliano",4,840,960,"C 12"],["Kompyuta",8,840,1020,"Maabara 3"]],"B":0,"R":20}],"name":"ratiba-ya-vipindi","groups":[["Msingi","mat eng swa sci jam his geo ura hma din san muz mic kil kom"],["Sekondari","mat eng swa fiz kem bio his geo ura hma din kom bia fas fra kil mic"],["Kenya (CBC)","mat eng swa isc jam din kil pts cra"],["Mengine","mab mak klu mku mar kuj msa usa zia"]]})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>

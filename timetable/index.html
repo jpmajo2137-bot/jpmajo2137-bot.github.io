@@ -398,7 +398,7 @@ html:not(.voice) .vo{visibility:hidden}
 </section>
 <section>
 <h2>More free pages</h2>
-<ul class="links"><li><a href="/timetable/daily-planner/">24-hour daily planner</a></li><li><a href="/cards/">Korean card maker</a></li><li><a href="/name/">My name in Korean</a></li><li><a href="/in-korean/">English words in Korean</a></li><li><a href="/test-maker/english/">Vocabulary test maker</a></li><li><a href="/challenge/korean/">14-day Korean word challenge</a></li><li><a href="/word-of-the-day/korean/">Korean word of the day</a></li><li><a href="/test/korean/">2-minute Korean word test</a></li></ul>
+<ul class="links"><li><a href="/timetable/daily-planner/">24-hour daily planner</a></li><li><a href="/certificate/">Certificate maker</a></li><li><a href="/cards/">Korean card maker</a></li><li><a href="/name/">My name in Korean</a></li><li><a href="/in-korean/">English words in Korean</a></li><li><a href="/test-maker/english/">Vocabulary test maker</a></li><li><a href="/challenge/korean/">14-day Korean word challenge</a></li><li><a href="/word-of-the-day/korean/">Korean word of the day</a></li><li><a href="/test/korean/">2-minute Korean word test</a></li></ul>
 </section>
 </main>
 <footer>
@@ -821,8 +821,12 @@ html:not(.voice) .vo{visibility:hidden}
     })
   }
   function paper(src, z) { if (safari && z === 'l') turned(src).then(function (x) { sheet(x, x === src ? 'l' : 'p') }); else sheet(src, z) }
+  var place = null
+  function back() { if (place === null) return; if (!doc.documentElement.classList.contains('ttp')) { place = null; return } if (Math.abs(window.pageYOffset - place) > 3) window.scrollTo(0, place); setTimeout(back, 400) }
+  function toPaper() { place = safari ? window.pageYOffset : null; if (safari) setTimeout(back, 400); try { window.print() } catch (x) {} }
+  ;['touchstart', 'mousedown', 'wheel', 'keydown'].forEach(function (x) { window.addEventListener(x, function () { place = null }, { passive: true, capture: true }) })
   function sheet(src, z) {
-    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; try { window.print() } catch (x) {} }
+    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; toPaper() }
     p.className = 'z' + z; $('ps').textContent = '@page{size:' + (z === 'l' ? 'landscape' : 'portrait') + ';margin:0}'
     doc.documentElement.classList.add('ttp'); i.src = src; if (i.decode) i.decode().then(go, go); setTimeout(go, 1500)
   }
@@ -910,6 +914,7 @@ html:not(.voice) .vo{visibility:hidden}
     x = mine && G.unpack(mine); s = x || clone(X.first); whole(); if (x) later()
   }
   window.addEventListener('hashchange', begin)
+  window.addEventListener('pageshow', function (e) { if (e.persisted) [50, 600].forEach(function (n) { setTimeout(whole, n) }) })
   begin()
 })({"u":{"preview":"Preview of your timetable","linked":"Link copied. It opens exactly this timetable.","fail":"The picture did not load. Check your internet connection and try again.","cls":{"name":"Class name","days":"Days","from":"From","to":"To","room":"Room (optional)","add":"Add this class","save":"Save changes","edit":"Edit","del":"Delete","wrong":"The end has to be later than the start.","need":"Type a class name and choose a day."},"erase":"Eraser","empty":"empty","cell":"{d}, period {n}","none":"none","after":"after period {n}"},"first":{"t":"My Timetable","m":0,"d":5,"p":7,"L":4,"h":0,"a":510,"b":45,"c":5,"e":45,"u":0,"g":"friends","z":"l","k":1,"n":0,"x":[],"l":[],"B":2,"R":15},"ex":[{"t":"Our Class Timetable","m":0,"d":5,"p":7,"L":4,"h":1,"a":510,"b":45,"c":5,"e":45,"u":0,"g":"friends","z":"p","k":1,"n":0,"x":["@eng","@math","@eng","@math","@spe","","","@math","@eng","@math","@eng","@math","","","@rea","@sci","@wri","@rea","@sci","","","@sci","@wri","@soc","@sci","@eng","","","@soc","@art","@pe","@mus","@lib","","","@art","@soc","@com","@pe","@soc","","","@mus","@pe","@lib","@com","@hom","",""],"l":[],"B":2,"R":15},{"t":"내 시간표","m":0,"d":5,"p":7,"L":4,"h":0,"a":510,"b":45,"c":5,"e":45,"u":2,"g":"sky","z":"p","k":1,"n":0,"x":["@alg","@bio","@alg","@bio","@alg","","","@eng","@his","@eng","@his","@eng","","","@kor","@alg","@kor","@lit","@kor","","","@bio","@kor","@geo","@kor","@his","","","@his","@eng","@csc","@eng","@geo","","","@pe","@art","@pe","@mus","@csc","","","@sth","@club","@sth","@art","@hom","",""],"l":[],"B":0,"R":20},{"t":"First Semester","m":1,"d":5,"p":6,"L":4,"h":0,"a":540,"b":40,"c":10,"e":50,"u":0,"g":"space","z":"w","k":1,"n":0,"x":[],"l":[["Linguistics",5,600,690,"Hall B"],["Korean 101",10,540,630,"Room 12"],["Statistics",17,780,870,"Lab 2"],["World History",4,810,930,"Hall A"],["Film Studies",2,840,1020,"Studio"],["Swimming",16,540,600,"Pool"]],"B":0,"R":20}],"name":"timetable","groups":[["Primary","math eng sci soc rea wri spe art mus pe com lib hom"],["Secondary","math sci soc alg geom bio che phy eng his geo lit eco csc for art mus dra pe hea hom sth club"],["After school","kor kow hw pia swi foo dan tut"]]})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>

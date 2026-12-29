@@ -400,7 +400,7 @@ html:not(.voice) .vo{visibility:hidden}
 </section>
 <section>
 <h2>Các trang miễn phí khác</h2>
-<ul class="links"><li><a href="/timetable/thoi-gian-bieu/">Tạo thời gian biểu</a></li><li><a href="/cards/tao-thiep/">Tạo thiệp online</a></li><li><a href="/chu-kieu/">Tạo chữ kiểu có dấu</a></li><li><a href="/bingo/lo-to/">Lô tô online</a></li><li><a href="/challenge/tieng-anh/">Thử thách 14 ngày từ vựng tiếng Anh</a></li><li><a href="/word-of-the-day/tieng-anh/">Mỗi ngày một từ tiếng Anh</a></li><li><a href="/words/tieng-anh/">Từ vựng tiếng Anh theo chủ đề</a></li><li><a href="/test/tieng-anh/">Kiểm tra từ vựng 2 phút</a></li></ul>
+<ul class="links"><li><a href="/timetable/thoi-gian-bieu/">Tạo thời gian biểu</a></li><li><a href="/certificate/giay-khen/">Tạo giấy khen</a></li><li><a href="/cards/tao-thiep/">Tạo thiệp online</a></li><li><a href="/chu-kieu/">Tạo chữ kiểu có dấu</a></li><li><a href="/bingo/lo-to/">Lô tô online</a></li><li><a href="/challenge/tieng-anh/">Thử thách 14 ngày từ vựng tiếng Anh</a></li><li><a href="/word-of-the-day/tieng-anh/">Mỗi ngày một từ tiếng Anh</a></li><li><a href="/words/tieng-anh/">Từ vựng tiếng Anh theo chủ đề</a></li><li><a href="/test/tieng-anh/">Kiểm tra từ vựng 2 phút</a></li></ul>
 </section>
 </main>
 <footer>
@@ -823,8 +823,12 @@ html:not(.voice) .vo{visibility:hidden}
     })
   }
   function paper(src, z) { if (safari && z === 'l') turned(src).then(function (x) { sheet(x, x === src ? 'l' : 'p') }); else sheet(src, z) }
+  var place = null
+  function back() { if (place === null) return; if (!doc.documentElement.classList.contains('ttp')) { place = null; return } if (Math.abs(window.pageYOffset - place) > 3) window.scrollTo(0, place); setTimeout(back, 400) }
+  function toPaper() { place = safari ? window.pageYOffset : null; if (safari) setTimeout(back, 400); try { window.print() } catch (x) {} }
+  ;['touchstart', 'mousedown', 'wheel', 'keydown'].forEach(function (x) { window.addEventListener(x, function () { place = null }, { passive: true, capture: true }) })
   function sheet(src, z) {
-    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; try { window.print() } catch (x) {} }
+    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; toPaper() }
     p.className = 'z' + z; $('ps').textContent = '@page{size:' + (z === 'l' ? 'landscape' : 'portrait') + ';margin:0}'
     doc.documentElement.classList.add('ttp'); i.src = src; if (i.decode) i.decode().then(go, go); setTimeout(go, 1500)
   }
@@ -912,6 +916,7 @@ html:not(.voice) .vo{visibility:hidden}
     x = mine && G.unpack(mine); s = x || clone(X.first); whole(); if (x) later()
   }
   window.addEventListener('hashchange', begin)
+  window.addEventListener('pageshow', function (e) { if (e.persisted) [50, 600].forEach(function (n) { setTimeout(whole, n) }) })
   begin()
 })({"u":{"preview":"Xem trước thời khóa biểu","linked":"Đã sao chép liên kết. Mở liên kết là thấy đúng thời khóa biểu này.","fail":"Không tải được hình. Bạn hãy kiểm tra kết nối mạng rồi thử lại.","cls":{"name":"Tên môn học","days":"Thứ","from":"Bắt đầu","to":"Kết thúc","room":"Phòng học (không bắt buộc)","add":"Thêm môn này","save":"Lưu thay đổi","edit":"Sửa","del":"Xóa","wrong":"Giờ kết thúc phải sau giờ bắt đầu.","need":"Bạn hãy gõ tên môn và chọn thứ."},"erase":"Xóa ô","empty":"ô trống","cell":"{d}, tiết {n}","none":"không có","after":"sau tiết {n}"},"first":{"t":"Thời khóa biểu","m":0,"d":6,"p":5,"L":0,"h":0,"a":420,"b":45,"c":5,"e":120,"u":0,"g":"sky","z":"l","k":1,"n":1,"x":[],"l":[],"B":0,"R":20},"ex":[{"t":"Thời khóa biểu lớp 3A","m":0,"d":5,"p":7,"L":4,"h":0,"a":450,"b":35,"c":5,"e":120,"u":0,"g":"friends","z":"p","k":1,"n":1,"x":["@flag","@mat","@tv","@mat","@mat","","","@mat","@tv","@mat","@tv","@tv","","","@tv","@tnxh","@inf","@tv","@eng","","","@tv","@pe","@eng","@pe","@self","","","@eng","@eng","@mus","@tec","@rea","","","@eth","@art","@exp","@tnxh","@cls","","","@self","@rea","@self","@self","","",""],"l":[],"B":0,"R":20},{"t":"Thời khóa biểu lớp 7A","m":0,"d":6,"p":5,"L":0,"h":1,"a":420,"b":45,"c":5,"e":50,"u":0,"g":"sky","z":"p","k":1,"n":0,"x":["@flag","@nsc","@lit","@hge","@mat","@eng","","@mat","@nsc","@hge","@nsc","@lit","@hge","","@lit","@mat","@eng","@pe","@nsc","@loc","","@lit","@pe","@mat","@tec","@art","@cls","","@eng","@mus","@inf","@civ","@exh","",""],"l":[],"B":0,"R":20},{"t":"Lịch học kỳ 2","m":1,"d":5,"p":6,"L":4,"h":0,"a":540,"b":40,"c":10,"e":50,"u":0,"g":"space","z":"w","k":1,"n":0,"x":[],"l":[["Giải tích 2",9,420,540,"A2-301"],["Tiếng Anh 2",18,570,690,"B1-205"],["Triết học",4,780,930,"D3-102"],["Vật lí đại cương",1,780,900,"C2-101"],["Tin học đại cương",8,780,960,"Phòng máy 4"],["Bóng rổ",32,420,540,"Sân 2"]],"B":0,"R":20}],"name":"thoi-khoa-bieu","groups":[["Tiểu học","tv mat eng eth tnxh sci hge inf tec mus art pe exp flag cls rea"],["THCS","lit mat eng nsc hge civ inf tec mus art pe exh loc flag cls"],["THPT","lit mat eng his geo law phy che bio inf tec pe def exh loc flag cls"],["Ngoài giờ học","ext self grp rev wor rea spo pia swi"]]})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>

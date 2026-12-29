@@ -397,7 +397,7 @@ html:not(.voice) .vo{visibility:hidden}
 </section>
 <section>
 <h2>Các trang miễn phí khác</h2>
-<ul class="links"><li><a href="/timetable/thoi-khoa-bieu/">Tạo thời khóa biểu</a></li><li><a href="/challenge/tieng-anh/">Thử thách 14 ngày từ vựng tiếng Anh</a></li><li><a href="/words/tieng-anh/">Từ vựng tiếng Anh theo chủ đề</a></li><li><a href="/cards/cham-ngon-song/">Châm ngôn sống</a></li><li><a href="/cards/tao-thiep/">Tạo thiệp online</a></li><li><a href="/word-of-the-day/tieng-anh/">Mỗi ngày một từ tiếng Anh</a></li><li><a href="/test/tieng-anh/">Kiểm tra từ vựng 2 phút</a></li></ul>
+<ul class="links"><li><a href="/timetable/thoi-khoa-bieu/">Tạo thời khóa biểu</a></li><li><a href="/certificate/giay-khen/">Giấy khen cho bé</a></li><li><a href="/challenge/tieng-anh/">Thử thách 14 ngày từ vựng tiếng Anh</a></li><li><a href="/words/tieng-anh/">Từ vựng tiếng Anh theo chủ đề</a></li><li><a href="/cards/cham-ngon-song/">Châm ngôn sống</a></li><li><a href="/cards/tao-thiep/">Tạo thiệp online</a></li><li><a href="/word-of-the-day/tieng-anh/">Mỗi ngày một từ tiếng Anh</a></li><li><a href="/test/tieng-anh/">Kiểm tra từ vựng 2 phút</a></li></ul>
 </section>
 </main>
 <footer>
@@ -820,8 +820,12 @@ html:not(.voice) .vo{visibility:hidden}
     })
   }
   function paper(src, z) { if (safari && z === 'l') turned(src).then(function (x) { sheet(x, x === src ? 'l' : 'p') }); else sheet(src, z) }
+  var place = null
+  function back() { if (place === null) return; if (!doc.documentElement.classList.contains('ttp')) { place = null; return } if (Math.abs(window.pageYOffset - place) > 3) window.scrollTo(0, place); setTimeout(back, 400) }
+  function toPaper() { place = safari ? window.pageYOffset : null; if (safari) setTimeout(back, 400); try { window.print() } catch (x) {} }
+  ;['touchstart', 'mousedown', 'wheel', 'keydown'].forEach(function (x) { window.addEventListener(x, function () { place = null }, { passive: true, capture: true }) })
   function sheet(src, z) {
-    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; try { window.print() } catch (x) {} }
+    var p = $('pr'), i = p.querySelector('img'), went = false, go = function () { if (went) return; went = true; toPaper() }
     p.className = 'z' + z; $('ps').textContent = '@page{size:' + (z === 'l' ? 'landscape' : 'portrait') + ';margin:0}'
     doc.documentElement.classList.add('ttp'); i.src = src; if (i.decode) i.decode().then(go, go); setTimeout(go, 1500)
   }
@@ -909,6 +913,7 @@ html:not(.voice) .vo{visibility:hidden}
     x = mine && G.unpack(mine); s = x || clone(X.first); whole(); if (x) later()
   }
   window.addEventListener('hashchange', begin)
+  window.addEventListener('pageshow', function (e) { if (e.persisted) [50, 600].forEach(function (n) { setTimeout(whole, n) }) })
   begin()
 })({"u":{"preview":"Xem trước thời gian biểu","linked":"Đã sao chép liên kết. Mở liên kết là thấy đúng thời gian biểu này.","fail":"Không tải được hình. Bạn hãy kiểm tra kết nối mạng rồi thử lại.","cls":{"name":"Tên môn học","days":"Thứ","from":"Bắt đầu","to":"Kết thúc","room":"Phòng học (không bắt buộc)","add":"Thêm môn này","save":"Lưu thay đổi","edit":"Sửa","del":"Xóa","wrong":"Giờ kết thúc phải sau giờ bắt đầu.","need":"Bạn hãy gõ tên môn và chọn thứ."},"time":"Giờ","what":"Việc cần làm"},"first":{"t":"Thời gian biểu","r":"","f":0,"u":0,"g":"bear","z":"p","k":1,"e":[]},"ex":[{"t":"Thời gian biểu của em","r":"Đi ngủ đúng 9 giờ tối","f":0,"u":0,"g":"friends","z":"p","k":1,"e":[[360,"@up"],[390,"@bf"],[420,"@go"],[450,"@sch"],[990,"@play"],[1050,"@bath"],[1080,"@din"],[1140,"@rev"],[1200,"@rea"],[1230,"@pack"],[1260,"@sleep"]]},{"t":"Thời gian biểu của mình","r":"Mỗi ngày 10 từ tiếng Anh","f":0,"u":0,"g":"sky","z":"p","k":1,"e":[[345,"@up"],[375,"@bf"],[400,"@go"],[420,"@sch"],[690,"@lun"],[750,"@nap"],[810,"@hw"],[900,"@rest"],[930,"@ext"],[1020,"@ex"],[1080,"@bath"],[1110,"@din"],[1170,"@stu"],[1245,"@wor"],[1265,"@pack"],[1290,"@sleep"]]},{"t":"Thời gian biểu ngày nghỉ","r":"Giúp bố mẹ một việc nhà","f":0,"u":0,"g":"sea","z":"p","k":1,"e":[[420,"@up"],[450,"@bf"],[480,"@wor"],[510,"@hw"],[600,"@help"],[690,"@lun"],[750,"@nap"],[840,"@pia"],[900,"@rea"],[960,"@play"],[1020,"@ex"],[1080,"@bath"],[1110,"@din"],[1170,"@fam"],[1260,"@pack"],[1290,"@sleep"]]},{"t":"Thời gian biểu ôn thi","r":"Học 50 phút, nghỉ 10 phút","f":1,"u":0,"g":"note","z":"p","k":1,"e":[[360,"@up"],[390,"@bf"],[420,"@stu"],[540,"@rest"],[570,"@stu"],[690,"@lun"],[750,"@nap"],[810,"@rev"],[930,"@rest"],[960,"@rev"],[1050,"@ex"],[1110,"@din"],[1170,"@wor"],[1200,"@stu"],[1290,"@rest"],[1320,"@sleep"]]}],"name":"thoi-gian-bieu","typ":{"up":360,"wash":375,"bf":390,"go":410,"sch":435,"lun":690,"nap":750,"hw":840,"rest":900,"ext":930,"pia":960,"sn":990,"play":1005,"ex":1020,"help":1050,"bath":1080,"din":1110,"fam":1155,"stu":1170,"tv":1215,"rev":1230,"wor":1245,"rea":1260,"free":1275,"pack":1290,"sleep":1305}})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>

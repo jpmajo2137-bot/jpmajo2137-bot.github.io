@@ -337,6 +337,16 @@
   <url><loc>https://wordgardenapp.com/timetable/pics/siganpyo-yangsik.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wordgardenapp.com/timetable/pics/study-planner-template.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wordgardenapp.com/timetable/pics/timetable-template.pdf</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://wordgardenapp.com/certificate/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/certificate/pics/maker-start.jpg</image:loc></image:image></url>
+  <url><loc>https://wordgardenapp.com/certificate/appreciation/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/certificate/pics/appreciation-start.jpg</image:loc></image:image></url>
+  <url><loc>https://wordgardenapp.com/certificate/gamsajang/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/certificate/pics/gamsajang-start.jpg</image:loc></image:image></url>
+  <url><loc>https://wordgardenapp.com/certificate/giay-chung-nhan/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/certificate/pics/chungnhan-start.jpg</image:loc></image:image></url>
+  <url><loc>https://wordgardenapp.com/certificate/giay-khen/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/certificate/pics/giaykhen-start.jpg</image:loc></image:image></url>
+  <url><loc>https://wordgardenapp.com/certificate/participation/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/certificate/pics/participation-start.jpg</image:loc></image:image></url>
+  <url><loc>https://wordgardenapp.com/certificate/recognition/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/certificate/pics/recognition-start.jpg</image:loc></image:image></url>
+  <url><loc>https://wordgardenapp.com/certificate/sangjang/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/certificate/pics/sangjang-start.jpg</image:loc></image:image></url>
+  <url><loc>https://wordgardenapp.com/certificate/suryojeung/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/certificate/pics/suryojeung-start.jpg</image:loc></image:image></url>
+  <url><loc>https://wordgardenapp.com/certificate/blank/blank-certificates.pdf</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wordgardenapp.com/in-korean/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://wordgardenapp.com/in-korean/angry/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://wordgardenapp.com/in-korean/angry/angry-in-korean.png</image:loc></image:image></url>
   <url><loc>https://wordgardenapp.com/in-korean/animals/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://wordgardenapp.com/in-korean/animals/animals-in-korean.png</image:loc></image:image></url>
@@ -821,7 +831,7 @@
   <url><loc>https://wordgardenapp.com/korean-romanization/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://wordgardenapp.com/korean-romanization/kiswahili/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://wordgardenapp.com/korean-romanization/phien-am-tieng-han/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://wordgardenapp.com/korean-romanization/romaja/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://wordgardenapp.com/korean-romanization/romaja/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wordgardenapp.com/korean-romanization/tagalog/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://wordgardenapp.com/korean-romanization/kiswahili/kikorea-herufi-za-kilatini.pdf</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://wordgardenapp.com/korean-romanization/korean-romanization-chart.pdf</loc><lastmod>2026-12-27</lastmod></url>
@@ -1286,7 +1296,7 @@
   <url><loc>https://wordgardenapp.com/english/feelings/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://wordgardenapp.com/english/feelings/feelings-in-english.png</image:loc></image:image></url>
   <url><loc>https://wordgardenapp.com/english/fighting/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://wordgardenapp.com/cards/eungwon/eungwon-card-hwaiting.jpg</image:loc></image:image><image:image><image:loc>https://wordgardenapp.com/cards/eungwon/eungwon-card-mideo.jpg</image:loc></image:image><image:image><image:loc>https://wordgardenapp.com/cards/eungwon/eungwon-card-kkeutkkaji.jpg</image:loc></image:image><image:image><image:loc>https://wordgardenapp.com/english/fighting/fighting-in-english.png</image:loc></image:image></url>
   <url><loc>https://wordgardenapp.com/english/flowers/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://wordgardenapp.com/english/flowers/flowers-in-english.png</image:loc></image:image></url>
-  <url><loc>https://wordgardenapp.com/english/font/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://wordgardenapp.com/english/font/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wordgardenapp.com/english/fractions/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://wordgardenapp.com/english/fractions/fractions-in-english.png</image:loc></image:image></url>
   <url><loc>https://wordgardenapp.com/english/fruits/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://wordgardenapp.com/english/fruits/fruits-in-english.png</image:loc></image:image></url>
   <url><loc>https://wordgardenapp.com/english/frustrated/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://wordgardenapp.com/english/frustrated/frustrated-in-english.png</image:loc></image:image></url>
@@ -1652,6 +1662,6 @@
   <url><loc>https://wordgardenapp.com/chu-kieu/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://wordgardenapp.com/ki-tu-dac-biet/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://wordgardenapp.com/ki-tu-dac-biet/tao-ten/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://wordgardenapp.com/special-characters/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://wordgardenapp.com/special-characters/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wordgardenapp.com/letter-count/</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>
