@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>영문 주소 변환: 한글 주소를 영어 주소로, 해외 쇼핑몰 칸별 복사</title>
+<meta name="description" content="한글 주소를 넣으면 영어 주소로 바꿔서 Address Line 1, 2, City, State, ZIP 칸별로 복사할 수 있어요. 도로명·지번 주소, 아파트 동·호수, 전화번호 +82 표기, 전국 시·군·구 영어 이름까지.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://wordgardenapp.com/korean-address/yeongmun-juso/">
+<link rel="alternate" hreflang="en" href="https://wordgardenapp.com/korean-address/">
+<link rel="alternate" hreflang="ko" href="https://wordgardenapp.com/korean-address/yeongmun-juso/">
+<link rel="alternate" hreflang="x-default" href="https://wordgardenapp.com/korean-address/">
+<link rel="icon" type="image/png" href="/hangul/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WordGarden">
+<meta property="og:url" content="https://wordgardenapp.com/korean-address/yeongmun-juso/">
+<meta property="og:title" content="영문 주소 변환: 한글 주소를 영어 주소로, 해외 쇼핑몰 칸별 복사">
+<meta property="og:description" content="한글 주소를 넣으면 영어 주소로 바꿔서 Address Line 1, 2, City, State, ZIP 칸별로 복사할 수 있어요. 도로명·지번 주소, 아파트 동·호수, 전화번호 +82 표기, 전국 시·군·구 영어 이름까지.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://wordgardenapp.com/korean-address/og-ko.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="영문 주소 변환기">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://wordgardenapp.com/korean-address/yeongmun-juso/#page","url":"https://wordgardenapp.com/korean-address/yeongmun-juso/","name":"영문 주소 변환: 한글 주소를 영어 주소로, 해외 쇼핑몰 칸별 복사","description":"한글 주소를 넣으면 영어 주소로 바꿔서 Address Line 1, 2, City, State, ZIP 칸별로 복사할 수 있어요. 도로명·지번 주소, 아파트 동·호수, 전화번호 +82 표기, 전국 시·군·구 영어 이름까지.","inLanguage":"ko","isPartOf":{"@type":"WebSite","name":"WordGarden","url":"https://wordgardenapp.com/"},"primaryImageOfPage":"https://wordgardenapp.com/korean-address/og-ko.png","mainEntity":{"@id":"https://wordgardenapp.com/korean-address/yeongmun-juso/#main"}},{"@type":"WebApplication","@id":"https://wordgardenapp.com/korean-address/yeongmun-juso/#main","name":"영문 주소 변환기","description":"한글 주소를 넣으면 영어 주소로 바꿔서 Address Line 1, 2, City, State, ZIP 칸별로 복사할 수 있어요. 도로명·지번 주소, 아파트 동·호수, 전화번호 +82 표기, 전국 시·군·구 영어 이름까지.","url":"https://wordgardenapp.com/korean-address/yeongmun-juso/","inLanguage":["ko","en"],"applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"author":{"@type":"Person","name":"Joung Hun Park"}}]}</script>
+<style>
+:root{--bg:#f6f2e7;--card:#fffdf7;--soft:#efe9d8;--line:#e2dac3;--ink:#1f2b22;--muted:#526155;--leaf:#26763f;--leaf-ink:#fff;--leaf-soft:#dcefd9;--sun-soft:#f9ecc7;--sun-ink:#6b4700;--rose:#b3362b;--rose-soft:#fbe1dd;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1712;--card:#15231b;--soft:#1c2e24;--line:#2a4234;--ink:#edf4ec;--muted:#9eb5a3;--leaf:#7dd28a;--leaf-ink:#0e1712;--leaf-soft:#1f3a29;--sun-soft:#3a3318;--sun-ink:#f7d979;--rose:#ff9d92;--rose-soft:#46241f;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+:lang(ko){font-family:"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--leaf);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--leaf);outline-offset:2px}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:800;color:var(--ink);text-decoration:none}
+.brand img{width:32px;height:32px;border-radius:8px}
+.langs{display:flex;flex-wrap:wrap;gap:4px}
+.langs a{display:inline-flex;align-items:center;min-height:40px;padding:0 9px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted);font-size:13.5px;font-weight:700;text-decoration:none}
+.langs a[aria-current]{background:var(--leaf);border-color:var(--leaf);color:var(--leaf-ink)}
+.crumb{margin:12px 0 0;font-size:14px;font-weight:700}
+.crumb a{display:inline-flex;align-items:center;min-height:32px;text-decoration:none}
+h1{font-size:26px;line-height:1.25;margin:18px 0 8px;text-wrap:balance}
+.crumb+h1{margin-top:4px}
+@media (min-width:700px){h1{font-size:36px}}
+h2{font-size:21px;line-height:1.3;margin:32px 0 8px;scroll-margin-top:10px}
+h3{font-size:16px;line-height:1.35;margin:18px 0 6px}
+p{margin:0 0 10px}
+.lead{max-width:68ch;font-size:16.5px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 20px;border:2px solid var(--leaf);border-radius:999px;background:var(--leaf);color:var(--leaf-ink);font-weight:700;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--leaf)}
+.said{margin:0 0 8px;color:var(--leaf);font-weight:700;overflow-wrap:anywhere}
+.said:empty{margin:0}
+.meta{color:var(--muted);font-size:14.5px;max-width:76ch}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.i{width:22px;height:22px;fill:currentColor;flex:none}
+.spk{position:relative;flex:none;display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;margin:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--leaf);cursor:pointer}
+.say{position:relative;flex:none;display:none;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--leaf);cursor:pointer}
+.voice .say{display:inline-flex}
+html:not(.js) .js-only{display:none!important}
+.note{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:15px;max-width:82ch}
+.note.warn{background:var(--rose-soft)}
+.jump,.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.chips{margin:0 0 10px;align-items:center}
+.jump a,.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:14.5px;font-weight:700;text-decoration:none;cursor:pointer}
+.chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
+.rr{color:var(--muted);font-size:14.5px}
+.scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--muted);font-weight:700}
+td[lang=ko],td [lang=ko]{font-weight:700}
+.cta{margin:30px 0 0;padding:18px 16px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.cta h2{margin:0 0 8px;font-size:19px}
+.cta p{max-width:70ch}
+.cta p:last-child{margin:0}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (min-width:560px){.links{grid-template-columns:1fr 1fr}}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;padding:8px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-weight:700;text-decoration:none}
+.links a::after{content:"→";color:var(--leaf)}
+.rest{margin-top:10px}.rest>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--card);color:var(--leaf);font-weight:700;cursor:pointer;list-style:none}.rest>summary::-webkit-details-marker{display:none}.rest>summary::after{content:"▾";margin-left:8px}.rest[open]>summary::after{content:"▴"}.rest>.links{margin-top:10px}
+footer{margin:28px 0 0;padding:14px 0 28px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{margin:0 0 8px}
+footer a{display:inline-block;padding:6px 0}
+/* names */
+.nf{margin:14px 0 6px;padding:14px;border:2px solid var(--leaf);border-radius:20px;background:var(--card)}
+.nf label{display:block;margin:0 0 6px;font-weight:800}
+.nf .row{display:flex;flex-wrap:wrap;gap:8px}
+.nf input[type=text]{flex:1 1 220px;min-width:0;min-height:52px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:19px;font-weight:700}
+.nf input[type=text]:focus{border-color:var(--leaf);outline:none}
+.nf .btn{flex:1 1 160px}
+.nf .chips{margin:10px 0 0;font-size:14px;color:var(--muted)}
+.nf .chip{min-height:40px;padding:0 12px;font-size:14px}
+.res{margin:12px 0 0;padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);scroll-margin-top:8px}
+.res h3{margin:18px 0 6px}
+.res>h3:first-child,.res>:first-child{margin-top:0}
+.big-name{display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 10px;border-radius:16px;background:var(--leaf-soft);text-align:center}
+.big-name b{font-size:clamp(34px,11vw,60px);line-height:1.2;font-weight:800;color:var(--leaf)}
+.read{margin:8px 0 6px;text-align:center;font-size:17px;font-weight:700;color:var(--muted);white-space:pre-wrap}
+.res .chips{justify-content:center}
+.res .chip{font-size:19px}
+.blk{display:flex;flex-wrap:wrap;gap:6px}
+.b1{display:flex;flex-direction:column;align-items:center;min-width:66px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.b1 b{font-size:28px;line-height:1.25}
+.b1 .rr{font-weight:700;color:var(--leaf)}
+.b1 small{font-size:13px;color:var(--muted)}
+.hello{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--sun-soft);color:var(--sun-ink)}
+.hello p{flex:1;min-width:0;margin:0}
+.hello b{font-size:18px}
+.hello .rr{color:inherit}
+.hv td:nth-child(2),.hv td:nth-child(3){font-size:19px}
+.pic{margin:14px 0 0;padding:14px;border-radius:20px;background:var(--card);border:1px solid var(--line);text-align:center}
+.pic h2{margin:0 0 10px;font-size:19px}
+.pic img{display:block;width:min(100%,340px);height:auto;margin:0 auto 12px;border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.16)}
+.pic .actions,.pic .chips{justify-content:center}
+.dots{display:flex;justify-content:center;gap:10px;margin:0 0 12px}
+.dot{width:44px;height:44px;padding:0;border:2px solid var(--line);border-radius:50%;cursor:pointer}
+.dot[aria-pressed=true]{border:4px solid var(--leaf)}
+.bf{padding:14px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.bf .row{display:grid;grid-template-columns:1fr 1.5fr 1.2fr;gap:8px;margin:0 0 10px}
+.bf label{font-size:14px;font-weight:700;color:var(--muted)}
+.bf select{display:block;width:100%;min-height:48px;margin:4px 0 0;padding:4px 8px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-weight:700}
+.bf .who{display:flex;gap:8px;margin:0 0 10px}
+.bf .who label{display:flex;flex:1;align-items:center;justify-content:center;gap:8px;min-height:48px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-size:16px;cursor:pointer}
+.bf .who input{width:20px;height:20px;accent-color:var(--leaf)}
+.bf .btn{width:100%}
+#kres{margin-top:12px}
+#kres .actions{justify-content:center}
+.mean-big{text-align:center;font-size:17px;font-weight:600}
+.han{font-weight:700}
+.nl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+@media (min-width:620px){.nl{grid-template-columns:repeat(3,1fr)}}
+.nl li>*{display:flex;flex-direction:column;width:100%;min-height:62px;height:100%;padding:7px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-align:left;text-decoration:none;line-height:1.35}
+.nl button,.nl a{cursor:pointer}
+.nl b{font-size:19px;color:var(--leaf)}
+.nl small{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.nl span{font-weight:700}
+.kn{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media (min-width:620px){.kn{grid-template-columns:1fr 1fr}}
+/* sentences */
+.find{position:sticky;top:0;z-index:4;display:flex;gap:8px;padding:8px 0;background:var(--bg)}
+.find input{flex:1;min-width:0;min-height:48px;padding:6px 14px;border:2px solid var(--line);border-radius:999px;background:var(--card)}
+.find button{flex:none;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:999px;background:var(--card);font-weight:700;cursor:pointer}
+.find button[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
+.gh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;margin:28px 0 8px}
+[data-group]{scroll-margin-top:72px}
+.gh h2{margin:0}
+.all{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--leaf);font-size:14px;font-weight:700;cursor:pointer}
+.all.on{background:var(--leaf);color:var(--leaf-ink)}
+.ph{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+.ph li{display:flex;align-items:center;gap:12px;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer}
+.ph li.on,.tt td.on,.g10 li.on{border-color:var(--leaf);background:var(--leaf-soft)}
+.ph p{flex:1;min-width:0;margin:0;line-height:1.4}
+.ph b{font-size:18.5px}
+.ph .rr,.ph .mn{display:block}
+.ph .rr{color:var(--leaf);font-weight:600}
+.lv{display:inline-block;margin:0 0 0 6px;padding:1px 9px;border-radius:999px;background:var(--soft);color:var(--muted);font-size:12.5px;font-weight:700;vertical-align:2px;white-space:nowrap}
+.lv.c{background:var(--sun-soft);color:var(--sun-ink)}
+.answer{display:flex;align-items:center;gap:14px;margin:12px 0;padding:16px 14px;border-radius:20px;background:var(--leaf-soft);cursor:pointer}
+.answer p{flex:1;min-width:0;margin:0}
+.answer b{display:block;font-size:clamp(28px,8.4vw,46px);line-height:1.25;color:var(--leaf)}
+.answer .rr{font-size:18px;font-weight:700;color:var(--ink)}
+.answer .spk{width:56px;height:56px;background:var(--card)}
+.talk{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.talk li{display:flex;align-items:center;gap:10px;max-width:88%;padding:9px 12px;border-radius:18px;background:var(--card);border:1px solid var(--line);cursor:pointer}
+.talk li.b{justify-self:end;background:var(--leaf-soft)}
+.talk li.on{border-color:var(--leaf)}
+.talk p{margin:0;flex:1;min-width:0;line-height:1.4}
+.talk b{font-size:17.5px}
+.talk .rr,.talk .mn{display:block;font-size:14.5px}
+.tips{margin:0;padding:0 0 0 20px}
+.tips li{margin:0 0 8px}
+.quiz{max-width:560px;padding:14px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.quiz>.btn{margin-top:4px}
+.q-head{margin:0 0 8px;font-weight:700}
+.q-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.q-opts.wide{grid-template-columns:1fr}
+.q-opts button{min-height:52px;padding:6px 10px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-weight:700;cursor:pointer}
+.q-opts button.good{border-color:var(--leaf);background:var(--leaf-soft)}
+.q-opts button.good::before{content:"✓ "}
+.q-opts button.bad{border-color:var(--rose);background:var(--rose-soft)}
+.q-opts button.bad::before{content:"✗ "}
+.q-opts button[disabled]{cursor:default}
+.q-msg{min-height:24px;margin:0 0 8px;font-weight:700}
+.q-score{font-size:22px;font-weight:800;margin:0 0 10px}
+.tq{margin:0 0 18px}
+/* numbers */
+.g10{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+@media (min-width:700px){.g10{grid-template-columns:repeat(10,minmax(0,1fr))}}
+.g10 button{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:76px;padding:4px 0;border:1px solid var(--line);border-radius:12px;background:var(--card);line-height:1.25;cursor:pointer}
+.g10 button.on{border-color:var(--leaf);background:var(--leaf-soft)}
+.g10 i{font-style:normal;font-size:13px;color:var(--muted)}
+.g10 b{font-size:20px}
+.g10 small{font-size:12.5px;color:var(--leaf);font-weight:700}
+.conv{padding:14px;border:2px solid var(--leaf);border-radius:20px;background:var(--card)}
+.conv .chip{min-height:44px}
+.conv input{width:100%;min-height:52px;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:20px;font-weight:700}
+.conv .two{display:flex;gap:8px}
+.conv .two label{flex:1;font-size:14px;font-weight:700;color:var(--muted)}
+.conv select{display:block;width:100%;min-height:52px;margin:4px 0 0;padding:4px 10px;border:2px solid var(--line);border-radius:14px;background:var(--bg);font-size:18px;font-weight:700}
+.nline{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:10px 12px;border-radius:14px;background:var(--leaf-soft)}
+.nline p{flex:1;min-width:0;margin:0}
+.nline small{color:var(--muted);font-weight:700}
+.nline b{font-size:23px;line-height:1.35}
+#nout .meta,#nout .note{margin:10px 0 0}
+.two-col{display:grid;gap:10px}
+@media (min-width:620px){.two-col{grid-template-columns:1fr 1fr}}
+.two-col>div{padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.two-col h3{margin:0 0 6px;color:var(--leaf)}
+.two-col ul{margin:0;padding:0 0 0 18px}
+.two-col li{margin:0 0 5px}
+.tt{table-layout:fixed}
+.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt td[data-a]{cursor:pointer}
+.tt td b{display:block;font-size:17px}
+.tt tr.ten td{background:var(--soft)}
+@media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
+
+.jub{margin:14px 0 0;padding:14px;border:2px solid var(--leaf);border-radius:22px;background:var(--card);scroll-margin-top:8px}
+.jub label{display:block;margin:0 0 6px;font-weight:800}.jub label small{font-weight:500;color:var(--muted)}
+.jub textarea,.jub input{display:block;width:100%;min-height:50px;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font:600 18px/1.45 "Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;-webkit-appearance:none;appearance:none}
+.jub textarea{height:78px;min-height:78px;resize:vertical}.jub input{max-width:320px}
+.jub textarea:focus,.jub input:focus{border-color:var(--leaf);outline:none}.jub .bad input{border-color:#c0492f}
+.jub textarea::placeholder,.jub input::placeholder{color:var(--muted);opacity:.75;font-weight:500}
+.jue{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 14px;color:var(--muted);font-size:14.5px}.jue .chip{min-height:42px;padding:4px 12px;font-size:15px}
+#ju-clear{margin-left:auto;min-height:42px;padding:4px 14px}
+.juh{list-style:none;margin:14px 0 0;padding:0}.juh li{margin:6px 0;overflow-wrap:anywhere;padding:9px 12px;border-left:4px solid var(--rose);border-radius:4px 12px 12px 4px;background:var(--bg);font-size:15.5px;line-height:1.5}
+#ju-out{margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}#ju-out p{max-width:none}
+.jus{margin:0;font-size:14.5px;color:var(--muted)}
+.jul{margin:4px 0 0;font-size:clamp(19px,5.2vw,25px);line-height:1.4;font-weight:800;color:var(--leaf);overflow-wrap:anywhere}
+#ju-out .actions{gap:8px;margin:12px 0 4px}
+.jul span,.juo span,.juf b span{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.juf{list-style:none;margin:14px 0 0;padding:0}.juf li{display:grid;grid-template-columns:1fr auto;gap:0 10px;align-items:center;min-height:62px;padding:8px 0;border-top:1px solid var(--line)}
+.juf li>span{grid-column:1;font-size:14.5px;font-weight:700}.juf small{font-size:14px;font-weight:400;color:var(--muted)}
+.juf b{grid-column:1;font-size:18px;overflow-wrap:anywhere}.juf b.no{font-size:15px;font-weight:400;color:var(--muted)}
+.juf i{grid-column:1;font-size:13.5px;font-style:normal;color:var(--muted)}.juf button{grid-column:2;grid-row:1/4}
+@media (min-width:640px){.juf li{grid-template-columns:250px 1fr auto}.juf small{display:block}.juf li>span{grid-row:1/3}.juf b,.juf i{grid-column:2}.juf button{grid-column:3;grid-row:1/3}}
+.juw{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px;padding:0}.juw li{max-width:100%;overflow-wrap:anywhere;padding:6px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.juw span{margin-right:8px}.juw b{color:var(--leaf)}
+.juo{margin:10px 0;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:18px;line-height:1.5}.juo p{margin:4px 0;max-width:none}.juo b{color:var(--leaf)}
+.jut td,.jut th{vertical-align:top;overflow-wrap:break-word;word-break:keep-all}.jut td:first-child{font-weight:700}.jut b{color:var(--leaf)}.jut small,.jut small [lang=ko]{color:var(--muted);font-weight:400}.jut small{display:block;font-size:14px;line-height:1.4}.nb{white-space:nowrap}
+@media (max-width:560px){.jut td,.jut th{padding:8px 7px}.jut{font-size:14.5px}.jut.box td:first-child{width:27%}.jut.four td,.jut.four th{padding:8px 5px}.jut.four .nb{white-space:normal}}
+.jug{border-top:1px solid var(--line)}.jug>summary{display:flex;align-items:center;gap:8px;min-height:50px;padding:6px 0;font-weight:700;cursor:pointer}.jug>summary::before{content:"＋";color:var(--leaf)}.jug[open]>summary::before{content:"－"}.jug>summary small{font-weight:500;color:var(--muted)}
+.jup{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;margin:4px 0 14px;padding:0}.jup li{padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);line-height:1.35}.jup b{display:block;color:var(--leaf);overflow-wrap:anywhere}.jup small{color:var(--muted)}
+#places #q{display:block;width:100%;min-height:50px;margin:8px 0;padding:8px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-size:17px}
+.jur{list-style:none;margin:8px 0 0;padding:0}.jur li{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 0;border-top:1px solid var(--line)}.jur li>div{flex:1}.jur b{font-size:18px}.jur small{display:block;font-size:14.5px;color:var(--muted)}
+@media (min-width:640px){.jur{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}}
+@media print{.jub label,.jub textarea,.jub input{display:none}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="spk" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.500 12zM14 3.230v2.060c2.890.860 5 3.540 5 6.710s-2.110 5.850-5 6.710v2.060c4.010-.910 7-4.490 7-8.770s-2.990-7.860-7-8.770z"/></symbol></svg>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="/"><img src="/hangul/icon.png" alt="" width="32" height="32">WordGarden</a>
+<nav class="langs" aria-label="Language"><a href="/korean-address/" hreflang="en" lang="en">English</a><a href="/korean-address/yeongmun-juso/" hreflang="ko" lang="ko" aria-current="page">한국어</a></nav>
+</header>
+<main>
+<h1>영문 주소 변환기</h1>
+<p class="lead">한글 주소를 붙여 넣으세요. 해외 쇼핑몰과 서류에 쓰는 영어 주소로 바꿔서 칸별로 나눠 드려요. 넣은 주소는 저장하지 않고, 저희 쪽으로 보내지도 않아요.</p>
+<section class="jub" id="tool"><div class="js-only"><label for="ju-text">한글 주소</label>
+<textarea id="ju-text" lang="ko" rows="2" maxlength="300" placeholder="경기도 수원시 영통구 도청로 30, 101동 502호 (16508)" autocomplete="off" autocorrect="off" spellcheck="false"></textarea>
+<p class="jue"><span>예:</span><button type="button" class="chip" data-ex="경기도 수원시 영통구 도청로 30, 101동 502호 (16508)">경기도청</button><button type="button" class="chip" data-ex="서울특별시 중구 세종대로 110 (04524)">서울시청</button><button type="button" class="chip" data-ex="부산광역시 연제구 중앙대로 1001 (47545)">부산시청</button><button type="button" class="chip" data-ex="경상북도 안동시 풍천면 도청대로 455 (36759)">경북도청 (면)</button><button type="button" class="chip" data-ex="서울특별시 중구 태평로1가 31 (04524)">지번 주소</button><button type="button" class="btn alt" id="ju-clear" hidden>지우기</button></p>
+<div><label for="ju-tel">전화번호 <small>(안 넣어도 돼요)</small></label><input id="ju-tel" type="tel" maxlength="24" autocomplete="off" placeholder="010-1234-5678"></div></div>
+<ul class="juh" id="ju-notes" role="status" hidden></ul>
+<div id="ju-out"><p class="jus" id="ju-what">예: 경기도청 주소를 바꾼 모습이에요.</p><p class="jul" id="ju-line" lang="en"><span>101-dong</span> <span>502-ho,</span> <span>30</span> <span>Docheong-ro,</span> <span>Yeongtong-gu,</span> <span>Suwon-si,</span> <span>Gyeonggi-do</span> <span>16508,</span> <span>South</span> <span>Korea</span></p>
+<p class="actions js-only"><button type="button" class="btn" id="ju-copy" data-copy="101-dong 502-ho, 30 Docheong-ro, Yeongtong-gu, Suwon-si, Gyeonggi-do 16508, South Korea" data-ev="finish">한 줄로 복사</button><button type="button" class="chip" id="ju-caps" aria-pressed="false">모두 대문자</button><button type="button" class="chip" id="ju-bare" aria-pressed="false">붙임표(-) 빼기</button></p>
+<ul class="juf"><li id="ju-r-l1"><span lang="en">Address Line 1 <small lang="ko">건물 번호, 길 이름, 구</small></span><b lang="en"><span>30</span> <span>Docheong-ro,</span> <span>Yeongtong-gu</span></b><i>28자</i><button type="button" class="chip js-only" data-copy="30 Docheong-ro, Yeongtong-gu" data-ev="finish">복사</button></li><li id="ju-r-l2"><span lang="en">Address Line 2 <small lang="ko">동·호수, 층, 건물 이름</small></span><b lang="en"><span>101-dong</span> <span>502-ho</span></b><button type="button" class="chip js-only" data-copy="101-dong 502-ho" data-ev="finish">복사</button></li><li id="ju-r-city"><span lang="en">City <small lang="ko">시·군 또는 큰 도시</small></span><b lang="en"><span>Suwon-si</span></b><button type="button" class="chip js-only" data-copy="Suwon-si" data-ev="finish">복사</button></li><li id="ju-r-state"><span lang="en">State / Province <small lang="ko">도 또는 큰 도시</small></span><b lang="en"><span>Gyeonggi-do</span></b><button type="button" class="chip js-only" data-copy="Gyeonggi-do" data-ev="finish">복사</button></li><li id="ju-r-zip"><span lang="en">ZIP / Postal Code <small lang="ko">우편번호</small></span><b lang="en"><span>16508</span></b><button type="button" class="chip js-only" data-copy="16508" data-ev="finish">복사</button></li><li id="ju-r-land"><span lang="en">Country <small lang="ko">나라</small></span><b lang="en"><span>South</span> <span>Korea</span></b><button type="button" class="chip js-only" data-copy="South Korea" data-ev="finish">복사</button></li><li id="ju-r-tel"><span lang="en">Phone <small lang="ko">전화번호</small></span><b lang="en" class="no">비워 두어도 돼요</b><button type="button" class="chip js-only" data-copy="" data-ev="finish" hidden>복사</button></li></ul>
+<h3>한글과 영문 맞춰 보기</h3><ul class="juw" id="ju-words"><li><span lang="ko">경기도</span><b lang="en">Gyeonggi-do</b></li><li><span lang="ko">수원시</span><b lang="en">Suwon-si</b></li><li><span lang="ko">영통구</span><b lang="en">Yeongtong-gu</b></li><li><span lang="ko">도청로</span><b lang="en">Docheong-ro</b></li><li><span lang="ko">101동</span><b lang="en">101-dong</b></li><li><span lang="ko">502호</span><b lang="en">502-ho</b></li></ul>
+<p class="note">비자나 은행 서류처럼 중요한 곳에는 정부의 <a href="https://www.juso.go.kr/" target="_blank" rel="noopener">주소정보누리집(juso.go.kr)</a>에서 주소를 찾아 ‘영문’을 눌러 한 번 더 맞춰 보세요.</p></div></section>
+<nav class="jump"><a href="#order">쓰는 순서</a><a href="#boxes">쇼핑몰 칸</a><a href="#units">시·군·구·동</a><a href="#provinces">시·도</a><a href="#places">전국 시·군·구</a><a href="#words">배송 영어</a><a href="#faq">질문</a></nav>
+<section id="order"><h2>영문 주소 쓰는 순서</h2><p>한글 주소는 넓은 곳부터 쓰고, 영문 주소는 거꾸로 좁은 곳부터 써요.</p>
+<div class="juo"><p>경기도 수원시 영통구 도청로 30, 101동 502호 (16508)</p><p lang="en"><b><span>101-dong</span> <span>502-ho,</span> <span>30</span> <span>Docheong-ro,</span> <span>Yeongtong-gu,</span> <span>Suwon-si,</span> <span>Gyeonggi-do</span> <span>16508,</span> <span>South</span> <span>Korea</span></b></p></div>
+<ol class="tips"><li><b>동·호수</b>: 101-dong 502-ho</li><li><b>건물 번호와 길 이름</b>: 30 Docheong-ro. 번호를 길 이름 앞에 써요.</li><li><b>읍·면이나 구</b>: Yeongtong-gu</li><li><b>시나 군</b>: Suwon-si</li><li><b>도와 우편번호</b>: Gyeonggi-do 16508. 서울, 부산처럼 큰 도시는 도시 이름으로 끝나요.</li><li><b>나라</b>: South Korea 또는 Republic of Korea</li></ol></section>
+<section id="boxes"><h2>해외 쇼핑몰 주소 칸에는 이렇게 넣어요</h2>
+<div class="scroll"><table class="jut box"><thead><tr><th>칸 이름</th><th>넣을 것</th><th>예</th></tr></thead><tbody><tr><td><span lang="en">Full Name</span></td><td>카드나 여권에 쓰는 영문 이름. 칸이 둘이면 First Name에 이름, Last Name에 성을 넣어요.</td><td><span lang="en">Gildong Hong</span></td></tr><tr><td><span lang="en">Address Line 1</span><small lang="en">Street address</small></td><td>건물 번호, 길 이름, 구</td><td><span lang="en">30 Docheong-ro, Yeongtong-gu</span></td></tr><tr><td><span lang="en">Address Line 2</span><small lang="en">Apt, suite, unit</small></td><td>동·호수, 층, 건물 이름</td><td><span lang="en">101-dong 502-ho</span></td></tr><tr><td><span lang="en">City</span></td><td>시나 군. 서울과 광역시는 도시 이름</td><td><span lang="en">Suwon-si / Seoul</span></td></tr><tr><td><span lang="en">State / Province</span><small lang="en">Region</small></td><td>도. 서울과 광역시는 도시 이름을 한 번 더</td><td><span lang="en">Gyeonggi-do / Seoul</span></td></tr><tr><td><span lang="en">ZIP / Postal Code</span></td><td>우편번호 다섯 자리</td><td>16508</td></tr><tr><td><span lang="en">Country</span></td><td>South Korea 또는 Korea, Republic of</td><td><span lang="en">South Korea</span></td></tr><tr><td><span lang="en">Phone</span></td><td>+82를 쓰고 맨 앞의 0은 빼요.</td><td><span class="nb">+82 10-1234-5678</span></td></tr></tbody></table></div>
+<ul class="tips"><li>한 칸에 35자까지만 받는 곳이 있어요. 넘으면 구 이름을 Address Line 2로 옮기세요. 위의 변환기는 저절로 옮겨 드려요.</li><li>나라 목록의 <span lang="en">Korea, Democratic People’s Republic of</span>는 북한이에요. 헷갈리지 않게 고르세요.</li><li>기호를 못 넣는 곳에서는 ‘붙임표(-) 빼기’를 누르고 복사하세요.</li><li>해외 직구에서 묻는 개인통관고유부호(P로 시작하는 번호)는 주소 칸이 아니라 정해진 칸에 넣으세요.</li></ul>
+<p class="actions"><a class="btn alt" href="/name/english/">이름 영문 변환기 →</a></p></section>
+<section id="units"><h2>시·군·구·동, 로·길은 영어로?</h2><p>뜻을 옮기지 않고 소리대로 적어요. 그리고 앞에 붙임표(-)를 넣어요.</p>
+<div class="scroll"><table class="jut"><thead><tr><th>한글</th><th>영문</th><th>예</th></tr></thead><tbody><tr><td>도</td><td><b lang="en" class="nb">-do</b></td><td><span lang="ko" class="nb">경기도</span> <b lang="en" class="nb">Gyeonggi-do</b></td></tr><tr><td>시</td><td><b lang="en" class="nb">-si</b></td><td><span lang="ko" class="nb">수원시</span> <b lang="en" class="nb">Suwon-si</b></td></tr><tr><td>군</td><td><b lang="en" class="nb">-gun</b></td><td><span lang="ko" class="nb">가평군</span> <b lang="en" class="nb">Gapyeong-gun</b></td></tr><tr><td>구</td><td><b lang="en" class="nb">-gu</b></td><td><span lang="ko" class="nb">강남구</span> <b lang="en" class="nb">Gangnam-gu</b></td></tr><tr><td>읍</td><td><b lang="en" class="nb">-eup</b></td><td><span lang="ko" class="nb">언양읍</span> <b lang="en" class="nb">Eonyang-eup</b></td></tr><tr><td>면</td><td><b lang="en" class="nb">-myeon</b></td><td><span lang="ko" class="nb">풍천면</span> <b lang="en" class="nb">Pungcheon-myeon</b></td></tr><tr><td>동</td><td><b lang="en" class="nb">-dong</b></td><td><span lang="ko" class="nb">역삼동</span> <b lang="en" class="nb">Yeoksam-dong</b></td></tr><tr><td>리</td><td><b lang="en" class="nb">-ri</b></td><td><span lang="ko" class="nb">갈산리</span> <b lang="en" class="nb">Galsan-ri</b></td></tr><tr><td>가</td><td><b lang="en" class="nb">-ga</b></td><td><span lang="ko" class="nb">종로2가</span> <b lang="en" class="nb">Jongno 2-ga</b></td></tr><tr><td>대로</td><td><b lang="en" class="nb">-daero</b></td><td><span lang="ko" class="nb">세종대로</span> <b lang="en" class="nb">Sejong-daero</b></td></tr><tr><td>로</td><td><b lang="en" class="nb">-ro</b></td><td><span lang="ko" class="nb">도청로</span> <b lang="en" class="nb">Docheong-ro</b></td></tr><tr><td>길</td><td><b lang="en" class="nb">-gil</b></td><td><span lang="ko" class="nb">명동길</span> <b lang="en" class="nb">Myeongdong-gil</b></td></tr><tr><td>번길</td><td><b lang="en" class="nb">beon-gil</b></td><td><span lang="ko" class="nb">부산대학로63번길</span> <b lang="en" class="nb">Busandaehak-ro 63beon-gil</b></td></tr><tr><td><span class="nb">101동</span></td><td><b lang="en" class="nb">101-dong</b></td><td>아파트 동</td></tr><tr><td><span class="nb">502호</span></td><td><b lang="en" class="nb">502-ho</b></td><td>집이나 사무실 번호</td></tr><tr><td>3층</td><td><b lang="en" class="nb">3F</b></td><td>지하 1층은 B1</td></tr><tr><td><span class="nb">산 12-3</span></td><td><b lang="en" class="nb">San 12-3</b></td><td>산으로 시작하는 지번</td></tr></tbody></table></div>
+<p>시, 군, 읍은 빼고 적어도 돼요. 수원시는 Suwon, 언양읍은 Eonyang이에요.</p></section>
+<section id="provinces"><h2>시·도 16곳 영어로</h2><p>주소에는 굵은 글자를, 영어 문장에는 그 아래 이름을 쓰면 좋아요.</p>
+<div class="scroll"><table class="jut four"><thead><tr><th>시·도</th><th>영어</th><th>우편<wbr>번호 앞자리</th><th>지역 번호</th></tr></thead><tbody><tr><td>서울특별시</td><td><b lang="en">Seoul</b></td><td><span class="nb">01–09</span></td><td><span class="nb">02</span></td></tr><tr><td>경기도</td><td><b lang="en">Gyeonggi-do</b><small lang="en">Gyeonggi Province</small></td><td><span class="nb">10–20</span></td><td><span class="nb">031</span></td></tr><tr><td>인천광역시</td><td><b lang="en">Incheon</b></td><td><span class="nb">21–23</span></td><td><span class="nb">032</span></td></tr><tr><td>강원<wbr>특별자치도</td><td><b lang="en">Gangwon-do</b><small lang="en">Gangwon State</small></td><td><span class="nb">24–26</span></td><td><span class="nb">033</span></td></tr><tr><td>충청북도</td><td><b lang="en">Chungcheongbuk-do</b><small lang="en">North Chungcheong Province</small></td><td><span class="nb">27–29</span></td><td><span class="nb">043</span></td></tr><tr><td>세종<wbr>특별자치시</td><td><b lang="en">Sejong-si</b><small lang="en">Sejong City</small></td><td><span class="nb">30</span></td><td><span class="nb">044</span></td></tr><tr><td>충청남도</td><td><b lang="en">Chungcheongnam-do</b><small lang="en">South Chungcheong Province</small></td><td><span class="nb">31–33</span></td><td><span class="nb">041</span></td></tr><tr><td>대전광역시</td><td><b lang="en">Daejeon</b></td><td><span class="nb">34–35</span></td><td><span class="nb">042</span></td></tr><tr><td>경상북도</td><td><b lang="en">Gyeongsangbuk-do</b><small lang="en">North Gyeongsang Province</small></td><td><span class="nb">36–40</span></td><td><span class="nb">054</span></td></tr><tr><td>대구광역시</td><td><b lang="en">Daegu</b></td><td><span class="nb">41–43</span></td><td><span class="nb">053</span></td></tr><tr><td>울산광역시</td><td><b lang="en">Ulsan</b></td><td><span class="nb">44–45</span></td><td><span class="nb">052</span></td></tr><tr><td>부산광역시</td><td><b lang="en">Busan</b></td><td><span class="nb">46–49</span></td><td><span class="nb">051</span></td></tr><tr><td>경상남도</td><td><b lang="en">Gyeongsangnam-do</b><small lang="en">South Gyeongsang Province</small></td><td><span class="nb">50–53</span></td><td><span class="nb">055</span></td></tr><tr><td>전북<wbr>특별자치도</td><td><b lang="en">Jeonbuk-do</b><small lang="en">Jeonbuk State</small></td><td><span class="nb">54–56</span></td><td><span class="nb">063</span></td></tr><tr><td>전남광주<wbr>통합특별시</td><td><b lang="en">Jeonnam-Gwangju</b></td><td><span class="nb">57–62</span></td><td><span class="nb">062, 061</span></td></tr><tr><td>제주<wbr>특별자치도</td><td><b lang="en">Jeju-do</b><small lang="en">Jeju Province</small></td><td><span class="nb">63</span></td><td><span class="nb">064</span></td></tr></tbody></table></div>
+<p>2026년 7월에 광주광역시와 전라남도가 합쳐져 전남광주통합특별시(<span lang="en">Jeonnam-Gwangju Special Metropolitan City</span>)가 되었어요.</p></section>
+<section id="places"><h2>전국 시·군·구 268곳 영어 이름</h2><p class="js-only"><input id="q" type="search" placeholder="강남구, 수원, Jeju …" aria-label="시·군·구 찾기"></p>
+<details class="jug" data-group><summary>서울특별시 <small lang="en">Seoul</small> <small>(25)</small></summary><ul class="jup"><li data-q="종로구 jongno-gu 서울특별시 seoul seoul"><span lang="ko">종로구</span><b lang="en">Jongno-gu</b></li><li data-q="중구 jung-gu 서울특별시 seoul seoul"><span lang="ko">중구</span><b lang="en">Jung-gu</b></li><li data-q="용산구 yongsan-gu 서울특별시 seoul seoul"><span lang="ko">용산구</span><b lang="en">Yongsan-gu</b></li><li data-q="성동구 seongdong-gu 서울특별시 seoul seoul"><span lang="ko">성동구</span><b lang="en">Seongdong-gu</b></li><li data-q="광진구 gwangjin-gu 서울특별시 seoul seoul"><span lang="ko">광진구</span><b lang="en">Gwangjin-gu</b></li><li data-q="동대문구 dongdaemun-gu 서울특별시 seoul seoul"><span lang="ko">동대문구</span><b lang="en">Dongdaemun-gu</b></li><li data-q="중랑구 jungnang-gu 서울특별시 seoul seoul"><span lang="ko">중랑구</span><b lang="en">Jungnang-gu</b></li><li data-q="성북구 seongbuk-gu 서울특별시 seoul seoul"><span lang="ko">성북구</span><b lang="en">Seongbuk-gu</b></li><li data-q="강북구 gangbuk-gu 서울특별시 seoul seoul"><span lang="ko">강북구</span><b lang="en">Gangbuk-gu</b></li><li data-q="도봉구 dobong-gu 서울특별시 seoul seoul"><span lang="ko">도봉구</span><b lang="en">Dobong-gu</b></li><li data-q="노원구 nowon-gu 서울특별시 seoul seoul"><span lang="ko">노원구</span><b lang="en">Nowon-gu</b></li><li data-q="은평구 eunpyeong-gu 서울특별시 seoul seoul"><span lang="ko">은평구</span><b lang="en">Eunpyeong-gu</b></li><li data-q="서대문구 seodaemun-gu 서울특별시 seoul seoul"><span lang="ko">서대문구</span><b lang="en">Seodaemun-gu</b></li><li data-q="마포구 mapo-gu 서울특별시 seoul seoul"><span lang="ko">마포구</span><b lang="en">Mapo-gu</b></li><li data-q="양천구 yangcheon-gu 서울특별시 seoul seoul"><span lang="ko">양천구</span><b lang="en">Yangcheon-gu</b></li><li data-q="강서구 gangseo-gu 서울특별시 seoul seoul"><span lang="ko">강서구</span><b lang="en">Gangseo-gu</b></li><li data-q="구로구 guro-gu 서울특별시 seoul seoul"><span lang="ko">구로구</span><b lang="en">Guro-gu</b></li><li data-q="금천구 geumcheon-gu 서울특별시 seoul seoul"><span lang="ko">금천구</span><b lang="en">Geumcheon-gu</b></li><li data-q="영등포구 yeongdeungpo-gu 서울특별시 seoul seoul"><span lang="ko">영등포구</span><b lang="en">Yeongdeungpo-gu</b></li><li data-q="동작구 dongjak-gu 서울특별시 seoul seoul"><span lang="ko">동작구</span><b lang="en">Dongjak-gu</b></li><li data-q="관악구 gwanak-gu 서울특별시 seoul seoul"><span lang="ko">관악구</span><b lang="en">Gwanak-gu</b></li><li data-q="서초구 seocho-gu 서울특별시 seoul seoul"><span lang="ko">서초구</span><b lang="en">Seocho-gu</b></li><li data-q="강남구 gangnam-gu 서울특별시 seoul seoul"><span lang="ko">강남구</span><b lang="en">Gangnam-gu</b></li><li data-q="송파구 songpa-gu 서울특별시 seoul seoul"><span lang="ko">송파구</span><b lang="en">Songpa-gu</b></li><li data-q="강동구 gangdong-gu 서울특별시 seoul seoul"><span lang="ko">강동구</span><b lang="en">Gangdong-gu</b></li></ul></details>
+<details class="jug" data-group><summary>경기도 <small lang="en">Gyeonggi-do</small> <small>(55)</small></summary><ul class="jup"><li data-q="수원시 suwon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">수원시</span><b lang="en">Suwon-si</b></li><li data-q="장안구 수원시 jangan-gu suwon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">장안구</span> <small lang="ko">수원시</small><b lang="en">Jangan-gu</b></li><li data-q="권선구 수원시 gwonseon-gu suwon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">권선구</span> <small lang="ko">수원시</small><b lang="en">Gwonseon-gu</b></li><li data-q="팔달구 수원시 paldal-gu suwon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">팔달구</span> <small lang="ko">수원시</small><b lang="en">Paldal-gu</b></li><li data-q="영통구 수원시 yeongtong-gu suwon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">영통구</span> <small lang="ko">수원시</small><b lang="en">Yeongtong-gu</b></li><li data-q="성남시 seongnam-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">성남시</span><b lang="en">Seongnam-si</b></li><li data-q="수정구 성남시 sujeong-gu seongnam-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">수정구</span> <small lang="ko">성남시</small><b lang="en">Sujeong-gu</b></li><li data-q="중원구 성남시 jungwon-gu seongnam-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">중원구</span> <small lang="ko">성남시</small><b lang="en">Jungwon-gu</b></li><li data-q="분당구 성남시 bundang-gu seongnam-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">분당구</span> <small lang="ko">성남시</small><b lang="en">Bundang-gu</b></li><li data-q="의정부시 uijeongbu-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">의정부시</span><b lang="en">Uijeongbu-si</b></li><li data-q="안양시 anyang-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">안양시</span><b lang="en">Anyang-si</b></li><li data-q="만안구 안양시 manan-gu anyang-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">만안구</span> <small lang="ko">안양시</small><b lang="en">Manan-gu</b></li><li data-q="동안구 안양시 dongan-gu anyang-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">동안구</span> <small lang="ko">안양시</small><b lang="en">Dongan-gu</b></li><li data-q="부천시 bucheon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">부천시</span><b lang="en">Bucheon-si</b></li><li data-q="원미구 부천시 wonmi-gu bucheon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">원미구</span> <small lang="ko">부천시</small><b lang="en">Wonmi-gu</b></li><li data-q="소사구 부천시 sosa-gu bucheon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">소사구</span> <small lang="ko">부천시</small><b lang="en">Sosa-gu</b></li><li data-q="오정구 부천시 ojeong-gu bucheon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">오정구</span> <small lang="ko">부천시</small><b lang="en">Ojeong-gu</b></li><li data-q="광명시 gwangmyeong-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">광명시</span><b lang="en">Gwangmyeong-si</b></li><li data-q="평택시 pyeongtaek-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">평택시</span><b lang="en">Pyeongtaek-si</b></li><li data-q="동두천시 dongducheon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">동두천시</span><b lang="en">Dongducheon-si</b></li><li data-q="안산시 ansan-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">안산시</span><b lang="en">Ansan-si</b></li><li data-q="상록구 안산시 sangnok-gu ansan-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">상록구</span> <small lang="ko">안산시</small><b lang="en">Sangnok-gu</b></li><li data-q="단원구 안산시 danwon-gu ansan-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">단원구</span> <small lang="ko">안산시</small><b lang="en">Danwon-gu</b></li><li data-q="고양시 goyang-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">고양시</span><b lang="en">Goyang-si</b></li><li data-q="덕양구 고양시 deogyang-gu goyang-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">덕양구</span> <small lang="ko">고양시</small><b lang="en">Deogyang-gu</b></li><li data-q="일산동구 고양시 ilsandong-gu goyang-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">일산동구</span> <small lang="ko">고양시</small><b lang="en">Ilsandong-gu</b></li><li data-q="일산서구 고양시 ilsanseo-gu goyang-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">일산서구</span> <small lang="ko">고양시</small><b lang="en">Ilsanseo-gu</b></li><li data-q="과천시 gwacheon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">과천시</span><b lang="en">Gwacheon-si</b></li><li data-q="구리시 guri-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">구리시</span><b lang="en">Guri-si</b></li><li data-q="남양주시 namyangju-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">남양주시</span><b lang="en">Namyangju-si</b></li><li data-q="오산시 osan-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">오산시</span><b lang="en">Osan-si</b></li><li data-q="시흥시 siheung-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">시흥시</span><b lang="en">Siheung-si</b></li><li data-q="군포시 gunpo-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">군포시</span><b lang="en">Gunpo-si</b></li><li data-q="의왕시 uiwang-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">의왕시</span><b lang="en">Uiwang-si</b></li><li data-q="하남시 hanam-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">하남시</span><b lang="en">Hanam-si</b></li><li data-q="용인시 yongin-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">용인시</span><b lang="en">Yongin-si</b></li><li data-q="처인구 용인시 cheoin-gu yongin-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">처인구</span> <small lang="ko">용인시</small><b lang="en">Cheoin-gu</b></li><li data-q="기흥구 용인시 giheung-gu yongin-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">기흥구</span> <small lang="ko">용인시</small><b lang="en">Giheung-gu</b></li><li data-q="수지구 용인시 suji-gu yongin-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">수지구</span> <small lang="ko">용인시</small><b lang="en">Suji-gu</b></li><li data-q="파주시 paju-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">파주시</span><b lang="en">Paju-si</b></li><li data-q="이천시 icheon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">이천시</span><b lang="en">Icheon-si</b></li><li data-q="안성시 anseong-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">안성시</span><b lang="en">Anseong-si</b></li><li data-q="김포시 gimpo-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">김포시</span><b lang="en">Gimpo-si</b></li><li data-q="화성시 hwaseong-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">화성시</span><b lang="en">Hwaseong-si</b></li><li data-q="만세구 화성시 manse-gu hwaseong-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">만세구</span> <small lang="ko">화성시</small><b lang="en">Manse-gu</b></li><li data-q="효행구 화성시 hyohaeng-gu hwaseong-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">효행구</span> <small lang="ko">화성시</small><b lang="en">Hyohaeng-gu</b></li><li data-q="병점구 화성시 byeongjeom-gu hwaseong-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">병점구</span> <small lang="ko">화성시</small><b lang="en">Byeongjeom-gu</b></li><li data-q="동탄구 화성시 dongtan-gu hwaseong-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">동탄구</span> <small lang="ko">화성시</small><b lang="en">Dongtan-gu</b></li><li data-q="광주시 gwangju-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">광주시</span><b lang="en">Gwangju-si</b></li><li data-q="양주시 yangju-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">양주시</span><b lang="en">Yangju-si</b></li><li data-q="포천시 pocheon-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">포천시</span><b lang="en">Pocheon-si</b></li><li data-q="여주시 yeoju-si 경기도 gyeonggi-do gyeonggi province"><span lang="ko">여주시</span><b lang="en">Yeoju-si</b></li><li data-q="연천군 yeoncheon-gun 경기도 gyeonggi-do gyeonggi province"><span lang="ko">연천군</span><b lang="en">Yeoncheon-gun</b></li><li data-q="가평군 gapyeong-gun 경기도 gyeonggi-do gyeonggi province"><span lang="ko">가평군</span><b lang="en">Gapyeong-gun</b></li><li data-q="양평군 yangpyeong-gun 경기도 gyeonggi-do gyeonggi province"><span lang="ko">양평군</span><b lang="en">Yangpyeong-gun</b></li></ul></details>
+<details class="jug" data-group><summary>인천광역시 <small lang="en">Incheon</small> <small>(11)</small></summary><ul class="jup"><li data-q="제물포구 jemulpo-gu 인천광역시 incheon incheon"><span lang="ko">제물포구</span><b lang="en">Jemulpo-gu</b></li><li data-q="영종구 yeongjong-gu 인천광역시 incheon incheon"><span lang="ko">영종구</span><b lang="en">Yeongjong-gu</b></li><li data-q="미추홀구 michuhol-gu 인천광역시 incheon incheon"><span lang="ko">미추홀구</span><b lang="en">Michuhol-gu</b></li><li data-q="연수구 yeonsu-gu 인천광역시 incheon incheon"><span lang="ko">연수구</span><b lang="en">Yeonsu-gu</b></li><li data-q="남동구 namdong-gu 인천광역시 incheon incheon"><span lang="ko">남동구</span><b lang="en">Namdong-gu</b></li><li data-q="부평구 bupyeong-gu 인천광역시 incheon incheon"><span lang="ko">부평구</span><b lang="en">Bupyeong-gu</b></li><li data-q="계양구 gyeyang-gu 인천광역시 incheon incheon"><span lang="ko">계양구</span><b lang="en">Gyeyang-gu</b></li><li data-q="서해구 seohae-gu 인천광역시 incheon incheon"><span lang="ko">서해구</span><b lang="en">Seohae-gu</b></li><li data-q="검단구 geomdan-gu 인천광역시 incheon incheon"><span lang="ko">검단구</span><b lang="en">Geomdan-gu</b></li><li data-q="강화군 ganghwa-gun 인천광역시 incheon incheon"><span lang="ko">강화군</span><b lang="en">Ganghwa-gun</b></li><li data-q="옹진군 ongjin-gun 인천광역시 incheon incheon"><span lang="ko">옹진군</span><b lang="en">Ongjin-gun</b></li></ul></details>
+<details class="jug" data-group><summary>강원특별자치도 <small lang="en">Gangwon-do</small> <small>(18)</small></summary><ul class="jup"><li data-q="춘천시 chuncheon-si 강원특별자치도 gangwon-do gangwon state"><span lang="ko">춘천시</span><b lang="en">Chuncheon-si</b></li><li data-q="원주시 wonju-si 강원특별자치도 gangwon-do gangwon state"><span lang="ko">원주시</span><b lang="en">Wonju-si</b></li><li data-q="강릉시 gangneung-si 강원특별자치도 gangwon-do gangwon state"><span lang="ko">강릉시</span><b lang="en">Gangneung-si</b></li><li data-q="동해시 donghae-si 강원특별자치도 gangwon-do gangwon state"><span lang="ko">동해시</span><b lang="en">Donghae-si</b></li><li data-q="태백시 taebaek-si 강원특별자치도 gangwon-do gangwon state"><span lang="ko">태백시</span><b lang="en">Taebaek-si</b></li><li data-q="속초시 sokcho-si 강원특별자치도 gangwon-do gangwon state"><span lang="ko">속초시</span><b lang="en">Sokcho-si</b></li><li data-q="삼척시 samcheok-si 강원특별자치도 gangwon-do gangwon state"><span lang="ko">삼척시</span><b lang="en">Samcheok-si</b></li><li data-q="홍천군 hongcheon-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">홍천군</span><b lang="en">Hongcheon-gun</b></li><li data-q="횡성군 hoengseong-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">횡성군</span><b lang="en">Hoengseong-gun</b></li><li data-q="영월군 yeongwol-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">영월군</span><b lang="en">Yeongwol-gun</b></li><li data-q="평창군 pyeongchang-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">평창군</span><b lang="en">Pyeongchang-gun</b></li><li data-q="정선군 jeongseon-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">정선군</span><b lang="en">Jeongseon-gun</b></li><li data-q="철원군 cheorwon-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">철원군</span><b lang="en">Cheorwon-gun</b></li><li data-q="화천군 hwacheon-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">화천군</span><b lang="en">Hwacheon-gun</b></li><li data-q="양구군 yanggu-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">양구군</span><b lang="en">Yanggu-gun</b></li><li data-q="인제군 inje-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">인제군</span><b lang="en">Inje-gun</b></li><li data-q="고성군 goseong-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">고성군</span><b lang="en">Goseong-gun</b></li><li data-q="양양군 yangyang-gun 강원특별자치도 gangwon-do gangwon state"><span lang="ko">양양군</span><b lang="en">Yangyang-gun</b></li></ul></details>
+<details class="jug" data-group><summary>충청북도 <small lang="en">Chungcheongbuk-do</small> <small>(15)</small></summary><ul class="jup"><li data-q="청주시 cheongju-si 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">청주시</span><b lang="en">Cheongju-si</b></li><li data-q="상당구 청주시 sangdang-gu cheongju-si 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">상당구</span> <small lang="ko">청주시</small><b lang="en">Sangdang-gu</b></li><li data-q="서원구 청주시 seowon-gu cheongju-si 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">서원구</span> <small lang="ko">청주시</small><b lang="en">Seowon-gu</b></li><li data-q="흥덕구 청주시 heungdeok-gu cheongju-si 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">흥덕구</span> <small lang="ko">청주시</small><b lang="en">Heungdeok-gu</b></li><li data-q="청원구 청주시 cheongwon-gu cheongju-si 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">청원구</span> <small lang="ko">청주시</small><b lang="en">Cheongwon-gu</b></li><li data-q="충주시 chungju-si 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">충주시</span><b lang="en">Chungju-si</b></li><li data-q="제천시 jecheon-si 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">제천시</span><b lang="en">Jecheon-si</b></li><li data-q="보은군 boeun-gun 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">보은군</span><b lang="en">Boeun-gun</b></li><li data-q="옥천군 okcheon-gun 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">옥천군</span><b lang="en">Okcheon-gun</b></li><li data-q="영동군 yeongdong-gun 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">영동군</span><b lang="en">Yeongdong-gun</b></li><li data-q="증평군 jeungpyeong-gun 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">증평군</span><b lang="en">Jeungpyeong-gun</b></li><li data-q="진천군 jincheon-gun 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">진천군</span><b lang="en">Jincheon-gun</b></li><li data-q="괴산군 goesan-gun 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">괴산군</span><b lang="en">Goesan-gun</b></li><li data-q="음성군 eumseong-gun 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">음성군</span><b lang="en">Eumseong-gun</b></li><li data-q="단양군 danyang-gun 충청북도 chungcheongbuk-do north chungcheong province"><span lang="ko">단양군</span><b lang="en">Danyang-gun</b></li></ul></details>
+<details class="jug" data-group><summary>충청남도 <small lang="en">Chungcheongnam-do</small> <small>(17)</small></summary><ul class="jup"><li data-q="천안시 cheonan-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">천안시</span><b lang="en">Cheonan-si</b></li><li data-q="동남구 천안시 dongnam-gu cheonan-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">동남구</span> <small lang="ko">천안시</small><b lang="en">Dongnam-gu</b></li><li data-q="서북구 천안시 seobuk-gu cheonan-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">서북구</span> <small lang="ko">천안시</small><b lang="en">Seobuk-gu</b></li><li data-q="공주시 gongju-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">공주시</span><b lang="en">Gongju-si</b></li><li data-q="보령시 boryeong-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">보령시</span><b lang="en">Boryeong-si</b></li><li data-q="아산시 asan-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">아산시</span><b lang="en">Asan-si</b></li><li data-q="서산시 seosan-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">서산시</span><b lang="en">Seosan-si</b></li><li data-q="논산시 nonsan-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">논산시</span><b lang="en">Nonsan-si</b></li><li data-q="계룡시 gyeryong-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">계룡시</span><b lang="en">Gyeryong-si</b></li><li data-q="당진시 dangjin-si 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">당진시</span><b lang="en">Dangjin-si</b></li><li data-q="금산군 geumsan-gun 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">금산군</span><b lang="en">Geumsan-gun</b></li><li data-q="부여군 buyeo-gun 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">부여군</span><b lang="en">Buyeo-gun</b></li><li data-q="서천군 seocheon-gun 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">서천군</span><b lang="en">Seocheon-gun</b></li><li data-q="청양군 cheongyang-gun 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">청양군</span><b lang="en">Cheongyang-gun</b></li><li data-q="홍성군 hongseong-gun 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">홍성군</span><b lang="en">Hongseong-gun</b></li><li data-q="예산군 yesan-gun 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">예산군</span><b lang="en">Yesan-gun</b></li><li data-q="태안군 taean-gun 충청남도 chungcheongnam-do south chungcheong province"><span lang="ko">태안군</span><b lang="en">Taean-gun</b></li></ul></details>
+<details class="jug" data-group><summary>대전광역시 <small lang="en">Daejeon</small> <small>(5)</small></summary><ul class="jup"><li data-q="동구 dong-gu 대전광역시 daejeon daejeon"><span lang="ko">동구</span><b lang="en">Dong-gu</b></li><li data-q="중구 jung-gu 대전광역시 daejeon daejeon"><span lang="ko">중구</span><b lang="en">Jung-gu</b></li><li data-q="서구 seo-gu 대전광역시 daejeon daejeon"><span lang="ko">서구</span><b lang="en">Seo-gu</b></li><li data-q="유성구 yuseong-gu 대전광역시 daejeon daejeon"><span lang="ko">유성구</span><b lang="en">Yuseong-gu</b></li><li data-q="대덕구 daedeok-gu 대전광역시 daejeon daejeon"><span lang="ko">대덕구</span><b lang="en">Daedeok-gu</b></li></ul></details>
+<details class="jug" data-group><summary>경상북도 <small lang="en">Gyeongsangbuk-do</small> <small>(24)</small></summary><ul class="jup"><li data-q="포항시 pohang-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">포항시</span><b lang="en">Pohang-si</b></li><li data-q="남구 포항시 nam-gu pohang-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">남구</span> <small lang="ko">포항시</small><b lang="en">Nam-gu</b></li><li data-q="북구 포항시 buk-gu pohang-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">북구</span> <small lang="ko">포항시</small><b lang="en">Buk-gu</b></li><li data-q="경주시 gyeongju-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">경주시</span><b lang="en">Gyeongju-si</b></li><li data-q="김천시 gimcheon-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">김천시</span><b lang="en">Gimcheon-si</b></li><li data-q="안동시 andong-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">안동시</span><b lang="en">Andong-si</b></li><li data-q="구미시 gumi-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">구미시</span><b lang="en">Gumi-si</b></li><li data-q="영주시 yeongju-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">영주시</span><b lang="en">Yeongju-si</b></li><li data-q="영천시 yeongcheon-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">영천시</span><b lang="en">Yeongcheon-si</b></li><li data-q="상주시 sangju-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">상주시</span><b lang="en">Sangju-si</b></li><li data-q="문경시 mungyeong-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">문경시</span><b lang="en">Mungyeong-si</b></li><li data-q="경산시 gyeongsan-si 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">경산시</span><b lang="en">Gyeongsan-si</b></li><li data-q="의성군 uiseong-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">의성군</span><b lang="en">Uiseong-gun</b></li><li data-q="청송군 cheongsong-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">청송군</span><b lang="en">Cheongsong-gun</b></li><li data-q="영양군 yeongyang-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">영양군</span><b lang="en">Yeongyang-gun</b></li><li data-q="영덕군 yeongdeok-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">영덕군</span><b lang="en">Yeongdeok-gun</b></li><li data-q="청도군 cheongdo-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">청도군</span><b lang="en">Cheongdo-gun</b></li><li data-q="고령군 goryeong-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">고령군</span><b lang="en">Goryeong-gun</b></li><li data-q="성주군 seongju-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">성주군</span><b lang="en">Seongju-gun</b></li><li data-q="칠곡군 chilgok-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">칠곡군</span><b lang="en">Chilgok-gun</b></li><li data-q="예천군 yecheon-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">예천군</span><b lang="en">Yecheon-gun</b></li><li data-q="봉화군 bonghwa-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">봉화군</span><b lang="en">Bonghwa-gun</b></li><li data-q="울진군 uljin-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">울진군</span><b lang="en">Uljin-gun</b></li><li data-q="울릉군 ulleung-gun 경상북도 gyeongsangbuk-do north gyeongsang province"><span lang="ko">울릉군</span><b lang="en">Ulleung-gun</b></li></ul></details>
+<details class="jug" data-group><summary>대구광역시 <small lang="en">Daegu</small> <small>(9)</small></summary><ul class="jup"><li data-q="중구 jung-gu 대구광역시 daegu daegu"><span lang="ko">중구</span><b lang="en">Jung-gu</b></li><li data-q="동구 dong-gu 대구광역시 daegu daegu"><span lang="ko">동구</span><b lang="en">Dong-gu</b></li><li data-q="서구 seo-gu 대구광역시 daegu daegu"><span lang="ko">서구</span><b lang="en">Seo-gu</b></li><li data-q="남구 nam-gu 대구광역시 daegu daegu"><span lang="ko">남구</span><b lang="en">Nam-gu</b></li><li data-q="북구 buk-gu 대구광역시 daegu daegu"><span lang="ko">북구</span><b lang="en">Buk-gu</b></li><li data-q="수성구 suseong-gu 대구광역시 daegu daegu"><span lang="ko">수성구</span><b lang="en">Suseong-gu</b></li><li data-q="달서구 dalseo-gu 대구광역시 daegu daegu"><span lang="ko">달서구</span><b lang="en">Dalseo-gu</b></li><li data-q="달성군 dalseong-gun 대구광역시 daegu daegu"><span lang="ko">달성군</span><b lang="en">Dalseong-gun</b></li><li data-q="군위군 gunwi-gun 대구광역시 daegu daegu"><span lang="ko">군위군</span><b lang="en">Gunwi-gun</b></li></ul></details>
+<details class="jug" data-group><summary>울산광역시 <small lang="en">Ulsan</small> <small>(5)</small></summary><ul class="jup"><li data-q="중구 jung-gu 울산광역시 ulsan ulsan"><span lang="ko">중구</span><b lang="en">Jung-gu</b></li><li data-q="남구 nam-gu 울산광역시 ulsan ulsan"><span lang="ko">남구</span><b lang="en">Nam-gu</b></li><li data-q="동구 dong-gu 울산광역시 ulsan ulsan"><span lang="ko">동구</span><b lang="en">Dong-gu</b></li><li data-q="북구 buk-gu 울산광역시 ulsan ulsan"><span lang="ko">북구</span><b lang="en">Buk-gu</b></li><li data-q="울주군 ulju-gun 울산광역시 ulsan ulsan"><span lang="ko">울주군</span><b lang="en">Ulju-gun</b></li></ul></details>
+<details class="jug" data-group><summary>부산광역시 <small lang="en">Busan</small> <small>(16)</small></summary><ul class="jup"><li data-q="중구 jung-gu 부산광역시 busan busan"><span lang="ko">중구</span><b lang="en">Jung-gu</b></li><li data-q="서구 seo-gu 부산광역시 busan busan"><span lang="ko">서구</span><b lang="en">Seo-gu</b></li><li data-q="동구 dong-gu 부산광역시 busan busan"><span lang="ko">동구</span><b lang="en">Dong-gu</b></li><li data-q="영도구 yeongdo-gu 부산광역시 busan busan"><span lang="ko">영도구</span><b lang="en">Yeongdo-gu</b></li><li data-q="부산진구 busanjin-gu 부산광역시 busan busan"><span lang="ko">부산진구</span><b lang="en">Busanjin-gu</b></li><li data-q="동래구 dongnae-gu 부산광역시 busan busan"><span lang="ko">동래구</span><b lang="en">Dongnae-gu</b></li><li data-q="남구 nam-gu 부산광역시 busan busan"><span lang="ko">남구</span><b lang="en">Nam-gu</b></li><li data-q="북구 buk-gu 부산광역시 busan busan"><span lang="ko">북구</span><b lang="en">Buk-gu</b></li><li data-q="해운대구 haeundae-gu 부산광역시 busan busan"><span lang="ko">해운대구</span><b lang="en">Haeundae-gu</b></li><li data-q="사하구 saha-gu 부산광역시 busan busan"><span lang="ko">사하구</span><b lang="en">Saha-gu</b></li><li data-q="금정구 geumjeong-gu 부산광역시 busan busan"><span lang="ko">금정구</span><b lang="en">Geumjeong-gu</b></li><li data-q="강서구 gangseo-gu 부산광역시 busan busan"><span lang="ko">강서구</span><b lang="en">Gangseo-gu</b></li><li data-q="연제구 yeonje-gu 부산광역시 busan busan"><span lang="ko">연제구</span><b lang="en">Yeonje-gu</b></li><li data-q="수영구 suyeong-gu 부산광역시 busan busan"><span lang="ko">수영구</span><b lang="en">Suyeong-gu</b></li><li data-q="사상구 sasang-gu 부산광역시 busan busan"><span lang="ko">사상구</span><b lang="en">Sasang-gu</b></li><li data-q="기장군 gijang-gun 부산광역시 busan busan"><span lang="ko">기장군</span><b lang="en">Gijang-gun</b></li></ul></details>
+<details class="jug" data-group><summary>경상남도 <small lang="en">Gyeongsangnam-do</small> <small>(23)</small></summary><ul class="jup"><li data-q="창원시 changwon-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">창원시</span><b lang="en">Changwon-si</b></li><li data-q="의창구 창원시 uichang-gu changwon-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">의창구</span> <small lang="ko">창원시</small><b lang="en">Uichang-gu</b></li><li data-q="성산구 창원시 seongsan-gu changwon-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">성산구</span> <small lang="ko">창원시</small><b lang="en">Seongsan-gu</b></li><li data-q="마산합포구 창원시 masanhappo-gu changwon-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">마산합포구</span> <small lang="ko">창원시</small><b lang="en">Masanhappo-gu</b></li><li data-q="마산회원구 창원시 masanhoewon-gu changwon-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">마산회원구</span> <small lang="ko">창원시</small><b lang="en">Masanhoewon-gu</b></li><li data-q="진해구 창원시 jinhae-gu changwon-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">진해구</span> <small lang="ko">창원시</small><b lang="en">Jinhae-gu</b></li><li data-q="진주시 jinju-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">진주시</span><b lang="en">Jinju-si</b></li><li data-q="통영시 tongyeong-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">통영시</span><b lang="en">Tongyeong-si</b></li><li data-q="사천시 sacheon-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">사천시</span><b lang="en">Sacheon-si</b></li><li data-q="김해시 gimhae-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">김해시</span><b lang="en">Gimhae-si</b></li><li data-q="밀양시 miryang-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">밀양시</span><b lang="en">Miryang-si</b></li><li data-q="거제시 geoje-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">거제시</span><b lang="en">Geoje-si</b></li><li data-q="양산시 yangsan-si 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">양산시</span><b lang="en">Yangsan-si</b></li><li data-q="의령군 uiryeong-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">의령군</span><b lang="en">Uiryeong-gun</b></li><li data-q="함안군 haman-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">함안군</span><b lang="en">Haman-gun</b></li><li data-q="창녕군 changnyeong-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">창녕군</span><b lang="en">Changnyeong-gun</b></li><li data-q="고성군 goseong-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">고성군</span><b lang="en">Goseong-gun</b></li><li data-q="남해군 namhae-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">남해군</span><b lang="en">Namhae-gun</b></li><li data-q="하동군 hadong-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">하동군</span><b lang="en">Hadong-gun</b></li><li data-q="산청군 sancheong-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">산청군</span><b lang="en">Sancheong-gun</b></li><li data-q="함양군 hamyang-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">함양군</span><b lang="en">Hamyang-gun</b></li><li data-q="거창군 geochang-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">거창군</span><b lang="en">Geochang-gun</b></li><li data-q="합천군 hapcheon-gun 경상남도 gyeongsangnam-do south gyeongsang province"><span lang="ko">합천군</span><b lang="en">Hapcheon-gun</b></li></ul></details>
+<details class="jug" data-group><summary>전북특별자치도 <small lang="en">Jeonbuk-do</small> <small>(16)</small></summary><ul class="jup"><li data-q="전주시 jeonju-si 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">전주시</span><b lang="en">Jeonju-si</b></li><li data-q="완산구 전주시 wansan-gu jeonju-si 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">완산구</span> <small lang="ko">전주시</small><b lang="en">Wansan-gu</b></li><li data-q="덕진구 전주시 deokjin-gu jeonju-si 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">덕진구</span> <small lang="ko">전주시</small><b lang="en">Deokjin-gu</b></li><li data-q="군산시 gunsan-si 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">군산시</span><b lang="en">Gunsan-si</b></li><li data-q="익산시 iksan-si 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">익산시</span><b lang="en">Iksan-si</b></li><li data-q="정읍시 jeongeup-si 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">정읍시</span><b lang="en">Jeongeup-si</b></li><li data-q="남원시 namwon-si 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">남원시</span><b lang="en">Namwon-si</b></li><li data-q="김제시 gimje-si 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">김제시</span><b lang="en">Gimje-si</b></li><li data-q="완주군 wanju-gun 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">완주군</span><b lang="en">Wanju-gun</b></li><li data-q="진안군 jinan-gun 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">진안군</span><b lang="en">Jinan-gun</b></li><li data-q="무주군 muju-gun 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">무주군</span><b lang="en">Muju-gun</b></li><li data-q="장수군 jangsu-gun 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">장수군</span><b lang="en">Jangsu-gun</b></li><li data-q="임실군 imsil-gun 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">임실군</span><b lang="en">Imsil-gun</b></li><li data-q="순창군 sunchang-gun 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">순창군</span><b lang="en">Sunchang-gun</b></li><li data-q="고창군 gochang-gun 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">고창군</span><b lang="en">Gochang-gun</b></li><li data-q="부안군 buan-gun 전북특별자치도 jeonbuk-do jeonbuk state"><span lang="ko">부안군</span><b lang="en">Buan-gun</b></li></ul></details>
+<details class="jug" data-group><summary>전남광주통합특별시 <small lang="en">Jeonnam-Gwangju</small> <small>(27)</small></summary><ul class="jup"><li data-q="동구 dong-gu 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">동구</span><b lang="en">Dong-gu</b></li><li data-q="서구 seo-gu 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">서구</span><b lang="en">Seo-gu</b></li><li data-q="남구 nam-gu 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">남구</span><b lang="en">Nam-gu</b></li><li data-q="북구 buk-gu 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">북구</span><b lang="en">Buk-gu</b></li><li data-q="광산구 gwangsan-gu 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">광산구</span><b lang="en">Gwangsan-gu</b></li><li data-q="목포시 mokpo-si 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">목포시</span><b lang="en">Mokpo-si</b></li><li data-q="여수시 yeosu-si 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">여수시</span><b lang="en">Yeosu-si</b></li><li data-q="순천시 suncheon-si 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">순천시</span><b lang="en">Suncheon-si</b></li><li data-q="나주시 naju-si 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">나주시</span><b lang="en">Naju-si</b></li><li data-q="광양시 gwangyang-si 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">광양시</span><b lang="en">Gwangyang-si</b></li><li data-q="담양군 damyang-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">담양군</span><b lang="en">Damyang-gun</b></li><li data-q="곡성군 gokseong-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">곡성군</span><b lang="en">Gokseong-gun</b></li><li data-q="구례군 gurye-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">구례군</span><b lang="en">Gurye-gun</b></li><li data-q="고흥군 goheung-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">고흥군</span><b lang="en">Goheung-gun</b></li><li data-q="보성군 boseong-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">보성군</span><b lang="en">Boseong-gun</b></li><li data-q="화순군 hwasun-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">화순군</span><b lang="en">Hwasun-gun</b></li><li data-q="장흥군 jangheung-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">장흥군</span><b lang="en">Jangheung-gun</b></li><li data-q="강진군 gangjin-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">강진군</span><b lang="en">Gangjin-gun</b></li><li data-q="해남군 haenam-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">해남군</span><b lang="en">Haenam-gun</b></li><li data-q="영암군 yeongam-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">영암군</span><b lang="en">Yeongam-gun</b></li><li data-q="무안군 muan-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">무안군</span><b lang="en">Muan-gun</b></li><li data-q="함평군 hampyeong-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">함평군</span><b lang="en">Hampyeong-gun</b></li><li data-q="영광군 yeonggwang-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">영광군</span><b lang="en">Yeonggwang-gun</b></li><li data-q="장성군 jangseong-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">장성군</span><b lang="en">Jangseong-gun</b></li><li data-q="완도군 wando-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">완도군</span><b lang="en">Wando-gun</b></li><li data-q="진도군 jindo-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">진도군</span><b lang="en">Jindo-gun</b></li><li data-q="신안군 sinan-gun 전남광주통합특별시 jeonnam-gwangju jeonnam-gwangju"><span lang="ko">신안군</span><b lang="en">Sinan-gun</b></li></ul></details>
+<details class="jug" data-group><summary>제주특별자치도 <small lang="en">Jeju-do</small> <small>(2)</small></summary><ul class="jup"><li data-q="제주시 jeju-si 제주특별자치도 jeju-do jeju province"><span lang="ko">제주시</span><b lang="en">Jeju-si</b></li><li data-q="서귀포시 seogwipo-si 제주특별자치도 jeju-do jeju province"><span lang="ko">서귀포시</span><b lang="en">Seogwipo-si</b></li></ul></details>
+<p id="none" hidden>찾는 곳이 없어요. 위의 칸에 주소를 넣어 보세요.</p></section>
+<section id="words"><h2>주소와 배송에 쓰는 영어</h2><ul class="jur"><li data-a="2d1c3fd4be"><button type="button" class="spk js-only" aria-label="듣기: address"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">address</b><small>주소</small></div></li><li data-a="084713c0dc"><button type="button" class="spk js-only" aria-label="듣기: street"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">street</b><small>길, 거리</small></div></li><li data-a="45eeb5a3a8"><button type="button" class="spk js-only" aria-label="듣기: road"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">road</b><small>도로</small></div></li><li data-a="9c16dcff27"><button type="button" class="spk js-only" aria-label="듣기: building"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">building</b><small>건물</small></div></li><li data-a="12ea58e915"><button type="button" class="spk js-only" aria-label="듣기: apartment"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">apartment</b><small>아파트</small></div></li><li data-a="f55fdd715d"><button type="button" class="spk js-only" aria-label="듣기: floor"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">floor</b><small>층</small></div></li><li data-a="a4827af749"><button type="button" class="spk js-only" aria-label="듣기: city"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">city</b><small>도시</small></div></li><li data-a="a119b62846"><button type="button" class="spk js-only" aria-label="듣기: district"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">district</b><small>구</small></div></li><li data-a="0bffe93695"><button type="button" class="spk js-only" aria-label="듣기: province"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">province</b><small>도</small></div></li><li data-a="511d8f9a3d"><button type="button" class="spk js-only" aria-label="듣기: country"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">country</b><small>나라</small></div></li><li data-a="8aba64028a"><button type="button" class="spk js-only" aria-label="듣기: ZIP code"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">ZIP code</b><small>우편번호</small></div></li><li data-a="85a8dc9827"><button type="button" class="spk js-only" aria-label="듣기: phone number"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">phone number</b><small>전화번호</small></div></li><li data-a="506e75e475"><button type="button" class="spk js-only" aria-label="듣기: first name"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">first name</b><small>이름 (성을 뺀 이름)</small></div></li><li data-a="1b9faf2228"><button type="button" class="spk js-only" aria-label="듣기: last name"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">last name</b><small>성</small></div></li><li data-a="61b6f2b5c0"><button type="button" class="spk js-only" aria-label="듣기: shipping address"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">shipping address</b><small>물건을 받을 주소</small></div></li><li data-a="7e3f6bbaa1"><button type="button" class="spk js-only" aria-label="듣기: Billing Address"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">Billing Address</b><small>카드에 등록한 주소</small></div></li><li data-a="aea9b26478"><button type="button" class="spk js-only" aria-label="듣기: delivery"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">delivery</b><small>배달</small></div></li><li data-a="c1060f204d"><button type="button" class="spk js-only" aria-label="듣기: package"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">package</b><small>택배, 꾸러미</small></div></li><li data-a="30b932df59"><button type="button" class="spk js-only" aria-label="듣기: What’s your address?"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">What’s your address?</b><small>주소가 어떻게 되세요?</small></div></li><li data-a="7771a6cc1f"><button type="button" class="spk js-only" aria-label="듣기: Please send it to this address."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><b lang="en">Please send it to this address.</b><small>이 주소로 보내 주세요.</small></div></li></ul>
+<p class="actions"><a class="btn alt" href="/english/address/">주소를 영어로 묻고 답하기 →</a></p></section>
+<section id="faq" class="qa"><h2>자주 묻는 질문</h2>
+<h3>동·호수는 영어로 어떻게 써요?</h3><p>101동 502호는 101-dong 502-ho예요. 칸이 짧으면 101-502로 줄여 쓰기도 해요.</p>
+<h3>State 칸에는 무엇을 넣어요?</h3><p>경기도, 충청북도 같은 도 이름을 넣어요. 서울이나 광역시에 살면 City와 State에 도시 이름을 똑같이 넣으세요. 목록에서 고르는 곳이면 목록에 있는 이름을 고르세요.</p>
+<h3>도로명 주소와 지번 주소 가운데 무엇을 넣어요?</h3><p>도로명 주소를 넣으세요. 지금 쓰는 공식 주소예요. 지번 주소를 넣어도 영문으로 바꿔 드려요.</p>
+<h3>-si나 -gu는 빼도 되나요?</h3><p>시, 군, 읍은 빼도 돼요. 구, 동, 로, 길은 빼면 다른 곳과 헷갈릴 수 있어서 그대로 쓰는 것이 좋아요.</p>
+<h3>우편번호를 몰라요.</h3><p><a href="https://www.juso.go.kr/" target="_blank" rel="noopener">주소정보누리집</a>에서 주소를 찾으면 다섯 자리 우편번호도 같이 나와요. 여섯 자리 번호는 2015년 8월부터 쓰지 않아요.</p>
+<h3>전화번호 앞의 0은 왜 빼요?</h3><p>0은 우리나라 안에서 걸 때만 써요. 그래서 010-1234-5678은 +82 10-1234-5678이 돼요. 국가 번호를 따로 고르는 곳이면 뒤의 숫자만 넣으세요.</p>
+<h3>여기서 나온 주소는 공식 주소인가요?</h3><p>이 페이지는 정부 사이트가 아니에요. 길 이름은 국어의 로마자 표기법에 맞춰 바꾸고, 주소정보누리집의 공식 영문 주소 142개와 하나씩 맞춰 봤어요(2026년 12월). 외래어가 들어간 길 이름은 공식 표기가 제각각이라 다를 수 있어요.</p>
+<h3>넣은 주소가 저장되나요?</h3><p>아니요. 주소와 전화번호는 지금 보는 화면에서만 바뀌고, 저장하지 않아요. 저희 쪽으로 보내지도 않아요.</p></section>
+<p class="actions" style="margin-top:22px"><button class="btn alt" type="button" id="share" hidden>이 페이지 공유</button></p>
+<p class="said" id="said" role="status"></p>
+<section class="cta">
+<h2>영어 단어, 얼마나 알고 있나요?</h2>
+<p class="actions"><a class="btn" href="/test/?c=address" data-ev="test">2분 레벨 테스트 (무료)</a> <a class="more" href="/words/english/" data-ev="words">기초 영단어 1,764개 →</a></p>
+</section>
+<section class="cta">
+<h2>워드가든: 무료 영어 단어 앱</h2>
+<p>워드가든(WordGarden)은 무료 단어 앱이에요. 가입 없이 바로 쓰고, 인터넷이 없어도 공부할 수 있어요. 영어 단어 15,000개 이상을 7단계로 나눠 담았고, 잊을 때쯤 다시 물어봐요.</p>
+<p>광고로 운영하는 무료 앱이지만, 학습하는 동안에는 광고가 없어요.</p>
+<p class="actions"><a class="btn" href="https://play.google.com/store/apps/details?id=com.wordgarden.app&amp;referrer=utm_source%3Dju-ko%26utm_campaign%3Dpage" data-ev="play">Google Play에서 받기</a> <a class="btn alt" href="https://apps.apple.com/app/id6825913827?ct=ju-ko" data-ev="appstore">App Store에서 받기</a></p>
+</section>
+<section>
+<h2>다른 무료 페이지</h2>
+<ul class="links"><li><a href="/name/english/">이름 영문 변환기 (여권 이름)</a></li><li><a href="/english/address/">주소 영어로 묻고 답하기</a></li><li><a href="/korean-romanization/romaja/">로마자 변환기 (로마자 표기법)</a></li><li><a href="/letter-count/">글자 수 세기 (공백 포함·제외)</a></li><li><a href="/korean-spelling/check/">맞춤법 검사기 (자주 틀리는 곳 찾기)</a></li><li><a href="/english/">영어로 뭐라고 해요? (표현 모음)</a></li><li><a href="/cards/mandeulgi/">카드 만들기 (사진·이름 넣기)</a></li><li><a href="/timetable/saenghwal-gyehoekpyo/">생활계획표 만들기 (동그라미 양식)</a></li><li><a href="/word-of-the-day/yeongeo/">오늘의 영단어 (뜻·예문·발음)</a></li><li><a href="/games/yeongeo/">오늘의 영어 단어 게임 5가지</a></li></ul>
+<details class="rest"><summary>나머지 57개 더 보기</summary>
+<ul class="links"><li><a href="/cards/mandeulgi/">카드 만들기 (사진·이름 넣기)</a></li><li><a href="/timetable/siganpyo/">시간표 만들기</a></li><li><a href="/timetable/saenghwal-gyehoekpyo/">생활계획표 만들기 (동그라미 양식)</a></li><li><a href="/certificate/sangjang/">상장 만들기: 양식과 문구</a></li><li><a href="/certificate/gamsajang/">감사장·표창장 문구와 양식</a></li><li><a href="/certificate/suryojeung/">수료증·졸업장·임명장 만들기</a></li><li><a href="/cards/saehae/">새해 인사말 모음과 새해 카드 만들기</a></li><li><a href="/cards/saengil/">생일 축하 문구 모음과 생일 카드 만들기</a></li><li><a href="/cards/achim/">아침 인사말과 요일별 아침 인사 카드</a></li><li><a href="/cards/jwaumyeong/">좌우명 추천, 카드와 배경화면 만들기</a></li><li><a href="/cards/sarang/">사랑 글귀와 고백 멘트, 이름 넣은 카드</a></li><li><a href="/cards/chukha/">졸업, 합격, 결혼 축하 문구와 카드</a></li><li><a href="/cards/gamsa/">감사 문구, 감사 편지, 퇴사 인사말</a></li><li><a href="/cards/ginyeomil/">기념일 계산기: 100일, 1주년, 결혼기념일</a></li><li><a href="/korean-spelling/check/">맞춤법 검사기 (자주 틀리는 곳 찾기)</a></li><li><a href="/letter-count/">글자 수 세기 (공백 포함·제외)</a></li><li><a href="/korean-spelling/">맞춤법 퀴즈 (한글 맞춤법 테스트)</a></li><li><a href="/typing/hangul/">한글 타자 연습 (속도 재기·게임)</a></li><li><a href="/typing/yeongeo/">영어 타자 연습 (뜻과 소리)</a></li><li><a href="/word-of-the-day/yeongeo/">오늘의 영단어 (뜻·예문·발음)</a></li><li><a href="/games/yeongeo/">오늘의 영어 단어 게임 5가지</a></li><li><a href="/bingo/yeongeo/">빙고판 만들기 (단어·숫자, 인쇄)</a></li><li><a href="/bingo/saehae/">새해 목표 빙고 만들기</a></li><li><a href="/word-search/yeongeo/">영어 단어 찾기 퍼즐 (매일 새 문제)</a></li><li><a href="/crossword/yeongeo/">영어 십자말풀이 (크로스워드)</a></li><li><a href="/jumbled-words/yeongeo/">영어 단어 맞추기 게임</a></li><li><a href="/sentence-scramble/yeongeo/">영어 문장 만들기 게임 (어순 연습)</a></li><li><a href="/hangman/yeongeo/">꽃잎 행맨 (영어 단어 맞추기)</a></li><li><a href="/dictation/yeongeo/">영어 받아쓰기 (소리로 듣고 쓰기)</a></li><li><a href="/spelling-words/yeongeo/">틀리기 쉬운 영어 스펠링 300개 (퀴즈)</a></li><li><a href="/dictation/hangul/">한글 받아쓰기 (급수표 읽어 주기)</a></li><li><a href="/unscramble/hangul/">애너그램 찾기 (한글·영어)</a></li><li><a href="/test-maker/">영어 단어 시험지 만들기 (PDF)</a></li><li><a href="/korean-keyboard/han-yeong/">한영타 변환기 (영타를 한글로)</a></li><li><a href="/korean-romanization/romaja/">로마자 변환기 (로마자 표기법)</a></li><li><a href="/english/">영어로 뭐라고 해요? (표현 모음)</a></li><li><a href="/english/tenses/">영어 12시제 표와 연습 문제</a></li><li><a href="/english/parts-of-speech/">영어 8품사 표와 단어 가족</a></li><li><a href="/english/prepositions/">영어 전치사 in, on, at (그림, 문제)</a></li><li><a href="/english/linking-words/">영어 접속사와 연결어 50개</a></li><li><a href="/english/comparatives/">영어 비교급과 최상급 만들기</a></li><li><a href="/english/conditionals/">영어 가정법 표와 연습 문제</a></li><li><a href="/english/passive-voice/">영어 수동태 변환기와 연습 문제</a></li><li><a href="/english/relative-pronouns/">영어 관계대명사: 두 문장 잇기</a></li><li><a href="/english/subject-verb-agreement/">영어 수일치: is, are 문장 검사</a></li><li><a href="/english/synonyms-antonyms/">영어 유의어 반의어 표</a></li><li><a href="/english/pronunciation-symbols/">영어 발음 기호 표 (PDF)</a></li><li><a href="/english/irregular-verbs/">영어 불규칙 동사표 200개 (PDF)</a></li><li><a href="/english/short-phrases/">짧은 영어 문구 154개</a></li><li><a href="/special-characters/">특수문자 모음 (복사)</a></li><li><a href="/english/alphabet/">알파벳 순서와 쓰기 (PDF)</a></li><li><a href="/english/cursive/">영어 필기체 쓰기 (PDF)</a></li><li><a href="/name/english/">이름 영문 변환기</a></li><li><a href="/name/english-names/">영어 이름 추천 210개</a></li><li><a href="/words/english/">기초 영단어 1,764개 (PDF)</a></li><li><a href="/challenge/">14일 영어 단어 챌린지</a></li><li><a href="/anki/english/">Anki 영단어 덱 (음성 포함)</a></li></ul>
+</details>
+</section>
+</main>
+<footer>
+<p>© Joung Hun Park · WordGarden · <a href="/wordgarden-privacy/">개인정보처리방침</a></p>
+</footer>
+</div>
+<script>(function baseScript(cfg) {
+  var W = window.WG = { cfg: cfg }, root = document.documentElement
+  function $(id) { return document.getElementById(id) }
+  function ev(name) { try { window.wgEvent && window.wgEvent(name, cfg.page) } catch (x) {} }
+  function up(el, attr) { while (el && el.getAttribute) { if (el.getAttribute(attr) !== null) return el; el = el.parentNode } return null }
+  function make(tag, cls, text, lang) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; if (lang) e.lang = lang; return e }
+  var audio = null, slow = false, playing = null, queue = []
+  function stop() { queue = []; if (audio) { try { audio.pause() } catch (x) {} } if (playing) playing.classList.remove('on'); playing = null; var a = document.querySelectorAll('[data-all].on'); for (var i = 0; i < a.length; i++) { a[i].classList.remove('on'); a[i].textContent = a[i].getAttribute('data-label') } }
+  function play(file, el, done) {
+    if (!audio) audio = new Audio()
+    try { audio.pause() } catch (x) {}
+    if (playing) playing.classList.remove('on')
+    playing = el || null; if (el) el.classList.add('on')
+    audio.onended = function () { if (playing) playing.classList.remove('on'); playing = null; if (done) done() }
+    audio.onerror = audio.onended
+    audio.src = '/phrases/a/' + file + '.mp3'; audio.playbackRate = slow ? 0.7 : 1; audio.defaultPlaybackRate = slow ? 0.7 : 1
+    try { audio.preservesPitch = true } catch (x) {}
+    var p = audio.play(); if (p && p.catch) p.catch(function () {})
+  }
+  var synth = window.speechSynthesis, voice = null, waiting = []
+  function findVoice() { if (voice || !synth) return; var l = []; try { l = synth.getVoices() || [] } catch (x) {} for (var i = 0; i < l.length; i++) if (/^ko([-_]|$)/i.test(l[i].lang)) { voice = l[i]; root.classList.add('voice'); return } }
+  if (synth && window.SpeechSynthesisUtterance) { findVoice(); if (synth.addEventListener) synth.addEventListener('voiceschanged', findVoice); else synth.onvoiceschanged = findVoice; setTimeout(findVoice, 400); setTimeout(findVoice, 2000) }
+  function speak(text) { if (!voice) return; try { stop(); synth.cancel(); var u = new window.SpeechSynthesisUtterance(text); u.voice = voice; u.lang = voice.lang.replace('_', '-'); u.rate = slow ? 0.6 : 0.85; synth.speak(u) } catch (x) {} }
+  document.addEventListener('click', function (e) {
+    var a = up(e.target, 'data-a'), s = up(e.target, 'data-say'), v = up(e.target, 'data-ev'), all = up(e.target, 'data-all'), c = up(e.target, 'data-copy'), sl = up(e.target, 'data-slow')
+    if (v) ev(v.getAttribute('data-ev'))
+    if (sl) { slow = !slow; var b = document.querySelectorAll('[data-slow]'); for (var i = 0; i < b.length; i++) b[i].setAttribute('aria-pressed', slow ? 'true' : 'false'); return }
+    if (c) { copy(c.getAttribute('data-copy'), function (ok) { if (!ok) return; var t = c.textContent; c.textContent = cfg.copiedText; setTimeout(function () { c.textContent = t }, 1500) }); return }
+    if (all) {
+      if (all.classList.contains('on')) { stop(); return }
+      stop(); all.classList.add('on'); all.setAttribute('data-label', all.textContent); all.textContent = cfg.stop
+      var box = $(all.getAttribute('data-all')), list = box.querySelectorAll('[data-a]'); queue = []; for (var k = 0; k < list.length; k++) if (list[k].offsetParent) queue.push(list[k])
+      ;(function next() { var n = queue.shift(); if (!n) { stop(); return } var r = n.getBoundingClientRect(); if (r.top < 60 || r.bottom > window.innerHeight - 90) n.scrollIntoView({ block: 'center', behavior: 'smooth' }); play(n.getAttribute('data-a'), n, function () { setTimeout(function () { if (all.classList.contains('on')) next() }, 700) }) })()
+      return
+    }
+    if (a) { stop(); play(a.getAttribute('data-a'), a); return }
+    if (s) speak(s.getAttribute('data-say'))
+  })
+  function oldCopy(text) { var t = document.createElement('textarea'), ok = false; t.value = text; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.appendChild(t); t.select(); try { ok = document.execCommand('copy') } catch (x) {} document.body.removeChild(t); return ok }
+  function copy(text, done) { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true) }, function () { done(oldCopy(text)) }); else done(oldCopy(text)) }
+  var share = $('share'), said = $('said')
+  if (share) {
+    share.hidden = false
+    share.addEventListener('click', function () {
+      said.textContent = ''; ev('share')
+      function c() { copy(cfg.url, function (ok) { said.textContent = ok ? cfg.copied : cfg.url }) }
+      if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
+    })
+  }
+  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+})({"page":"ju-ko","url":"https://wordgardenapp.com/korean-address/yeongmun-juso/?c=share","copied":"링크를 복사했어요","copiedText":"복사했어요","stop":""})</script>
+<script>(function searchScript() {
+  var W = window.WG, q = W.$('q'); if (!q) return
+  var rows = document.querySelectorAll('[data-q]'), groups = document.querySelectorAll('[data-group]'), none = W.$('none'), plain = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd') }, told = false
+  var texts = []; for (var i = 0; i < rows.length; i++) texts.push(plain(rows[i].getAttribute('data-q')))
+  q.addEventListener('input', function () {
+    var w = plain(q.value.trim()), n = 0, i; for (i = 0; i < rows.length; i++) { var ok = !w || texts[i].indexOf(w) > -1; rows[i].hidden = !ok; if (ok) n++ }
+    for (i = 0; i < groups.length; i++) groups[i].hidden = !!w && !groups[i].querySelector('[data-q]:not([hidden])')
+    if (none) none.hidden = n > 0; if (!told && w.length > 1) { told = true; W.ev('reveal') }
+  })
+})()</script>
+<script>(function addrClient(core, S, X, T) {
+  var W = window.WG, $ = W.$, q = $('ju-text'); if (!q) return
+  var A = core(function (w) { return S.rr(w, { noun: true }) }, X), tel = $('ju-tel'), out = $('ju-out'), list = $('ju-notes'), caps = false, bare = false, begun = false, timer = 0
+  function look(s) { if (bare) s = s.replace(/-(?=[A-Za-z])/g, ' '); return caps ? s.toUpperCase() : s }
+  function words(el, s) { var L = s.split(' '), i; el.textContent = ''; for (i = 0; i < L.length; i++) { if (i) el.appendChild(document.createTextNode(' ')); el.appendChild(W.make('span', '', L[i])) } }
+  function fill(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k] || '' }) }
+  function row(id, s) {
+    var li = $('ju-r-' + id), b = li.querySelector('b'), n = li.querySelector('i'), c = li.querySelector('button')
+    if (s) words(b, s); else b.textContent = T.empty
+    b.className = s ? '' : 'no'; c.hidden = !s; c.setAttribute('data-copy', s); if (n) n.textContent = s ? fill(T.chars, { n: String(s.length) }) : ''
+  }
+  function notesOf(p, e) {
+    var N = p.notes, o = { sido: p.sido ? A.sido[p.sido][0] : '', en: p.sido ? A.sido[p.sido][1] : '', zip: p.zip, extra: p.extra.join(', ') }, z = p.zip && A.byZip(p.zip), k = []
+    if (z) { o.sido2 = A.sido[z][0]; o.en2 = A.sido[z][1] }
+    if (!p.road && !p.dong && !p.ri) k.push('road'); else if (!p.num) k.push('num')
+    ;['nosido', 'two', 'sido', 'incheon', 'merged', 'oldzip', 'zip'].forEach(function (x) { if (N.indexOf(x) >= 0) k.push(x) })
+    if (!p.zip && N.indexOf('oldzip') < 0) k.push('nozip')
+    if (N.indexOf('foreign') >= 0) k.push('foreign')
+    if (e.moved) k.push('moved')
+    if (N.indexOf('phone') >= 0 && !tel.value.trim()) k.push('phone')
+    if (p.name.length) k.push('name')
+    if (p.extra.length) k.push('extra')
+    return k.map(function (x) { return fill(T.notes[x], o) })
+  }
+  function show() {
+    var text = q.value.trim(), han = /[가-힣]/.test(text), p = A.parse(han ? text : T.example), e = A.english(p, { max: 35 }), notes = han ? notesOf(p, e) : text ? [T.notes.latin] : [], num = A.phone(tel.value.trim() || p.tel), i, box, li
+    if (han && !begun) { begun = true; W.ev('start') }
+    q.style.height = ''; if (q.scrollHeight > q.clientHeight) q.style.height = q.scrollHeight + 6 + 'px'
+    $('ju-clear').hidden = !q.value; out.hidden = !!text && !han
+    list.innerHTML = ''; for (i = 0; i < notes.length; i++) list.appendChild(W.make('li', '', notes[i])); list.hidden = !notes.length
+    $('ju-what').textContent = han ? T.done : T.sample
+    words($('ju-line'), look(e.line)); $('ju-copy').setAttribute('data-copy', look(e.line))
+    row('l1', look(e.line1)); row('l2', look(e.line2)); row('city', look(e.city)); row('state', look(e.state)); row('zip', e.zip); row('land', look(e.country)); row('tel', num); $('ju-tel').parentNode.className = tel.value.trim() && !num ? 'bad' : ''
+    box = $('ju-words'); box.innerHTML = ''
+    for (i = 0; i < e.words.length; i++) { li = W.make('li'); li.appendChild(W.make('span', '', e.words[i][0], 'ko')); li.appendChild(W.make('b', '', look(e.words[i][1]), 'en')); box.appendChild(li) }
+  }
+  function soon() { clearTimeout(timer); timer = setTimeout(show, 160) }
+  q.addEventListener('input', soon); tel.addEventListener('input', soon)
+  document.addEventListener('click', function (ev) {
+    var x = W.up(ev.target, 'data-ex'); if (!x) return
+    q.value = x.getAttribute('data-ex'); show()
+  })
+  $('ju-clear').addEventListener('click', function () { q.value = ''; tel.value = ''; show(); q.focus() })
+  $('ju-caps').addEventListener('click', function () { caps = !caps; this.setAttribute('aria-pressed', String(caps)); show() })
+  $('ju-bare').addEventListener('click', function () { bare = !bare; this.setAttribute('aria-pressed', String(bare)); show() })
+  var f = $('q'), d = document.querySelectorAll('details.jug')
+  if (f) f.addEventListener('input', function () { for (var i = 0; i < d.length; i++) d[i].open = !!f.value.trim() })
+  window.addEventListener('pageshow', show); show()
+})(function addressCore(rr, X) {
+  var SIDO = {
+    서울: ['서울특별시', 'Seoul', 1], 부산: ['부산광역시', 'Busan', 1], 대구: ['대구광역시', 'Daegu', 1], 인천: ['인천광역시', 'Incheon', 1], 대전: ['대전광역시', 'Daejeon', 1], 울산: ['울산광역시', 'Ulsan', 1], 세종: ['세종특별자치시', 'Sejong-si', 1],
+    경기: ['경기도', 'Gyeonggi-do'], 강원: ['강원특별자치도', 'Gangwon-do'], 충북: ['충청북도', 'Chungcheongbuk-do'], 충남: ['충청남도', 'Chungcheongnam-do'], 전북: ['전북특별자치도', 'Jeonbuk-do'], 전남광주: ['전남광주통합특별시', 'Jeonnam-Gwangju', 1],
+    경북: ['경상북도', 'Gyeongsangbuk-do'], 경남: ['경상남도', 'Gyeongsangnam-do'], 제주: ['제주특별자치도', 'Jeju-do']
+  }
+  var SHORT = { 충청북: '충북', 충청남: '충남', 전라북: '전북', 전라남: '전남광주', 전남: '전남광주', 광주: '전남광주', 경상북: '경북', 경상남: '경남' }
+  var HOME = {}, END = { 시: 'si', 군: 'gun', 구: 'gu', 읍: 'eup', 면: 'myeon', 동: 'dong', 리: 'ri', 가: 'ga', 대로: 'daero', 로: 'ro', 길: 'gil' }
+  Object.keys(X.cities).forEach(function (s) { X.cities[s].split(' ').forEach(function (c) { HOME[c] = (HOME[c] || []).concat(s) }) })
+  var KIND = [['아파트', 'Apt.'], ['오피스텔', 'Officetel'], ['빌딩', 'Bldg.'], ['타워', 'Tower'], ['빌라', 'Villa'], ['맨션', 'Mansion'], ['프라자', 'Plaza'], ['플라자', 'Plaza'], ['센터', 'Center'], ['하우스', 'House'], ['하이츠', 'Heights'], ['기숙사', 'Dormitory'], ['초등학교', 'Elementary School'], ['중학교', 'Middle School'], ['고등학교', 'High School'], ['대학교', 'University'], ['병원', 'Hospital'], ['우체국', 'Post Office'], ['교회', 'Church'], ['호텔', 'Hotel'], ['시장', 'Market']]
+  var ZIP = ' 서울:1-9 경기:10-20 인천:21-23 강원:24-26 충북:27-29 세종:30-30 충남:31-33 대전:34-35 경북:36-40 대구:41-43 울산:44-45 부산:46-49 경남:50-53 전북:54-56 전남광주:57-62 제주:63-63'.split(' ').slice(1).map(function (x) { var m = x.split(/[:-]/); return [m[0], +m[1], +m[2]] })
+  function byZip(z) { var n = +String(z).slice(0, 2), o = ZIP.filter(function (x) { return n >= x[1] && n <= x[2] })[0]; return o ? o[0] : '' }
+  function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s }
+  function name(w) {
+    if (Object.prototype.hasOwnProperty.call(X.roads, w)) return X.roads[w]
+    var k = Object.keys(X.names).filter(function (x) { return w.indexOf(x) >= 0 }).sort(function (a, b) { return b.length - a.length })[0], i, a, b, d
+    if (k) { i = w.indexOf(k); a = w.slice(0, i); b = w.slice(i + k.length); return (a ? name(a) + ' ' + X.names[k].toLowerCase() : X.names[k]) + (b ? ' ' + (/^\d/.test(b) ? b : low(name(b))) : '') }
+    d = w.match(/^(.*[가-힣])(\d+)$/); if (d) return name(d[1]) + ' ' + d[2]
+    return cap(w.replace(/[가-힣]+/g, function (x) { return rr(x) }))
+  }
+  var DAE = /^(경희|충|외|단|교|청와|낙성|고려|동|대구|등|부|.*전망)$/
+  function foreign(w) { return /[A-Za-z]/.test(w) || Object.keys(X.names).some(function (k) { return w.indexOf(k) >= 0 }) || Object.keys(X.roads).some(function (k) { return w.replace(/\d*(대로|로|길).*$/, '') === k }) || /[크트프츠케펙텍랜밸뷰웨엑콘컨컴캠센벤즈플팜펜]|스$/.test(w.replace(/(대로|로|길).*$/, '')) }
+  function low(s) { return s.charAt(0).toLowerCase() + s.slice(1) }
+  function road(w, near) {
+    var m = w.match(/^(.+?)(대로|로|길)(\d+)(번)?([가-힣])?길$/), n
+    if (m) return road(m[1] + m[2], near) + ' ' + m[3] + (m[4] ? 'beon' : '') + (m[5] ? rr(m[5]) : '') + '-gil'
+    m = w.match(/^(.+?)(대로|로|길)$/); if (!m) return name(w)
+    if (m[2] === '대로' && DAE.test(m[1])) return name(m[1] + '대') + '-ro'
+    n = m[1] === '삼성' && near.indexOf('수원시') >= 0 ? 'Samsung' : name(m[1])
+    return n + '-' + END[m[2]]
+  }
+  function dong(w) {
+    var m = w.match(/^(.+?)(\d+)가$/), n
+    if (m) { n = m[1].match(/^(.+)동$/); return (n ? cap(rr(n[1])) + '-dong' : cap(rr(m[1]))) + ' ' + m[2] + '-ga' }
+    m = w.match(/^(.+?)(제?)(\d+)동$/); if (m) return cap(rr(m[1])) + ' ' + m[3] + '-dong'
+    m = w.match(/^(.+)(동|리|가)$/); return m ? cap(rr(m[1])) + '-' + END[m[2]] : cap(rr(w))
+  }
+  function place(w) { var u = w.slice(-1); return cap(rr(w.slice(0, -1))) + '-' + END[u] }
+  function words1(s) { return s.split(' ').map(cap).join(' ') }
+  function building(w) {
+    var i, k, s
+    for (i = 0; i < KIND.length; i++) { k = KIND[i][0]; if (w.slice(-k.length) === k) { s = w.slice(0, -k.length); return (s ? words1(name(s)) + ' ' : '') + KIND[i][1] } }
+    return words1(name(w))
+  }
+  function unit(w) {
+    var m
+    if ((m = w.match(/^([A-Za-z]?\d+|[A-Za-z])동$/))) return m[1].toUpperCase() + '-dong'
+    if ((m = w.match(/^([가나다라마바사아자차카타파하])동$/))) return cap(rr(m[1])) + '-dong'
+    if ((m = w.match(/^([A-Za-z]?\d+)호$/))) return m[1].toUpperCase() + '-ho'
+    if ((m = w.match(/^(?:지하|[Bb])(\d+)층?$/))) return 'B' + m[1]
+    if ((m = w.match(/^(\d+)층$/))) return m[1] + 'F'
+    if (/^\d+-\d+$/.test(w)) return w
+    return ''
+  }
+  function parse(text) {
+    var r = { zip: '', sido: '', area: [], dong: '', ri: '', road: '', num: '', unit: [], name: [], extra: [], tel: '', notes: [] }, t = String(text || '').normalize('NFC'), a, i, w, m, x, seen = false
+    t = t.replace(/[\u200b\ufeff]/g, '').replace(/[，、]/g, ',').replace(/[‐-―－~]/g, '-')
+    t = t.replace(/(\+82[-. ]?)?0?1\d[-. ]\d{3,4}[-. ]\d{4}|01\d{8,9}/g, function (y) { r.tel = y; r.notes.push('phone'); return ' ' })
+    t = t.replace(/[(（\[]([^()（）\[\]]*)[)）\]]/g, function (_, s) { if (/^\s*(우)?\s*\d{5}\s*$/.test(s)) r.zip = s.match(/\d{5}/)[0]; else if (/^\s*(우)?\s*\d{3}\s*-\s*\d{3}\s*$/.test(s)) r.notes.push('oldzip'); else s.split(',').forEach(function (y) { if (y.trim()) r.extra.push(y.trim()) }); return ' ' })
+    t = t.replace(/(^|[^\d-])(\d{5})(?![\d-])/, function (_, b, z) { if (r.zip) return _; r.zip = z; return b + ' ' })
+    t = t.replace(/(^|\S*\s+)(\d{3}-\d{3})(?=\s|,|$)/g, function (y, b) { if (/(로|길|동|리|가|산|지하)[\s,]*$/.test(b)) return y; r.notes.push('oldzip'); return b })
+    t = t.replace(/우편번호\s*:?|우\)|대한민국|South Korea|Republic of Korea/gi, ' ').replace(/([A-Za-z\d가-하]동)(\d+호)/g, '$1 $2').replace(/(층)(\d+호)/g, '$1 $2').replace(/지하\s+(\d+층?)/g, '지하$1').replace(/산\s+(\d+(-\d+)?)(?=\s|,|$)/g, '산$1')
+    a = t.split(/[\s,]+/).filter(Boolean)
+    for (i = 0; i < a.length; i++) {
+      w = a[i]
+      if (!seen) {
+        if (!r.sido && !r.area.length && (m = w.match(/^([가-힣]+?)(특별시|광역시|특별자치시|특별자치도|통합특별시|시|도)?$/)) && (SIDO[m[1]] || SHORT[m[1]])) {
+          x = SHORT[m[1]] || m[1]
+          if (m[1] === '광주' && m[2] !== '광역시' && !/구$/.test(a[i + 1] || '')) { r.sido = '경기'; r.area.push('광주시'); r.notes.push('sido'); continue }
+          if (m[1] === '제주' && m[2] === '시') { r.sido = '제주'; r.area.push('제주시'); r.notes.push('sido'); continue }
+          if (m[1] === '전남' || m[1] === '전라남' || m[1] === '광주') r.notes.push('merged')
+          r.sido = x; continue
+        }
+        if (/^[가-힣]+(시|군|구)$/.test(w) && w.length > 1) { r.area.push(w); continue }
+        if (HOME[w] && !r.area.length && a[i + 1] && !/^\d/.test(a[i + 1])) { r.area.push(w + (X.guns.indexOf(' ' + w + ' ') >= 0 ? '군' : '시')); continue }
+        if (/^[가-힣]+(읍|면)$/.test(w)) { r.area.push(w); continue }
+        if ((m = w.match(/^([A-Za-z가-힣\d·.]*[A-Za-z가-힣\d](?:대로|로|길))(\d+(?:-\d+)?)?$/)) && !/^\d+번?[가-힣]?길$/.test(w)) {
+          x = m[1]
+          if (!m[2] && /로$/.test(x) && /^\d+번?[가-힣]?길$/.test(a[i + 1] || '')) x += a[++i]
+          else if (m[2] && /로$/.test(x) && /^번?[가-힣]?길$/.test(a[i + 1] || '')) { x += m[2] + a[++i]; m[2] = '' }
+          if (r.road) r.extra.push(r.road)
+          r.road = x; if (m[2]) { r.num = m[2]; seen = true }
+          continue
+        }
+        if ((m = w.match(/^(지하|산)?(\d+(?:-\d+)?)(번지|번)?$/)) && (r.road || r.dong || r.ri)) { r.num = (m[1] === '지하' ? 'B' : m[1] === '산' ? 'San ' : '') + m[2]; seen = true; continue }
+        if (/^[가-힣]+\d*리$/.test(w)) { r.ri = w; continue }
+        if (/^[가-힣]+\d*(동|가)(\d+가)?$/.test(w) && (w.length > 2 || (!r.road && r.area.length))) { r.dong = w; continue }
+        if (/^\d+번?[가-힣]?길$/.test(w) && r.road) { r.road += w; continue }
+      }
+      if (unit(w)) { r.unit.push(w); seen = true; continue }
+      if (/[가-힣A-Za-z]/.test(w)) { r.name.push(w); continue }
+      if (/^\d/.test(w)) { if (!r.num && (r.road || r.dong)) { r.num = w; seen = true } else r.unit.push(w) }
+    }
+    x = r.area[0] && HOME[r.area[0].slice(0, -1)]; m = r.zip ? byZip(r.zip) : ''
+    if (!r.sido && x) { w = x.length > 1 && x.indexOf(m) >= 0; r.sido = w ? m : x[0]; r.notes.push(x.length > 1 && !w ? 'two' : 'sido') }
+    else if (!r.sido && m && (r.area.length || r.road)) { r.sido = m; r.notes.push('sido') }
+    if (r.zip && r.sido && m !== r.sido) r.notes.push('zip')
+    if (!r.sido && (r.area.length || r.road || r.dong)) r.notes.push('nosido')
+    if (r.road && foreign(r.road)) r.notes.push('foreign')
+    if (r.road && r.dong) { r.extra.unshift(r.dong); r.dong = '' }
+    if (r.sido === '인천' && /^(중구|동구|서구)$/.test(r.area[0] || '')) r.notes.push('incheon')
+    return r
+  }
+  function english(r, o) {
+    o = o || {}
+    var big = r.sido && SIDO[r.sido], ar = r.area.map(function (w) { return [w, place(w)] }), city, small = ar.slice(), words = [], moved = [], street, l1, l2, u = r.unit.map(function (w) { return unit(w) || w }), nm = r.name.map(building), c = o.country || 'South Korea', full
+    street = r.road ? road(r.road, r.area) : r.dong ? dong(r.dong) : r.ri ? dong(r.ri) : ''
+    if (big && big[2]) city = r.sido === '전남광주' && small[0] && /[시군]$/.test(small[0][0]) ? small.shift()[1] : big[1]
+    else if (small.length && /[시군]$/.test(small[0][0])) city = small.shift()[1]
+    else city = ''
+    l1 = [((r.num ? r.num + ' ' : '') + street).trim()].concat(r.road && r.ri ? [dong(r.ri)] : []).concat(small.slice().reverse().map(function (x) { return x[1] })).filter(Boolean)
+    l2 = [u.join(' '), nm.join(' ')].filter(Boolean)
+    full = [l2.join(', '), l1.join(', '), city, big && big[1] !== city ? big[1] : ''].filter(Boolean).join(', ') + (r.zip ? ' ' + r.zip : '') + ', ' + c
+    while (o.max && l1.length > 1 && l1.join(', ').length > o.max) moved.unshift(l1.pop())
+    l1 = l1.join(', '); l2 = l2.concat(moved).join(', ')
+    if (big) words.push([big[0], big[1]])
+    ar.forEach(function (x) { words.push(x) }); if (r.dong) words.push([r.dong, dong(r.dong)]); if (r.ri) words.push([r.ri, dong(r.ri)]); if (r.road) words.push([r.road, road(r.road, r.area)])
+    r.name.forEach(function (w) { words.push([w, building(w)]) }); r.unit.forEach(function (w) { if (unit(w)) words.push([w, unit(w)]) })
+    return { line: full, line1: l1, line2: l2, moved: moved.length > 0, city: city, state: big ? big[1] : '', zip: r.zip, country: c, words: words, extra: r.extra.map(function (w) { return [w, /[동리가]$/.test(w) ? dong(w) : building(w)] }), ok: !!(street && (r.num || r.road) && (big || ar.length)) }
+  }
+  function phone(t) {
+    var d = String(t || '').replace(/[^\d+]/g, '').replace(/^(\+82|0082|82)0?/, '0').replace(/\D/g, ''), m
+    if (/^1[016789]\d{7,8}$/.test(d)) d = '0' + d
+    m = d.match(/^0(2)(\d{3,4})(\d{4})$/) || d.match(/^0(1[016789]|[3-6][1-5]|70|80|50\d?)(\d{3,4})(\d{4})$/)
+    return m ? '+82 ' + m[1] + '-' + m[2] + '-' + m[3] : ''
+  }
+  return { parse: parse, english: english, phone: phone, byZip: byZip, zips: ZIP, place: place, dong: dong, road: road, building: building, sido: SIDO, home: HOME }
+}, (function () {
+const I = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', M = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'
+const F = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ']
+const IR = ['g', 'kk', 'n', 'd', 'tt', 'r', 'm', 'b', 'pp', 's', 'ss', '', 'j', 'jj', 'ch', 'k', 't', 'p', 'h']
+const MR = ['a', 'ae', 'ya', 'yae', 'eo', 'e', 'yeo', 'ye', 'o', 'wa', 'wae', 'oe', 'yo', 'u', 'wo', 'we', 'wi', 'yu', 'eu', 'ui', 'i']
+const FR = { '': '', ㄱ: 'k', ㄴ: 'n', ㄷ: 't', ㄹ: 'l', ㅁ: 'm', ㅂ: 'p', ㅇ: 'ng' }
+const PLAIN = { ㄲ: 'ㄱ', ㅋ: 'ㄱ', ㄳ: 'ㄱ', ㄺ: 'ㄱ', ㅅ: 'ㄷ', ㅆ: 'ㄷ', ㅈ: 'ㄷ', ㅊ: 'ㄷ', ㅌ: 'ㄷ', ㅎ: 'ㄷ', ㅍ: 'ㅂ', ㅄ: 'ㅂ', ㄿ: 'ㅂ', ㄵ: 'ㄴ', ㄶ: 'ㄴ', ㄼ: 'ㄹ', ㄽ: 'ㄹ', ㄾ: 'ㄹ', ㅀ: 'ㄹ', ㄻ: 'ㅁ' }
+const SPLIT = { ㄳ: ['ㄱ', 'ㅅ'], ㄵ: ['ㄴ', 'ㅈ'], ㄶ: ['ㄴ', 'ㅎ'], ㄺ: ['ㄹ', 'ㄱ'], ㄻ: ['ㄹ', 'ㅁ'], ㄼ: ['ㄹ', 'ㅂ'], ㄽ: ['ㄹ', 'ㅅ'], ㄾ: ['ㄹ', 'ㅌ'], ㄿ: ['ㄹ', 'ㅍ'], ㅀ: ['ㄹ', 'ㅎ'], ㅄ: ['ㅂ', 'ㅅ'] }
+const ASP = { ㄱ: 'ㅋ', ㄷ: 'ㅌ', ㅂ: 'ㅍ', ㅈ: 'ㅊ' }
+const or = (a, b) => (a === undefined ? b : a)
+const isSyl = (c) => c >= '가' && c <= '힣'
+const open = (c) => { const n = c.charCodeAt(0) - 0xac00; return { i: I[Math.floor(n / 588)], m: M[Math.floor((n % 588) / 28)], f: F[n % 28] } }
+const shut = (x) => String.fromCharCode(0xac00 + (I.indexOf(x.i) * 21 + M.indexOf(x.m)) * 28 + F.indexOf(x.f))
+const SPECIAL = [[/(서른|마흔|쉰|예순|일흔|여든|아흔)여(섯|덟)/g, (m, a, b) => a + '녀' + b, 'n'], [/맛있/g, '마싰', 'link'], [/멋있/g, '머싰', 'link'], [/맛없/g, '마덦', 'end'], [/멋없/g, '머덦', 'end'], [/할 일/g, '할 릴', 'n'], [/못 해/g, '모 태'], [/몇 월/g, '며 둴'], [/몇월/g, '며둴'], [/안팎/g, '안팍'], [/닭(?=[가-앃자-힣])/g, '닥'], [/흙(?=[가-앃자-힣])/g, '흑'], [/밟(?=[가-앃자-핗])/g, '밥'], [/넓(?=(죽|둥))/g, '넙']]
+const WORDS = `색*연필 담*요 식용*유 휘발*유 윤활*유 콩기름 물*약 알*약 구급*약 기침*약 두통*약 내복*약 소독*약 수면*약 꽃*잎 나뭇*잎 깻*잎 떡*잎 솔*잎 콩*잎 댓*잎 한*여름 올*여름 수학*여행 신혼*여행 영업*용 생활*용품 결막*염 장*염 관절*염 퇴직*연금 국민*연금 연말*연시 남존*여비 눈*여겨 맨*입 솜*이불 홑*이불 홑*잎 막*일 밭*일 잡*일 별*일 볼*일 웬*일 집안*일 궂은*일 예삿*일 부엌*일 앞*일 뒷*일 옛날*이야기 옛*이야기 뒷*이야기 낯*익 설*익 덧*입 어금*니 십*육 백*육 천*육 만*육 스물*여섯 스물*여덟 열*여섯 열*여덟 학*여울 직행*열차 급행*열차 서울*역 지하철*역 강남*역 부산*역 명동*역 시청*역 신촌*역 동대문*역 잠실*역 종착*역 용산*역 전철*역
+등산+로 상견+례 판단+력 표현+력 정신+력 생산+량 결단+력 공권+력 낙관+론 신문+로 이원+론 음운+론 입원+료 의견+란 임진+란 동원+령 추진+력 횡단+로 발전+량 통신+료
+첫인상>처딘상 첫월급>처둴급 첫아이>처다이 첫여름>천녀름 겉옷>거돋 헛웃음>허두슴 웃어른>우더른 윗옷>위돋 덧없>더덦 버릇없>버르덦 느닷없>느다덦 것없>거덦 끝없>끄덦 낮없>나덦 값어치>가버치 의붓아버지>의부다버지 팥알>파달 옆얼굴>여벌굴 무릎아래>무르바래 넋없>너겂 빛없>비덦`.split(/\s+/).map((x) => {
+  if (x.includes('>')) return x.split('>').concat('end')
+  const k = x.search(/[*+]/), c = x[k + 1]; if (k < 0) return [x, x]
+  const y = open(c); y.i = 'ㄴ'; return [x.replace(/[*+]/, ''), x.slice(0, k) + shut(y) + x.slice(k + 2), x[k] === '*' ? 'n' : 'ln']
+})
+const SEEK = new RegExp(WORDS.map((x) => x[0]).join('|'), 'g'), SAY = {}, WHY = {}; WORDS.forEach((x) => { SAY[x[0]] = x[1]; WHY[x[0]] = x[2] })
+const HARD = { ㄱ: 'ㄲ', ㄷ: 'ㄸ', ㅂ: 'ㅃ', ㅅ: 'ㅆ', ㅈ: 'ㅉ' }
+const VERB = /^(하(?=(다|고|는|지|면|며|니|게|여|던|자|세|십|시|려|기|거|겠|였|하|합|해|한|할|했))|합니|합시|해|했|한다|할(게|까|래))/
+function group(word, o) {
+  o = o || {}; const s = [...word].map((c) => (isSyl(c) ? open(c) : null)), log = (k, rule) => { if (o.log) o.log(k, rule, s.map(shut).join('')) }; if (s.some((x) => !x)) return word
+  for (let k = 0; k < s.length; k++) {
+    const a = s[k], b = s[k + 1], was = a.f
+    if (o.tense) { if (a.m === 'ㅢ' && a.i !== 'ㅇ') { a.m = 'ㅣ'; log(k, 'ui') } if (a.m === 'ㅕ' && 'ㅈㅉㅊ'.includes(a.i)) a.m = 'ㅓ' }
+    if (!b) { if (a.f) a.f = or(PLAIN[a.f], a.f); if (a.f !== 'ㄹ' && FR[a.f] === undefined) a.f = 'ㄷ'; if (a.f !== was) log(k, 'end'); continue }
+    if ((a.f === 'ㅌ' || a.f === 'ㄾ') && b.i === 'ㅇ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = a.f === 'ㄾ' ? 'ㄹ' : ''; log(k, 'ji'); continue }
+    if (a.f === 'ㄷ' && b.i === 'ㅇ' && b.m === 'ㅣ') { b.i = 'ㅈ'; a.f = ''; log(k, 'ji'); continue }
+    if (a.f === 'ㄷ' && b.i === 'ㅎ' && 'ㅣㅕ'.includes(b.m)) { b.i = 'ㅊ'; a.f = ''; log(k, 'ji'); continue }
+    if ('ㅎㄶㅀ'.includes(a.f) && a.f) {
+      const rest = a.f === 'ㄶ' ? 'ㄴ' : a.f === 'ㅀ' ? 'ㄹ' : ''
+      if (ASP[b.i]) { b.i = ASP[b.i]; a.f = rest; log(k, 'h'); continue }
+      if (b.i === 'ㅇ') { a.f = rest; if (rest) { b.i = rest; a.f = '' } log(k, 'h0'); continue }
+      if (b.i === 'ㅅ') { b.i = 'ㅆ'; a.f = rest; log(k, 'h'); continue }
+      if (b.i === 'ㄴ') { a.f = rest || 'ㄴ'; if (rest === 'ㄹ') b.i = 'ㄹ'; log(k, rest === 'ㄹ' ? 'l' : 'h0'); continue }
+      a.f = rest || 'ㄷ'
+    }
+    if (b.i === 'ㅎ' && a.f) {
+      const [keep, last] = or(SPLIT[a.f], ['', a.f]), l = or(PLAIN[last], last), stay = o.noun && 'ㄱㄷㅂ'.includes(l) && b.m !== 'ㅣ' && !(b.m === 'ㅕ' && (!b.f || b.f === 'ㅆ')) && !VERB.test(word.slice(k + 1))
+      if (!stay) {
+        if (last === 'ㅈ') { b.i = 'ㅊ'; a.f = keep; log(k, 'h'); continue }
+        if (ASP[l]) { b.i = ASP[l]; a.f = keep; log(k, 'h'); continue }
+      }
+    }
+    if (b.i === 'ㅇ' && a.f && a.f !== 'ㅇ') {
+      const [keep, last] = or(SPLIT[a.f], ['', a.f])
+      if (I.includes(last)) { b.i = o.tense && last === 'ㅅ' && keep ? 'ㅆ' : last; a.f = keep; log(k, 'link'); continue }
+    }
+    if (o.tense && HARD[b.i] && a.f && ('ㄱㄲㅋㄳㄺㄷㅅㅆㅈㅊㅌㅂㅍㄼㄿㅄㄵㄾ'.includes(a.f) || (a.f === 'ㄻ' && b.i !== 'ㅂ' && word[k + 1] !== '기')) && word[k] !== '덟') { b.i = HARD[b.i]; log(k, 'tense') }
+    if (a.f === 'ㄺ' && 'ㄱㄲ'.includes(b.i)) a.f = 'ㄹ'
+    a.f = a.f ? or(PLAIN[a.f], a.f) : ''
+    const mid = a.f
+    if (b.i === 'ㄹ' && 'ㅁㅇㄱㄷㅂ'.includes(a.f) && a.f) { b.i = 'ㄴ'; log(k, 'ln') }
+    if (a.f && 'ㄴㅁ'.includes(b.i)) a.f = or({ ㄱ: 'ㅇ', ㄷ: 'ㄴ', ㅂ: 'ㅁ' }[a.f], a.f)
+    if (a.f !== mid) log(k, 'nasal'); else if (mid !== was) log(k, 'end')
+    if (a.f === 'ㄹ' && b.i === 'ㄴ') { b.i = 'ㄹ'; log(k, 'l') }
+    if (a.f === 'ㄴ' && b.i === 'ㄹ') { a.f = 'ㄹ'; log(k, 'l') }
+  }
+  return s.map(shut).join('')
+}
+const before = (text, log) => { const why = []; let t = text.replace(SEEK, (m) => { why.push(WHY[m]); return SAY[m] }); if (log) why.forEach((w) => { if (w) log(-1, w, t) }); for (const [re, to, rule] of SPECIAL) { const was = t; t = t.replace(re, to); if (log && rule && t !== was) log(-1, rule, t) } return t }
+function said(text, o) {
+  return before(text).replace(/[가-힣]+/g, (w) => group(w, o))
+}
+function sound(text, words, log) {
+  let t = text; if (words) { if (!words.seek) { words.say = {}; words.forEach((x) => { const k = x.indexOf('^'), y = open(x[k + 1]); y.i = or(HARD[y.i], y.i); words.say[x.replace('^', '')] = x.slice(0, k) + shut(y) + x.slice(k + 2) }); words.seek = new RegExp(Object.keys(words.say).sort((a, b) => b.length - a.length).join('|'), 'g') } const was = t; t = t.replace(words.seek, (m) => words.say[m]); if (log && t !== was) log(-1, 'hard', t) }
+  return before(t, log).replace(/[가-힣]+/g, (w) => group(w, { tense: true, log }))
+}
+function rr(text, o) {
+  const t = said(text, o), out = []
+  let last = ''
+  for (const c of t) {
+    if (!isSyl(c)) { out.push(c); last = ''; continue }
+    const x = open(c); let i = IR[I.indexOf(x.i)]
+    if (x.i === 'ㄹ' && last === 'ㄹ') i = 'l'
+    const m = MR[M.indexOf(x.m)]
+    out.push(i + m + or(FR[x.f], 't')); last = x.f
+  }
+  return out.join('').replace(/[.?!]/g, '').replace(/\s+/g, ' ').trim()
+}
+const blocks = (word) => [...word].filter(isSyl).map((c) => { const x = open(c); return { c, rr: IR[I.indexOf(x.i)] + MR[M.indexOf(x.m)] + (x.f ? or(FR[or(PLAIN[x.f], x.f)], 't') : ''), parts: [x.i, x.m, x.f].filter(Boolean) } })
+
+var TENSE = '결^정 발^전 갈^등 일^정 실^수 결^석 출^석 일^상 열^심 일^주 출^장 설^사 발^생 필^수 출^신 칠^십 팔^십 일^등 실^습 절^대 실^신 솔^직 결^승 실^제 활^동 질^서 할^당 해열^제 출^시 실^시 결^제 일^당 멸^종 일^단 우울^증 조울^증 일^식 절^단 실^직 열^대 발^송 달^성 칠^순 팔^순 열^정 벌^점 별^도 별^장 설^정 물^질 열^사병 출^제 갈^증 불^신 홀^수 십일^조 결^심 설^득 철^도 신발^장 출^산 출^동 탈^수 출^생 절^실 월^등 실^질 질^적 혈^당 일^시 물^자 실^적 일^종 결^점 탈^진 출^세 질^식 일^생 골^동 걸^작 철^사 특별^시 일^사병 결^재 절^정 골^절 열^성 몰^두 돌^진 열^등 백열^등 형광^등 건물^주 조물^주 철^저 밀^집 걸^상 필^자 다혈^질 실^종 팔^자 시말^서 경찰^서 별^수 출^전 기술^직 발^달 철^수 결^단 일^제 결^실 일^석 부활^절 할^증 밀^접 질^주 발^신 절^제 월^장 뇌졸^중 실^상 영양실^조 실^정 결^집 갈^대 발^작 날^조 절^도 물^색 혈^세 몰^상식 질^색 활^성 몰^수 알^선 말^살 필^사 불^순 결^성 멸^시 결^산 발^상 물^정 발^진 밀^도 말^단 활^주 발^주 졸^속 열^중 밀^수 탈^세 탈^선 실^세 쟁탈^전 불^성실 불^식 발^동 발^족 백일^장 후일^담 필^두 구설^수 솔^선 열^세 실^재 필^적 출^두 실^사 몰^지각 결^속 실^증 설^전 실^소 밀^담 실^존 졸^작 출^소 굴^지 일^대기 실^족 별^세 말^세 철^석 갈^색 월^세 전^세집 율^적 술^적 골^적 돌^적 발^적 설^적 괄^적 헐^적 률^적 율^성 을^성 물^성 일^성 발^성 개발^자 기술^자 출발^지 건설^사 글^자 일^자리 발^자국 술^자리 술^집 물^속 물^수건 하늘^색 빨^대 겨울^잠 별^자리 술^잔 발^등 물^집 발^소리 말^소리 일^손 벌^집 말^대꾸 물^살 길^가 물^고기 발^가락 손^가락 칼^자루 말^재주 눈^동자 문^고리 산^새 신^바람 등^불 강^가 창^가 아침^밥 비빔^밥 점심^밥 용^돈 술^값 물^값 눈^빛 달^빛 불^빛 별^빛 밤^길 산^길 눈^길 손^등 손^바닥 발^바닥 방^바닥 땅^바닥 길^바닥 보름^달 초승^달 산^불 봄^비 오늘^밤 한밤^중 심^부름꾼 줄넘^기 팔^당 울^산 인^기 한^자 문^자 숫^자 성^격 인^격 엄^격 품^격 본^격 조^건 사^건 안^건 인^권 여^권 정^권 증^권 상품^권 안^과 내^과 외^과 치^과 소아^과 피부^과 평^가 물^가 대^가 장^점 단^점 문제^점 관^점 초^점 만^점 시^점 헌^법 문^법 민^법 형^법 요리^법 사용^법 맞춤^법 면허^증 신분^증 학생^증 등록^증 이번^주 껴안^다 끌어안^다 신^다 심^다 숨^다 넘^다 감^다 남^다 담^다 검^다 참^다 품^다 머금^다 더듬^다 다듬^다 삼^다 뿜^다 보듬^다 말미암^다 심^고 숨^고 넘^고 남^고 더듬^고 신^습 심^습 숨^습 넘^습 감^습 남^습 담^습 검^습 참^습 안^습'.split(' ')
+return { rr: rr, said: said, blocks: blocks, sound: function (t, log) { return sound(t, TENSE, log) } } })(), {"cities":{"경기":"수원 성남 의정부 안양 부천 광명 평택 동두천 안산 고양 과천 구리 남양주 오산 시흥 군포 의왕 하남 용인 파주 이천 안성 김포 화성 광주 양주 포천 여주 연천 가평 양평","강원":"춘천 원주 강릉 동해 태백 속초 삼척 홍천 횡성 영월 평창 정선 철원 화천 양구 인제 고성 양양","충북":"청주 충주 제천 보은 옥천 영동 증평 진천 괴산 음성 단양","충남":"천안 공주 보령 아산 서산 논산 계룡 당진 금산 부여 서천 청양 홍성 예산 태안","전북":"전주 군산 익산 정읍 남원 김제 완주 진안 무주 장수 임실 순창 고창 부안","전남광주":"목포 여수 순천 나주 광양 담양 곡성 구례 고흥 보성 화순 장흥 강진 해남 영암 무안 함평 영광 장성 완도 진도 신안","경북":"포항 경주 김천 안동 구미 영주 영천 상주 문경 경산 의성 청송 영양 영덕 청도 고령 성주 칠곡 예천 봉화 울진 울릉","경남":"창원 진주 통영 사천 김해 밀양 거제 양산 의령 함안 창녕 고성 남해 하동 산청 함양 거창 합천","제주":"제주 서귀포","부산":"기장","대구":"달성 군위","인천":"강화 옹진","울산":"울주"},"guns":" 연천 가평 양평 홍천 횡성 영월 평창 정선 철원 화천 양구 인제 고성 양양 보은 옥천 영동 증평 진천 괴산 음성 단양 금산 부여 서천 청양 홍성 예산 태안 완주 진안 무주 장수 임실 순창 고창 부안 담양 곡성 구례 고흥 보성 화순 장흥 강진 해남 영암 무안 함평 영광 장성 완도 진도 신안 의성 청송 영양 영덕 청도 고령 성주 칠곡 예천 봉화 울진 울릉 의령 함안 창녕 남해 하동 산청 함양 거창 합천 기장 달성 군위 강화 옹진 울주 ","names":{"올림픽":"Olympic","디지털":"Digital","월드컵":"World Cup","센텀":"Centum","컨벤시아":"Convensia","테크노":"Techno","엑스포":"Expo","아시아드":"Asiad","유니스트":"UNIST","이화여대":"Ewhayeodae","연세":"Yonsei","경희대":"Kyungheedae","아카데미":"Academy","킨텍스":"Kintex","에버랜드":"Everland","에이펙":"APEC","엑스코":"Exco","유엔":"UN","엘지":"LG","엘에스":"LS","포스코":"Posco","로봇":"Robot","랜드":"Land","밸리":"Valley","센트럴":"Central","아트센터":"Art center","벤처":"Venture","하모니":"Harmony","타워":"Tower","크리스탈":"Crystal","루비":"Ruby","사파이어":"Sapphire","스포츠":"Sports","마린시티":"Marine city","르노":"Renault","메타세쿼이아":"Metasequoia","유니버시아드":"Universiad","레저":"Leisure","파크":"Park","랜드마크":"Landmark","타운":"Town"},"roads":{"기아":"Kia","삼성전자":"Samsungjeonja","르노삼성":"Renault samsung","송도바이오":"Songdobio","첨단벤처":"Cheomdanventure","오토밸리":"Autovalley","알파시티":"Alphacity","한류월드":"Hallyu world","코스모스":"Cosmos","에코":"Eco","터미널":"Terminal"}}, {"example":"경기도 수원시 영통구 도청로 30, 101동 502호 (16508)","sample":"예: 경기도청 주소를 바꾼 모습이에요.","done":"바뀐 영문 주소","empty":"비워 두어도 돼요","chars":"{n}자","notes":{"latin":"한글로 된 주소를 넣어 주세요.","road":"길 이름(○○로, ○○길)이나 동 이름이 안 보여요.","num":"건물 번호(길 이름 뒤의 숫자)가 안 보여요.","nosido":"맨 앞에 시·도 이름(서울, 경기도 …)을 넣어 주세요.","two":"고성군은 강원특별자치도와 경상남도에 하나씩 있어요. 맨 앞에 도 이름을 넣어 주세요. 지금은 강원도로 적었어요.","sido":"시·도 이름이 없어서 {sido}를 넣었어요. 맞는지 보세요.","incheon":"인천의 중구, 동구, 서구는 2026년 7월에 제물포구, 영종구, 서해구, 검단구로 바뀌었어요. 새 주소를 주소정보누리집에서 찾아 넣으세요.","merged":"광주광역시와 전라남도는 2026년 7월에 전남광주통합특별시가 되었어요. 그래서 Jeonnam-Gwangju로 적었어요. 고르는 목록에 새 이름이 없으면 예전 이름(Gwangju, Jeollanam-do)을 고르세요.","oldzip":"여섯 자리 우편번호는 이제 쓰지 않아요. 다섯 자리 새 번호를 넣어 주세요.","zip":"우편번호 {zip}: {sido2}에서 쓰는 번호예요. 주소와 맞는지 보세요.","nozip":"우편번호 다섯 자리를 같이 넣으면 ZIP 칸도 채워 드려요.","foreign":"길 이름에 외래어가 있어요. 공식 영문 표기가 다를 수 있으니 주소정보누리집에서 한 번 확인하세요.","moved":"구 이름을 Address Line 2로 옮겼어요. 한 칸에 35자까지만 받는 곳이 있어요.","phone":"주소에 있던 전화번호는 Phone 칸으로 옮겼어요.","extra":"괄호 안의 이름은 참고로 쓰는 것이라 뺐어요: {extra}","name":"건물 이름은 소리 나는 대로 적었어요. 그 건물에서 쓰는 영어 이름이 따로 있으면 그 이름으로 바꾸세요."}})</script>
+<script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
+</body>
+</html>
