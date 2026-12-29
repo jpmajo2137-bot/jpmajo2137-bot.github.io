@@ -632,14 +632,14 @@ footer a{display:inline-block;padding:6px 0}
   function $(i) { return doc.getElementById('cv-' + i) }
   function all(q, r) { return [].slice.call((r || doc).querySelectorAll(q)) }
   var msg = $('msg'), sheet = $('sheet'), bar = $('act'), ONE = ['name', 'role', 'phone', 'email', 'place', 'link', 'sum', 'skills', 'certs', 'langs', 'ownh', 'own'], MANY = { work: ['t', 'f', 'w', 'b'], edu: ['t', 'f', 'w', 'b'], refs: ['n', 'r', 'c'] }
-  var FACT = { name: 1, phone: 1, email: 1, place: 1, certs: 1, 'work.f': 1, 'work.w': 1, 'edu.t': 1, 'edu.f': 1, 'edu.w': 1, 'refs.n': 1, 'refs.r': 1, 'refs.c': 1 }
+  var FACT = { name: 1, phone: 1, email: 1, place: 1, certs: 1, own: 1, 'work.f': 1, 'work.w': 1, 'edu.t': 1, 'edu.f': 1, 'edu.w': 1, 'refs.n': 1, 'refs.r': 1, 'refs.c': 1 }
   function fact(p) { return !!FACT[p.replace(/\.\d+/, '')] }
   function say(x) { msg.textContent = x || '' }
   function begin() { if (!used) { used = true; W.ev('start') } }
   function finished() { if (!done) { done = true; W.ev('finish') } }
   function leaf(x) { return { x: x || '', s: x ? 1 : 0 } }
   function fresh(d) { var o = {}; ONE.forEach(function (k) { o[k] = leaf(d[k]) }); Object.keys(MANY).forEach(function (g) { o[g] = d[g].map(function (e) { var r = {}; MANY[g].forEach(function (k) { r[k] = leaf(e[k]) }); return r }) }); return o }
-  function start() { var k = X.kinds[0]; return { k: 0, look: k.look, ink: k.ink, size: X.size, off: { own: 1 }, mine: {}, n: {}, d: fresh(k.d) } }
+  function start() { var k = X.kinds[0]; return { k: 0, look: k.look, ink: k.ink, size: X.size, off: k.d.own ? {} : { own: 1 }, mine: {}, n: {}, d: fresh(k.d) } }
   var s = start(), photo = null
   function get(p) { var q = p.split('.'); return q.length === 1 ? s.d[p] : (s.d[q[0]][+q[1]] || {})[q[2]] }
   function take(i) {
@@ -652,6 +652,7 @@ footer a{display:inline-block;padding:6px 0}
       }
       s.d[g].forEach(function (e, j) { if (f[g][j]) MANY[g].forEach(function (k) { if (e[k].s) e[k] = f[g][j][k] }) })
     })
+    if (!s.mine['sec-own']) { if (s.d.own.x) delete s.off.own; else s.off.own = 1 }
     s.k = i; if (!s.mine.look) s.look = X.kinds[i].look; if (!s.mine.ink) s.ink = X.kinds[i].ink
   }
   function blank(x) { return /^\s*[-–—]\s*$/.test(x) }
@@ -674,10 +675,13 @@ footer a{display:inline-block;padding:6px 0}
     ours = Object.keys(X.groups).filter(function (g) { return ours[g] }).map(function (g) { return X.groups[g] })
     return [gaps ? t.gaps : '', ours.length ? t.ours.replace('{x}', ours.join(', ')) : ''].filter(Boolean).join(' ')
   }
+  function odd(l) { return !l.s && !R.known(l.x.replace(/\s/g, ' ')) }
+  function strange() { var y = false; each(function (p, l) { if (shown(p) && odd(l)) y = true }); return y }
   function draw() {
     var d = seen(), r = R.layout(d, secs(d), look()), h = '', i
     for (i = 0; i < r.pages; i++) h += '<div class="cvp">' + R.svg(r, i, photo ? photo.url : '', function (p) { var l = get(p); return !!l && !!l.s && fact(p) }) + '</div>'
     sheet.innerHTML = h; $('pages').textContent = r.pages > 1 ? t.pages.replace('{n}', r.pages) : ''; last = r
+    if ($('odd')) $('odd').hidden = !strange()
   }
   function later() { clearTimeout(timer); timer = setTimeout(function () { draw(); store() }, 90) }
   function id(p) { return 'cv-f-' + p.replace(/\./g, '-') }
@@ -773,7 +777,7 @@ footer a{display:inline-block;padding:6px 0}
     if ((b = W.up(e.target, 'data-look'))) { begin(); s.look = b.getAttribute('data-look'); s.mine.look = 1; show(); say(''); return }
     if ((b = W.up(e.target, 'data-ink'))) { begin(); s.ink = b.getAttribute('data-ink'); s.mine.ink = 1; show(); say(''); return }
     if ((b = W.up(e.target, 'data-size'))) { begin(); s.size = b.getAttribute('data-size'); show(); say(''); return }
-    if ((b = W.up(e.target, 'data-sec'))) { begin(); x = b.getAttribute('data-sec'); if (s.off[x]) delete s.off[x]; else s.off[x] = 1; show(); say(''); if (!s.off[x] && x === 'own') goTo('ownh'); return }
+    if ((b = W.up(e.target, 'data-sec'))) { begin(); x = b.getAttribute('data-sec'); s.mine['sec-' + x] = 1; if (s.off[x]) delete s.off[x]; else s.off[x] = 1; show(); say(''); if (!s.off[x] && x === 'own') goTo('ownh'); return }
     if ((b = W.up(e.target, 'data-add'))) { begin(); g = b.getAttribute('data-add'); if (s.d[g].length < 8) { l = {}; MANY[g].forEach(function (k) { l[k] = leaf('') }); s.d[g].push(l); s.n[g] = 1; show(true); goTo(g + '.' + (s.d[g].length - 1) + '.' + MANY[g][0]) } return }
     if ((b = W.up(e.target, 'data-del')) || (l = W.up(e.target, 'data-up'))) {
       begin(); x = (b || l).getAttribute(b ? 'data-del' : 'data-up').split('.'); g = s.d[x[0]]; s.n[x[0]] = 1
@@ -796,6 +800,9 @@ footer a{display:inline-block;padding:6px 0}
   $('wipe').addEventListener('click', function () {
     if (Date.now() - sure > 6000) { sure = Date.now(); say(t.sure); return }
     sure = 0; try { localStorage.removeItem(KEY) } catch (x) {} $('keep').checked = false; if (photo) URL.revokeObjectURL(photo.url); photo = null; s = start(); show(true); say(t.gone)
+  })
+  if ($('plain')) $('plain').addEventListener('click', function () {
+    each(function (p, l) { if (odd(l)) l.x = l.x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').normalize('NFC') }); show(); say('')
   })
   $('big').addEventListener('click', function () { var on = !/ big/.test(sheet.className); sheet.className = 'cvs' + (on ? ' big' : ''); this.setAttribute('aria-pressed', on ? 'true' : 'false') })
   $('pdf').addEventListener('click', give('pdf', pdf, '.pdf')); $('doc').addEventListener('click', give('doc', docx, '.docx')); $('pic').addEventListener('click', give('pic', pic, '.jpg'))
