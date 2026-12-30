@@ -708,7 +708,7 @@ Joshua</textarea>
   box.addEventListener('input', show); show()
   function pick() {
     var k, kind, q, a; do { k = Math.floor(Math.random() * 3); kind = ['after', 'before', 'nth'][k]; a = kind === 'after' ? 1 + Math.floor(Math.random() * 25) : kind === 'before' ? Math.floor(Math.random() * 25) : 2 + Math.floor(Math.random() * 23); q = kind + a } while (seen[q]); seen[q] = 1
-    var o = [a]; while (o.length < 4) { var d = a + Math.floor(Math.random() * 7) - 3; if (d >= 0 && d < 26 && o.indexOf(d) < 0 && !(kind === 'after' && d === a - 1) && !(kind === 'before' && d === a + 1)) o.push(d) } o.sort(function (x, y) { return x - y })
+    var o = [a]; while (o.length < 4) { var d = a + Math.floor(Math.random() * 9) - 4; if (d >= 0 && d < 26 && o.indexOf(d) < 0 && !(kind === 'after' && d === a - 1) && !(kind === 'before' && d === a + 1)) o.push(d) } o.sort(function (x, y) { return x - y })
     return { a: a, o: o, text: t[kind].replace('{x}', A.charAt(kind === 'after' ? a - 1 : a + 1)).replace('{n}', a + 1) }
   }
   function ask() {
