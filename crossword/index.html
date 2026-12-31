@@ -908,7 +908,8 @@ remember = the opposite of forget"></textarea>
     if (!x) return; hints++; got[x[0]][x[1]] = p.cell[x[0]][x[1]]; given[x[0]][x[1]] = true; lock[x[0]][x[1]] = true; bad[x[0]][x[1]] = old[x[0]][x[1]] = false; say(''); if (!look(act)) pick(act, null, true)
   }
   function solve() { if (over) return; over = true; K.clock.stop(); p.cell.forEach(function (r, y) { r.forEach(function (ch, x) { if (ch && got[y][x] !== ch) { got[y][x] = ch; given[y][x] = true } bad[y][x] = false }) }); done = done.map(function () { return true }); left = 0; cls(); paint(); p.at.forEach(function (a, i) { row(i) }); $('ghint').disabled = $('gsolve').disabled = true; say(t.solved) }
-  function fresh() { open({ kind: 'new', topic: topic, level: level, seed: seed() }) }
+  function allin(y) { var i, q, need = C.LEVEL[D.ko ? 'ko' : 'en'][y.level][1]; for (i = 0; i < 5; i++) { y.seed = seed(); try { q = C.make(D, y) } catch (e) { q = null } if (q && q.words.length >= need) break } return y }
+  function fresh() { open(allin({ kind: 'new', topic: topic, level: level })) }
   function result() { K.share(t.shareTitle + ' \u00b7 ' + name() + '\n\ud83c\udf31 ' + t.shareText.replace('{n}', p.words.length).replace('{t}', K.mmss(K.clock.now())) + (hints ? ' \u00b7 \ud83d\udca1' + hints : ''), link('share'), $('gshared')) }
   function wrap(str, size, width) { var a = String(str).split(' '), out = [], line = ''; a.forEach(function (x) { var y = line ? line + ' ' + x : x; if (line && P.wide(y, size) > width) { out.push(line); line = x } else line = y }); if (line) out.push(line); return out }
   function sheets() {
@@ -954,7 +955,7 @@ remember = the opposite of forget"></textarea>
   document.addEventListener('click', function (e) {
     var k = W.up(e.target, 'data-k'), lv = W.up(e.target, 'data-lv'), cl = W.up(e.target, 'data-cl'), tp = W.up(e.target, 'data-topic'), d = W.up(e.target, 'data-do'), z
     if (k) { type(k.getAttribute('data-k')); return }
-    if (lv) { level = +lv.getAttribute('data-lv'); z = {}; for (var q in s) z[q] = s[q]; z.level = level; if (z.kind === 'new') z.seed = seed(); open(z) }
+    if (lv) { level = +lv.getAttribute('data-lv'); z = {}; for (var q in s) z[q] = s[q]; z.level = level; if (z.kind === 'new') allin(z); open(z) }
     if (cl) { pref = clue = +cl.getAttribute('data-cl'); var o = K.store('games') || {}; o.cue = clue; K.store('games', o); redraw(); if (clue === 2 && !over) K.say(p.words[act], $('ghear'), true) }
     if (tp) { topic = +tp.getAttribute('data-topic'); fresh(); $('gm').scrollIntoView({ behavior: 'smooth' }) }
     if (!d || d.disabled) return; d = d.getAttribute('data-do')

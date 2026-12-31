@@ -980,6 +980,7 @@
     ["Ngeli za Kiswahili: umoja na wingi","Andika nomino uone ngeli yake, wingi wake na sentensi za mfano. Kuna jedwali la ngeli 12, nomino 500, mazoezi na PDF.","Tafuta ngeli","/ngeli/"],
     ["Vitenzi 288 vya Kiswahili","Andika kitenzi, au umbo kama “hawajasoma”, uone nyakati zote, kukanusha kwake na maana kwa Kiingereza. Kuna mazoezi na PDF.","Tafuta kitenzi","/vitenzi/"],
     ["Aina za maneno","Andika sentensi ya Kiswahili uone kila neno ni nomino, kitenzi, kivumishi au kielezi, na kwa nini. Kuna mazoezi na PDF.","Changanua sentensi","/aina-za-maneno/"],
+    ["Umoja na wingi wa sentensi","Andika sentensi katika umoja uone wingi wake, neno kwa neno, pamoja na ngeli ya kila nomino. Kuna mifano, mazoezi na PDF.","Badilisha sentensi","/umoja-na-wingi/"],
     ["Hotuba za Kiswahili","Hotuba fupi 13 za mahafali, harusi, shukrani na mgeni rasmi, kwa Kiswahili na Kiingereza. Weka majina, kisha ufanye mazoezi.","Andaa hotuba","/hotuba/"],
     ["Mashairi 15 ya Kiswahili","Soma mashairi ya mapenzi, mama, elimu na maisha, pamoja na tafsiri ya Kiingereza. Andika shairi lako uone mizani na vina vyake.","Soma mashairi","/shairi/"],
     ["Visawe vya maneno 193","Andika neno uone kisawe, kinyume, wingi na sentensi yake. Unaweza pia kuandika neno la Kiingereza. Kuna mazoezi na PDF.","Tafuta kisawe","/visawe/"],
