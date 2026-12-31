@@ -70,7 +70,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -213,11 +213,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .ltx{display:none}.ltm .ltx{display:block}
@@ -837,6 +838,9 @@ Neema Juma" aria-label="Copy: Short job application e-mail, Swahili">Copy</butto
 <section id="steps"><h2>Format of an official application letter</h2><ol class="stp"><li><b>Your address:</b> top right, with your phone number and the date below it</li><li><b>Address of the company:</b> on the left, one line lower</li><li><b>Salutation:</b> “Dear Sir/Madam,” or “Dear Ms Wanjiru,” if you know the name</li><li><b>Reference line:</b> “RE: APPLICATION FOR THE POSITION OF …” in capital letters</li><li><b>First paragraph:</b> the job, and how you heard about it</li><li><b>Second paragraph:</b> your training, your experience and one thing you have done</li><li><b>Last paragraph:</b> your CV, your phone number, a thank-you</li><li><b>Closing:</b> “Yours faithfully,” after “Dear Sir/Madam,” and “Yours sincerely,” after a name, then your signature and full name</li></ol></section>
 <section id="wrong"><h2>Common mistakes in English</h2><table class="mis"><thead><tr><th>Not this</th><th>But this</th><th>Why</th></tr></thead><tbody><tr><td><s lang="en">I hereby apply for the above mentioned post.</s></td><td><b lang="en">I would like to apply for the position of accountant.</b></td><td>Name the job, and use plain words.</td></tr><tr><td><s lang="en">I have a three years experience.</s></td><td><b lang="en">I have three years of experience.</b></td><td>No “a” before “three years”.</td></tr><tr><td><s lang="en">I am a holder of diploma.</s></td><td><b lang="en">I have a diploma in accounting.</b></td><td>Write “a diploma”, and say in which subject.</td></tr><tr><td><s lang="en">I will be grateful if my application will be considered.</s></td><td><b lang="en">I would be grateful if you considered my application.</b></td><td>After “I would be grateful if” comes the past form.</td></tr><tr><td><s lang="en">Yours Faithfully</s></td><td><b lang="en">Yours faithfully,</b></td><td>A small f, and a comma at the end.</td></tr></tbody></table></section>
 <section id="table"><h2>Words for the letter</h2><div class="scroll"><table class="wt"><thead><tr><th>English</th><th>Swahili</th><th></th></tr></thead><tbody><tr><td><b lang="en">apply for a job</b></td><td>kuomba kazi</td><td></td></tr><tr><td><b lang="en">advertisement</b></td><td>tangazo</td><td></td></tr><tr data-a="7ac3af3828"><td><b lang="en">experience</b></td><td>uzoefu</td><td><button type="button" class="spk js-only" aria-label="experience"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="9fa2df407b"><td><b lang="en">certificate</b></td><td>cheti</td><td><button type="button" class="spk js-only" aria-label="certificate"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="bdc8d075ef"><td><b lang="en">interview</b></td><td>usaili, mahojiano</td><td><button type="button" class="spk js-only" aria-label="interview"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="9b1f4cf82b"><td><b lang="en">signature</b></td><td>sahihi</td><td><button type="button" class="spk js-only" aria-label="signature"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="ee09321919"><td><b lang="en">salary</b></td><td>mshahara</td><td><button type="button" class="spk js-only" aria-label="salary"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr><td><b lang="en">vacancy</b></td><td>nafasi ya kazi</td><td></td></tr></tbody></table></div></section>
+<section class="more-tool"><h2>Kamusi ya Kiingereza na Kiswahili</h2>
+<p>Unatafuta maana ya neno lingine? Andika neno la Kiingereza au la Kiswahili. Utapata maana, visawe, mfano wa sentensi na matamshi.</p>
+<p class="actions"><a class="btn alt" href="/kamusi/">Fungua kamusi →</a></p></section>
 <section id="faq" class="qa"><h2>Questions and answers</h2>
 <h3>Yours faithfully or yours sincerely?</h3><p>“Yours faithfully,” goes with “Dear Sir/Madam,”. “Yours sincerely,” goes with a name, for example “Dear Ms Wanjiru,”.</p>
 <h3>Should I write by hand or type?</h3><p>Type the letter unless the advertisement asks for handwriting. Sign it by hand if you hand it in on paper.</p>

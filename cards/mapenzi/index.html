@@ -76,7 +76,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -219,11 +219,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .cdl,.gtx,.mks{list-style:none;margin:0;padding:0}
@@ -284,6 +285,7 @@ html:not(.voice) .vo{display:none}
 .dyt.n1 td:first-child{white-space:nowrap}
 .dyt :lang(ko){overflow-wrap:break-word}
 .dyt small{color:var(--muted)}
+@media(max-width:374px){.dyt td,.dyt th{padding-left:6px;padding-right:4px;font-size:15px}}
 .more-cards{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .more-cards a{display:flex;align-items:center;gap:14px;padding:8px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font-weight:600;line-height:1.35;text-decoration:none}
 .more-cards img{flex:none;width:64px;height:80px;border-radius:10px}
@@ -517,6 +519,9 @@ Neema">Nakili</button></p></li>
 <div class="scroll"><table class="dyt"><thead><tr><th>Kiswahili</th><th>Kiingereza</th></tr></thead><tbody><tr><td>mpenzi (wa kiume)</td><td>boyfriend</td></tr><tr><td>mpenzi (wa kike)</td><td>girlfriend</td></tr><tr><td>mpenzi wangu</td><td>my love, darling</td></tr><tr><td>mchumba</td><td>fiancé (mwanaume), fiancée (mwanamke)</td></tr><tr><td>mume</td><td>husband</td></tr><tr><td>mke</td><td>wife</td></tr><tr><td>harusi</td><td>wedding</td></tr><tr><td>ndoa</td><td>marriage</td></tr><tr><td>kumbukumbu ya ndoa</td><td>wedding anniversary</td></tr><tr><td>Siku ya Wapendanao</td><td>Valentine’s Day</td></tr><tr><td>kumbatio</td><td>hug</td></tr></tbody></table></div>
 <p>Kwa Kiingereza, “I love you” ni maneno mazito. Kama ndiyo kwanza unaanza kumpenda mtu, unaweza kusema “I like you a lot”.</p>
 <p style="margin:8px 0 0"><a class="more" href="/kiingereza/nimekumiss/">Nimekumiss kwa Kiingereza →</a></p></section>
+<section class="more-tool"><h2>Mashairi 15 ya Kiswahili</h2>
+<p>Soma mashairi ya mapenzi, mama, elimu na maisha pamoja na tafsiri ya Kiingereza. Au andika shairi lako uone mizani na vina vyake hapo hapo. Kuna PDF ya kuchapisha.</p>
+<p class="actions"><a class="btn alt" href="/shairi/">Soma mashairi →</a></p></section>
 <section id="faq" class="qa"><h2>Maswali</h2>
 <h3>Siku ya Wapendanao ni lini?</h3><p>Ni tarehe 14 Februari kila mwaka. Kwa Kiingereza inaitwa Valentine’s Day.</p>
 <h3>Niandike nini kwenye SMS ya mapenzi?</h3><p>Andika maneno machache ya kweli: jina lake, jambo moja unalolipenda kwake, kisha “nakupenda”. Mfano: “Neema, napenda unavyocheka. Nakupenda.”</p>

@@ -76,7 +76,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -219,11 +219,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .gm{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 22px;margin:10px 0 0;scroll-margin-top:6px}
@@ -414,6 +415,9 @@ footer a{display:inline-block;padding:6px 0}
 <h3>Word endings and surprises</h3>
 <ul class="ph"><li data-a="6c19d6f179"><button type="button" class="spk js-only" aria-label="Listen: 같이"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">같이</b><small>[<span lang="ko">가치</span>] · together, with</small></p></li><li data-a="76307d90cd"><button type="button" class="spk js-only" aria-label="Listen: 붙이다"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">붙이다</b><small>[<span lang="ko">부치다</span>] · to stick, to attach, to put up</small></p></li><li data-a="bc9f5c469c"><button type="button" class="spk js-only" aria-label="Listen: 꽃잎"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">꽃잎</b><small>[<span lang="ko">꼰닙</span>] · petal</small></p></li><li data-a="b5cfb49575"><button type="button" class="spk js-only" aria-label="Listen: 부엌"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">부엌</b><small>[<span lang="ko">부억</span>] · kitchen</small></p></li><li data-a="83fa4cd205"><button type="button" class="spk js-only" aria-label="Listen: 무릎"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">무릎</b><small>[<span lang="ko">무릅</span>] · knee</small></p></li></ul>
 <p><a class="more" href="/korean-pronunciation/">The ten pronunciation rules, with sound →</a></p></section>
+<section class="more-tool"><h2>Try a Korean tongue twister</h2>
+<p>The soy sauce factory, the giraffe picture and 28 more: Korean tongue twisters with romanization, meaning, a light to read along and a clock.</p>
+<p class="actions"><a class="btn alt" href="/korean-tongue-twisters/">See the Korean twisters →</a></p></section>
 <section id="samples"><h2>Twelve sentences to listen to</h2><p>Press 🔊 and repeat the sentence in your head. Then tap the line to read it.</p>
 <ul class="sx"><li><span data-a="25d72d246e"><button type="button" class="spk js-only" aria-label="Listen"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></span><details><summary>Show the sentence <small>2 words</small></summary><p lang="ko">달걀을 깨요.</p><small>I crack an egg.</small></details></li>
 <li><span data-a="c7f97e6fae"><button type="button" class="spk js-only" aria-label="Listen"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></span><details><summary>Show the sentence <small>2 words</small></summary><p lang="ko">똑바로 가세요.</p><small>Go straight ahead.</small></details></li>

@@ -70,7 +70,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -213,11 +213,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .ltx{display:none}.ltm .ltx{display:block}
@@ -657,6 +658,9 @@ Baraka" aria-label="Nakili: Barua kwa wazazi kutoka shule ya bweni, Kiingereza">
 <section id="steps"><h2>Muundo wa barua ya kirafiki</h2><ol class="stp"><li><b>Anwani ya mwandishi na tarehe:</b> juu upande wa kulia; anwani ya rafiki haihitajiki</li><li><b>Mwanzo wa barua:</b> “Mpendwa Amina,” au “Rafiki yangu Amina,”</li><li><b>Salamu (utangulizi):</b> muulize hali yake, kisha umwambie hali yako</li><li><b>Mwili wa barua (kiini):</b> aya moja au mbili kuhusu jambo moja</li><li><b>Hitimisho (kuaga):</b> tuma salamu kwa familia na umwombe akujibu</li><li><b>Mwisho:</b> “Rafiki yako,” na jina lako, bila cheo</li></ol></section>
 <section id="wrong"><h2>Makosa ya kawaida kwa Kiingereza</h2><table class="mis"><thead><tr><th>Si hivi</th><th>Bali hivi</th><th>Kwa nini</th></tr></thead><tbody><tr><td><s lang="en">How are you? Me I am fine.</s></td><td><b lang="en">How are you? I am fine.</b></td><td>Kwa Kiingereza usiseme “me I”.</td></tr><tr><td><s lang="en">I am writing to know how are you.</s></td><td><b lang="en">I am writing to find out how you are.</b></td><td>Swali likiwa ndani ya sentensi, sema “how you are”, si “how are you”.</td></tr><tr><td><s lang="en">Greet for me your parents.</s></td><td><b lang="en">Please say hello to your parents for me.</b></td><td>“For me” inakuja mwishoni.</td></tr><tr><td><s lang="en">Congratulation for passing!</s></td><td><b lang="en">Congratulations on passing your exam!</b></td><td>Neno ni “congratulations”, lenye “s” mwishoni; baada yake tumia “on”, si “for”.</td></tr></tbody></table></section>
 <section id="table"><h2>Maneno ya barua kwa Kiingereza</h2><div class="scroll"><table class="wt"><thead><tr><th>Kiingereza</th><th>Kiswahili</th><th></th></tr></thead><tbody><tr data-a="e851743526"><td><b lang="en">friend</b></td><td>rafiki</td><td><button type="button" class="spk js-only" aria-label="friend"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="5f165383e5"><td><b lang="en">family</b></td><td>familia</td><td><button type="button" class="spk js-only" aria-label="family"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="c222f47a0d"><td><b lang="en">holiday</b></td><td>likizo</td><td><button type="button" class="spk js-only" aria-label="holiday"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="06f3f267cd"><td><b lang="en">birthday</b></td><td>siku ya kuzaliwa</td><td><button type="button" class="spk js-only" aria-label="birthday"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="af5cebdd62"><td><b lang="en">exam</b></td><td>mtihani</td><td><button type="button" class="spk js-only" aria-label="exam"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="972a2a68f1"><td><b lang="en">present</b></td><td>zawadi</td><td><button type="button" class="spk js-only" aria-label="present"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="26f9ed3245"><td><b lang="en">cousin</b></td><td>binamu</td><td><button type="button" class="spk js-only" aria-label="cousin"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="904ad500a3"><td><b lang="en">farm</b></td><td>shamba</td><td><button type="button" class="spk js-only" aria-label="farm"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr></tbody></table></div></section>
+<section class="more-tool"><h2>Insha za Kiswahili: mifano 12</h2>
+<p>Masimulizi, wasifu, hoja na aina nyingine. Soma mfano, andika insha yako, kisha uikague hapo hapo. Kuna PDF ya kuchapisha.</p>
+<p class="actions"><a class="btn alt" href="/insha/">Soma insha →</a></p></section>
 <section id="faq" class="qa"><h2>Maswali na majibu</h2>
 <h3>Barua ya kirafiki iwe na maneno mangapi?</h3><p>Kwa zoezi la shule, fuata maagizo ya mwalimu. Kwa rafiki, aya fupi tatu au nne zinatosha.</p>
 <h3>Je, lazima niandike anwani ya rafiki?</h3><p>Hapana, anwani ya rafiki inaandikwa kwenye bahasha tu. Ndani ya barua weka anwani yako na tarehe.</p>

@@ -76,7 +76,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -219,11 +219,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .gm{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 22px;margin:10px 0 0;scroll-margin-top:6px}
@@ -410,6 +411,9 @@ breakfast = the first meal of the day"></textarea>
 <h3>gh: silent, or like f</h3>
 <ul class="ph"><li data-a="18860fae39"><button type="button" class="spk js-only" aria-label="Listen: enough"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="en">enou<u class="hp">gh</u></b><small lang="en">Is there enough pizza for everyone at the party?</small></p></li><li data-a="e7ff55f02e"><button type="button" class="spk js-only" aria-label="Listen: daughter"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="en">dau<u class="hp">gh</u>ter</b><small lang="en">My daughter wants to be a pilot someday.</small></p></li><li data-a="ccd7d9b01e"><button type="button" class="spk js-only" aria-label="Listen: straight"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="en">strai<u class="hp">gh</u>t</b><small lang="en">Go straight and turn left at the bank.</small></p></li><li data-a="c04619119a"><button type="button" class="spk js-only" aria-label="Listen: weight"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="en">wei<u class="hp">gh</u>t</b><small lang="en">The baby panda's weight doubled in just two months.</small></p></li></ul>
 <p><a class="more" href="/spelling-words/">300 hard words to spell →</a></p></section>
+<section class="more-tool"><h2>Can you say it three times fast?</h2>
+<p>She sells seashells by the seashore. 52 tongue twisters in English from easy to hard, with a light to read along and a clock.</p>
+<p class="actions"><a class="btn alt" href="/tongue-twisters/">Try the tongue twisters →</a></p></section>
 <section id="samples"><h2>Twelve sentences to listen to</h2><p>Press 🔊 and repeat the sentence in your head. Then tap the line to read it.</p>
 <ul class="sx"><li><span data-a="28148cf8ef"><button type="button" class="spk js-only" aria-label="Listen"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></span><details><summary>Show the sentence <small>4 words</small></summary><p lang="en">Bees make sweet honey.</p></details></li>
 <li><span data-a="da76dbfa09"><button type="button" class="spk js-only" aria-label="Listen"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></span><details><summary>Show the sentence <small>6 words</small></summary><p lang="en">The exit is on your left.</p></details></li>

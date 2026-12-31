@@ -70,7 +70,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -213,11 +213,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .ltx{display:none}.ltm .ltx{display:block}
@@ -837,6 +838,9 @@ Neema Juma" aria-label="Nakili: Barua pepe fupi ya kuomba kazi, Kiingereza">Naki
 <section id="steps"><h2>Muundo wa barua ya kuomba kazi</h2><ol class="stp"><li><b>Anwani yako:</b> juu upande wa kulia, pamoja na simu na tarehe</li><li><b>Anwani ya mwandikiwa:</b> upande wa kushoto, chini kidogo</li><li><b>Salamu:</b> “Ndugu,” (Tanzania) au “Bwana/Bibi,” (Kenya)</li><li><b>Kichwa cha barua:</b> “YAH:” (Tanzania) au “KUH:” (Kenya), kwa herufi kubwa</li><li><b>Aya ya kwanza:</b> kazi unayoomba na jinsi ulivyopata habari zake</li><li><b>Aya ya pili:</b> elimu yako, uzoefu wako na jambo moja ulilowahi kufanya</li><li><b>Aya ya mwisho:</b> wasifu (CV), simu yako na shukrani</li><li><b>Mwisho:</b> “Wako mwaminifu,” kisha sahihi na jina kamili</li></ol></section>
 <section id="wrong"><h2>Makosa ya kawaida katika barua ya Kiingereza</h2><table class="mis"><thead><tr><th>Si hivi</th><th>Bali hivi</th><th>Kwa nini</th></tr></thead><tbody><tr><td><s lang="en">I want apply a job.</s></td><td><b lang="en">I would like to apply for a job.</b></td><td>apply hufuatwa na for.</td></tr><tr><td><s lang="en">I have experience of three years old.</s></td><td><b lang="en">I have three years of experience.</b></td><td>years old ni kwa umri tu.</td></tr><tr><td><s lang="en">I am having a diploma.</s></td><td><b lang="en">I have a diploma.</b></td><td>Ili kusema kwamba una kitu, tumia have.</td></tr><tr><td><s lang="en">Yours Faithfully</s></td><td><b lang="en">Yours faithfully,</b></td><td>faithfully huanza kwa herufi ndogo.</td></tr></tbody></table></section>
 <section id="table"><h2>Maneno ya barua</h2><div class="scroll"><table class="wt"><thead><tr><th>Kiingereza</th><th>Kiswahili</th><th></th></tr></thead><tbody><tr><td><b lang="en">apply for a job</b></td><td>kuomba kazi</td><td></td></tr><tr><td><b lang="en">advertisement</b></td><td>tangazo</td><td></td></tr><tr data-a="7ac3af3828"><td><b lang="en">experience</b></td><td>uzoefu</td><td><button type="button" class="spk js-only" aria-label="experience"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="9fa2df407b"><td><b lang="en">certificate</b></td><td>cheti</td><td><button type="button" class="spk js-only" aria-label="certificate"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="bdc8d075ef"><td><b lang="en">interview</b></td><td>usaili, mahojiano</td><td><button type="button" class="spk js-only" aria-label="interview"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="9b1f4cf82b"><td><b lang="en">signature</b></td><td>sahihi</td><td><button type="button" class="spk js-only" aria-label="signature"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="ee09321919"><td><b lang="en">salary</b></td><td>mshahara</td><td><button type="button" class="spk js-only" aria-label="salary"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr><td><b lang="en">vacancy</b></td><td>nafasi ya kazi</td><td></td></tr></tbody></table></div></section>
+<section class="more-tool"><h2>Kamusi ya Kiingereza na Kiswahili</h2>
+<p>Unatafuta maana ya neno lingine? Andika neno la Kiingereza au la Kiswahili. Utapata maana, visawe, mfano wa sentensi na matamshi.</p>
+<p class="actions"><a class="btn alt" href="/kamusi/">Fungua kamusi →</a></p></section>
 <section id="faq" class="qa"><h2>Maswali na majibu</h2>
 <h3>Niandike kwa Kiswahili au kwa Kiingereza?</h3><p>Fuata lugha ya tangazo. Kama tangazo ni la Kiingereza, andika kwa Kiingereza.</p>
 <h3>Niandike nini kama sina uzoefu?</h3><p>Eleza jambo moja la kweli ulilofanya shuleni, nyumbani, shambani au dukani. Mfano wa kwanza unaonyesha jinsi ya kufanya hivyo.</p>

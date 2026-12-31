@@ -75,7 +75,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -218,11 +218,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .sx{position:relative}
@@ -314,7 +315,7 @@ footer a{display:inline-block;padding:6px 0}
 <main>
 <h1>Hadithi rahisi ya Kikorea kwa wanaoanza</h1>
 <p class="lead">Amani kutoka Mombasa anafika Seoul akiwa na kanga ya Mama kwenye mkoba. Soma sura 3 fupi, gusa neno lolote uone maana yake, kisha jibu maswali.</p>
-<nav class="jump"><a href="#chapter-1">Sura ya 1</a><a href="#chapter-2">Sura ya 2</a><a href="#chapter-3">Sura ya 3</a><a href="#print">Chapisha</a><a href="#next">Kinachofuata</a><a href="#faq">Maswali ya kawaida</a></nav>
+<nav class="jump"><a href="#chapter-1">Sura ya 1</a><a href="#chapter-2">Sura ya 2</a><a href="#chapter-3">Sura ya 3</a><a href="#print">Chapisha</a><a href="#next">Kinachofuata</a><a href="#faq">Maswali yanayoulizwa mara nyingi</a></nav>
 <section id="story"><p class="meta js-only">Gusa neno uone maana yake. Mwisho wa kila sura kuna maswali 3.</p>
 <div id="sx" class="sx">
 <div class="sx-bar js-only" role="group"><button type="button" class="chip" data-sx="tr" aria-pressed="true">Tafsiri</button><button type="button" class="chip" data-sx="rr" aria-pressed="true">Matamshi</button><button type="button" class="chip" data-sx="slow" aria-pressed="false">Sauti ya polepole</button></div>
@@ -478,7 +479,7 @@ footer a{display:inline-block;padding:6px 0}
 <h3>Mwisho wa sentensi</h3><p><span lang="ko">이에요</span> / <span lang="ko">예요</span> maana yake ni “ni”. Vitenzi vingine huishia kwa -<span lang="ko">아요</span>, -<span lang="ko">어요</span> au <span lang="ko">해요</span>: <span lang="ko">좋아요</span> (ni nzuri), <span lang="ko">웃어요</span> (anacheka), <span lang="ko">공부해요</span> (ninasoma). Vikiishia kwa -<span lang="ko">았어요</span> au -<span lang="ko">었어요</span>, ni wakati uliopita (-li- au -me-): <span lang="ko">왔어요</span> (nilifika / nimefika), <span lang="ko">받았어요</span> (nilipata / nimepata). <a href="/korean-verbs/kiswahili/">Vitenzi vya Kikorea</a></p>
 <h3>Maneno madogo baada ya nomino</h3><p><span lang="ko">은</span> / <span lang="ko">는</span> huonyesha sentensi inahusu nini, <span lang="ko">이</span> / <span lang="ko">가</span> huonyesha anayetenda, au kitu kilichopo au kinachoelezwa, na <span lang="ko">을</span> / <span lang="ko">를</span> huonyesha kinachotendwa. <span lang="ko">에</span> ni mahali unapokwenda au kitu kilipo, na <span lang="ko">에서</span> ni mahali unapotoka au unapofanya jambo. <a href="/korean-particles/kiswahili/">Vijineno vya Kikorea</a></p>
 <h3>Neno “mimi” liko wapi?</h3><p>Mara nyingi Kikorea hakilitaji. Katika “<span lang="ko">케냐 사람이에요</span>” hakuna neno la “mimi”, kwa sababu msikilizaji anajua nani anazungumza.</p></section>
-<section id="faq" class="qa"><h2>Maswali ya kawaida kuhusu hadithi</h2>
+<section id="faq" class="qa"><h2>Maswali yanayoulizwa mara nyingi kuhusu hadithi</h2>
 <h3>Je, hadithi hii ni bure?</h3><p>Ndiyo. Unaweza kusoma sura hizi 3, kuzichapisha na kuzitumia darasani bila kujisajili. Sura nyingine 12 ziko kwenye programu ya bure ya Bustani ya Maneno (ina matangazo).</p>
 <h3>Anayeanza anaweza kuisoma?</h3><p>Ndiyo, ukiwa unaweza kusoma Hangul, hata polepole. Mwanzoni matamshi kwa herufi za Kilatini yatakusaidia, na baadaye unaweza kuyazima. Sentensi ni fupi.</p>
 <h3>Ninaweza kusikiliza hadithi?</h3><p>Ndiyo. Vitufe vilivyo kando ya sentensi hutumia sauti ya Kikorea ya simu au kompyuta yako. Pia kuna sauti ya polepole.</p>

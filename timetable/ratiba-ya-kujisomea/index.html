@@ -76,7 +76,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -219,11 +219,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 html:not(.ttr) .ttj{display:none!important}
@@ -377,6 +378,9 @@ html:not(.voice) .vo{visibility:hidden}
 <li><b>Unganisha kazi ndogo na jambo unalofanya kila siku.</b> Maneno mapya kumi huchukua kama dakika 10. Yasome mara baada ya chakula cha jioni.</li>
 <li><b>Acha nafasi moja wazi kila siku.</b> Kazi ikibaki, utaimalizia hapo.</li>
 <li><b>Rekebisha baada ya wiki moja.</b> Shughuli unayoiruka mara kwa mara huenda ipo saa isiyofaa. Ihamishe au uipunguze.</li></ol></section>
+<section class="more-tool"><h2>Methali 200 na maana zake</h2>
+<p>Tafuta methali, ikamilishe, ujifunze maana yake, na uone jinsi ya kuandika insha ya methali. Kuna PDF ya kuchapisha.</p>
+<p class="actions"><a class="btn alt" href="/methali/">Soma methali →</a></p></section>
 <section id="faq" class="qa"><h2>Maswali yanayoulizwa mara nyingi</h2>
 <h3>Mwanafunzi anahitaji kulala kwa muda wa saa ngapi kwa siku?</h3><p>Taasisi ya Marekani ya Tiba ya Usingizi (American Academy of Sleep Medicine) inashauri kulala kwa muda wa saa 9 hadi 12 kwa siku kwa umri wa miaka 6–12, na muda wa saa 8 hadi 10 kwa umri wa miaka 13–18.</p>
 <h3>Naweza kutumia orodha badala ya duara?</h3><p>Ndiyo. Kwenye “Umbo”, chagua “Orodha”. Kila mstari unaonyesha saa na shughuli moja, na ni rahisi kusoma siku yenye mambo mengi.</p>

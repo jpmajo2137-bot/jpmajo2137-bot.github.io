@@ -76,7 +76,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -219,11 +219,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .gm{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 22px;margin:10px 0 0;scroll-margin-top:6px}
@@ -458,6 +459,9 @@ kbd{display:inline-block;min-width:24px;margin:0 1px;padding:1px 6px;border:1px 
 <section id="own" class="js-only"><h2>Practice with your own text</h2><p>Paste a text you want to learn, or a list of words. Lines like “apple = <span lang="ko">사과</span>” become word practice with the meaning. The text is not saved and is not sent to us.</p>
 <div class="owb"><textarea id="ow" rows="5" spellcheck="false" autocapitalize="off" aria-label="Practice with your own text" placeholder="Paste your text here"></textarea><p class="actions"><button type="button" class="btn" data-do="own">Type this text</button><button type="button" class="btn alt" data-do="ownlink">Copy a link to this word list</button></p><p class="said" id="osaid" role="status"></p></div></section>
 <section id="tips"><h2>Tips for faster typing</h2><ul class="tips"><li>Keep your fingers on the home row (A S D F and J K L ;) and come back there after every key.</li><li>Do not look at your hands. If you are lost, feel for the bumps on F and J.</li><li>Accuracy comes first. Every mistake costs two extra keys: one to take the wrong letter away and one for the right letter.</li><li>Press Shift with the hand that is not typing the letter.</li><li>Read one or two words ahead while your fingers finish the word before.</li><li>Ten minutes every day are easier to keep up than an hour once a week. Take a break when your hands feel tired.</li></ul></section>
+<section class="more-tool"><h2>Can you say it three times fast?</h2>
+<p>She sells seashells by the seashore. 52 tongue twisters in English from easy to hard, with a light to read along and a clock.</p>
+<p class="actions"><a class="btn alt" href="/tongue-twisters/">Try the tongue twisters →</a></p></section>
 <section id="questions" class="qa"><h2>Questions and answers</h2>
 <h3>Is it free?</h3><p>Yes. You do not have to install anything or make an account.</p>
 <h3>Does it work on a phone?</h3><p>Yes. Words, sentences, stories, the test and the game use the keyboard of your phone. The key lessons use the keyboard on this page, so you learn where the keys are.</p>

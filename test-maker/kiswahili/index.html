@@ -76,7 +76,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -219,11 +219,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .qz{margin:14px 0 0;padding:14px;border:2px solid var(--leaf);border-radius:20px;background:var(--card)}
@@ -314,6 +315,9 @@ Unaweza kubandika kutoka Excel, Word au WhatsApp."></textarea>
 <div class="js-only"><h3>Majaribio kwa mada</h3><p>Bonyeza mada, na maneno yake ya msingi ya Kiingereza yataingia kwenye jaribio hapo juu.</p>
 <p class="chips"><button type="button" class="chip" data-topic="0">Nyumbani na Kila Siku&nbsp;<small class="rr">180</small></button><button type="button" class="chip" data-topic="1">Watu na Mahusiano&nbsp;<small class="rr">106</small></button><button type="button" class="chip" data-topic="2">Hisia&nbsp;<small class="rr">103</small></button><button type="button" class="chip" data-topic="3">Chakula&nbsp;<small class="rr">106</small></button><button type="button" class="chip" data-topic="4">Mwili na Afya&nbsp;<small class="rr">82</small></button><button type="button" class="chip" data-topic="5">Kazi na Pesa&nbsp;<small class="rr">60</small></button><button type="button" class="chip" data-topic="6">Shule na Masomo&nbsp;<small class="rr">86</small></button><button type="button" class="chip" data-topic="7">Mazingira&nbsp;<small class="rr">135</small></button><button type="button" class="chip" data-topic="8">Safari na Mahali&nbsp;<small class="rr">93</small></button><button type="button" class="chip" data-topic="9">Jamii na Habari&nbsp;<small class="rr">45</small></button><button type="button" class="chip" data-topic="10">Fikra na Maoni&nbsp;<small class="rr">59</small></button><button type="button" class="chip" data-topic="11">Wakati na Kiasi&nbsp;<small class="rr">175</small></button><button type="button" class="chip" data-topic="12">Sayansi na Teknolojia&nbsp;<small class="rr">51</small></button><button type="button" class="chip" data-topic="13">Utamaduni na Burudani&nbsp;<small class="rr">119</small></button><button type="button" class="chip" data-topic="14">Vitendo na Mabadiliko&nbsp;<small class="rr">145</small></button><button type="button" class="chip" data-topic="15">Viunganishi vya Msingi&nbsp;<small class="rr">219</small></button></p></div></section>
 <section id="tips"><h2>Namna ya kukumbuka maneno kwa muda mrefu</h2><ul class="tips"><li>Ongeza muda kati ya majaribio kidogo kidogo: siku inayofuata, baada ya siku 3, baada ya siku 7. Majaribio mafupi ya siku tofauti hukaa akilini kwa muda mrefu kuliko kusoma kwa wingi siku moja. Visanduku 1, 3 na 7 kwenye orodha ya maneno ni vya siku hizo.</li><li>Jaribu kukumbuka kabla ya kuangalia jibu. Kukumbuka mwenyewe husaidia zaidi kuliko kusoma mara nyingi.</li><li>Anza na “Chagua maana”, kisha “Andika maana” na “Andika neno”. Maneno yaleyale yanakuwa jaribio jipya.</li><li>Weka maneno yaliyokosewa mwanzoni mwa jaribio linalofuata. Kwenye simu, mwanafunzi anaweza kurudia maneno aliyokosa tu.</li></ul></section>
+<section class="more-tool"><h2>Nahau na misemo 140</h2>
+<p>Tafuta nahau, soma maana yake na sentensi ya mfano, kisha jaza nafasi. Kuna hadithi fupi na PDF ya kuchapisha.</p>
+<p class="actions"><a class="btn alt" href="/nahau/">Soma nahau →</a></p></section>
 <section id="questions" class="qa"><h2>Maswali yanayoulizwa mara nyingi</h2>
 <h3>Je, kuna malipo au kujisajili?</h3><p>Hapana. Kila kitu ni bure na huhitaji akaunti. Chini ya kila karatasi kuna msimbo mdogo wa QR na anwani yetu tu.</p>
 <h3>Maneno yangu yanahifadhiwa wapi?</h3><p>Kwenye kivinjari cha kifaa chako tu. Hayatumwi kwenye seva. Ukitengeneza kiungo, maneno yamo ndani yake, kwa hiyo anayepata kiungo anaweza kuyaona.</p>
@@ -335,7 +339,7 @@ Unaweza kubandika kutoka Excel, Word au WhatsApp."></textarea>
 </section>
 <section>
 <h2>Kurasa nyingine za bure</h2>
-<ul class="links"><li><a href="/kiingereza/">Hii inaitwaje kwa Kiingereza?</a></li><li><a href="/words/kiingereza/">Maneno 1,764 ya Kiingereza (PDF)</a></li><li><a href="/typing/kiingereza/">Mazoezi ya kuchapa Kiingereza</a></li><li><a href="/kiingereza/salamu/">Salamu za Kiingereza</a></li><li><a href="/kiingereza/kujitambulisha/">Kujitambulisha kwa Kiingereza</a></li><li><a href="/kiingereza/usaili/">Maswali ya usaili wa kazi</a></li><li><a href="/challenge/kiingereza/">Changamoto ya siku 14</a></li></ul>
+<ul class="links"><li><a href="/kiingereza/">Hii inaitwaje kwa Kiingereza?</a></li><li><a href="/words/kiingereza/">Maneno 1,764 ya Kiingereza (PDF)</a></li><li><a href="/typing/kiingereza/">Mazoezi ya kuchapa kwa Kiingereza</a></li><li><a href="/kiingereza/salamu/">Salamu za Kiingereza</a></li><li><a href="/kiingereza/kujitambulisha/">Kujitambulisha kwa Kiingereza</a></li><li><a href="/kiingereza/usaili/">Maswali ya usaili wa kazi</a></li><li><a href="/challenge/kiingereza/">Changamoto ya siku 14</a></li></ul>
 </section>
 </main>
 <footer>

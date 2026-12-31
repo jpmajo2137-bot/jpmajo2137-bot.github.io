@@ -75,7 +75,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -218,11 +218,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .rz{margin:14px 0 0;padding:14px;border:2px solid var(--leaf);border-radius:22px;background:var(--card);scroll-margin-top:8px}
@@ -336,7 +337,7 @@ html:not(.voice) .vo{display:none}
 <tr><td><button data-a="9f14312c51" type="button" class="spk js-only" aria-label="Listen: 회의"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td><td><b lang="ko">회의</b> <span class="sd" lang="ko">[회이]</span><br>Inside a word, <span lang="ko">의</span> may also be said <span lang="ko">이</span>.</td></tr>
 <tr><td><button data-a="12a866b712" type="button" class="spk js-only" aria-label="Listen: 가져요"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td><td><b lang="ko">가져요</b> <span class="sd" lang="ko">[가저요]</span><br><span lang="ko">져</span>, <span lang="ko">쪄</span> and <span lang="ko">쳐</span> are said <span lang="ko">저</span>, <span lang="ko">쩌</span> and <span lang="ko">처</span>.</td></tr>
 <tr><td><button data-a="9cbe02bc78" type="button" class="spk js-only" aria-label="Listen: 시계"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td><td><b lang="ko">시계</b> <span class="sd" lang="ko">[시게]</span><br>After a consonant, <span lang="ko">ㅖ</span> is often said <span lang="ko">ㅔ</span> (not in <span lang="ko">예</span> and <span lang="ko">례</span>).</td></tr></table></section>
-<section id="read"><h2>Read it aloud</h2><p>Read each sentence yourself first. Then tap to see how it is said.</p>
+<section id="read"><h2>Read it aloud</h2><p>Read each sentence yourself first. Then tap to see how it is said. Too easy? Go on with the <a href="/korean-tongue-twisters/">Korean tongue twisters</a>.</p>
 <ul class="ph"><li><button data-a="ba83d9bfb3" type="button" class="spk js-only" aria-label="Listen: 한국 음악을 좋아해요."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><p><b lang="ko">한국 음악을 좋아해요.</b><span class="mn">I like Korean music.</span></p><details class="rd"><summary>How is it said?</summary><p lang="ko">[한국 으마글 조아해요]</p></details></div></li>
 <li><button data-a="1988056a71" type="button" class="spk js-only" aria-label="Listen: 학교 앞에서 친구를 만났어요."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><p><b lang="ko">학교 앞에서 친구를 만났어요.</b><span class="mn">I met a friend in front of the school.</span></p><details class="rd"><summary>How is it said?</summary><p lang="ko">[학꾜 아페서 친구를 만나써요]</p></details></div></li>
 <li><button data-a="0572cadfde" type="button" class="spk js-only" aria-label="Listen: 작년에 한국말을 배웠습니다."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><div><p><b lang="ko">작년에 한국말을 배웠습니다.</b><span class="mn">I learned Korean last year.</span></p><details class="rd"><summary>How is it said?</summary><p lang="ko">[장녀네 한궁마를 배웓씀니다]</p></details></div></li>

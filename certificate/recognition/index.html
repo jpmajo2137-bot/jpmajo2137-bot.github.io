@@ -70,7 +70,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -213,11 +213,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 html:not(.cer) .cej{display:none!important}
@@ -397,6 +398,9 @@ in recognition of [10] years of faithful and dedicated service." aria-label="Cop
 <li><a href="/certificate/blank/garden-p.jpg"><img src="/certificate/blank/garden-p-t.jpg" alt="Blank certificate border: Flower garden (portrait)" width="320" height="453" loading="lazy" decoding="async"></a><p><a class="chip cej" href="/certificate/blank/garden-p.jpg" data-print="p">Print</a><a class="chip" href="/certificate/blank/garden-p.jpg" download data-ev="pdf">Save picture</a><a class="chip cej" href="#make" data-use="garden-p">Use this border</a></p></li>
 <li><a href="/certificate/blank/books-p.jpg"><img src="/certificate/blank/books-p-t.jpg" alt="Blank certificate border: Books and pencils (portrait)" width="320" height="453" loading="lazy" decoding="async"></a><p><a class="chip cej" href="/certificate/blank/books-p.jpg" data-print="p">Print</a><a class="chip" href="/certificate/blank/books-p.jpg" download data-ev="pdf">Save picture</a><a class="chip cej" href="#make" data-use="books-p">Use this border</a></p></li>
 <li><a href="/certificate/blank/plain-p.jpg"><img src="/certificate/blank/plain-p-t.jpg" alt="Blank certificate border: Simple lines (portrait)" width="320" height="453" loading="lazy" decoding="async"></a><p><a class="chip cej" href="/certificate/blank/plain-p.jpg" data-print="p">Print</a><a class="chip" href="/certificate/blank/plain-p.jpg" download data-ev="pdf">Save picture</a><a class="chip cej" href="#make" data-use="plain-p">Use this border</a></p></li></ul></section>
+<section class="more-tool"><h2>Do you have to speak at the program?</h2>
+<p>16 opening remarks, closing remarks, words of thanks and emcee scripts in English with Tagalog. Type the names, copy the text and practice it.</p>
+<p class="actions"><a class="btn alt" href="/opening-remarks/">Choose your text →</a></p></section>
 <section id="how"><h2>What average do you need for an award in the Philippines?</h2>
 <div class="scroll"><table class="cet"><thead><tr><th>Award</th><th>What the learner needs</th></tr></thead><tbody><tr><td>Academic Excellence (Grades 4 to 12)</td><td>general average of 90 or higher, no final grade below 80, no disciplinary case in the school year</td></tr><tr><td>Excellence in a Specific Learning Area</td><td>the highest final grade in the subject, 90 or higher</td></tr><tr><td>Leadership Excellence</td><td>class officer or active member of a school club, no failing grade, no disciplinary case</td></tr><tr><td>Perfect Attendance</td><td>no absence in the whole term</td></tr><tr><td>Kindergarten to Grade 3</td><td>no academic awards; schools recognize good character and attendance</td></tr></tbody></table></div><p>This is our short summary of the rules for School Year 2026–2027 (DepEd Order No. 015, s. 2026), not the official text. The older rules (DepEd Order No. 36, s. 2016) had three levels: With Honors (90–94), With High Honors (95–97) and With Highest Honors (98–100). The new rules have one Academic Excellence Award instead. Private schools may have rules of their own, so ask your school before you print.</p>
 <ul class="ceq"><li><b>Put the award on its own line.</b> The award stands out between the name and the reason, so everyone can read it from the back row.</li>

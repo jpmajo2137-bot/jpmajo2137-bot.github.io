@@ -73,7 +73,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -216,11 +216,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 :root{--ghost:#e6dfca}
@@ -404,6 +405,9 @@ Joshua</textarea>
 <section id="numbers"><h2>Letters and their numbers</h2><p>A is 1 and Z is 26. Type letters to get numbers, or numbers to get letters.</p><div class="num js-only"><label for="on"><b>Letters or numbers</b></label><input type="text" id="on" value="LOVE" maxlength="80" autocomplete="off" autocapitalize="characters" spellcheck="false"><output id="oo" for="on"></output><p class="meta" style="margin:0">Example: LOVE → 12-15-22-5. Put a space between numbers, like 8 9.</p></div>
 <ul class="nt"><li>A<span>1</span></li><li>B<span>2</span></li><li>C<span>3</span></li><li>D<span>4</span></li><li>E<span>5</span></li><li>F<span>6</span></li><li>G<span>7</span></li><li>H<span>8</span></li><li>I<span>9</span></li><li>J<span>10</span></li><li>K<span>11</span></li><li>L<span>12</span></li><li>M<span>13</span></li><li>N<span>14</span></li><li>O<span>15</span></li><li>P<span>16</span></li><li>Q<span>17</span></li><li>R<span>18</span></li><li>S<span>19</span></li><li>T<span>20</span></li><li>U<span>21</span></li><li>V<span>22</span></li><li>W<span>23</span></li><li>X<span>24</span></li><li>Y<span>25</span></li><li>Z<span>26</span></li></ul></section>
 <section id="quiz" class="js-only"><h2>Alphabet order quiz</h2><p>10 questions. Can you answer without singing the song?</p><div class="aq"><div id="qbox" hidden><p class="meta" id="qn"></p><p id="qt"></p><div id="qo"></div><p id="qm" role="status"></p></div><button type="button" class="btn" id="qgo">Start the quiz</button></div></section>
+<section class="more-tool"><h2>Can you say it three times fast?</h2>
+<p>She sells seashells by the seashore. 52 tongue twisters in English from easy to hard, with a light to read along and a clock.</p>
+<p class="actions"><a class="btn alt" href="/tongue-twisters/">Try the tongue twisters →</a></p></section>
 <section id="questions" class="qa"><h2>Questions</h2><h3>How do I make a name tracing worksheet?</h3><p>Type the name in the box at the top. Choose the size and grey or dotted letters, then press “Download PDF” or “Print”. For several children, put each name on its own line.</p><h3>Which size is good for small children?</h3><p>Start with “Very big”. When the child can stay on the lines, change to “Big” and later to “Medium”, which is close to normal lined paper.</p><h3>Which letters should a child learn first?</h3><p>The letters of the child’s own name are a good start. After that, letters with straight lines such as L, T, I, E and H are easier to write than round ones such as C, O and S.</p><h3>How many letters are in the alphabet?</h3><p>There are 26: the five vowels a, e, i, o, u and 21 consonants. Y sometimes sounds like a vowel, as in my and happy.</p><h3>My child mixes up b and d. What helps?</h3><p>For b, write the tall line first and then the circle on the right. For d, write the circle first and then the tall line. In the word bed, the two letters look like the two ends of a bed.</p><h3>Our school shows another stroke order. Is that a problem?</h3><p>No. Schools differ a little. This page writes the tall line first and then the bars from top to bottom. If your teacher shows another order, follow your teacher.</p><h3>May I use the worksheets in class?</h3><p>Yes. You can print and copy all sheets for your class for free. Please do not sell them.</p></section>
 <p class="actions" style="margin-top:22px"><button class="btn alt" type="button" id="share" hidden>Share</button></p>
 <p class="said" id="said" role="status"></p>
@@ -721,7 +725,7 @@ Joshua</textarea>
   }
   function end() { W.ev('quiz'); $('qn').textContent = ''; $('qt').textContent = t.score.replace('{n}', good); $('qo').textContent = ''; $('qm').textContent = good > 8 ? t.top : t.more; $('qgo').hidden = false; $('qgo').textContent = t.again }
   $('qgo').addEventListener('click', function () { n = good = 0; seen = {}; this.hidden = true; $('qbox').hidden = false; ask() })
-  W.order = { turn: turn, state: function () { return { n: n, good: good, now: now } } }
+  W.order = { turn: turn, state: function () { return { n: n, good: good, now: now } }, pick: function () { seen = {}; return pick() } }
 })({"after":"Which letter comes right after {x}?","before":"Which letter comes right before {x}?","nth":"Which letter is number {n}?","right":"Correct!","wrong":"It is {x}.","score":"{n} of 10 correct.","top":"You know the alphabet by heart!","more":"Look at the chart above and try again.","count":"{n} / 10","again":"Try again"})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
 </body>

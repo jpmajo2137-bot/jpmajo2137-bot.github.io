@@ -70,7 +70,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -213,11 +213,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .ltx{display:none}.ltm .ltx{display:block}
@@ -822,6 +823,9 @@ Principal" aria-label="Nakili: Mfano wa barua ya mwaliko wa mgeni rasmi (mgeni w
 <section id="steps"><h2>Muundo wa barua rasmi</h2><ol class="stp"><li><b>Anwani ya mwandishi:</b> juu upande wa kulia, pamoja na tarehe</li><li><b>Anwani ya mwandikiwa:</b> upande wa kushoto, chini ya tarehe (cheo, ofisi, S.L.P. na mji)</li><li><b>Salamu:</b> “Bwana/Bibi,” (Kenya) au “Ndugu,” (Tanzania); kwa mbunge au waziri andika “Mheshimiwa,”. Barua rasmi haina salamu ndefu</li><li><b>Mada (kichwa cha barua):</b> kwa kawaida “YAH:” Tanzania, “KUH:” Kenya, na “RE:” kwa Kiingereza</li><li><b>Mwili wa barua:</b> ombi lako na sababu yake, maelezo mafupi, kisha shukrani</li><li><b>Mwisho:</b> “Wako mwaminifu,” kisha sahihi, jina kamili na cheo chako (kama unacho)</li></ol></section>
 <section id="wrong"><h2>Makosa ya kawaida kwa Kiingereza</h2><table class="mis"><thead><tr><th>Si hivi</th><th>Bali hivi</th><th>Kwa nini</th></tr></thead><tbody><tr><td><s lang="en">I kindly request for leave.</s></td><td><b lang="en">I would like to request leave.</b></td><td>Kitenzi “request” hakihitaji “for”. Lakini nomino ni “a request for leave”.</td></tr><tr><td><s lang="en">I look forward to hear from you.</s></td><td><b lang="en">I look forward to hearing from you.</b></td><td>Baada ya “look forward to” tumia neno lenye “‑ing”.</td></tr><tr><td><s lang="en">Dear Sir/Madam … Yours sincerely,</s></td><td><b lang="en">Dear Sir/Madam … Yours faithfully,</b></td><td>Kama hukutaja jina la mtu, malizia kwa “Yours faithfully”. Ukitaja jina (“Dear Ms Juma”), malizia kwa “Yours sincerely”.</td></tr><tr><td><s lang="en">I have attached my certificates copies.</s></td><td><b lang="en">I have attached copies of my certificates.</b></td><td>Sema “copies of …”.</td></tr><tr><td><s lang="en">I am having two years experience.</s></td><td><b lang="en">I have two years of experience.</b></td><td>Kwa kitu ulicho nacho, tumia “have”, si “am having”.</td></tr></tbody></table></section>
 <section id="table"><h2>Maneno ya barua kwa Kiingereza</h2><div class="scroll"><table class="wt"><thead><tr><th>Kiingereza</th><th>Kiswahili</th><th></th></tr></thead><tbody><tr data-a="ec0af8a624"><td><b lang="en">application</b></td><td>ombi</td><td><button type="button" class="spk js-only" aria-label="application"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="bdc8d075ef"><td><b lang="en">interview</b></td><td>usaili (mahojiano)</td><td><button type="button" class="spk js-only" aria-label="interview"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="7ac3af3828"><td><b lang="en">experience</b></td><td>uzoefu</td><td><button type="button" class="spk js-only" aria-label="experience"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="9fa2df407b"><td><b lang="en">certificate</b></td><td>cheti</td><td><button type="button" class="spk js-only" aria-label="certificate"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="0bbe8fb099"><td><b lang="en">permission</b></td><td>ruhusa</td><td><button type="button" class="spk js-only" aria-label="permission"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="9b1f4cf82b"><td><b lang="en">signature</b></td><td>sahihi</td><td><button type="button" class="spk js-only" aria-label="signature"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="2d1c3fd4be"><td><b lang="en">address</b></td><td>anwani</td><td><button type="button" class="spk js-only" aria-label="address"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr><tr data-a="4e57da1d4f"><td><b lang="en">meeting</b></td><td>kikao, mkutano</td><td><button type="button" class="spk js-only" aria-label="meeting"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr></tbody></table></div></section>
+<section class="more-tool"><h2>Insha za Kiswahili: mifano 12</h2>
+<p>Masimulizi, wasifu, hoja na aina nyingine. Soma mfano, andika insha yako, kisha uikague hapo hapo. Kuna PDF ya kuchapisha.</p>
+<p class="actions"><a class="btn alt" href="/insha/">Soma insha →</a></p></section>
 <section id="faq" class="qa"><h2>Maswali na majibu</h2>
 <h3>Barua rasmi ni nini?</h3><p>Ni barua ya kikazi au ya kiofisi, kwa mfano kwa mwalimu mkuu, mwajiri au ofisi ya serikali. Huandikwa kwa ufupi, kwa lugha rasmi na ya heshima.</p>
 <h3>Barua rasmi na barua ya kirafiki zinatofautianaje?</h3><p>Barua rasmi ina anwani mbili, mada na “Wako mwaminifu”. Barua ya kirafiki ina anwani moja tu, na lugha yake ni ya kawaida.</p>

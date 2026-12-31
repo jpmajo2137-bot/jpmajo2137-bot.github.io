@@ -75,7 +75,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -218,11 +218,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .rz{margin:14px 0 0;padding:14px;border:2px solid var(--leaf);border-radius:22px;background:var(--card);scroll-margin-top:8px}
@@ -303,6 +304,7 @@ html:not(.voice) .vo{display:none}
 .kt .fl{display:flex;align-items:center;gap:8px;min-height:40px}.kt td b{display:block;font-size:18px;line-height:1.35}.kt td small{display:block;font-size:13.500px;line-height:1.3}
 .wy2 td,.wy2 th{vertical-align:top}.wy2 b{font-size:18px;white-space:nowrap}.wy2 .ar{color:var(--muted)}
 .wy2 td[lang=ko]>span{display:inline-block;margin:0 12px 2px 0;white-space:nowrap}
+@media(max-width:374px){.wy2 td,.wy2 th{padding-left:6px;padding-right:3px}.wy2 b{font-size:16.5px}}
 .fxl{display:flex;flex-wrap:wrap;gap:4px 18px;margin:6px 0 0;padding:0;list-style:none;font-size:18px}
 .t7{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .t7 a{display:block;height:100%;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none}
@@ -352,7 +354,7 @@ html:not(.voice) .vo{display:none}
 <input id="kq" lang="ko" maxlength="60" placeholder="책 · chaek · kitabu" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
 <p id="ktry"><span>Jaribu:</span><button type="button" class="chip" data-v="책" lang="ko">책</button><button type="button" class="chip" data-v="사과" lang="ko">사과</button><button type="button" class="chip" data-v="지하철" lang="ko">지하철</button><button type="button" class="chip" data-v="친구" lang="ko">친구</button><button type="button" class="chip" data-v="저" lang="ko">저</button><button type="button" class="chip" data-v="학교에서" lang="ko">학교에서</button><button type="button" class="btn alt" id="kx" hidden>Futa</button></p>
 <div id="ko" aria-live="polite"></div></section>
-<nav class="jump"><a href="#shapes">Maumbo mawili</a><a href="#cards">Vijineno vyote</a><a href="#pairs">Vinavyochanganya</a><a href="#short">Maumbo mafupi</a><a href="#quiz">Maswali</a><a href="#print">PDF</a><a href="#questions">Maswali ya kawaida</a></nav>
+<nav class="jump"><a href="#shapes">Maumbo mawili</a><a href="#cards">Vijineno vyote</a><a href="#pairs">Vinavyochanganya</a><a href="#short">Maumbo mafupi</a><a href="#quiz">Maswali</a><a href="#print">PDF</a><a href="#questions">Maswali yanayoulizwa mara nyingi</a></nav>
 <section id="shapes"><h2>Maumbo mawili: baada ya konsonanti, baada ya irabu</h2><p>Tazama silabi ya mwisho ya nomino. Ikiwa kuna herufi chini, inaishia na konsonanti: <span lang="ko">책</span>. Ikiwa hakuna herufi chini, inaishia na irabu: <span lang="ko">사과</span>.</p>
 <div class="scroll"><table class="wt wy2"><tr><th></th><th>baada ya konsonanti</th><th>baada ya irabu</th></tr><tr><td>mada</td><td lang="ko"><b>책<i class="pt">은</i></b></td><td lang="ko"><b>사과<i class="pt">는</i></b></td></tr><tr><td>kiima</td><td lang="ko"><b>책<i class="pt">이</i></b></td><td lang="ko"><b>사과<i class="pt">가</i></b></td></tr><tr><td>shamirisho</td><td lang="ko"><b>책<i class="pt">을</i></b></td><td lang="ko"><b>사과<i class="pt">를</i></b></td></tr><tr><td>na; pamoja na (maandishi)</td><td lang="ko"><b>책<i class="pt">과</i></b></td><td lang="ko"><b>사과<i class="pt">와</i></b></td></tr><tr><td>na; pamoja na (marafiki)</td><td lang="ko"><b>책<i class="pt">이랑</i></b></td><td lang="ko"><b>사과<i class="pt">랑</i></b></td></tr><tr><td>au</td><td lang="ko"><b>책<i class="pt">이나</i></b></td><td lang="ko"><b>사과<i class="pt">나</i></b></td></tr><tr><td>ni …</td><td lang="ko"><b>책<i class="pt">이에요</i></b></td><td lang="ko"><b>사과<i class="pt">예요</i></b></td></tr><tr><td>kwa</td><td lang="ko"><b>책<i class="pt">으로</i></b></td><td lang="ko"><b>사과<i class="pt">로</i></b></td></tr></table></div>
 <p>Kuna tofauti moja: baada ya <span lang="ko">ㄹ</span> ni <span lang="ko">로</span>, si <span lang="ko">으로</span>: <span lang="ko">지하철로</span>, <span lang="ko">서울로</span>.</p><p>Vijineno vingine vyote havibadiliki: <span lang="ko">에</span>, <span lang="ko">에서</span>, <span lang="ko">도</span>, <span lang="ko">만</span>, <span lang="ko">까지</span>, <span lang="ko">부터</span>, <span lang="ko">하고</span> …</p></section>

@@ -76,7 +76,7 @@ html:not(.js) .js-only{display:none!important}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leaf-soft)}
 .rr{color:var(--muted);font-size:14.5px}
 .scroll{margin:0 0 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px hidden;outline:1px solid var(--line);outline-offset:-1px;border-radius:12px;font-size:15px}
 th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:13px;color:var(--muted);font-weight:700}
 td[lang=ko],td [lang=ko]{font-weight:700}
@@ -219,11 +219,12 @@ footer a{display:inline-block;padding:6px 0}
 .two-col h3{margin:0 0 6px;color:var(--leaf)}
 .two-col ul{margin:0;padding:0 0 0 18px}
 .two-col li{margin:0 0 5px}
-.tt{table-layout:fixed}
-.tt th:first-child,.tt td:first-child{width:52px;font-weight:800;text-align:center}
+.tt{table-layout:fixed;clip-path:inset(0 round 12px)}
+.tt th:first-child,.tt td:first-child{width:78px;font-weight:800;text-align:center}
 .tt td[data-a]{cursor:pointer}
 .tt td b{display:block;font-size:17px}
 .tt tr.ten td{background:var(--soft)}
+@media(max-width:345px){.tt th,.tt td{padding-left:6px;padding-right:6px}.tt th:first-child,.tt td:first-child{width:57px}.tt th:first-child{font-size:11.5px;letter-spacing:-.2px;padding-left:3px;padding-right:3px}.tt .rr{font-size:13.5px}}
 @media print{.top,.cta,.actions,.find,.jump,.js-only,footer{display:none!important}}
 
 .cdl,.gtx,.mks{list-style:none;margin:0;padding:0}
@@ -284,6 +285,7 @@ html:not(.voice) .vo{display:none}
 .dyt.n1 td:first-child{white-space:nowrap}
 .dyt :lang(ko){overflow-wrap:break-word}
 .dyt small{color:var(--muted)}
+@media(max-width:374px){.dyt td,.dyt th{padding-left:6px;padding-right:4px;font-size:15px}}
 .more-cards{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .more-cards a{display:flex;align-items:center;gap:14px;padding:8px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font-weight:600;line-height:1.35;text-decoration:none}
 .more-cards img{flex:none;width:64px;height:80px;border-radius:10px}
@@ -438,6 +440,9 @@ Mia">Kopyahin</button></p></li>
 <h3>Paano ilagay ang pangalan sa card?</h3><p>Pindutin ang “Pangalan” sa ilalim ng card, saka isulat kung para kanino at mula kanino. Puwede ring gawing malaki ang pangalan at palitan ang mensahe.</p>
 <h3>Puwede bang i-print ang card?</h3><p>Oo. I-save ang card at i-print ito na parang litrato. 4:5 ang hugis nito, kaya kasya ito sa 8R (8 × 10 inches).</p>
 <h3>Sine-save ba ang pangalan at mensahe ko?</h3><p>Hindi. Dito lang sa page ang mga pangalan at mensahe, at hindi ito ipinapadala sa amin. Libre ang mga card at walang sign-up.</p></section>
+<section class="more-tool"><h2>Magbigay ng tula</h2>
+<p>Mga orihinal na tula tungkol sa pag-ibig, pamilya, kaibigan, at guro. May English ang bawat taludtod.</p>
+<p class="actions"><a class="btn alt" href="/tula/">Basahin ang mga tula →</a></p></section>
 <section id="others"><h2>Iba pang card</h2><ul class="more-cards"><li><a href="/cards/card-maker/"><img src="/cards/bg/t/gift.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Pumili sa lahat ng larawan</span></a></li><li><a href="/cards/bagong-taon/"><img src="/cards/bg/t/year-2027.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>New Year greetings + cards</span></a></li><li><a href="/cards/kaarawan/"><img src="/cards/bg/t/cake.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Birthday message + card na may pangalan</span></a></li><li><a href="/cards/magandang-umaga/"><img src="/cards/bg/t/coffee.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Good morning messages at cards</span></a></li><li><a href="/cards/magandang-gabi/"><img src="/cards/bg/t/moon.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Good night messages at cards</span></a></li><li><a href="/cards/motto-in-life/"><img src="/cards/bg/t/tortoise.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Motto in life, Tagalog at English</span></a></li><li><a href="/cards/valentines-day/"><img src="/cards/bg/t/cats.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Valentine’s message at card na may pangalan</span></a></li><li><a href="/cards/monthsary/"><img src="/cards/bg/t/age.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Monthsary at anniversary message</span></a></li><li><a href="/cards/congratulations/"><img src="/cards/bg/t/gradcap.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Congratulations messages at cards</span></a></li><li><a href="/cards/thank-you/"><img src="/cards/bg/t/sunflower.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Thank you messages at cards</span></a></li><li><a href="/cards/good-luck/"><img src="/cards/bg/t/cheerbear.jpg" alt="" width="208" height="260" loading="lazy" decoding="async"><span>Good luck messages at cards</span></a></li></ul></section>
 <p class="actions" style="margin-top:22px"><button class="btn alt" type="button" id="share" hidden>Ibahagi</button></p>
 <p class="said" id="said" role="status"></p>
