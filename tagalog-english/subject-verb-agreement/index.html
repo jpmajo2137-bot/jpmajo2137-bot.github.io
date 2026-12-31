@@ -12,6 +12,7 @@
 <link rel="alternate" hreflang="tl" href="https://wordgardenapp.com/tagalog-english/subject-verb-agreement/">
 <link rel="alternate" hreflang="ko" href="https://wordgardenapp.com/english/subject-verb-agreement/">
 <link rel="alternate" hreflang="vi" href="https://wordgardenapp.com/tieng-anh/chu-ngu-va-dong-tu/">
+<link rel="alternate" hreflang="sw" href="https://wordgardenapp.com/kiingereza/subject-verb-agreement/">
 <link rel="alternate" hreflang="x-default" href="https://wordgardenapp.com/tagalog-english/subject-verb-agreement/">
 <link rel="icon" type="image/png" href="/hangul/icon.png">
 <meta property="og:type" content="website">
@@ -411,7 +412,7 @@ html:not(.voice-en) .ve{display:none}
 <div class="wrap">
 <header class="top">
 <a class="brand" href="/"><img src="/hangul/icon.png" alt="" width="32" height="32">WordGarden</a>
-<nav class="langs" aria-label="Language"><a href="/tagalog-english/subject-verb-agreement/" hreflang="tl" lang="tl" aria-current="page">Tagalog</a><a href="/english/subject-verb-agreement/" hreflang="ko" lang="ko">한국어</a><a href="/tieng-anh/chu-ngu-va-dong-tu/" hreflang="vi" lang="vi">Tiếng Việt</a></nav>
+<nav class="langs" aria-label="Language"><a href="/tagalog-english/subject-verb-agreement/" hreflang="tl" lang="tl" aria-current="page">Tagalog</a><a href="/english/subject-verb-agreement/" hreflang="ko" lang="ko">한국어</a><a href="/tieng-anh/chu-ngu-va-dong-tu/" hreflang="vi" lang="vi">Tiếng Việt</a><a href="/kiingereza/subject-verb-agreement/" hreflang="sw" lang="sw">Kiswahili</a></nav>
 </header>
 <main>
 <p class="crumb"><a href="/tagalog-english/">← English practice</a></p>
@@ -541,7 +542,7 @@ html:not(.voice-en) .ve{display:none}
 <div class="js-only"><p>Pumili ng gusto mong sagutan. 10 tanong bawat round mula sa 80, may paliwanag agad.</p>
 <p class="chips"><button type="button" class="chip" data-set="" aria-pressed="false">▶ Lahat</button><button type="button" class="chip" data-set=",0," aria-pressed="false">▶ Basic</button><button type="button" class="chip" data-set=",1," aria-pressed="false">▶ Nasa gitna</button><button type="button" class="chip" data-set=",2," aria-pressed="false">▶ and, or, nor</button><button type="button" class="chip" data-set=",3," aria-pressed="false">▶ every, most of</button><button type="button" class="chip" data-set=",4," aria-pressed="false">▶ Espesyal na noun</button><button type="button" class="chip" data-set=",5," aria-pressed="false">▶ there, tanong, who</button><button type="button" class="chip" data-set=",6," aria-pressed="false">▶ Itama ang mali</button></p>
 <div class="quiz" id="gz"></div></div>
-<h3>Isulat: tamang verb</h3>
+<h3>Isulat: tamang verb (simple present)</h3>
 <ol class="xs" lang="en"><li>My father <span class="gapl">&nbsp;</span> <small>(work)</small> in a bank.</li>
 <li>We <span class="gapl">&nbsp;</span> from Vietnam. <small>(are / is)</small></li>
 <li>She <span class="gapl">&nbsp;</span> two brothers. <small>(has / have)</small></li>
@@ -763,10 +764,11 @@ html:not(.voice-en) .ve{display:none}
   var ORDER = set('avoid include break buy bring take make keep put get give go come add tell ask eat read write open choose remember forget learn listen send wait wear clean cook begin bring build carry check circle hand follow pay sell sing sit speak stand teach think throw turn wake draw fill find hold join leave meet pack pass pick prepare press protect read recycle reduce remove repeat replace respect return save share show stir stop try underline use visit wash watch work write enter imagine enjoy practice practise')
   var PURE = set('say think make provide give take get bring carry eat know believe understand want become come go keep see hear speak tell teach learn read write buy sell send live lead enjoy include remove prevent protect produce create allow let require receive prefer belong consist depend seem appear happen exist contain describe explain improve grow choose decide arrive forget remember begin sing lose need love use wait hold offer follow agree draw build pay meet sit stand leave feel ask add wear wash ride')
   var LATER = /^(passed|pass|gone|elapsed|flown)$/
-  function low(w) { w = w.toLowerCase().replace(/^["(\u201c]+|[,.!?;:")\u201d]+$/g, ''); return /^'.+'$/.test(w) ? w.slice(1, -1) : w }
+  function low(w) { w = w.toLowerCase().replace(/^["(\u201c]+|[,.!?;:")\u201d]+$/g, ''); return w === 'per cent' ? 'percent' : /^'.+'$/.test(w) ? w.slice(1, -1) : w }
   function words(text) {
     var out = [], l = text.replace(/[\u2018\u2019`]/g, "'").replace(/\s+/g, ' ').trim(), m; if (!l) return out
     l.split(' ').forEach(function (w, i, all) {
+      if (low(w) === 'cent' && out.length && out[out.length - 1].l === 'per') { out[out.length - 1] = { w: out[out.length - 1].w + ' ' + w, l: 'percent' }; return }
       if ((m = /^([a-z]+)'(s|re|m|ve|ll|d)([,.!?;:]*)$/i.exec(w))) {
         var next = low(all[i + 1] || ''), a = low(m[1]), k = m[2].toLowerCase()
         if (k !== 's' || /^(he|she|it|that|this|there|here|who|what|where|when|how|everyone|everybody|someone|nobody|everything|something|nothing)$/.test(a) || /^(a|an|the|my|your|his|her|our|their|not|very|so|too)$/.test(next)) {
