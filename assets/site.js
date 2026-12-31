@@ -937,6 +937,7 @@
     ["Talumpati at emcee script","12 maiikling talumpati sa Tagalog, at 16 opening remarks, closing remarks at emcee script sa English. Ilagay ang mga pangalan at magsanay kasabay ng ilaw.","Maghanda ng talumpati","/talumpati/"],
     ["Slogan at poster maker","147 slogan sa Tagalog na may English: kalikasan, nutrisyon, wika at iba pa. Pumili ng isa at gawin itong poster.","Pumili ng slogan","/slogan/"],
     ["Mga tula na may English","33 orihinal na tula tungkol sa pag-ibig, pamilya, kalikasan at bayan, kasama ang haiku at tanaga. May tool para sa sukat at tugma.","Basahin ang mga tula","/tula/"],
+    ["Pandiwa: aspekto at pokus","I-type ang pandiwa o ang buong pangungusap: makikita ang salitang-ugat, panlapi, pokus, at lahat ng aspekto, may English. May quiz at mga worksheet.","Buksan ang tool","/pandiwa/"],
     ["Ng o nang? Tugma at pantig","I-type ang salita at makikita ang mga katugma o ang mga pantig nito. May quiz sa ng at nang, at mga worksheet na may sagot.","Subukan ang quiz","/ng-at-nang/"],
     ["Free greeting card maker","Birthday, monthsary, thank you o congratulations. Pumili ng larawan at mensahe, lagyan ng pangalan at photo mo, tapos ipadala.","Gumawa ng card","/cards/card-maker/"],
     ["2-minute English word test","Alamin kung ilang salitang English ang alam mo.","Simulan ang test","/test/tagalog-english/"],
