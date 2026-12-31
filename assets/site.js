@@ -983,6 +983,7 @@
     ["Umoja na wingi wa sentensi","Andika sentensi katika umoja uone wingi wake, neno kwa neno, pamoja na ngeli ya kila nomino. Kuna mifano, mazoezi na PDF.","Badilisha sentensi","/umoja-na-wingi/"],
     ["Hotuba za Kiswahili","Hotuba fupi 13 za mahafali, harusi, shukrani na mgeni rasmi, kwa Kiswahili na Kiingereza. Weka majina, kisha ufanye mazoezi.","Andaa hotuba","/hotuba/"],
     ["Mashairi 15 ya Kiswahili","Soma mashairi ya mapenzi, mama, elimu na maisha, pamoja na tafsiri ya Kiingereza. Andika shairi lako uone mizani na vina vyake.","Soma mashairi","/shairi/"],
+    ["Fasihi simulizi","Una hadithi, usemi au wimbo, lakini hujui ni kipera gani? Jibu maswali machache upate jina, maana na mfano. Kuna mazoezi na PDF.","Tambua kipera","/fasihi-simulizi/"],
     ["Visawe vya maneno 193","Andika neno uone kisawe, kinyume, wingi na sentensi yake. Unaweza pia kuandika neno la Kiingereza. Kuna mazoezi na PDF.","Tafuta kisawe","/visawe/"],
     ["Vinyume 202 vya Kiswahili","Juu na chini, cheka na lia, funga na fungua. Tafuta kinyume cha neno, kisha jipime. Kuna PDF ya kuchapisha.","Tafuta kinyume","/vinyume/"],
     ["Tashbihi 74 na tamathali za semi","Mjanja kama sungura, tamu kama asali. Soma maana, sentensi na Kiingereza, kisha jipime. Kuna PDF ya kuchapisha.","Soma tashbihi","/tashbihi/"],
