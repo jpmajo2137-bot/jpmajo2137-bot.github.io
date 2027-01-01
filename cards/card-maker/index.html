@@ -280,6 +280,7 @@ html:not(.mkr) .mk{display:none!important}
 .gtx .mn{color:var(--muted)}
 .gtx .ga{display:flex;gap:6px;margin:0 0 0 auto}
 .gtx .ga .chip{min-height:40px;padding:0 13px;font-size:14px}
+@media (max-width:345px){.gtx .ga{gap:5px}.gtx .ga .chip{padding-left:9px;padding-right:9px}}
 html:not(.voice) .vo{display:none}
 #texts h3{margin:24px 0 8px;font-size:18px;scroll-margin-top:10px}
 .dyt.n1 td:first-child{white-space:nowrap}
@@ -416,7 +417,7 @@ html:not(.voice) .vo{display:none}
 <p>I-send ang number board sa GC ninyo. May tanong o dare ang bawat numero: pipili ang bawat isa at sasagot.</p>
 <p class="actions"><a class="btn alt" href="/games/truth-or-dare-tagalog/">Maglaro ng Truth or Dare →</a></p></section>
 <section id="days"><h2>Ano ang susunod na okasyon?</h2>
-<div class="scroll"><table class="dyt"><thead><tr><th>Okasyon</th><th>Petsa</th><th>Ilang araw pa</th></tr></thead><tbody id="cm-d"><tr data-r="f0101"><td><a href="/cards/bagong-taon/">Bagong Taon</a></td><td>Enero 1, 2027 (Biyernes)</td><td></td></tr><tr data-r="f0214"><td><a href="/cards/valentines-day/">Valentine’s Day</a></td><td>Pebrero 14, 2027 (Linggo)</td><td></td></tr><tr data-r="n0520"><td><a href="/cards/mothers-day/">Mother’s Day</a></td><td>Mayo 9, 2027 (Linggo)</td><td></td></tr><tr data-r="n0630"><td><a href="/cards/mothers-day/">Father’s Day</a></td><td>Hunyo 20, 2027 (Linggo)</td><td></td></tr><tr data-r="n0920"><td><a href="/cards/mothers-day/">Grandparents’ Day</a></td><td>Setyembre 12, 2027 (Linggo)</td><td></td></tr><tr data-r="f1005"><td><a href="/cards/thank-you/">Teachers’ Day</a></td><td>Oktubre 5, 2027 (Martes)</td><td></td></tr></tbody></table></div></section>
+<div class="scroll"><table class="dyt"><thead><tr><th>Okasyon</th><th>Petsa</th><th>Ilang araw pa</th></tr></thead><tbody id="cm-d"><tr data-r="f0101"><td><a href="/cards/bagong-taon/">Bagong Taon</a></td><td>Enero 1, 2027 (Biyernes)</td><td></td></tr><tr data-r="f0214"><td><a href="/cards/valentines-day/">Valentine’s Day</a></td><td>Pebrero 14, 2027 (Linggo)</td><td></td></tr><tr data-r="n0520"><td><a href="/cards/mothers-day/">Mother’s Day</a></td><td>Mayo 9, 2027 (Linggo)</td><td></td></tr><tr data-r="n0630"><td><a href="/cards/mothers-day/">Father’s Day</a></td><td>Hunyo 20, 2027 (Linggo)</td><td></td></tr><tr data-r="n0920"><td><a href="/cards/mothers-day/">Grandparents’ Day</a></td><td>Setyembre 12, 2027 (Linggo)</td><td></td></tr><tr data-r="f1005"><td><a href="/cards/thank-you/">Teachers’ Day</a></td><td>Oktubre 5, 2027 (Martes)</td><td></td></tr></tbody></table></div></section>
 
 <section id="faq" class="qa"><h2>Tanong at sagot</h2>
 <h3>Libre ba talaga ito?</h3><p>Oo. Libre ang lahat ng card at walang sign-up. Nakasulat nang maliit sa ibaba ng card ang address ng site na ito.</p>
@@ -558,7 +559,7 @@ html:not(.voice) .vo{display:none}
   }
   var can = false
   try { can = window.matchMedia('(pointer:coarse)').matches && !!window.File && !!n.canShare && n.canShare({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] }) } catch (x) {}
-  var hand = { sw: ['Tengeneza kadi yako yenye jina, bure:', 'Ukituma kadi, kiungo (link) cha ukurasa huu kitaandikwa chini yake. Unaweza kukifuta kabla ya kutuma.'] }[doc.documentElement.lang], droid = /android/i.test(n.userAgent), boxed = false, left = null
+  var hand = { sw: ['Tengeneza kadi yako yenye jina, bure:', 'Ukituma kadi, kiungo (link) cha ukurasa huu kitaandikwa chini yake. Unaweza kukifuta kabla ya kutuma.', 'Meseji zaidi kama hii:'] }[doc.documentElement.lang], droid = /android/i.test(n.userAgent), boxed = false, left = null
   function give(file, words) {
     var d = { files: [file] }
     if (hand && droid) d.text = (words ? words.replace(/\s+/g, ' ').trim() + '\n\n' : '') + hand[0] + ' https://wordgardenapp.com' + location.pathname + '?c=kadi'
@@ -590,6 +591,15 @@ html:not(.voice) .vo{display:none}
   doc.addEventListener('click', function (e) { var x = W.up(e.target, 'data-copy'); if (x && !told) { told = true; W.ev('words') } if (x) left = W.up(x, 'data-g') || left })
   doc.addEventListener('visibilitychange', function () { if (!doc.hidden && left) invite(left) })
   if (can && hand && droid && list) list.parentNode.insertBefore(W.make('p', 'meta', hand[1]), list)
+  if (hand) all('[data-send]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var li = W.up(b, 'data-g'), words = li.querySelector('[data-copy]').getAttribute('data-copy') + '\n\n' + hand[2] + ' https://wordgardenapp.com' + location.pathname + '?c=sms'
+      function app() { window.open('https://wa.me/?text=' + encodeURIComponent(words), '_blank', 'noopener') }
+      W.ev('share'); left = li
+      if (!n.share) return app()
+      n.share({ text: words }).then(function () { invite(li) }, function (x) { if (!x || x.name !== 'AbortError') app() })
+    })
+  })
   var box = $('make'), im = $('cd-im')
   if (!box || !window.Promise || !window.URL || !URL.createObjectURL || !doc.createElement('canvas').toBlob) return
   doc.documentElement.classList.add('mkr')
@@ -834,7 +844,7 @@ html:not(.voice) .vo{display:none}
     x.r.cells[1].textContent = t.d.replace('{y}', x.d.getFullYear()).replace('{m}', t.m ? t.m[x.d.getMonth()] : x.d.getMonth() + 1).replace('{d}', x.d.getDate()).replace('{w}', t.w[x.d.getDay()])
     x.r.cells[2].textContent = n > 1 ? t.l[2].replace('{n}', n) : t.l[n]
   })
-})({"d":"{m} {d}, {y} ({w})","m":["Enero","Pebrero","Marso","Abril","Mayo","Hunyo","Hulyo","Agosto","Setyembre","Oktubre","Nobyembre","Disyembre"],"w":["Linggo","Lunes","Martes","Miyerkules","Huwebes","Biyernes","Sabado"],"l":["ngayon","bukas","{n} araw"]})</script>
+})({"d":"{m} {d}, {y} ({w})","m":["Enero","Pebrero","Marso","Abril","Mayo","Hunyo","Hulyo","Agosto","Setyembre","Oktubre","Nobyembre","Disyembre"],"w":["Linggo","Lunes","Martes","Miyerkules","Huwebes","Biyernes","Sabado"],"l":["ngayon","bukas","{n} araw"]})</script>
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>
 </body>
 </html>

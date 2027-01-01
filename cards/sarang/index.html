@@ -280,6 +280,7 @@ html:not(.mkr) .mk{display:none!important}
 .gtx .mn{color:var(--muted)}
 .gtx .ga{display:flex;gap:6px;margin:0 0 0 auto}
 .gtx .ga .chip{min-height:40px;padding:0 13px;font-size:14px}
+@media (max-width:345px){.gtx .ga{gap:5px}.gtx .ga .chip{padding-left:9px;padding-right:9px}}
 html:not(.voice) .vo{display:none}
 #texts h3{margin:24px 0 8px;font-size:18px;scroll-margin-top:10px}
 .dyt.n1 td:first-child{white-space:nowrap}
@@ -490,7 +491,7 @@ html:not(.voice) .vo{display:none}
 <li data-g data-m="당신이 있어서 정말 행운이에요"><div class="gb" data-a="97b1b5fcac"><button type="button" class="spk js-only" aria-label="듣기: I’m so lucky to have you."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">I’m so lucky to have you.</span><span class="mn">당신이 있어서 정말 행운이에요.</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="I’m so lucky to have you.">복사</button><a class="chip mk" href="#make" data-tx>카드로</a></p></li>
 <li data-g data-m="내 여자친구가 되어 줄래?"><div class="gb" data-a="2215b4ba90"><button type="button" class="spk js-only" aria-label="듣기: Will you be my girlfriend?"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">Will you be my girlfriend?</span><span class="mn">내 여자친구가 되어 줄래?</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Will you be my girlfriend?">복사</button><a class="chip mk" href="#make" data-tx>카드로</a></p></li>
 <li data-g data-m="나와 결혼해 줄래요?"><div class="gb" data-a="89ba52a9d3"><button type="button" class="spk js-only" aria-label="듣기: Will you marry me?"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">Will you marry me?</span><span class="mn">나와 결혼해 줄래요?</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Will you marry me?">복사</button><a class="chip mk" href="#make" data-tx>카드로</a></p></li>
-<li data-g data-m="행복한 발렌타인데이 보내세요!"><div class="gb"><p><span class="gq" lang="en">Happy Valentine’s Day!</span><span class="mn">행복한 발렌타인데이 보내세요!</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Happy Valentine’s Day!">복사</button><a class="chip mk" href="#make" data-tx>카드로</a></p></li>
+<li data-g data-m="행복한 발렌타인데이 보내세요!"><div class="gb" data-a="ba800cf50b"><button type="button" class="spk js-only" aria-label="듣기: Happy Valentine’s Day!"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">Happy Valentine’s Day!</span><span class="mn">행복한 발렌타인데이 보내세요!</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Happy Valentine’s Day!">복사</button><a class="chip mk" href="#make" data-tx>카드로</a></p></li>
 <li data-g data-m="언제나 내 모든 사랑을 담아"><div class="gb" data-a="27aed6c31a"><button type="button" class="spk js-only" aria-label="듣기: All my love, always."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">All my love, always.</span><span class="mn">언제나 내 모든 사랑을 담아. (편지 끝에)</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="All my love, always.">복사</button><a class="chip mk" href="#make" data-tx>카드로</a></p></li>
 </ul>
 <p style="margin:8px 0 0"><a class="more" href="/english/i-love-you/">사랑해 영어로: 상황별 표현 →</a></p></section>
@@ -686,7 +687,7 @@ html:not(.voice) .vo{display:none}
   }
   var can = false
   try { can = window.matchMedia('(pointer:coarse)').matches && !!window.File && !!n.canShare && n.canShare({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] }) } catch (x) {}
-  var hand = { sw: ['Tengeneza kadi yako yenye jina, bure:', 'Ukituma kadi, kiungo (link) cha ukurasa huu kitaandikwa chini yake. Unaweza kukifuta kabla ya kutuma.'] }[doc.documentElement.lang], droid = /android/i.test(n.userAgent), boxed = false, left = null
+  var hand = { sw: ['Tengeneza kadi yako yenye jina, bure:', 'Ukituma kadi, kiungo (link) cha ukurasa huu kitaandikwa chini yake. Unaweza kukifuta kabla ya kutuma.', 'Meseji zaidi kama hii:'] }[doc.documentElement.lang], droid = /android/i.test(n.userAgent), boxed = false, left = null
   function give(file, words) {
     var d = { files: [file] }
     if (hand && droid) d.text = (words ? words.replace(/\s+/g, ' ').trim() + '\n\n' : '') + hand[0] + ' https://wordgardenapp.com' + location.pathname + '?c=kadi'
@@ -718,6 +719,15 @@ html:not(.voice) .vo{display:none}
   doc.addEventListener('click', function (e) { var x = W.up(e.target, 'data-copy'); if (x && !told) { told = true; W.ev('words') } if (x) left = W.up(x, 'data-g') || left })
   doc.addEventListener('visibilitychange', function () { if (!doc.hidden && left) invite(left) })
   if (can && hand && droid && list) list.parentNode.insertBefore(W.make('p', 'meta', hand[1]), list)
+  if (hand) all('[data-send]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var li = W.up(b, 'data-g'), words = li.querySelector('[data-copy]').getAttribute('data-copy') + '\n\n' + hand[2] + ' https://wordgardenapp.com' + location.pathname + '?c=sms'
+      function app() { window.open('https://wa.me/?text=' + encodeURIComponent(words), '_blank', 'noopener') }
+      W.ev('share'); left = li
+      if (!n.share) return app()
+      n.share({ text: words }).then(function () { invite(li) }, function (x) { if (!x || x.name !== 'AbortError') app() })
+    })
+  })
   var box = $('make'), im = $('cd-im')
   if (!box || !window.Promise || !window.URL || !URL.createObjectURL || !doc.createElement('canvas').toBlob) return
   doc.documentElement.classList.add('mkr')

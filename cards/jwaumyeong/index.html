@@ -280,6 +280,7 @@ html:not(.mkr) .mk{display:none!important}
 .gtx .mn{color:var(--muted)}
 .gtx .ga{display:flex;gap:6px;margin:0 0 0 auto}
 .gtx .ga .chip{min-height:40px;padding:0 13px;font-size:14px}
+@media (max-width:345px){.gtx .ga{gap:5px}.gtx .ga .chip{padding-left:9px;padding-right:9px}}
 html:not(.voice) .vo{display:none}
 #texts h3{margin:24px 0 8px;font-size:18px;scroll-margin-top:10px}
 .dyt.n1 td:first-child{white-space:nowrap}
@@ -721,7 +722,7 @@ html:not(.voice) .vo{display:none}
   }
   var can = false
   try { can = window.matchMedia('(pointer:coarse)').matches && !!window.File && !!n.canShare && n.canShare({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] }) } catch (x) {}
-  var hand = { sw: ['Tengeneza kadi yako yenye jina, bure:', 'Ukituma kadi, kiungo (link) cha ukurasa huu kitaandikwa chini yake. Unaweza kukifuta kabla ya kutuma.'] }[doc.documentElement.lang], droid = /android/i.test(n.userAgent), boxed = false, left = null
+  var hand = { sw: ['Tengeneza kadi yako yenye jina, bure:', 'Ukituma kadi, kiungo (link) cha ukurasa huu kitaandikwa chini yake. Unaweza kukifuta kabla ya kutuma.', 'Meseji zaidi kama hii:'] }[doc.documentElement.lang], droid = /android/i.test(n.userAgent), boxed = false, left = null
   function give(file, words) {
     var d = { files: [file] }
     if (hand && droid) d.text = (words ? words.replace(/\s+/g, ' ').trim() + '\n\n' : '') + hand[0] + ' https://wordgardenapp.com' + location.pathname + '?c=kadi'
@@ -753,6 +754,15 @@ html:not(.voice) .vo{display:none}
   doc.addEventListener('click', function (e) { var x = W.up(e.target, 'data-copy'); if (x && !told) { told = true; W.ev('words') } if (x) left = W.up(x, 'data-g') || left })
   doc.addEventListener('visibilitychange', function () { if (!doc.hidden && left) invite(left) })
   if (can && hand && droid && list) list.parentNode.insertBefore(W.make('p', 'meta', hand[1]), list)
+  if (hand) all('[data-send]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var li = W.up(b, 'data-g'), words = li.querySelector('[data-copy]').getAttribute('data-copy') + '\n\n' + hand[2] + ' https://wordgardenapp.com' + location.pathname + '?c=sms'
+      function app() { window.open('https://wa.me/?text=' + encodeURIComponent(words), '_blank', 'noopener') }
+      W.ev('share'); left = li
+      if (!n.share) return app()
+      n.share({ text: words }).then(function () { invite(li) }, function (x) { if (!x || x.name !== 'AbortError') app() })
+    })
+  })
   var box = $('make'), im = $('cd-im')
   if (!box || !window.Promise || !window.URL || !URL.createObjectURL || !doc.createElement('canvas').toBlob) return
   doc.documentElement.classList.add('mkr')

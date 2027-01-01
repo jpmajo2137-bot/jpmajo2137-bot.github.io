@@ -280,6 +280,7 @@ html:not(.mkr) .mk{display:none!important}
 .gtx .mn{color:var(--muted)}
 .gtx .ga{display:flex;gap:6px;margin:0 0 0 auto}
 .gtx .ga .chip{min-height:40px;padding:0 13px;font-size:14px}
+@media (max-width:345px){.gtx .ga{gap:5px}.gtx .ga .chip{padding-left:9px;padding-right:9px}}
 html:not(.voice) .vo{display:none}
 #texts h3{margin:24px 0 8px;font-size:18px;scroll-margin-top:10px}
 .dyt.n1 td:first-child{white-space:nowrap}
@@ -398,9 +399,9 @@ Minh">Sao chép</button></p></li>
 <li data-g><div class="gb" data-a="8a25f50317"><button type="button" class="spk js-only" aria-label="Nghe: You are beautiful."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">You are beautiful.</span><span class="mn">Em thật đẹp.</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="You are beautiful.">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
 <li data-g><div class="gb" data-a="c106caa531"><button type="button" class="spk js-only" aria-label="Nghe: Dad, thank you for everything."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">Dad, thank you for everything.</span><span class="mn">Bố ơi, con cảm ơn bố vì mọi điều.</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Dad, thank you for everything.">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
 <li data-g><div class="gb" data-a="8fb4b5d318"><button type="button" class="spk js-only" aria-label="Nghe: Family is everything."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">Family is everything.</span><span class="mn">Gia đình là tất cả.</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Family is everything.">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
-<li data-g><div class="gb"><p><span class="gq" lang="en">Happy Vietnamese Women’s Day!</span><span class="mn">Chúc mừng Ngày Phụ nữ Việt Nam!</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Happy Vietnamese Women’s Day!">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
-<li data-g><div class="gb"><p><span class="gq" lang="en">Happy Mother’s Day!</span><span class="mn">Chúc mừng Ngày của Mẹ!</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Happy Mother’s Day!">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
-<li data-g><div class="gb"><p><span class="gq" lang="en">Happy Father’s Day!</span><span class="mn">Chúc mừng Ngày của Cha!</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Happy Father’s Day!">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
+<li data-g><div class="gb" data-a="5e7a52a04c"><button type="button" class="spk js-only" aria-label="Nghe: Happy Vietnamese Women’s Day!"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">Happy Vietnamese Women’s Day!</span><span class="mn">Chúc mừng Ngày Phụ nữ Việt Nam!</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Happy Vietnamese Women’s Day!">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
+<li data-g><div class="gb" data-a="f977ac6caf"><button type="button" class="spk js-only" aria-label="Nghe: Happy Mother’s Day!"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">Happy Mother’s Day!</span><span class="mn">Chúc mừng Ngày của Mẹ!</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Happy Mother’s Day!">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
+<li data-g><div class="gb" data-a="0dc6eed94d"><button type="button" class="spk js-only" aria-label="Nghe: Happy Father’s Day!"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">Happy Father’s Day!</span><span class="mn">Chúc mừng Ngày của Cha!</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="Happy Father’s Day!">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
 </ul>
 <p style="margin:8px 0 0"><a class="more" href="/tieng-anh/gia-dinh/">Gia đình trong tiếng Anh →</a></p>
 <h3 id="t-korean">Lời chúc bằng tiếng Hàn</h3>
@@ -588,7 +589,7 @@ Minh">Sao chép</button></p></li>
   }
   var can = false
   try { can = window.matchMedia('(pointer:coarse)').matches && !!window.File && !!n.canShare && n.canShare({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] }) } catch (x) {}
-  var hand = { sw: ['Tengeneza kadi yako yenye jina, bure:', 'Ukituma kadi, kiungo (link) cha ukurasa huu kitaandikwa chini yake. Unaweza kukifuta kabla ya kutuma.'] }[doc.documentElement.lang], droid = /android/i.test(n.userAgent), boxed = false, left = null
+  var hand = { sw: ['Tengeneza kadi yako yenye jina, bure:', 'Ukituma kadi, kiungo (link) cha ukurasa huu kitaandikwa chini yake. Unaweza kukifuta kabla ya kutuma.', 'Meseji zaidi kama hii:'] }[doc.documentElement.lang], droid = /android/i.test(n.userAgent), boxed = false, left = null
   function give(file, words) {
     var d = { files: [file] }
     if (hand && droid) d.text = (words ? words.replace(/\s+/g, ' ').trim() + '\n\n' : '') + hand[0] + ' https://wordgardenapp.com' + location.pathname + '?c=kadi'
@@ -620,6 +621,15 @@ Minh">Sao chép</button></p></li>
   doc.addEventListener('click', function (e) { var x = W.up(e.target, 'data-copy'); if (x && !told) { told = true; W.ev('words') } if (x) left = W.up(x, 'data-g') || left })
   doc.addEventListener('visibilitychange', function () { if (!doc.hidden && left) invite(left) })
   if (can && hand && droid && list) list.parentNode.insertBefore(W.make('p', 'meta', hand[1]), list)
+  if (hand) all('[data-send]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var li = W.up(b, 'data-g'), words = li.querySelector('[data-copy]').getAttribute('data-copy') + '\n\n' + hand[2] + ' https://wordgardenapp.com' + location.pathname + '?c=sms'
+      function app() { window.open('https://wa.me/?text=' + encodeURIComponent(words), '_blank', 'noopener') }
+      W.ev('share'); left = li
+      if (!n.share) return app()
+      n.share({ text: words }).then(function () { invite(li) }, function (x) { if (!x || x.name !== 'AbortError') app() })
+    })
+  })
   var box = $('make'), im = $('cd-im')
   if (!box || !window.Promise || !window.URL || !URL.createObjectURL || !doc.createElement('canvas').toBlob) return
   doc.documentElement.classList.add('mkr')

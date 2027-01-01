@@ -164,7 +164,7 @@ Mom went to the bank to open an account.|Mama alienda benki kufungua akaunti.||5
 Look both ways before you cross the road.|Angalia pande zote mbili kabla ya kuvuka barabara.
 The food at this restaurant is great.|Chakula katika mkahawa huu ni kitamu sana.
 Blue is my favourite colour.|Buluu ndiyo rangi ninayoipenda zaidi.||1ccf486359
-Please sit down and open your books.|Tafadhali kaeni chini mfungue vitabu vyenu.
+Please sit down and open your books.|Tafadhali kaeni chini mfungue vitabu vyenu.||0734d46a0c
 The mountain is very high.|Mlima huo ni mrefu sana.
 I visit the dentist twice a year.|Mimi humtembelea daktari wa meno mara mbili kwa mwaka.
 The scared kitten hid under the bed.|Mtoto wa paka aliyeogopa alijificha chini ya kitanda.||67198e9255

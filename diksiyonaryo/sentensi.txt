@@ -164,7 +164,7 @@ Mom went to the bank to open an account.|Pumunta si Nanay sa bangko para magbuka
 Look both ways before you cross the road.|Tumingin ka sa kaliwa’t kanan bago tumawid sa kalsada.
 The food at this restaurant is great.|Masarap ang pagkain sa restawrang ito.
 Blue is my favorite color.|Asul ang paborito kong kulay.||1ccf486359
-Please sit down and open your books.|Pakiupo at buksan ang mga libro ninyo.
+Please sit down and open your books.|Pakiupo at buksan ang mga libro ninyo.||0734d46a0c
 The mountain is very high.|Napakataas ng bundok.
 I visit the dentist twice a year.|Dalawang beses sa isang taon ako pumupunta sa dentista.
 The scared kitten hid under the bed.|Nagtago sa ilalim ng kama ang natatakot na kuting.||67198e9255
