@@ -1,8 +1,16 @@
-The fonts in this folder draw the letters on the cards of https://wordgardenapp.com/cards/ . They are unchanged copies.
+The fonts in this folder draw the letters on the cards, certificates and invitations of https://wordgardenapp.com/ .
+
+Unchanged copies:
 
 BMJua-Regular.otf        Copyright © 2014, Woowa Brothers Corp. (www.woowahan.com) with Reserved Font Name "BM-JUA"
 Montserrat-Bold.otf      Copyright 2011-2016 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
 DynaPuff-SemiBold.ttf    Copyright 2021 The DynaPuff Project Authors (https://github.com/googlefonts/dynapuff)
+STIXTwoText.ttf          Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)
+
+Smaller copies made for this site (fewer letters, packed as WOFF):
+stix-card.woff           from STIX Two Text, Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)
+stix-card-italic.woff    from STIX Two Text Italic, Copyright 2001-2021 The STIX Fonts Project Authors (https://github.com/stipub/stixfonts)
+WordGardenMyeongjo-Bold.woff   Copyright (c) 2010, NAVER Corporation (https://www.navercorp.com/), with Reserved Font Name Nanum, NanumMyeongjo. This is a smaller, renamed version.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
