@@ -520,8 +520,8 @@ main{word-break:keep-all}
   function sounds(w, en, tl) { // -> array like ['m','a','r','i','a']; capital S = sh, C = ch, J = j, N = ng, A = ae
     var s = strip(w.toLowerCase()).replace(/[^a-z]/g, '')
     if (!s) return null
-    s = s.replace(en ? /^jh/ : /jh/g, 'j').replace(/^kn/, 'n').replace(/^wr/, 'r').replace(/^x/, 'z').replace(/tch/g, 'C').replace(/sch/g, 'S').replace(/sh/g, 'S').replace(/ph/g, 'f').replace(/ck/g, 'k').replace(/gh(?=[aeiou])/g, 'g').replace(/gh/g, '').replace(/wh/g, 'w').replace(/rh/g, 'r').replace(/dh/g, 'd').replace(/bh/g, 'b')
-    s = s.replace(/ch/g, en && /chr|christ/.test(s) ? 'k' : 'C').replace(/th/g, en ? 's' : 't').replace(/x/g, 'ks')
+    s = s.replace(en ? /^jh/ : /jh/g, 'j').replace(/^kn/, 'n').replace(/^wr/, 'r').replace(/^x/, 'z').replace(/tch/g, 'C').replace(/sch/g, 'S').replace(/sh/g, 'S').replace(/ph/g, 'f').replace(/(^|[aeiounm])kh/g, '$1k').replace(/ck/g, 'k').replace(/gh(?=[aeiou])/g, 'g').replace(/gh/g, '').replace(/wh/g, 'w').replace(/([aeiou])rh(?=[aeiou])/g, '$1rH').replace(/rh/g, 'r').replace(/H/g, 'h').replace(/^abd/, 'apd').replace(/dh/g, 'd').replace(/bh/g, 'b')
+    s = s.replace(/ch/g, /chr/.test(s) ? 'k' : 'C').replace(/th/g, en ? 's' : 't').replace(/x/g, 'ks')
     s = s.replace(/qu(?=[ei])/g, en ? 'kw' : 'k').replace(/qu/g, 'kw').replace(/q/g, 'k').replace(/dj/g, 'J')
     if (en) {
       s = s.replace(/([nm])\1/g, '$1').replace(/([aeiou])ll?e$/, '$1l').replace(/ee|ea(?=[a-zA-Z])/g, 'i').replace(/oo/g, 'u').replace(/ie$/, 'i').replace(/ey$/, 'i').replace(/a[iy]/g, 'ei').replace(/ei/g, 'ei').replace(/aw|au/g, 'o').replace(/ou/g, 'u').replace(/ow/g, 'ou')
@@ -546,10 +546,11 @@ main{word-break:keep-all}
       if (c === 'N') { if (!coda('ㅇ')) out.push(['ㅇ', 'ㅡ', 'ㅇ']); continue }
       var glide = (next === 'y' || next === 'w') && isV(ph[i + 2]) ? next : ''
       if (isV(next) || glide) {
+        if (c === 'h' && glide === 'y' && prevV && !en) { out.push(['ㅎ', 'ㅡ', '', 1]); continue }
+        if (glide === 'w' && 'gkh'.indexOf(c) < 0) { if (!(c === 'l' && ph[i - 1] === 'l') && !(prevV && (c === 'n' || c === 'l') && coda(c === 'n' ? 'ㄴ' : 'ㄹ'))) out.push([CI[c], c === 'S' ? 'ㅠ' : 'CJ'.indexOf(c) > -1 ? 'ㅣ' : 'ㅡ', '', 1]); continue }
         if (c === 'l' && last() && !last()[2]) last()[2] = 'ㄹ' // l between vowels, and after another consonant (Blake) = ㄹㄹ
         else if (c === 'l' && ph[i - 1] === 'l') { /* the first l is already the final */ }
         var ini = CI[c], m
-        if (c === 'm' && glide === 'w' && !out.length) { out.push(['ㅁ', 'ㅡ', '', 1]); continue } // Mwangi
         if (c === 'h' && last() && last()[3] && !prevV) { /* keep */ }
         if (glide) { m = (glide === 'y' ? YV : WV)[ph[i + 2]]; if ('JCz'.indexOf(c) > -1 && glide === 'y') m = V1[ph[i + 2]]; out.push([ini, m, '']); i += 2 } else {
           m = V1[next]; if (c === 'S') m = YV[next]
@@ -557,14 +558,14 @@ main{word-break:keep-all}
         }
         continue
       }
-      if (c === 'h') { if (!prevV) out.push(['ㅎ', 'ㅡ', '', 1]); continue }
+      if (c === 'h') { if (!prevV || (!en && next !== undefined && next !== 'n' && next !== 'l')) out.push(['ㅎ', 'ㅡ', '', 1]); continue }
       if ((c === 'm' || c === 'n' || c === 'l') && coda({ m: 'ㅁ', n: 'ㄴ', l: 'ㄹ' }[c])) continue
       if (c === 'l' && prevV === false && ph[i - 1] === 'l') continue
       if (c === 'm' && !out.length) { out.push(['ㅇ', 'ㅡ', 'ㅁ']); if (!en && i === 0) { out.pop(); out.push(['ㅁ', 'ㅡ', '', 1]) } continue }
       if (c === 'n' && !out.length) { out.push(['ㅇ', 'ㅡ', 'ㄴ']); continue }
       if ((c === 'p' || c === 'k' || c === 't') && prevV && (next === undefined || 'lrmn'.indexOf(next) < 0) && !(next === undefined && last() && out.length > 1 && isV(ph[i - 2]) && en) && !(c === 't' && next === undefined && !en && false)) { if (coda({ p: 'ㅂ', k: 'ㄱ', t: 'ㅅ' }[c])) continue }
       if (c === 'r' && en && (next === undefined || !isV(next))) { if (next === undefined) continue }
-      out.push([CI[c], 'SCJ'.indexOf(c) > -1 ? 'ㅣ' : 'ㅡ', '', 1])
+      out.push([CI[c], c === 'S' && next !== undefined ? 'ㅠ' : 'SCJ'.indexOf(c) > -1 ? 'ㅣ' : 'ㅡ', '', 1])
     }
     return out.map(function (x) { return syl(x[0], x[1], x[2]) }).join('')
   }
