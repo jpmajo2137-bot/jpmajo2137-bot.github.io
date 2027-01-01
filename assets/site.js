@@ -980,6 +980,7 @@
     ["Korean sa trabaho (EPS-TOPIK)","366 na salita para sa trabaho, may libreng PDF. Hindi opisyal na listahan.","Tingnan ang mga salita","/eps/tagalog/"]],"all":"Tingnan ang lahat ng libreng pahina"},
    "sw":{"eyebrow":"Bure · bila kujisajili","h2":"Anza hapa, hata bila programu","sub":"Kurasa hizi zinafanya kazi moja kwa moja kwenye kivinjari chako.","cards":[["Jaribio la Kiingereza la dakika 2","Kuna maneno ya uongo ndani yake. Jua unajua maneno mangapi ya Kiingereza.","Anza jaribio","/test/kiingereza/"],
     ["Kamusi ya Kiingereza na Kiswahili","Andika neno la Kiingereza au la Kiswahili upate maana, visawe, mfano na matamshi. Ina maneno 16,953.","Tafuta neno","/kamusi/"],
+    ["Vichekesho 103 vya Kiswahili na Kiingereza","Mwalimu na mwanafunzi, daktari, mpenzi na wanyama: vichekesho vifupi na safi. Nakili kimoja, au ukitume kama kadi yenye picha.","Soma vichekesho","/cards/vichekesho/"],
     ["Tengeneza kadi bure","Siku ya kuzaliwa, hongera, asante au mapenzi. Chagua picha na maneno, weka jina na picha yako, kisha utume kadi.","Tengeneza kadi","/cards/tengeneza-kadi/"],
     ["Jaribio la Kikorea la dakika 2","Jua unajua maneno mangapi ya Kikorea.","Anza jaribio","/test/kikorea/"],
     ["Soma hadithi ya Kiingereza","Sura 3 fupi zenye tafsiri ya Kiswahili. Gusa neno uone maana yake, sikiliza sentensi, kisha jibu maswali.","Soma hadithi","/english-stories/kiswahili/"],
@@ -1070,7 +1071,11 @@
     ["Tạo bài kiểm tra từ vựng","Dán từ và nghĩa, có ngay đề và đáp án để in, hoặc link để làm bài trên điện thoại.","Tạo đề","/test-maker/tieng-viet/"],
     ["Số đếm tiếng Hàn 1–100","Số Hán Hàn và số thuần Hàn có phát âm, kèm công cụ đổi giá tiền, giờ và tuổi.","Học số đếm","/numbers/so-dem-tieng-han/"],
     ["Tiếng Hàn đi làm (EPS-TOPIK)","366 từ cho công việc, có PDF miễn phí. Danh sách không chính thức.","Xem từ vựng","/eps/tieng-viet/"]],"all":"Xem tất cả trang miễn phí"}}
-  var SEASON = {"ko":[[1115,210,"새해 인사말과 연하장","가족, 직장 동료, 친구에게 보낼 새해 인사 문구를 골라 복사하세요. 이름을 넣은 카드도 바로 만들어 보낼 수 있고, 설날에도 쓸 수 있어요.","새해 카드 만들기","/cards/saehae/"],
+  var SEASON = {"ko":[[1115,107,"새해 인사말과 연하장","가족, 직장 동료, 친구에게 보낼 새해 인사 문구를 골라 복사하세요. 이름을 넣은 카드도 바로 만들어 보낼 수 있고, 설날에도 쓸 수 있어요.","새해 카드 만들기","/cards/saehae/"],
+    [[[20270108,20270207],
+    [20280108,20280127],
+    [20290108,20290213],
+    [20300108,20300203]],0,"설날 인사말과 카드","부모님, 친척, 직장, 거래처에 보낼 설날 인사말을 골라 복사하세요. 이름을 넣은 카드와 세뱃돈 봉투 문구도 있어요.","설날 인사말 고르기","/cards/seollal/"],
     [211,215,"밸런타인데이 카드와 사랑 글귀","초콜릿과 함께 보낼 말을 고르고, 두 사람의 이름을 넣어 카드로 만드세요.","사랑 카드 만들기","/cards/sarang/"],
     [310,314,"화이트데이 카드와 사랑 글귀","사탕과 함께 보낼 말을 고르고, 두 사람의 이름을 넣어 카드로 만드세요.","사랑 카드 만들기","/cards/sarang/"],
     [425,508,"어버이날 문구와 카네이션 카드","부모님께 드릴 짧은 문구와 편지, 용돈 봉투에 쓸 말까지. 부모님 사진을 넣은 카드도 만들 수 있어요.","어버이날 카드 만들기","/cards/eobeoinal/"],
@@ -1086,7 +1091,26 @@
     [610,621,"Father’s Day messages at card","Mga maikling mensahe para kay Papa. Lagyan ng pangalan at photo ang card at ipadala agad.","Gumawa ng card","/cards/mothers-day/"],
     [920,1006,"Teachers’ Day messages at card","Pasalamatan ang teacher mo. Pumili ng mensahe, ilagay ang pangalan at ipadala ang card.","Gumawa ng card","/cards/thank-you/"]],
    "sw":[[1115,107,"Ujumbe na kadi za Mwaka Mpya","Nakili ujumbe wa Kiswahili au Kiingereza, au tengeneza kadi yenye majina na uitume.","Tengeneza kadi","/cards/mwaka-mpya/"],
-    [205,214,"SMS za mapenzi na kadi za Valentine","Chagua ujumbe mfupi wa mapenzi, weka majina yenu wawili kwenye kadi na uitume.","Tengeneza kadi","/cards/mapenzi/"],
+    [128,214,"SMS na kadi za Valentine","Chagua ujumbe mfupi wa mapenzi, weka majina yenu wawili kwenye kadi na uitume.","Tengeneza kadi","/cards/wapendanao/"],
+    [226,308,"Ujumbe na kadi za Siku ya Wanawake","Kwa mama, mke, dada, rafiki na wafanyakazi wenzako. Chagua ujumbe, weka jina na utume kadi.","Tengeneza kadi","/cards/wanawake/"],
+    [[[20270125,20270304],
+    [20280114,20280222],
+    [20290102,20290210],
+    [20291222,20300131],
+    [20301212,20310120]],0,"Salamu na kadi za Ramadhani","Ramadhan Kareem! Nakili salamu, mwaliko wa futari au dua fupi, au tengeneza kadi yenye jina.","Tengeneza kadi","/cards/ramadhani/"],
+    [[[20270305,20270313],
+    [20270509,20270519],
+    [20280223,20280301],
+    [20280428,20280508],
+    [20290211,20290218],
+    [20290417,20290427],
+    [20300201,20300208],
+    [20300406,20300416]],0,"Eid Mubarak: salamu na kadi za Idd","Mtakie ndugu, rafiki au jirani Idd njema. Chagua ujumbe, weka jina na utume kadi.","Tengeneza kadi","/cards/eid/"],
+    [[[20270319,20270329],
+    [20280407,20280417],
+    [20290323,20290402],
+    [20300412,20300422],
+    [20310404,20310414]],0,"Ujumbe na kadi za Pasaka","Salamu za Ijumaa Kuu na Pasaka kwa familia, marafiki na kanisani. Ongeza jina kwenye kadi.","Tengeneza kadi","/cards/pasaka/"],
     [425,516,"Ujumbe na kadi za Siku ya Mama","Mtumie Mama ujumbe mfupi wa shukrani au kadi yenye picha yenu wawili.","Tengeneza kadi","/cards/mama/"],
     [1010,1114,"Ujumbe wa kila la heri kwa mtihani","Mtie moyo mwanafunzi anayefanya mtihani. Chagua ujumbe, weka jina lake kwenye kadi na uitume.","Tengeneza kadi","/cards/kila-la-heri/"]],
    "vi":[[1115,210,"Lời chúc và thiệp năm mới","Sao chép lời chúc năm mới, lời chúc Tết, hoặc tự làm tấm thiệp có tên người nhận rồi gửi đi.","Làm thiệp","/cards/nam-moi/"],
@@ -1104,8 +1128,8 @@
     $('free-sub').textContent = f.sub
     if ($('free-all-h')) $('free-all-h').textContent = f.all
     // the card of the season stands in the second place
-    var now = new Date(), md = (now.getMonth() + 1) * 100 + now.getDate(), cards = f.cards.slice()
-    ;(SEASON[state.lang] || []).forEach(function (c) { if (c[0] <= c[1] ? md >= c[0] && md <= c[1] : md >= c[0] || md <= c[1]) cards.splice(1, 0, c.slice(2)) })
+    var now = new Date(), md = (now.getMonth() + 1) * 100 + now.getDate(), ymd = now.getFullYear() * 10000 + md, cards = f.cards.slice()
+    ;(SEASON[state.lang] || []).forEach(function (c) { if (c[1] ? (c[0] <= c[1] ? md >= c[0] && md <= c[1] : md >= c[0] || md <= c[1]) : c[0].some(function (r) { return ymd >= r[0] && ymd <= r[1] })) cards.splice(1, 0, c.slice(2)) })
     $('free-grid').innerHTML = cards.map(function (c) {
       return '<a class="free-card" href="' + c[3] + '?c=home"><h3>' + escapeHtml(c[0]) + '</h3><p>' + escapeHtml(c[1]) + '</p><span class="free-go">' + escapeHtml(c[2]) + '</span></a>'
     }).join('')

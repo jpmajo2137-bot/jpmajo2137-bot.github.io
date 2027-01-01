@@ -798,8 +798,8 @@ Mia">Kopyahin</button></p></li>
   save.addEventListener('click', function () { first(); W.ev('share') })
   choose(scene); big.value = late(D.c[0][1]); small.value = late(D.c[0][2] || ''); grow(); key(); im.src = late(im.getAttribute('src')); save.href = im.getAttribute('src'); save.setAttribute('download', t.file + '.jpg')
   if (t.occ) {
-    var start = 0, md = (now.getMonth() + 1) * 100 + now.getDate(), asked1 = -1
-    ;(t.season || []).forEach(function (x) { if (x[0] <= x[1] ? md >= x[0] && md <= x[1] : md >= x[0] || md <= x[1]) start = x[2] })
+    var start = 0, md = (now.getMonth() + 1) * 100 + now.getDate(), ymd = now.getFullYear() * 10000 + md, asked1 = -1
+    ;(t.season || []).forEach(function (x) { if (x[0] > 9999 ? ymd >= x[0] && ymd <= x[1] : x[0] <= x[1] ? md >= x[0] && md <= x[1] : md >= x[0] || md <= x[1]) start = x[2] })
     all('[data-occ]').forEach(function (b, i) { if ('#' + b.getAttribute('data-id') === location.hash) asked1 = i; b.addEventListener('click', function () { occasion(+b.getAttribute('data-occ'), true) }) })
     if (asked1 >= 0) start = asked1
     occasion(start); if (start) { var o1 = D.c[t.occ[start][0]]; choose(o1[0]); if (o1[3] && num) num.value = o1[3]; big.value = late(o1[1]); small.value = late(o1[2] || ''); grow(); key(); draw() }

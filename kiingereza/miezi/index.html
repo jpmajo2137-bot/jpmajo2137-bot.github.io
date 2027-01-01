@@ -269,7 +269,14 @@ footer a{display:inline-block;padding:6px 0}
 .conv select{width:100%}
 .conv .btn.alt{margin:10px 0 0}
 .conv .one{display:grid;grid-template-columns:1.45fr 1fr;gap:8px}.conv .one label{font-size:14px;font-weight:700;color:var(--muted)}
-[hidden]{display:none!important}.pict{margin:0}.pict img{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;border:1px solid var(--line)}.pict figcaption{margin:8px 0 12px;font-size:15px;color:var(--muted)}</style>
+[hidden]{display:none!important}.pict{margin:0}.pict img{display:block;width:100%;max-width:420px;height:auto;border-radius:18px;border:1px solid var(--line)}.pict figcaption{margin:8px 0 12px;font-size:15px;color:var(--muted)}
+.mcards ul{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mcards a{display:block}
+.mcards img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}
+.mcards p{margin:4px 0 0}
+.mcards p a{display:inline-flex}
+@media (min-width:700px){.mcards ul{grid-template-columns:repeat(3,190px)}}
+</style>
 <script>document.documentElement.className='js'</script>
 </head>
 <body>
@@ -287,7 +294,7 @@ footer a{display:inline-block;padding:6px 0}
 
 <p class="js-only" style="margin:12px 0 0"><button type="button" class="chip" data-slow aria-pressed="false">Sikiliza polepole</button></p>
 <section id="t1"><h2>Miezi kumi na miwili</h2>
-<table class="wt m"><tr><th>Mwezi</th><th>Kiingereza (matamshi)</th><th>Kifupi</th><th>Sikiliza</th></tr><tr data-a="399d57dc8a"><td>Januari</td><td><b lang="en">January</b> <span class="rd">janyueri</span><small>siku 31</small></td><td class="ab" lang="en">Jan.</td><td><button type="button" class="spk js-only" aria-label="Sikiliza: January"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
+<table class="wt m"><tr><th>Mwezi</th><th>Kiingereza (matamshi)</th><th>Kifupisho</th><th>Sikiliza</th></tr><tr data-a="399d57dc8a"><td>Januari</td><td><b lang="en">January</b> <span class="rd">janyueri</span><small>siku 31</small></td><td class="ab" lang="en">Jan.</td><td><button type="button" class="spk js-only" aria-label="Sikiliza: January"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
 <tr data-a="f7f66e0df8"><td>Februari</td><td><b lang="en">February</b> <span class="rd">februeri</span><small>siku 28 au 29</small></td><td class="ab" lang="en">Feb.</td><td><button type="button" class="spk js-only" aria-label="Sikiliza: February"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
 <tr data-a="1f751a7e27"><td>Machi</td><td><b lang="en">March</b> <span class="rd">maarch</span><small>siku 31</small></td><td class="ab" lang="en">Mar.</td><td><button type="button" class="spk js-only" aria-label="Sikiliza: March"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
 <tr data-a="7896d3e761"><td>Aprili</td><td><b lang="en">April</b> <span class="rd">eipril</span><small>siku 30</small></td><td class="ab" lang="en">Apr.</td><td><button type="button" class="spk js-only" aria-label="Sikiliza: April"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
@@ -299,6 +306,13 @@ footer a{display:inline-block;padding:6px 0}
 <tr data-a="039268fe4b"><td>Oktoba</td><td><b lang="en">October</b> <span class="rd">oktouba</span><small>siku 31</small></td><td class="ab" lang="en">Oct.</td><td><button type="button" class="spk js-only" aria-label="Sikiliza: October"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
 <tr data-a="e02f0cf29e"><td>Novemba</td><td><b lang="en">November</b> <span class="rd">nouvemba</span><small>siku 30</small></td><td class="ab" lang="en">Nov.</td><td><button type="button" class="spk js-only" aria-label="Sikiliza: November"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
 <tr data-a="0e2d51ffd6"><td>Desemba</td><td><b lang="en">December</b> <span class="rd">disemba</span><small>siku 31</small></td><td class="ab" lang="en">Dec.</td><td><button type="button" class="spk js-only" aria-label="Sikiliza: December"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr></table></section>
+<section class="mcards"><h2>Kadi ya kila mwezi wa mwaka</h2>
+<ul>
+<li><a href="/cards/mwezi-mpya/"><img src="/cards/mwezi-mpya/kadi-ya-mwezi-mpya-heri.jpg" alt="Kadi: Heri ya mwezi mpya!, kalenda yenye maua" width="1080" height="1350" loading="lazy" decoding="async"></a></li>
+<li><a href="/cards/mwezi-mpya/"><img src="/cards/mwezi-mpya/kadi-ya-mwezi-mpya-januari.jpg" alt="Kadi: Karibu Januari!, kalenda ya mwezi wa Januari" width="1080" height="1350" loading="lazy" decoding="async"></a></li>
+<li><a href="/cards/mwezi-mpya/"><img src="/cards/mwezi-mpya/kadi-ya-mwezi-mpya-desemba.jpg" alt="Kadi: Karibu Desemba!, kalenda ya mwezi wa Desemba" width="1080" height="1350" loading="lazy" decoding="async"></a></li>
+</ul>
+<p><a class="more" href="/cards/mwezi-mpya/">Ona kadi za Januari hadi Desemba, weka jina →</a></p></section>
 <section id="t2"><h2>Misimu ya mwaka</h2>
 <table class="wt"><tr><th>Kiswahili</th><th>Kiingereza (matamshi)</th><th>Sikiliza</th></tr><tr data-a="2397d78703"><td>Masika</td><td><b lang="en">long rains</b> <span class="rd">long’ reinz</span><small>Machi hadi Mei</small></td><td><button type="button" class="spk js-only" aria-label="Sikiliza: long rains"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
 <tr data-a="ff592cf8b3"><td>Vuli</td><td><b lang="en">short rains</b> <span class="rd">short reinz</span><small>Oktoba hadi Desemba</small></td><td><button type="button" class="spk js-only" aria-label="Sikiliza: short rains"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
@@ -319,12 +333,12 @@ footer a{display:inline-block;padding:6px 0}
 <li data-a="f0c9ba2ab7"><button type="button" class="spk js-only" aria-label="Sikiliza: I was born on May fifth."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="en">I was born on May fifth.</b><span class="lv">kwa yeyote</span><span class="mn">“Nilizaliwa tarehe tano Mei.”</span></p></li>
 <li data-a="492c3637d3"><button type="button" class="spk js-only" aria-label="Sikiliza: School opens in January."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="en">School opens in January.</b><span class="lv">kwa yeyote</span><span class="mn">“Shule zinafunguliwa Januari.”</span></p></li>
 <li data-a="21850f23ff"><button type="button" class="spk js-only" aria-label="Sikiliza: The rent is due at the end of the month."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="en">The rent is due at the end of the month.</b><span class="lv">kwa yeyote</span><span class="mn">“Kodi ya nyumba inalipwa mwisho wa mwezi.”</span></p></li></ul></section>
-<section><h2>Vizuri kujua</h2>
-<ul class="tips"><li>Tumia <em lang="en">in</em> kwa mwezi (<em lang="en">in June</em>) na <em lang="en">on</em> kwa tarehe (<em lang="en">on June 7</em>).</li><li>Afrika Mashariki na Uingereza huandika siku kwanza: 05/03/2027 ni tarehe 5 Machi. Marekani huandika mwezi kwanza: 05/03/2027 ni tarehe 3 Mei. Kwenye fomu ni salama kuandika jina la mwezi: <em lang="en">5 March 2027</em>.</li><li>Majina ya miezi huanza na herufi kubwa daima.</li><li>“Mwezi wa nane” ni <em lang="en">August</em>. Kwa Kiingereza hatusemi <em lang="en">month eight</em>.</li></ul>
-<p class="meta">Matamshi yameandikwa kwa herufi za Kiswahili ili kukusaidia tu. Gusa neno usikie sauti yenyewe.</p></section>
 <section class="more-tool"><h2>In, on au at?</h2>
 <p>Andika wakati au mahali, kama “Monday” au “the bus stop”, upate preposition sahihi na sababu yake. Kuna picha, mazoezi na PDF.</p>
 <p class="actions"><a class="btn alt" href="/kiingereza/prepositions/">Tafuta preposition →</a></p></section>
+<section><h2>Vizuri kujua</h2>
+<ul class="tips"><li>Tumia <em lang="en">in</em> kwa mwezi (<em lang="en">in June</em>) na <em lang="en">on</em> kwa tarehe (<em lang="en">on June 7</em>).</li><li>Afrika Mashariki na Uingereza huandika siku kwanza: 05/03/2027 ni tarehe 5 Machi. Marekani huandika mwezi kwanza: 05/03/2027 ni tarehe 3 Mei. Kwenye fomu ni salama kuandika jina la mwezi: <em lang="en">5 March 2027</em>.</li><li>Majina ya miezi huanza na herufi kubwa daima.</li><li>“Mwezi wa nane” ni <em lang="en">August</em>. Kwa Kiingereza hatusemi <em lang="en">month eight</em>.</li></ul>
+<p class="meta">Matamshi yameandikwa kwa herufi za Kiswahili ili kukusaidia tu. Gusa neno usikie sauti yenyewe.</p></section>
 <section class="js-only"><h2>Jipime: maswali 3</h2>
 <div class="quiz"><div class="tq"><p class="q-head">1. “Mwezi wa nne” ni…</p><div class="q-opts wide"><button type="button" lang="en">May</button><button type="button" lang="en">March</button><button type="button" data-ok lang="en">April</button></div><p class="q-msg" role="status"></p></div>
 <div class="tq"><p class="q-head">2. Ipi ni sahihi?</p><div class="q-opts wide"><button type="button" lang="en">My birthday is on August.</button><button type="button" data-ok lang="en">My birthday is in August.</button><button type="button" lang="en">My birthday is at August.</button></div><p class="q-msg" role="status"></p></div>
