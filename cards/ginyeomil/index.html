@@ -608,17 +608,38 @@ html:not(.voice) .vo{display:none}
   }
   var can = false
   try { can = window.matchMedia('(pointer:coarse)').matches && !!window.File && !!n.canShare && n.canShare({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] }) } catch (x) {}
-  function give(file) { return n.share({ files: [file] }) }
+  var hand = { sw: ['Tengeneza kadi yako yenye jina, bure:', 'Ukituma kadi, kiungo (link) cha ukurasa huu kitaandikwa chini yake. Unaweza kukifuta kabla ya kutuma.'] }[doc.documentElement.lang], droid = /android/i.test(n.userAgent), boxed = false, left = null
+  function give(file, words) {
+    var d = { files: [file] }
+    if (hand && droid) d.text = (words ? words.replace(/\s+/g, ' ').trim() + '\n\n' : '') + hand[0] + ' https://wordgardenapp.com' + location.pathname + '?c=kadi'
+    return n.share(d)
+  }
+  function invite(at) {
+    var c = all('main .cta').pop(), e = at, p
+    if (boxed || !hand || !c || !at) return
+    boxed = true; c = c.cloneNode(true); c.style.marginTop = at.tagName === 'LI' ? '0' : '22px'
+    p = all('p', c); if (p.length > 2) c.removeChild(p[1])
+    all('a', c).forEach(function (a) { var i = /apps\.apple/.test(a.href); if (droid ? i : /iPhone|iPad/.test(n.userAgent) && !i) a.parentNode.removeChild(a); else { a.href = a.href.replace('%3Dpage', '%3Dsent'); a.style.cssText = 'min-height:48px;font-size:16px' } })
+    if (at.tagName === 'LI') {
+      while (e.nextElementSibling && e.nextElementSibling.offsetTop === e.offsetTop) e = e.nextElementSibling
+      p = doc.createElement('li'); p.style.cssText = 'display:block;grid-column:1/-1;padding:0;border:0;background:none'; p.appendChild(c); c = p
+    }
+    e.parentNode.insertBefore(c, e.nextSibling)
+    e = list && list.children[8]; if (e) e.style.display = e === c ? 'block' : 'flex'
+    var line = $('wgbar'); if (line && window.IntersectionObserver) new IntersectionObserver(function (l) { line.style.display = l[l.length - 1].isIntersecting ? 'none' : '' }).observe(c)
+  }
   if (can) all('.cdl a[data-card],.wls a[data-card],#td-s').forEach(function (a) {
     var got = null, of = ''
     function get() { if (of !== a.href) { got = null; of = a.href } return got || (got = fetch(a.href).then(function (r) { return r.blob() }).then(function (b) { return new File([b], a.href.split('/').pop(), { type: 'image/jpeg' }) })) }
     a.textContent = a.getAttribute('data-card'); a.addEventListener('touchstart', get, { passive: true })
-    a.addEventListener('click', function (e) { e.preventDefault(); get().then(give).catch(function (x) { got = null; if (!x || x.name !== 'AbortError') location.href = a.href }) })
+    a.addEventListener('click', function (e) { e.preventDefault(); var m = a.parentNode.querySelector('[data-mk]'), c = m && D.c[m.getAttribute('data-mk')], li = a.parentNode.parentNode; get().then(function (f) { return give(f, c ? late(c[1]) : '') }).then(function () { invite(li.tagName === 'LI' ? li : doc.querySelector('main section')) }, function (x) { got = null; if (!x || x.name !== 'AbortError') location.href = a.href }) })
   })
   var list = $('cdl'), more = $('cd-more')
   if (list && more) { list.classList.add('few'); more.hidden = false; more.addEventListener('click', function () { list.classList.remove('few'); more.hidden = true; var li = list.children[8]; if (li) { li.setAttribute('tabindex', '-1'); li.focus({ preventScroll: true }) } }) }
   var told = false
-  doc.addEventListener('click', function (e) { if (!told && W.up(e.target, 'data-copy')) { told = true; W.ev('words') } })
+  doc.addEventListener('click', function (e) { var x = W.up(e.target, 'data-copy'); if (x && !told) { told = true; W.ev('words') } if (x) left = W.up(x, 'data-g') || left })
+  doc.addEventListener('visibilitychange', function () { if (!doc.hidden && left) invite(left) })
+  if (can && hand && droid && list) list.parentNode.insertBefore(W.make('p', 'meta', hand[1]), list)
   var box = $('make'), im = $('cd-im')
   if (!box || !window.Promise || !window.URL || !URL.createObjectURL || !doc.createElement('canvas').toBlob) return
   doc.documentElement.classList.add('mkr')
@@ -825,8 +846,8 @@ html:not(.voice) .vo{display:none}
       load(text.length > 60 && s[4] - s[3] < 600 ? (D.s.simple ? 'simple' : scene) : scene, text, mean); key()
     }
   })
-  if (can) { send.hidden = false; send.addEventListener('click', function () { first(); W.ev('share'); (blob ? Promise.resolve(blob) : fetch(im.src).then(function (r) { return r.blob() })).then(function (b) { return give(new File([b], named(), { type: 'image/jpeg' })) }).catch(function (x) { if (!x || x.name !== 'AbortError') save.click() }) }) }
-  save.addEventListener('click', function () { first(); W.ev('share') })
+  if (can) { send.hidden = false; send.addEventListener('click', function () { first(); W.ev('share'); (blob ? Promise.resolve(blob) : fetch(im.src).then(function (r) { return r.blob() })).then(function (b) { return give(new File([b], named(), { type: 'image/jpeg' }), big.value) }).then(function () { invite(box) }, function (x) { if (!x || x.name !== 'AbortError') save.click() }) }); if (hand && droid) send.parentNode.parentNode.insertBefore(W.make('p', 'meta', hand[1]), send.parentNode) }
+  save.addEventListener('click', function () { first(); W.ev('share'); setTimeout(function () { invite(box) }, 900) })
   choose(scene); big.value = late(D.c[0][1]); small.value = late(D.c[0][2] || ''); grow(); key(); im.src = late(im.getAttribute('src')); save.href = im.getAttribute('src'); save.setAttribute('download', t.file + '.jpg')
   if (t.occ) {
     var start = 0, md = (now.getMonth() + 1) * 100 + now.getDate(), ymd = now.getFullYear() * 10000 + md, asked1 = -1
