@@ -878,6 +878,7 @@
     ["짧은 영어 동화 12편","토끼와 거북이, 양치기 소년 같은 이솝 우화를 쉬운 영어와 우리말 해석으로 읽어 보세요. 단어 뜻과 문제, 색칠 도안도 있어요.","영어 우화 읽기","/english-fables/"],
     ["영어 수수께끼 60개","손은 있는데 손뼉은 못 치는 것은? 하나씩 풀고 나서 정답과 해석, 쉬운 풀이를 눌러 보세요. 인쇄용 PDF도 있어요.","수수께끼 풀기","/riddles/yeongeo-susukkekki/"],
     ["밸런스 게임 질문 100개","탕수육은 부먹? 찍먹? 모여서 바로 하거나 숫자판을 단체 채팅방에 보내서 해 보세요. 진실게임과 커플 질문도 있고, 모두 영어 문장이 붙어 있어요.","밸런스 게임 하기","/games/balance-game/"],
+    ["윷놀이","휴대폰 하나로 윷을 던지고 말을 옮겨요. 가족과 팀을 나누거나 컴퓨터와 하세요. 규칙과 인쇄하는 윷놀이판도 있어요.","윷놀이 하기","/games/yutnori/"],
     ["잰말놀이 30개","간장 공장 공장장, 내가 그린 기린 그림. 불빛을 따라 읽고, 세 번 말하는 데 몇 초 걸리는지 재 보세요. 영어 잰말놀이 52개도 있어요.","세 번 말해 보기","/jaenmal-nori/"],
     ["14일 단어 챌린지","하루 10개씩 14일이면 140개. 빠진 날이 있어도 이어서 하면 돼요.","1일차 시작","/challenge/"],
     ["타자 연습","한글과 영어 낱말, 문장, 긴 글, 속도 재기까지. 한글 낱말을 치면 영어로 어떻게 말하는지 들려줘요. 떨어지는 낱말을 치는 꽃비 게임도 있어요.","타자 연습 시작","/typing/hangul/"],
@@ -911,6 +912,7 @@
     ["14-day word challenge","10 Korean words a day for 14 days. Miss a day? Just carry on.","Start day 1","/challenge/korean/"],
     ["Typing practice","Key lessons, words, sentences, a speed test and a game with falling words. English and Korean words are read out loud, and you do not need a Korean keyboard.","Start typing","/typing/"],
     ["Daily Korean word games","Word search, crossword, word scramble, hangman and dictation in Hangul. Each game you finish opens one petal of the flower. New every day.","Today's games","/games/korean/"],
+    ["Yutnori","Play the Korean board game on one phone: throw the sticks, move, catch the other team. With rules and a board to print.","Play yutnori","/games/yutnori-korean-game/"],
     ["Korean word of the day","One Korean word a day, with its sound and a sentence. Find your birthday word and print the free word calendar.","Today's word","/word-of-the-day/korean/"],
     ["Bingo card maker","Cards with your own words, Korean or English words, numbers or New Year goals. Print them or hand them out on phones. A voice calls the words.","Make bingo cards","/bingo/"],
     ["1,967 basic Korean words","Sorted into 16 topics, with example sentences and a free PDF.","See the lists","/words/korean/"],
@@ -1076,6 +1078,10 @@
     ["Số đếm tiếng Hàn 1–100","Số Hán Hàn và số thuần Hàn có phát âm, kèm công cụ đổi giá tiền, giờ và tuổi.","Học số đếm","/numbers/so-dem-tieng-han/"],
     ["Tiếng Hàn đi làm (EPS-TOPIK)","366 từ cho công việc, có PDF miễn phí. Danh sách không chính thức.","Xem từ vựng","/eps/tieng-viet/"]],"all":"Xem tất cả trang miễn phí"}}
   var SEASON = {"ko":[[1115,107,"새해 인사말과 연하장","가족, 직장 동료, 친구에게 보낼 새해 인사 문구를 골라 복사하세요. 이름을 넣은 카드도 바로 만들어 보낼 수 있고, 설날에도 쓸 수 있어요.","새해 카드 만들기","/cards/saehae/"],
+    [[[20270118,20270221],
+    [20280117,20280210],
+    [20290203,20290227],
+    [20300124,20300217]],0,"설날 윷놀이 한 판","윷가락이 없어도 돼요. 휴대폰을 가운데에 놓고 온 가족이 차례대로 던지세요. 놀이판을 인쇄할 수도 있어요.","윷놀이 하기","/games/yutnori/"],
     [[[20270108,20270207],
     [20280108,20280127],
     [20290108,20290213],
@@ -1086,6 +1092,10 @@
     [509,515,"스승의 날 감사 문구와 카드","선생님께 드릴 감사 인사와 편지를 골라 복사하거나 카드로 만드세요.","감사 카드 만들기","/cards/gamsa/"],
     [1025,1120,"수능 응원 문구와 응원 카드","시험을 앞둔 사람에게 보낼 짧은 응원과 힘이 되는 말을 모았어요. 이름을 넣은 카드도 만들어 보세요.","응원 카드 만들기","/cards/eungwon/"]],
    "en":[[1115,210,"New Year cards in Korean","Copy a Korean New Year greeting with its meaning, or write a card with names and send it. Good for 1 January and for Seollal.","Make a card","/cards/new-year/"],
+    [[[20270118,20270221],
+    [20280117,20280210],
+    [20290203,20290227],
+    [20300124,20300217]],0,"Yutnori for Korean New Year","Throw the yut sticks, move your pieces and catch the other team. 2 to 4 teams on one phone, or you against the computer.","Play yutnori","/games/yutnori-korean-game/"],
     [211,215,"Love cards in Korean","Short Korean love messages with their meanings, for Valentine’s Day and White Day. Add both names and send the card.","Make a card","/cards/korean-love/"],
     [425,514,"Mother’s Day cards in Korean","Thank Mom and Dad in Korean. Every line comes with its meaning, and you can add your own photo.","Make a card","/cards/mothers-day-in-korean/"]],
    "fil":[[1115,107,"New Year greetings at card","Kopyahin ang pagbati sa Tagalog, English o Korean, o gumawa ng card na may pangalan at ipadala ito.","Gumawa ng card","/cards/bagong-taon/"],
@@ -1137,7 +1147,7 @@
     if ($('free-all-h')) $('free-all-h').textContent = f.all
     // the card of the season stands in the second place
     var now = new Date(), md = (now.getMonth() + 1) * 100 + now.getDate(), ymd = now.getFullYear() * 10000 + md, cards = f.cards.slice()
-    ;(SEASON[state.lang] || []).forEach(function (c) { if (c[1] ? (c[0] <= c[1] ? md >= c[0] && md <= c[1] : md >= c[0] || md <= c[1]) : c[0].some(function (r) { return ymd >= r[0] && ymd <= r[1] })) cards.splice(1, 0, c.slice(2)) })
+    ;(SEASON[state.lang] || []).forEach(function (c) { if (c[1] ? (c[0] <= c[1] ? md >= c[0] && md <= c[1] : md >= c[0] || md <= c[1]) : c[0].some(function (r) { return ymd >= r[0] && ymd <= r[1] })) { cards = cards.filter(function (x) { return x[3] !== c[5] }); cards.splice(1, 0, c.slice(2)) } })
     $('free-grid').innerHTML = cards.map(function (c) {
       return '<a class="free-card" href="' + c[3] + '?c=home"><h3>' + escapeHtml(c[0]) + '</h3><p>' + escapeHtml(c[1]) + '</p><span class="free-go">' + escapeHtml(c[2]) + '</span></a>'
     }).join('')
