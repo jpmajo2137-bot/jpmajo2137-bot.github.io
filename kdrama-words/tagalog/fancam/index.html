@@ -371,7 +371,8 @@ footer a{display:inline-block;padding:6px 0}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"dw-fancam-tl","url":"https://wordgardenapp.com/kdrama-words/tagalog/fancam/?c=share","copied":"Nakopya ang link","copiedText":"Nakopya","stop":""})</script>
 <script>(function threeQuestions(t) {
   var W = window.WG, q = document.querySelectorAll('.tq'), left = q.length, good = 0

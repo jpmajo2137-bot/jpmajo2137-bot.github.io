@@ -525,7 +525,8 @@ html:not(.voice) .vo{display:none}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"khon-sw","url":"https://wordgardenapp.com/korean-honorifics/kiswahili/?c=share","copied":"Kiungo kimenakiliwa","copiedText":"Imenakiliwa","stop":""})</script>
 <script>(function quizMaker(t) {
   var W = window.WG, make = W.make

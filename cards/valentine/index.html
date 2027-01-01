@@ -480,9 +480,9 @@ html:not(.voice) .vo{display:none}
 <li data-g data-m="Gửi em trọn tình yêu, mãi mãi"><div class="gb" data-a="27aed6c31a"><button type="button" class="spk js-only" aria-label="Nghe: All my love, always."><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="en">All my love, always.</span><span class="mn">Gửi em trọn tình yêu, mãi mãi. (cuối thư)</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="All my love, always.">Sao chép</button><a class="chip mk" href="#make" data-tx>Làm thiệp</a></p></li>
 </ul>
 <p style="margin:8px 0 0"><a class="more" href="/tieng-anh/cap-tieng-anh-ngan/">Cap tiếng Anh ngắn về tình yêu →</a></p></section>
-<section class="more-tool"><h2>Cùng chơi trong nhóm chat nhé 😄</h2>
-<p>Gửi bảng ô số Thật hay Thách vào nhóm. Mỗi ô có một câu hỏi hoặc thử thách: mỗi người chọn một ô rồi trả lời hoặc làm theo.</p>
-<p class="actions"><a class="btn alt" href="/games/that-hay-thach/">Chơi Thật hay Thách →</a></p></section>
+<section class="more-tool"><h2>Hai cái tên hợp nhau bao nhiêu phần trăm?</h2>
+<p>Nhập hai tên để chơi trò đếm nét chữ Hàn và trò FLAMES. Chỉ để vui thôi nhé!</p>
+<p class="actions"><a class="btn alt" href="/name/boi-tinh-yeu-theo-ten/">Chơi thử →</a></p></section>
 <section id="cards"><h2>Thiệp Valentine và thiệp tình yêu</h2><p>Lưu thiệp hoặc gửi ngay. Bấm “Ghi tên” để thêm tên người nhận và đổi câu chữ.</p>
 <ul class="cdl" id="cdl">
 <li><a href="/cards/valentine/thiep-valentine-van-la-em.jpg"><img src="/cards/valentine/thiep-valentine-van-la-em.jpg" alt="Thiệp Valentine, thiệp tình yêu: Hôm nay, ngày mai, vẫn là em, hai chú mèo ngồi cạnh nhau ngắm trăng" width="1080" height="1350" decoding="async"></a><p class="fw">Cho bạn gái, vợ</p><p class="cb"><a class="btn alt" href="/cards/valentine/thiep-valentine-van-la-em.jpg" download data-card="Gửi" data-ev="share">Lưu</a><a class="btn mk" href="#make" data-mk="0">Ghi tên</a></p></li>
@@ -607,7 +607,8 @@ html:not(.voice) .vo{display:none}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"cd-valentine","url":"https://wordgardenapp.com/cards/valentine/?c=share","copied":"Đã sao chép đường link","copiedText":"Đã sao chép","stop":""})</script>
 <script>(function cardMaker(t, D, skyUp) {
   var W = window.WG, doc = document, $ = W.$, now = new Date(), y = Math.max(2027, Math.min(2030, now.getFullYear() + (now.getMonth() > 9 ? 1 : 0))), n = navigator

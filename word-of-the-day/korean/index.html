@@ -477,7 +477,8 @@ mark{padding:0 2px;border-radius:5px;background:var(--sun-soft);color:var(--sun-
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"wd-korean","url":"https://wordgardenapp.com/word-of-the-day/korean/?c=share","copied":"Link copied","copiedText":"Copied","stop":""})</script>
 <script>(function pictureScript() {
   var W = window.WG, cache = {}
@@ -698,7 +699,7 @@ mark{padding:0 2px;border-radius:5px;background:var(--sun-soft);color:var(--sun-
     if (d === 'pic') { W.ev('reveal'); draw() }
     if (d === 'close') shut()
     if (d === 'save') { W.ev('share'); $('whold').hidden = false; file(function (b) { save(b || $('wimg').src, named2()) }) }
-    if (d === 'sendpic') { W.ev('share'); file(function (b) { if (b) navigator.share({ files: [new File([b], named2(), { type: 'image/png' })], text: text(day) + '\n' + link('share', day) }).catch(function () {}) }) }
+    if (d === 'sendpic') { W.ev('share'); file(function (b) { if (b) W.give(new File([b], named2(), { type: 'image/png' }), text(day) + '\n' + link('share', day)).catch(function () {}) }) }
     if (d === 'send') share(text(day), link('share', day), $('wsaid'))
     if (d === 'quiz') begin()
     if (d === 'flower') { m = got(); s = ''; for (i = 0; i < 5; i++) s += m >> i & 1 ? '\ud83c\udf38' : '\u26aa'; share(t.flowerText.replace('{x}', t.name).replace('{d}', named(today)).replace('{m}', H.count(m)) + '\n' + s, link('share'), $('wsaid2')) }

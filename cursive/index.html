@@ -461,7 +461,8 @@ Happy Birthday!</textarea>
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"cu-en","url":"https://wordgardenapp.com/cursive/?c=share","copied":"Link copied","copiedText":"Copied","stop":""})</script>
 <script>window.WGK = (function cursiveKit() {
   var A = ['M0 100 C12 100 20 78 24 50', 'M0 60 C9 60 19 60 24 50'] // i u w: up to a point
@@ -769,7 +770,7 @@ Happy Birthday!</textarea>
   })
   $('csave').addEventListener('click', function () { W.ev('share'); file(function (b) { if (!b) return; var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = t.file; document.body.appendChild(a); a.click(); document.body.removeChild(a); $('chold').hidden = false }) })
   var sh = $('cshare'); if (navigator.canShare && window.File) { try { if (navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] })) sh.hidden = false } catch (x) {} }
-  sh.addEventListener('click', function () { W.ev('share'); file(function (b) { if (b) navigator.share({ files: [new File([b], t.file, { type: 'image/png' })], text: W.cfg.url }).catch(function () {}) }) })
+  sh.addEventListener('click', function () { W.ev('share'); file(function (b) { if (b) W.give(new File([b], t.file, { type: 'image/png' }), W.cfg.url).catch(function () {}) }) })
   $('ctrace').addEventListener('click', function () { if (W.pad) W.pad.set(now.text, true) }); $('csheet').addEventListener('click', function () { if (W.sheet) W.sheet.set(now.text) })
   var q = ''; try { q = decodeURIComponent((location.hash.match(/[#&]t=([^&]*)/) || [])[1] || '').replace(/\+/g, ' ') } catch (x) {}
   set(q.slice(0, 60) || box.value, true); if (!window.matchMedia || !matchMedia('(prefers-reduced-motion:reduce)').matches) write(); W.text = { set: set, picture: picture, styled: function (x) { return STYLE.map(function (s) { return styled(x, s) }) }, now: function () { return now } }

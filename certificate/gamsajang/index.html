@@ -473,7 +473,8 @@ html:not(.cer) .cej{display:none!important}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"ce-gamsajang","url":"https://wordgardenapp.com/certificate/gamsajang/?c=share","copied":"링크를 복사했어요","copiedText":"복사했어요","stop":""})</script>
 <script>(function(){var x=document.createElement('div');x.innerHTML="\u003cdiv id=\"ce-pr\">\u003cstyle id=\"ce-ps\">\u003c/style>\u003cdiv id=\"ce-pp\">\u003c/div>\u003c/div>";document.body.appendChild(x.firstChild)})()</script>
 <script>(function certDraw(t, D, SH) {

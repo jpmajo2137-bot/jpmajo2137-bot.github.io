@@ -423,6 +423,9 @@ html:not(.voice) .vo{display:none}
 <li data-g data-m="Will you marry me?"><div class="gb" data-say="나랑 결혼해 줄래?"><button type="button" class="spk js-only vo" aria-label="Listen: 나랑 결혼해 줄래?"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="ko">나랑 결혼해 줄래?</span><span class="rr">narang gyeolhonhae jullae</span><span class="mn">Will you marry me?</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="나랑 결혼해 줄래?">Copy</button><a class="chip mk" href="#make" data-tx>Put on a card</a></p></li>
 <li data-g data-m="Happy wedding anniversary!"><div class="gb" data-say="결혼기념일 축하해!"><button type="button" class="spk js-only vo" aria-label="Listen: 결혼기념일 축하해!"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><span class="gq" lang="ko">결혼기념일 축하해!</span><span class="rr">gyeolhonginyeomil chukahae</span><span class="mn">Happy wedding anniversary!</span></p></div><p class="ga"><button type="button" class="chip js-only" data-copy="결혼기념일 축하해!">Copy</button><a class="chip mk" href="#make" data-tx>Put on a card</a></p></li>
 </ul></section>
+<section class="more-tool"><h2>Are your names a good match in Korean?</h2>
+<p>Type two names to see them in Hangul and get a percentage from the strokes, as in the name game Korean students play on paper. Every step is shown.</p>
+<p class="actions"><a class="btn alt" href="/name/korean-name-compatibility/">Try the name game →</a></p></section>
 <section id="cards"><h2>Love cards in Korean</h2><p>Save a card or send it right away. Tap “Add names” to write names and change the text.</p>
 <ul class="cdl" id="cdl">
 <li><a href="/cards/korean-love/korean-love-card-today-tomorrow.jpg"><img src="/cards/korean-love/korean-love-card-today-tomorrow.jpg" alt="Korean love card: 오늘도, 내일도 너랑, two cats sitting side by side under the moon" width="1080" height="1350" decoding="async"></a><p class="fw">For your partner</p><p class="cb"><a class="btn alt" href="/cards/korean-love/korean-love-card-today-tomorrow.jpg" download data-card="Send" data-ev="share">Save</a><a class="btn mk" href="#make" data-mk="0">Add names</a></p></li>
@@ -544,7 +547,8 @@ html:not(.voice) .vo{display:none}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"cd-korean-love","url":"https://wordgardenapp.com/cards/korean-love/?c=share","copied":"Link copied","copiedText":"Copied","stop":""})</script>
 <script>(function cardMaker(t, D, skyUp) {
   var W = window.WG, doc = document, $ = W.$, now = new Date(), y = Math.max(2027, Math.min(2030, now.getFullYear() + (now.getMonth() > 9 ? 1 : 0))), n = navigator

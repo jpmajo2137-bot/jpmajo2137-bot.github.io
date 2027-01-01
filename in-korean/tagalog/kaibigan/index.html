@@ -300,6 +300,9 @@ main{word-break:keep-all}
 <p class="actions"><a class="btn alt" href="/in-korean/tagalog/kaibigan/kaibigan-in-korean.png" download data-ev="share">I-save ang larawan</a></p></section>
 <section><h2>Mag-ingat</h2>
 <p class="note">Ang <span lang="ko">남자 친구</span> at <span lang="ko">여자 친구</span> ay hindi “kaibigang lalaki” at “kaibigang babae” kundi boyfriend at girlfriend.</p></section>
+<section class="more-tool"><h2>Sino ang tunay na nakakakilala sa iyo? 😄</h2>
+<p>Gumawa ng quiz na may 10 tanong tungkol sa iyo at i-send ang link sa barkada.</p>
+<p class="actions"><a class="btn alt" href="/games/friendship-quiz-tagalog/">Gumawa ng quiz →</a></p></section>
 <section><h2>Basahin nang paisa-isang pantig</h2>
 <div class="blk"><div class="b1"><b lang="ko">친</b><span class="rr">chin</span><small lang="ko">ㅊ + ㅣ + ㄴ</small></div><div class="b1"><b lang="ko">구</b><span class="rr">gu</span><small lang="ko">ㄱ + ㅜ</small></div></div>
 <p><a class="more" href="/write/tagalog/#t=%EC%B9%9C%EA%B5%AC">Isulat ang <span lang="ko">&nbsp;친구&nbsp;</span> gamit ang daliri →</a></p></section>
@@ -317,9 +320,6 @@ main{word-break:keep-all}
 <div class="tq"><p class="q-head">2. Tatlong taon ang tanda ng kaibigan mong babae, at babae ka rin. Ano ang tawag mo sa kanya?</p><div class="q-opts wide"><button type="button" data-ok><span lang="ko">언니</span></button><button type="button"><span lang="ko">친구</span></button><button type="button"><span lang="ko">동생</span></button></div><p class="q-msg" role="status"></p></div>
 <div class="tq"><p class="q-head">3. Ano ang <span lang="ko">남자 친구</span>?</p><div class="q-opts wide"><button type="button">Kaibigang lalaki</button><button type="button">Kuya</button><button type="button" data-ok>Boyfriend</button></div><p class="q-msg" role="status"></p></div>
 <p class="q-score" id="tq-score" role="status"></p></div></section>
-<section class="more-tool"><h2>Diksiyonaryong Korean at Tagalog</h2>
-<p>May iba ka pang hinahanap? I-type ang salita sa Tagalog, English, o Korean. Puwede rin ang tunog, gaya ng “saranghae”. Makikita mo ang kahulugan, basa, at halimbawang pangungusap.</p>
-<p class="actions"><a class="btn alt" href="/korean-dictionary/tagalog/">Buksan ang diksiyonaryo →</a></p></section>
 <section><h2>Ituloy ang pag-aaral</h2>
 <p class="chips"><a class="chip" href="/in-korean/tagalog/jowa/">jowa&nbsp;<span lang="ko">남자 친구</span></a><a class="chip" href="/in-korean/tagalog/kuya/">kuya&nbsp;<span lang="ko">오빠</span></a><a class="chip" href="/in-korean/tagalog/korean-nicknames/">Korean nicknames</a><a class="chip" href="/in-korean/tagalog/ate/">ate&nbsp;<span lang="ko">언니</span></a><a class="chip" href="/in-korean/tagalog/nice-to-meet-you/">nice to meet you&nbsp;<span lang="ko">만나서 반갑습니다</span></a><a class="chip" href="/kdrama-words/tagalog/chingu/">chingu&nbsp;<span lang="ko">친구</span></a></p></section>
 <section><h2>Iba pang salita</h2>
@@ -399,7 +399,8 @@ main{word-break:keep-all}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"pk-kaibigan","url":"https://wordgardenapp.com/in-korean/tagalog/kaibigan/?c=share","copied":"Nakopya ang link","copiedText":"Nakopya","stop":""})</script>
 <script>(function threeQuestions(t) {
   var W = window.WG, q = document.querySelectorAll('.tq'), left = q.length, good = 0

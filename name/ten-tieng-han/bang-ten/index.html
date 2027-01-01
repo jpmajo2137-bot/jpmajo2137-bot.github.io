@@ -275,7 +275,7 @@ footer a{display:inline-block;padding:6px 0}
 <tr data-q="Tăng"><td><b>Tăng</b></td><td lang="ko">땅</td><td lang="ko">曾 증</td><td></td></tr>
 <tr data-q="Thái"><td><b>Thái</b></td><td lang="ko">타이</td><td lang="ko">蔡 채</td><td></td></tr>
 <tr data-q="Lưu"><td><b>Lưu</b></td><td lang="ko">르우</td><td lang="ko">劉 유</td><td></td></tr>
-<tr data-q="Tống"><td><b>Tống</b></td><td lang="ko">똥</td><td lang="ko">宋 송</td><td></td></tr>
+<tr data-q="Tống"><td><b>Tống</b></td><td lang="ko">똥<br><small lang="vi">nên dùng <span lang="ko">송</span></small></td><td lang="ko">宋 송</td><td></td></tr>
 <tr data-q="Triệu"><td><b>Triệu</b></td><td lang="ko">찌에우</td><td lang="ko">趙 조</td><td></td></tr>
 <tr data-q="Kiều"><td><b>Kiều</b></td><td lang="ko">끼에우</td><td lang="ko">喬 교</td><td></td></tr>
 <tr data-q="Đàm"><td><b>Đàm</b></td><td lang="ko">담</td><td lang="ko">譚 담</td><td></td></tr>
@@ -433,7 +433,7 @@ footer a{display:inline-block;padding:6px 0}
 <tr data-q="Nguyệt"><td><b>Nguyệt</b></td><td lang="ko">응우옛</td><td lang="ko">月 월</td><td>mặt trăng</td></tr>
 <tr data-q="Nhã"><td><b>Nhã</b></td><td lang="ko">냐</td><td lang="ko">雅 아</td><td>thanh nhã</td></tr>
 <tr data-q="Nhàn"><td><b>Nhàn</b></td><td lang="ko">냔</td><td lang="ko">閑 한</td><td>thanh nhàn</td></tr>
-<tr data-q="Nhân"><td><b>Nhân</b></td><td lang="ko">년</td><td lang="ko">仁 인</td><td>nhân ái</td></tr>
+<tr data-q="Nhân"><td><b>Nhân</b></td><td lang="ko">년<br><small lang="vi">nên dùng <span lang="ko">인</span></small></td><td lang="ko">仁 인</td><td>nhân ái</td></tr>
 <tr data-q="Nhật"><td><b>Nhật</b></td><td lang="ko">녓</td><td lang="ko">日 일</td><td>mặt trời, ngày</td></tr>
 <tr data-q="Nhi"><td><b>Nhi</b></td><td lang="ko">니</td><td lang="ko">兒 아</td><td>đứa trẻ</td></tr>
 <tr data-q="Nhiên"><td><b>Nhiên</b></td><td lang="ko">니엔</td><td lang="ko">然 연</td><td>tự nhiên</td></tr>
@@ -605,7 +605,8 @@ footer a{display:inline-block;padding:6px 0}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"name-vi","url":"https://wordgardenapp.com/name/ten-tieng-han/bang-ten/?c=share","copied":"Đã sao chép đường link","copiedText":"Đã sao chép","stop":""})</script>
 <script>(function searchScript() {
   var W = window.WG, q = W.$('q'); if (!q) return

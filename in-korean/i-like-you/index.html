@@ -312,6 +312,9 @@ main{word-break:keep-all}
 <figure class="pict"><a href="/in-korean/i-like-you/i-like-you-in-korean.png"><img src="/in-korean/i-like-you/i-like-you-in-korean.png" alt="I like you in Korean: 좋아해 (joahae) = I like you · to somebody close to you; 좋아해요 (joahaeyo) = I like you · polite; 좋아합니다 (joahamnida) = I like you; 네가 좋아 (nega joa) = I like you" width="1080" height="1350" loading="lazy" decoding="async"></a>
 <figcaption>On a phone, press and hold the picture to save it.</figcaption></figure>
 <p class="actions"><a class="btn alt" href="/in-korean/i-like-you/i-like-you-in-korean.png" download data-ev="share">Save the picture</a></p></section>
+<section class="more-tool"><h2>Are your names a good match in Korean?</h2>
+<p>Type two names to see them in Hangul and get a percentage from the strokes, as in the name game Korean students play on paper. Every step is shown.</p>
+<p class="actions"><a class="btn alt" href="/name/korean-name-compatibility/">Try the name game →</a></p></section>
 <section><h2>Be careful</h2>
 <p class="note"><span lang="ko">좋아해요</span> is “I like somebody or something”. <span lang="ko">좋아요</span> is “It’s good” or “Okay”. One syllable makes the difference.</p></section>
 <section><h2>Read it syllable by syllable</h2>
@@ -411,7 +414,8 @@ main{word-break:keep-all}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"ik-likeyou","url":"https://wordgardenapp.com/in-korean/i-like-you/?c=share","copied":"Link copied","copiedText":"Copied","stop":""})</script>
 <script>(function threeQuestions(t) {
   var W = window.WG, q = document.querySelectorAll('.tq'), left = q.length, good = 0

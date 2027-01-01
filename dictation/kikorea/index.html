@@ -514,7 +514,8 @@ footer a{display:inline-block;padding:6px 0}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"dc-kikorea","url":"https://wordgardenapp.com/dictation/kikorea/?c=share","copied":"Kiungo kimenakiliwa","copiedText":"Imenakiliwa","stop":""})</script>
 <script>window.WGQ=(function quizCore() {
   var B32 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', HAN = /[\uac00-\ud7a3\u3131-\u318e]/, LAT = /[A-Za-z\u00c0-\u024f\u1e00-\u1eff]/

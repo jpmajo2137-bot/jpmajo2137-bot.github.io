@@ -456,7 +456,8 @@ html:not(.voice) .vo{visibility:hidden}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"tt-saenghwal","url":"https://wordgardenapp.com/timetable/saenghwal-gyehoekpyo/?c=share","copied":"링크를 복사했어요","copiedText":"복사했어요","stop":""})</script>
 <script>(function(){var x=document.createElement('div');x.innerHTML="\u003cdiv id=\"tt-pr\">\u003cstyle id=\"tt-ps\">\u003c/style>\u003cimg alt=\"\">\u003c/div>";document.body.appendChild(x.firstChild)})()</script>
 <script>(function timetableDraw(t, D, SH) {

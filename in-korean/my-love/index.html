@@ -308,6 +308,9 @@ main{word-break:keep-all}
 <figure class="pict"><a href="/in-korean/my-love/my-love-in-korean.png"><img src="/in-korean/my-love/my-love-in-korean.png" alt="My love, honey and sweetheart in Korean: 내 사랑 (nae sarang) = my love · in songs, cards and messages; 자기야 (jagiya) = honey, sweetheart, babe · couples of any age; 여보 (yeobo) = honey, darling" width="1080" height="1350" loading="lazy" decoding="async"></a>
 <figcaption>On a phone, press and hold the picture to save it.</figcaption></figure>
 <p class="actions"><a class="btn alt" href="/in-korean/my-love/my-love-in-korean.png" download data-ev="share">Save the picture</a></p></section>
+<section class="more-tool"><h2>Are your names a good match in Korean?</h2>
+<p>Type two names to see them in Hangul and get a percentage from the strokes, as in the name game Korean students play on paper. Every step is shown.</p>
+<p class="actions"><a class="btn alt" href="/name/korean-name-compatibility/">Try the name game →</a></p></section>
 <section><h2>Be careful</h2>
 <p class="note">In front of parents or at work couples do not use these names. There they say the first name with <span lang="ko">씨</span>.</p></section>
 <section><h2>Read it syllable by syllable</h2>
@@ -406,7 +409,8 @@ main{word-break:keep-all}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"ik-mylove","url":"https://wordgardenapp.com/in-korean/my-love/?c=share","copied":"Link copied","copiedText":"Copied","stop":""})</script>
 <script>(function threeQuestions(t) {
   var W = window.WG, q = document.querySelectorAll('.tq'), left = q.length, good = 0

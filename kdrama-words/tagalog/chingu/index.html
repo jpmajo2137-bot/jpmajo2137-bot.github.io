@@ -277,6 +277,9 @@ footer a{display:inline-block;padding:6px 0}
 <p class="note">Ang <span lang="ko">남자 친구</span> ay halos laging “boyfriend”. Kung kaibigan lang na lalaki, <span lang="ko">남사친</span> (namsachin) ang salita.</p></section>
 <section><h2>Basahin pantig kada pantig</h2>
 <div class="blk"><div class="b1"><b lang="ko">친</b><span class="rr">chin</span><small lang="ko">ㅊ + ㅣ + ㄴ</small></div><div class="b1"><b lang="ko">구</b><span class="rr">gu</span><small lang="ko">ㄱ + ㅜ</small></div></div></section>
+<section class="more-tool"><h2>Sino ang tunay na nakakakilala sa iyo? 😄</h2>
+<p>Gumawa ng quiz na may 10 tanong tungkol sa iyo at i-send ang link sa barkada.</p>
+<p class="actions"><a class="btn alt" href="/games/friendship-quiz-tagalog/">Gumawa ng quiz →</a></p></section>
 <section><h2>Mga tanong</h2>
 <h3>Ano ang pagkakaiba ng chingu at chinguya?</h3>
 <p>Idinadagdag ang <span lang="ko">야</span> kapag tinatawag mo ang tao: <span lang="ko">친구야</span>, “uy, kaibigan!”</p>
@@ -289,9 +292,6 @@ footer a{display:inline-block;padding:6px 0}
 <div class="tq"><p class="q-head">2. Ang <span lang="ko">남친</span> ay pinaikling …</p><div class="q-opts wide"><button type="button"><span lang="ko">남동생</span></button><button type="button"><span lang="ko">남편</span></button><button type="button" data-ok><span lang="ko">남자 친구</span></button></div><p class="q-msg" role="status"></p></div>
 <div class="tq"><p class="q-head">3. Lalaki ka, at limang taon ang tanda sa iyo ng kaibigan mong lalaki. Paano mo siya ipapakilala?</p><div class="q-opts wide"><button type="button"><span lang="ko">제 동생이에요</span></button><button type="button" data-ok><span lang="ko">아는 형이에요</span></button><button type="button"><span lang="ko">제 친구예요</span></button></div><p class="q-msg" role="status"></p></div>
 <p class="q-score" id="tq-score" role="status"></p></div></section>
-<section class="more-tool"><h2>Diksiyonaryong Korean at Tagalog</h2>
-<p>May iba ka pang hinahanap? I-type ang salita sa Tagalog, English, o Korean. Puwede rin ang tunog, gaya ng “saranghae”. Makikita mo ang kahulugan, basa, at halimbawang pangungusap.</p>
-<p class="actions"><a class="btn alt" href="/korean-dictionary/tagalog/">Buksan ang diksiyonaryo →</a></p></section>
 <section><h2>Mga kaugnay na salita</h2>
 <p class="chips"><a class="chip" href="/kdrama-words/tagalog/dongsaeng/">dongsaeng&nbsp;<span lang="ko">동생</span></a><a class="chip" href="/kdrama-words/tagalog/hyung/">hyung&nbsp;<span lang="ko">형</span></a><a class="chip" href="/kdrama-words/tagalog/unnie/">unnie&nbsp;<span lang="ko">언니</span></a><a class="chip" href="/kdrama-words/tagalog/namchin/">namjachingu&nbsp;<span lang="ko">남자 친구</span></a></p></section>
 <section><h2>Iba pang salita</h2>
@@ -371,7 +371,8 @@ footer a{display:inline-block;padding:6px 0}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"dw-chingu-tl","url":"https://wordgardenapp.com/kdrama-words/tagalog/chingu/?c=share","copied":"Nakopya ang link","copiedText":"Nakopya","stop":""})</script>
 <script>(function threeQuestions(t) {
   var W = window.WG, q = document.querySelectorAll('.tq'), left = q.length, good = 0

@@ -300,6 +300,9 @@ main{word-break:keep-all}
 <p class="actions"><a class="btn alt" href="/tieng-han/ban-be/ban-be-tieng-han.png" download data-ev="share">Lưu ảnh</a></p></section>
 <section><h2>Cẩn thận</h2>
 <p class="note"><span lang="ko">여자 친구</span> và <span lang="ko">남자 친구</span> là bạn gái và bạn trai (người yêu). Bạn khác giới bình thường thì nói <span lang="ko">여사친</span>, <span lang="ko">남사친</span>.</p></section>
+<section class="more-tool"><h2>Ai hiểu bạn nhất? 😄</h2>
+<p>Tạo quiz 10 câu về bản thân rồi gửi link cho bạn bè.</p>
+<p class="actions"><a class="btn alt" href="/games/test-tinh-ban/">Tạo quiz →</a></p></section>
 <section><h2>Đọc từng âm tiết</h2>
 <div class="blk"><div class="b1"><b lang="ko">친</b><span class="rr">chin</span><small lang="ko">ㅊ + ㅣ + ㄴ</small></div><div class="b1"><b lang="ko">구</b><span class="rr">gu</span><small lang="ko">ㄱ + ㅜ</small></div></div>
 <p><a class="more" href="/write/luyen-viet-tieng-han/#t=%EC%B9%9C%EA%B5%AC">Viết <span lang="ko">&nbsp;친구&nbsp;</span> bằng ngón tay →</a></p></section>
@@ -317,9 +320,6 @@ main{word-break:keep-all}
 <div class="tq"><p class="q-head">2. <span lang="ko">여자 친구</span> là gì?</p><div class="q-opts wide"><button type="button">Bạn cùng lớp</button><button type="button">Chị gái</button><button type="button" data-ok>Bạn gái (người yêu)</button></div><p class="q-msg" role="status"></p></div>
 <div class="tq"><p class="q-head">3. “Bạn tôi” nói lịch sự thế nào?</p><div class="q-opts wide"><button type="button"><span lang="ko">새 친구</span></button><button type="button" data-ok><span lang="ko">제 친구</span></button><button type="button"><span lang="ko">네 친구</span></button></div><p class="q-msg" role="status"></p></div>
 <p class="q-score" id="tq-score" role="status"></p></div></section>
-<section class="more-tool"><h2>Từ điển Hàn – Việt, Việt – Hàn</h2>
-<p>Bạn muốn tra thêm từ khác? Hãy gõ tiếng Việt, chữ Hàn hoặc phiên âm như “saranghae”. Bạn sẽ thấy nghĩa, phiên âm, câu ví dụ và nghe được cách đọc.</p>
-<p class="actions"><a class="btn alt" href="/korean-dictionary/tu-dien-han-viet/">Mở từ điển →</a></p></section>
 <section><h2>Học tiếp</h2>
 <p class="chips"><a class="chip" href="/tieng-han/nguoi-yeu/">người yêu&nbsp;<span lang="ko">남자 친구</span></a><a class="chip" href="/tieng-han/toi/">tôi, mình&nbsp;<span lang="ko">저</span></a><a class="chip" href="/tieng-han/biet-danh/">Biệt danh</a><a class="chip" href="/tieng-han/toi-thich-ban/">tôi thích bạn&nbsp;<span lang="ko">좋아해</span></a><a class="chip" href="/kdrama-words/tieng-viet/gwenchana-la-gi/">gwenchana&nbsp;<span lang="ko">괜찮아</span></a></p></section>
 <section><h2>Những từ khác</h2>
@@ -399,7 +399,8 @@ main{word-break:keep-all}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"vk-ban","url":"https://wordgardenapp.com/tieng-han/ban-be/?c=share","copied":"Đã sao chép đường link","copiedText":"Đã sao chép","stop":""})</script>
 <script>(function threeQuestions(t) {
   var W = window.WG, q = document.querySelectorAll('.tq'), left = q.length, good = 0

@@ -425,7 +425,8 @@ main{word-break:keep-all}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"inkorean-en","url":"https://wordgardenapp.com/in-korean/?c=share","copied":"Link copied","copiedText":"Copied","stop":"■ Stop"})</script>
 <script>(function dictTool(find, rows, pages, t) {
   var W = window.WG, q = W.$('dq'), out = W.$('dres'), none = W.$('dnone'), near = W.$('dnear'), top = W.$('dtop'), told = false, MAX = 20, long = null, asked = false

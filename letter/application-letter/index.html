@@ -1073,7 +1073,8 @@ Ana Dela Cruz" aria-label="Copy: Short application letter for an e-mail, Tagalog
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"lt-apply","url":"https://wordgardenapp.com/letter/application-letter/?c=share","copied":"Nakopya ang link","copiedText":"Nakopya","stop":""})</script>
 <script>(function(){var x=document.createElement('div');x.id='lt-paper';document.body.appendChild(x)})()</script>
 <script>(function letterMaker(C, F, X) {

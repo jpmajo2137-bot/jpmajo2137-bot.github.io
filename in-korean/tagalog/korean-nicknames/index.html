@@ -315,6 +315,9 @@ main{word-break:keep-all}
 <figure class="pict"><a href="/in-korean/tagalog/korean-nicknames/korean-nicknames.png"><img src="/in-korean/tagalog/korean-nicknames/korean-nicknames.png" alt="Korean nicknames: 자기야 (jagiya) = babe, mahal; 여보 (yeobo) = mahal, hon; 내 사랑 (nae sarang) = mahal ko, my love; 애기야 (aegiya) = baby; 오빠 (oppa) = oppa; 공주 (gongju) = prinsesa" width="1080" height="1350" loading="lazy" decoding="async"></a>
 <figcaption>Sa phone, pindutin nang matagal ang larawan para i-save.</figcaption></figure>
 <p class="actions"><a class="btn alt" href="/in-korean/tagalog/korean-nicknames/korean-nicknames.png" download data-ev="share">I-save ang larawan</a></p></section>
+<section class="more-tool"><h2>Mag-FLAMES kayo! 😄</h2>
+<p>I-type ang dalawang pangalan: Friends ba, Lovers, o Enemies ang lalabas? May Korean name game din: porsiyento naman ang lalabas.</p>
+<p class="actions"><a class="btn alt" href="/name/flames/">Maglaro ng FLAMES →</a></p></section>
 <section><div class="gh"><h2>Magkakaibigan</h2><button type="button" class="all js-only" data-all="l-3">▶ Patugtugin lahat</button></div>
 <table class="wt" id="l-3"><thead><tr><th>Tagalog</th><th>Korean</th><th>Basa</th><th class="js-only"><span class="vh">Pakinggan</span></th></tr></thead><tbody>
 <tr data-a="88e8c2b410"><td>Minsu!<small>patinig sa dulo: pangalan + <span lang="ko">야</span></small></td><td><b lang="ko">민수야</b></td><td class="rr">minsuya</td><td class="js-only"><button type="button" class="spk js-only" aria-label="Pakinggan: 민수야"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
@@ -406,9 +409,6 @@ main{word-break:keep-all}
 <div class="tq"><p class="q-head">2. Alin ang klasikong pangalan ng pusa?</p><div class="q-opts wide"><button type="button"><span lang="ko">곰</span></button><button type="button"><span lang="ko">호랑이</span></button><button type="button" data-ok><span lang="ko">나비</span></button></div><p class="q-msg" role="status"></p></div>
 <div class="tq"><p class="q-head">3. Sino ang tinatawag na <span lang="ko">우리 강아지</span> ng lolo at lolang Koreano?</p><div class="q-opts wide"><button type="button">Ang doktor nila</button><button type="button" data-ok>Ang apo nila</button><button type="button">Ang kapitbahay nila</button></div><p class="q-msg" role="status"></p></div>
 <p class="q-score" id="tq-score" role="status"></p></div></section>
-<section class="more-tool"><h2>Diksiyonaryong Korean at Tagalog</h2>
-<p>May iba ka pang hinahanap? I-type ang salita sa Tagalog, English, o Korean. Puwede rin ang tunog, gaya ng “saranghae”. Makikita mo ang kahulugan, basa, at halimbawang pangungusap.</p>
-<p class="actions"><a class="btn alt" href="/korean-dictionary/tagalog/">Buksan ang diksiyonaryo →</a></p></section>
 <section id="faq"><h2>Mga madalas itanong</h2>
 <h3>Ano ang tawagan ng magkasintahang Koreano?</h3>
 <p><span lang="ko">자기야</span> (jagiya) ang pang-araw-araw. Kapag kasal na, marami ang nagsasabi ng <span lang="ko">여보</span> (yeobo), at kapag may anak na, ang pangalan ng anak: <span lang="ko">민준 엄마</span> (Minjun eomma), “mama ni Minjun”.</p>
@@ -494,7 +494,8 @@ main{word-break:keep-all}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"pt-nicknames","url":"https://wordgardenapp.com/in-korean/tagalog/korean-nicknames/?c=share","copied":"Nakopya ang link","copiedText":"Nakopya","stop":"■ Itigil"})</script>
 <script>(function listenQuiz(items, t) {
   var W = window.WG, box = W.$('lq'); if (!box) return
@@ -732,7 +733,7 @@ main{word-break:keep-all}
   $('nsave').addEventListener('click', function () { W.ev('share'); $('hold').hidden = false; file(function (b) { var a = document.createElement('a'); a.download = 'korean-nickname.png'; a.href = b ? URL.createObjectURL(b) : $('nimg').src; document.body.appendChild(a); a.click(); document.body.removeChild(a) }) })
   var sp = $('nshare')
   if (navigator.canShare && window.File) { try { if (navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] })) sp.hidden = false } catch (x) {} }
-  sp.addEventListener('click', function () { W.ev('share'); file(function (b) { if (!b) return; navigator.share({ files: [new File([b], 'korean-nickname.png', { type: 'image/png' })], text: T.picTitle + ' 🌱 ' + W.cfg.url }).catch(function () {}) }) })
+  sp.addEventListener('click', function () { W.ev('share'); file(function (b) { if (!b) return; W.give(new File([b], 'korean-nickname.png', { type: 'image/png' }), T.picTitle + ' 🌱 ' + W.cfg.url).catch(function () {}) }) })
   show(T.sample, true); W.nick = { read: read, list: function () { return list }, show: show }
 })(E,(function nameApp(E, D) {
   var LETTER = 'a 에이 b 비 c 시 d 디 e 이 f 에프 g 지 h 에이치 i 아이 j 제이 k 케이 l 엘 m 엠 n 엔 o 오 p 피 q 큐 r 아르 s 에스 t 티 u 유 v 브이 w 더블유 x 엑스 y 와이 z 제트'.split(' ')

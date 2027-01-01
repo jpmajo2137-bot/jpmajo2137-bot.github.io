@@ -312,6 +312,9 @@ main{word-break:keep-all}
 <figure class="pict"><a href="/tieng-han/toi-thich-ban/toi-thich-ban-tieng-han.png"><img src="/tieng-han/toi-thich-ban/toi-thich-ban-tieng-han.png" alt="Tôi thích bạn, anh thích em tiếng Hàn là gì?: 좋아해 (joahae) = anh thích em, em thích anh · với người thân thiết; 좋아해요 (joahaeyo) = tôi thích bạn · lịch sự; 좋아합니다 (joahamnida) = tôi thích bạn" width="1080" height="1350" loading="lazy" decoding="async"></a>
 <figcaption>Trên điện thoại, nhấn giữ ảnh để lưu.</figcaption></figure>
 <p class="actions"><a class="btn alt" href="/tieng-han/toi-thich-ban/toi-thich-ban-tieng-han.png" download data-ev="share">Lưu ảnh</a></p></section>
+<section class="more-tool"><h2>Hai cái tên hợp nhau bao nhiêu phần trăm?</h2>
+<p>Nhập hai tên để chơi trò đếm nét chữ Hàn và trò FLAMES. Chỉ để vui thôi nhé!</p>
+<p class="actions"><a class="btn alt" href="/name/boi-tinh-yeu-theo-ten/">Chơi thử →</a></p></section>
 <section><h2>Cẩn thận</h2>
 <p class="note"><span lang="ko">좋아해요</span> là “thích ai, thích cái gì”. <span lang="ko">좋아요</span> là “tốt, được”. Chỉ khác một âm tiết.</p></section>
 <section><h2>Đọc từng âm tiết</h2>
@@ -332,9 +335,6 @@ main{word-break:keep-all}
 <div class="tq"><p class="q-head">2. <span lang="ko">좋아요</span> và <span lang="ko">좋아해요</span> khác nhau thế nào?</p><div class="q-opts wide"><button type="button" data-ok><span lang="ko">좋아요</span> là “tốt”, <span lang="ko">좋아해요</span> là “thích”</button><button type="button">Không khác gì</button><button type="button"><span lang="ko">좋아요</span> chỉ dùng cho đồ ăn</button></div><p class="q-msg" role="status"></p></div>
 <div class="tq"><p class="q-head">3. <span lang="ko">고백</span> là gì?</p><div class="q-opts wide"><button type="button">Chia tay</button><button type="button">Xem mắt</button><button type="button" data-ok>Tỏ tình</button></div><p class="q-msg" role="status"></p></div>
 <p class="q-score" id="tq-score" role="status"></p></div></section>
-<section class="more-tool"><h2>Từ điển Hàn – Việt, Việt – Hàn</h2>
-<p>Bạn muốn tra thêm từ khác? Hãy gõ tiếng Việt, chữ Hàn hoặc phiên âm như “saranghae”. Bạn sẽ thấy nghĩa, phiên âm, câu ví dụ và nghe được cách đọc.</p>
-<p class="actions"><a class="btn alt" href="/korean-dictionary/tu-dien-han-viet/">Mở từ điển →</a></p></section>
 <section><h2>Học tiếp</h2>
 <p class="chips"><a class="chip" href="/tieng-han/tinh-yeu/">tình yêu&nbsp;<span lang="ko">사랑</span></a><a class="chip" href="/tieng-han/anh-nho-em/">anh nhớ em, em nhớ anh&nbsp;<span lang="ko">보고 싶어</span></a><a class="chip" href="/tieng-han/nguoi-yeu/">người yêu&nbsp;<span lang="ko">남자 친구</span></a><a class="chip" href="/tieng-han/gioi-lam/">giỏi lắm, tốt lắm&nbsp;<span lang="ko">잘했어요</span></a><a class="chip" href="/phrases/tieng-han/anh-yeu-em/">Anh yêu em</a></p></section>
 <section><h2>Những từ khác</h2>
@@ -414,7 +414,8 @@ main{word-break:keep-all}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"vk-thichban","url":"https://wordgardenapp.com/tieng-han/toi-thich-ban/?c=share","copied":"Đã sao chép đường link","copiedText":"Đã sao chép","stop":""})</script>
 <script>(function threeQuestions(t) {
   var W = window.WG, q = document.querySelectorAll('.tq'), left = q.length, good = 0

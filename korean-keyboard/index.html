@@ -462,7 +462,8 @@ kbd{display:inline-flex;align-items:center;justify-content:center;min-width:23px
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"keyboard-en","url":"https://wordgardenapp.com/korean-keyboard/?c=share","copied":"Link copied","copiedText":"Copied","stop":""})</script>
 <script>(function boardScript(K, rr, X, T) {
   var W = window.WG, $ = W.$, make = W.make, root = document.documentElement, kb = $('kb'), t = $('kt'), read = $('kr'), mean = $('km'), hear = $('kl'), tool = $('keyboard'), mode = 'w', shift = 0, told = {}, key = {}, x, list = kb.querySelectorAll('[data-k]')

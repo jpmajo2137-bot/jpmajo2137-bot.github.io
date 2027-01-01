@@ -315,6 +315,9 @@ main{word-break:keep-all}
 <figure class="pict"><a href="/in-korean/korean-nicknames/korean-nicknames.png"><img src="/in-korean/korean-nicknames/korean-nicknames.png" alt="Korean nicknames: 자기야 (jagiya) = honey, babe; 여보 (yeobo) = honey, darling; 내 사랑 (nae sarang) = my love; 애기야 (aegiya) = baby; 오빠 (oppa) = oppa; 공주 (gongju) = princess; 보물 (bomul) = treasure" width="1080" height="1350" loading="lazy" decoding="async"></a>
 <figcaption>On a phone, press and hold the picture to save it.</figcaption></figure>
 <p class="actions"><a class="btn alt" href="/in-korean/korean-nicknames/korean-nicknames.png" download data-ev="share">Save the picture</a></p></section>
+<section class="more-tool"><h2>Are your names a good match in Korean?</h2>
+<p>Type two names to see them in Hangul and get a percentage from the strokes, as in the name game Korean students play on paper. Every step is shown.</p>
+<p class="actions"><a class="btn alt" href="/name/korean-name-compatibility/">Try the name game →</a></p></section>
 <section><div class="gh"><h2>Friends</h2><button type="button" class="all js-only" data-all="l-3">▶ Play all</button></div>
 <table class="wt" id="l-3"><thead><tr><th>English</th><th>Korean</th><th>Say it</th><th class="js-only"><span class="vh">Listen</span></th></tr></thead><tbody>
 <tr data-a="88e8c2b410"><td>hey, Minsu!<small>a vowel at the end: name + <span lang="ko">야</span></small></td><td><b lang="ko">민수야</b></td><td class="rr">minsuya</td><td class="js-only"><button type="button" class="spk js-only" aria-label="Listen: 민수야"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button></td></tr>
@@ -491,7 +494,8 @@ main{word-break:keep-all}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"it-nicknames","url":"https://wordgardenapp.com/in-korean/korean-nicknames/?c=share","copied":"Link copied","copiedText":"Copied","stop":"■ Stop"})</script>
 <script>(function listenQuiz(items, t) {
   var W = window.WG, box = W.$('lq'); if (!box) return
@@ -729,7 +733,7 @@ main{word-break:keep-all}
   $('nsave').addEventListener('click', function () { W.ev('share'); $('hold').hidden = false; file(function (b) { var a = document.createElement('a'); a.download = 'korean-nickname.png'; a.href = b ? URL.createObjectURL(b) : $('nimg').src; document.body.appendChild(a); a.click(); document.body.removeChild(a) }) })
   var sp = $('nshare')
   if (navigator.canShare && window.File) { try { if (navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] })) sp.hidden = false } catch (x) {} }
-  sp.addEventListener('click', function () { W.ev('share'); file(function (b) { if (!b) return; navigator.share({ files: [new File([b], 'korean-nickname.png', { type: 'image/png' })], text: T.picTitle + ' 🌱 ' + W.cfg.url }).catch(function () {}) }) })
+  sp.addEventListener('click', function () { W.ev('share'); file(function (b) { if (!b) return; W.give(new File([b], 'korean-nickname.png', { type: 'image/png' }), T.picTitle + ' 🌱 ' + W.cfg.url).catch(function () {}) }) })
   show(T.sample, true); W.nick = { read: read, list: function () { return list }, show: show }
 })(E,(function nameApp(E, D) {
   var LETTER = 'a 에이 b 비 c 시 d 디 e 이 f 에프 g 지 h 에이치 i 아이 j 제이 k 케이 l 엘 m 엠 n 엔 o 오 p 피 q 큐 r 아르 s 에스 t 티 u 유 v 브이 w 더블유 x 엑스 y 와이 z 제트'.split(' ')

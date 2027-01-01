@@ -332,6 +332,9 @@ footer a{display:inline-block;padding:6px 0}
 <li data-a="760b798852"><button type="button" class="spk js-only" aria-label="Nghe: 한빛"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">한빛</b> <span class="rr">Han-bit</span><span class="mn">ánh sáng lớn</span></p></li>
 <li data-a="63ab7dd7a3"><button type="button" class="spk js-only" aria-label="Nghe: 다온"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">다온</b> <span class="rr">Da-on</span><span class="mn">mọi điều tốt lành đến</span></p></li>
 <li data-a="da6fcbacad"><button type="button" class="spk js-only" aria-label="Nghe: 바다"><svg class="i" aria-hidden="true"><use href="#spk"/></svg></button><p><b lang="ko">바다</b> <span class="rr">Ba-da</span><span class="mn">biển</span></p></li></ul></section>
+<section class="more-tool"><h2>Hai cái tên hợp nhau bao nhiêu phần trăm?</h2>
+<p>Nhập hai tên để chơi trò đếm nét chữ Hàn và trò FLAMES. Chỉ để vui thôi nhé!</p>
+<p class="actions"><a class="btn alt" href="/name/boi-tinh-yeu-theo-ten/">Chơi thử →</a></p></section>
 <section><h2>Các họ phổ biến nhất ở Hàn Quốc</h2>
 <ul class="nl"><li><div><b lang="ko">김</b><span>Kim</span><small lang="ko">金</small></div></li><li><div><b lang="ko">이</b><span>Lee</span><small lang="ko">李</small></div></li><li><div><b lang="ko">박</b><span>Park</span><small lang="ko">朴</small></div></li><li><div><b lang="ko">최</b><span>Choi</span><small lang="ko">崔</small></div></li><li><div><b lang="ko">정</b><span>Jung</span><small lang="ko">鄭</small></div></li><li><div><b lang="ko">강</b><span>Kang</span><small lang="ko">姜</small></div></li><li><div><b lang="ko">조</b><span>Cho</span><small lang="ko">趙</small></div></li><li><div><b lang="ko">윤</b><span>Yoon</span><small lang="ko">尹</small></div></li><li><div><b lang="ko">장</b><span>Jang</span><small lang="ko">張</small></div></li><li><div><b lang="ko">임</b><span>Lim</span><small lang="ko">林</small></div></li><li><div><b lang="ko">한</b><span>Han</span><small lang="ko">韓</small></div></li><li><div><b lang="ko">오</b><span>Oh</span><small lang="ko">吳</small></div></li><li><div><b lang="ko">서</b><span>Seo</span><small lang="ko">徐</small></div></li><li><div><b lang="ko">신</b><span>Shin</span><small lang="ko">申</small></div></li><li><div><b lang="ko">권</b><span>Kwon</span><small lang="ko">權</small></div></li><li><div><b lang="ko">황</b><span>Hwang</span><small lang="ko">黃</small></div></li><li><div><b lang="ko">안</b><span>Ahn</span><small lang="ko">安</small></div></li><li><div><b lang="ko">송</b><span>Song</span><small lang="ko">宋</small></div></li><li><div><b lang="ko">유</b><span>Yoo</span><small lang="ko">柳</small></div></li><li><div><b lang="ko">홍</b><span>Hong</span><small lang="ko">洪</small></div></li></ul></section>
 <section><h2>Tên người Hàn được đặt thế nào?</h2>
@@ -409,7 +412,8 @@ footer a{display:inline-block;padding:6px 0}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"name-vi","url":"https://wordgardenapp.com/name/ten-tieng-han/ten-han-quoc-hay/?c=share","copied":"Đã sao chép đường link","copiedText":"Đã sao chép","stop":""})</script>
 
 <script src="/wg-count.js" defer></script><script src="/wg-bar.js" defer></script>

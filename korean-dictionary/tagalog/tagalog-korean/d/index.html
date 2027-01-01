@@ -578,7 +578,8 @@ p,li,h2,h3,summary{word-break:keep-all;overflow-wrap:anywhere}</style>
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"kolexi-tl-b-d","url":"https://wordgardenapp.com/korean-dictionary/tagalog/tagalog-korean/d/?c=share","copied":"Nakopya ang link","copiedText":"Nakopya","stop":""})</script>
 <script>window.WG.LX=(function(){function lexiEngine(text, A, B) {
   var L = [], W = {}, G = {}, K = [], R = {}, T = {}, TA = {}, X = {}, SP = null, two = text.split('\n\n'), PH = lexiPairs(two[1] || '', A, B)

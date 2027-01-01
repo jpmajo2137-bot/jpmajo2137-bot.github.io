@@ -518,7 +518,8 @@ footer a{display:inline-block;padding:6px 0}
       if (navigator.share) navigator.share({ title: document.title, url: cfg.url }).catch(function (x) { if (!x || x.name !== 'AbortError') c() }); else c()
     })
   }
-  W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
+  function give(file, text) { var d = { files: [file] }; if (/android/i.test(navigator.userAgent)) d.text = text; return navigator.share(d) }
+  W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"bg-tagalogkorean","url":"https://wordgardenapp.com/bingo/tagalog-korean/?c=share","copied":"Nakopya ang link","copiedText":"Nakopya","stop":""})</script>
 <script>window.WGQ=(function quizCore() {
   var B32 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', HAN = /[\uac00-\ud7a3\u3131-\u318e]/, LAT = /[A-Za-z\u00c0-\u024f\u1e00-\u1eff]/
@@ -1051,7 +1052,7 @@ footer a{display:inline-block;padding:6px 0}
   function file(done) { var c = picture(); if (c.toBlob) c.toBlob(done, 'image/png') }
   function picShow() { var im = $('bimg'); W.ev('pdf'); im.src = picture().toDataURL('image/png'); im.alt = name(); $('bpic').hidden = false; $('bpic').scrollIntoView({ block: 'nearest', behavior: 'smooth' }) }
   function picSave() { file(function (b) { var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name() + '.png'; document.body.appendChild(a); a.click(); document.body.removeChild(a) }) }
-  function picShare() { file(function (b) { W.ev('share'); try { navigator.share({ files: [new File([b], 'bingo.png', { type: 'image/png' })], text: t.url + '?c=share' }).catch(function () {}) } catch (x) {} }) }
+  function picShare() { file(function (b) { W.ev('share'); try { W.give(new File([b], 'bingo.png', { type: 'image/png' }), t.url + '?c=share').catch(function () {}) } catch (x) {} }) }
   function own(rows, title, code, x) {
     var had = {}, l = [], q; rows.forEach(function (r) { var k = Q.plain(r[0]); if (!k || had[k]) return; had[k] = 1; l.push([r[0], r[1] || '', '']) }); l = l.slice(0, 100); if (l.length < B.FEW) { $('osaid').textContent = t.few.replace('{n}', B.FEW).replace('{m}', l.length); return false }
     q = { src: 'o', arg: 0, rows: l, title: title, code: code || Q.encode({ lang: t.code, kind: 0, title: title, rows: l.map(function (r) { return [r[0], r[1]] }) }), size: (x && x.size) || (s && s.size !== 9 && s.size) || t.set.size, free: x && x.size ? x.free : s ? s.free : t.set.free, show: x && x.size ? x.show : 0, easy: 0, seed: (x && x.seed) || seed() }; moved = true; if (t.goal && !(x && x.size)) { had = B.largest(l.length); q.size = had[0]; q.free = had[1] }
