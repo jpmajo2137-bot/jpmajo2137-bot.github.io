@@ -350,9 +350,9 @@ html:not(.voice) .vo{display:none}
 <ul class="ctl" id="ct-l"></ul>
 <p class="actions"><button type="button" class="btn alt" id="ct-c" data-copy="">Sao chép danh sách</button></p></div></div>
 <p class="meta">Ngày bạn chọn không được lưu và không gửi về cho chúng tôi.</p></div></section>
-<section class="more-tool"><h2>Cùng chơi trong nhóm chat nhé 😄</h2>
-<p>Gửi bảng ô số Thật hay Thách vào nhóm. Mỗi ô có một câu hỏi hoặc thử thách: mỗi người chọn một ô rồi trả lời hoặc làm theo.</p>
-<p class="actions"><a class="btn alt" href="/games/that-hay-thach/">Chơi Thật hay Thách →</a></p></section>
+<section class="more-tool"><h2>Hai bạn gọi nhau là gì?</h2>
+<p>150 biệt danh tiếng Việt, tiếng Anh và tiếng Hàn, tên nào cũng có giải thích. Bạn còn có thể ghép tên hai người thành một.</p>
+<p class="actions"><a class="btn alt" href="/name/biet-danh/">Chọn biệt danh →</a></p></section>
 <section id="cards"><h2>Thiệp kỷ niệm ngày yêu, ngày cưới</h2><p>Lưu thiệp hoặc gửi ngay. Bấm “Ghi tên” để thêm tên và đổi lời chúc.</p>
 <ul class="cdl" id="cdl">
 <li><a href="/cards/dem-ngay-yeu/thiep-ky-niem-100-ngay-yeu.jpg"><img src="/cards/dem-ngay-yeu/thiep-ky-niem-100-ngay-yeu.jpg" alt="Thiệp kỷ niệm: Kỷ niệm 100 ngày yêu, bánh kem cắm nến số 100" width="1080" height="1350" decoding="async"></a><p class="fw">Tròn 100 ngày yêu</p><p class="cb"><a class="btn alt" href="/cards/dem-ngay-yeu/thiep-ky-niem-100-ngay-yeu.jpg" download data-card="Gửi" data-ev="share">Lưu</a><a class="btn mk" href="#make" data-mk="0">Ghi tên</a></p></li>
@@ -487,6 +487,7 @@ html:not(.voice) .vo{display:none}
 </main>
 <footer>
 <p>© Joung Hun Park · WordGarden · <a href="/wordgarden-privacy/">Chính sách quyền riêng tư</a></p>
+<p>Từ vựng tiếng Hàn: <a href="https://www.youtube.com/@vuontu.tienghan" rel="me noopener">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61598390873233" rel="me noopener">Facebook</a></p>
 </footer>
 </div>
 <script>(function baseScript(cfg) {
@@ -789,14 +790,17 @@ html:not(.voice) .vo{display:none}
     box.setAttribute('data-wait', '1')
     Promise.all(need).then(function (x) {
       if (mine !== round) return
-      paint(x[0])
-      canvas.toBlob(function (b) {
-        if (!b || mine !== round) return
+      paint(x[0]); var cardDone = false
+      function takeCard(b) {
+        if (!b || cardDone || mine !== round) return
+        cardDone = true
         var old = url; blob = b; url = URL.createObjectURL(b); im.src = url; im.alt = t.preview + ': ' + big.value.replace(/\s+/g, ' ').trim() + (years() ? ', ' + years() : ''); save.href = url; save.setAttribute('download', named()); if (old) setTimeout(function () { URL.revokeObjectURL(old) }, 4000)
         box.removeAttribute('data-wait'); box.setAttribute('data-done', mine)
-      }, 'image/jpeg', 0.92)
+      }
+      canvas.toBlob(takeCard, 'image/jpeg', 0.92); setTimeout(function () { if (!cardDone && mine === round) takeCard(bytesOf(canvas.toDataURL('image/jpeg', 0.92))) }, 1000)
     }, function () { box.removeAttribute('data-wait') })
   }
+  function bytesOf(u) { try { var s = atob(u.split(',')[1]), a = new Uint8Array(s.length), i; for (i = 0; i < s.length; i++) a[i] = s.charCodeAt(i); return new Blob([a], { type: 'image/jpeg' }) } catch (x) { return null } }
   function named() { return (tall ? t.wall : t.file) + '.jpg' }
   function size(on) { tall = !!on && !!sizes.length; sizes.forEach(function (b) { b.setAttribute('aria-pressed', (b.getAttribute('data-z') === '1') === tall ? 'true' : 'false') }); im.parentNode.classList[tall ? 'add' : 'remove']('tall') }
   function first() { if (!used) { used = true; W.ev('start') } }

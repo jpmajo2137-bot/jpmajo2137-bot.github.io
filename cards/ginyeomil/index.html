@@ -350,9 +350,9 @@ html:not(.voice) .vo{display:none}
 <ul class="ctl" id="ct-l"></ul>
 <p class="actions"><button type="button" class="btn alt" id="ct-c" data-copy="">기념일 목록 복사</button></p></div></div>
 <p class="meta">고른 날짜는 저장하지 않고, 저희 쪽으로 보내지도 않아요.</p></div></section>
-<section class="more-tool"><h2><span lang="ko">채팅방에서 같이 해요</span> 😄</h2>
-<p><span lang="ko">밸런스 게임 숫자판을 단체 채팅방에 보내 보세요</span>. <span lang="ko">번호마다 질문이 숨어 있어서 하나씩 골라 대답하면 돼요</span>.</p>
-<p class="actions"><a class="btn alt" href="/games/balance-game/">밸런스 게임 하기 →</a></p></section>
+<section class="more-tool"><h2><span lang="ko">둘만의 애칭</span>, <span lang="ko">정했나요</span>?</h2>
+<p><span lang="ko">한국어와 영어 애칭</span>, <span lang="ko">커플 세트</span>, <span lang="ko">연락처 저장명까지</span> 141<span lang="ko">개를 모았어요</span>. <span lang="ko">두 사람 이름을 섞어 새 애칭도 만들 수 있어요</span>.</p>
+<p class="actions"><a class="btn alt" href="/name/aeching/">애칭 찾아보기 →</a></p></section>
 <section id="cards"><h2>100일, 1주년, 결혼기념일 카드</h2><p>카드를 저장하거나 바로 보내세요. ‘이름 넣기’를 누르면 받는 사람 이름과 글을 바꿀 수 있어요.</p>
 <ul class="cdl" id="cdl">
 <li><a href="/cards/ginyeomil/ginyeomil-card-100il.jpg"><img src="/cards/ginyeomil/ginyeomil-card-100il.jpg" alt="기념일 카드 이미지: 우리 100일!, 숫자 100 모양 초가 꽂힌 케이크" width="1080" height="1350" decoding="async"></a><p class="fw">사귄 지 100일</p><p class="cb"><a class="btn alt" href="/cards/ginyeomil/ginyeomil-card-100il.jpg" download data-card="보내기" data-ev="share">저장</a><a class="btn mk" href="#make" data-mk="0">이름 넣기</a></p></li>
@@ -495,6 +495,7 @@ html:not(.voice) .vo{display:none}
 </main>
 <footer>
 <p>© Joung Hun Park · WordGarden · <a href="/wordgarden-privacy/">개인정보처리방침</a></p>
+<p>하루 영단어: <a href="https://www.youtube.com/@wordgardenapp" rel="me noopener">유튜브</a> · <a href="https://www.instagram.com/wordgardenapp/" rel="me noopener">인스타그램</a></p>
 </footer>
 </div>
 <script>(function baseScript(cfg) {
@@ -797,14 +798,17 @@ html:not(.voice) .vo{display:none}
     box.setAttribute('data-wait', '1')
     Promise.all(need).then(function (x) {
       if (mine !== round) return
-      paint(x[0])
-      canvas.toBlob(function (b) {
-        if (!b || mine !== round) return
+      paint(x[0]); var cardDone = false
+      function takeCard(b) {
+        if (!b || cardDone || mine !== round) return
+        cardDone = true
         var old = url; blob = b; url = URL.createObjectURL(b); im.src = url; im.alt = t.preview + ': ' + big.value.replace(/\s+/g, ' ').trim() + (years() ? ', ' + years() : ''); save.href = url; save.setAttribute('download', named()); if (old) setTimeout(function () { URL.revokeObjectURL(old) }, 4000)
         box.removeAttribute('data-wait'); box.setAttribute('data-done', mine)
-      }, 'image/jpeg', 0.92)
+      }
+      canvas.toBlob(takeCard, 'image/jpeg', 0.92); setTimeout(function () { if (!cardDone && mine === round) takeCard(bytesOf(canvas.toDataURL('image/jpeg', 0.92))) }, 1000)
     }, function () { box.removeAttribute('data-wait') })
   }
+  function bytesOf(u) { try { var s = atob(u.split(',')[1]), a = new Uint8Array(s.length), i; for (i = 0; i < s.length; i++) a[i] = s.charCodeAt(i); return new Blob([a], { type: 'image/jpeg' }) } catch (x) { return null } }
   function named() { return (tall ? t.wall : t.file) + '.jpg' }
   function size(on) { tall = !!on && !!sizes.length; sizes.forEach(function (b) { b.setAttribute('aria-pressed', (b.getAttribute('data-z') === '1') === tall ? 'true' : 'false') }); im.parentNode.classList[tall ? 'add' : 'remove']('tall') }
   function first() { if (!used) { used = true; W.ev('start') } }

@@ -423,6 +423,7 @@ html:not(.voice) .vo{display:none}
 </main>
 <footer>
 <p>© Joung Hun Park · WordGarden · <a href="/wordgarden-privacy/">Privacy policy</a></p>
+<p>Korean words on <a href="https://www.youtube.com/@wordgardenkorean" rel="me noopener">YouTube</a></p>
 </footer>
 </div>
 <script>(function baseScript(cfg) {
@@ -725,14 +726,17 @@ html:not(.voice) .vo{display:none}
     box.setAttribute('data-wait', '1')
     Promise.all(need).then(function (x) {
       if (mine !== round) return
-      paint(x[0])
-      canvas.toBlob(function (b) {
-        if (!b || mine !== round) return
+      paint(x[0]); var cardDone = false
+      function takeCard(b) {
+        if (!b || cardDone || mine !== round) return
+        cardDone = true
         var old = url; blob = b; url = URL.createObjectURL(b); im.src = url; im.alt = t.preview + ': ' + big.value.replace(/\s+/g, ' ').trim() + (years() ? ', ' + years() : ''); save.href = url; save.setAttribute('download', named()); if (old) setTimeout(function () { URL.revokeObjectURL(old) }, 4000)
         box.removeAttribute('data-wait'); box.setAttribute('data-done', mine)
-      }, 'image/jpeg', 0.92)
+      }
+      canvas.toBlob(takeCard, 'image/jpeg', 0.92); setTimeout(function () { if (!cardDone && mine === round) takeCard(bytesOf(canvas.toDataURL('image/jpeg', 0.92))) }, 1000)
     }, function () { box.removeAttribute('data-wait') })
   }
+  function bytesOf(u) { try { var s = atob(u.split(',')[1]), a = new Uint8Array(s.length), i; for (i = 0; i < s.length; i++) a[i] = s.charCodeAt(i); return new Blob([a], { type: 'image/jpeg' }) } catch (x) { return null } }
   function named() { return (tall ? t.wall : t.file) + '.jpg' }
   function size(on) { tall = !!on && !!sizes.length; sizes.forEach(function (b) { b.setAttribute('aria-pressed', (b.getAttribute('data-z') === '1') === tall ? 'true' : 'false') }); im.parentNode.classList[tall ? 'add' : 'remove']('tall') }
   function first() { if (!used) { used = true; W.ev('start') } }
