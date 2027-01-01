@@ -993,6 +993,7 @@
     ["Jaribio la Kiingereza la dakika 2","Kuna maneno ya uongo ndani yake. Jua unajua maneno mangapi ya Kiingereza.","Anza jaribio","/test/kiingereza/"],
     ["SMS za mapenzi, kubembeleza na msamaha","Kwa mpenzi aliye karibu au mbali, anayeumwa au aliyekasirika. Chagua SMS na uitume papo hapo, au weka jina lake kwenye kadi.","Chagua SMS","/cards/mapenzi/"],
     ["Kamusi ya Kiingereza na Kiswahili","Andika neno la Kiingereza au la Kiswahili upate maana, visawe, mfano na matamshi. Ina maneno 16,953.","Tafuta neno","/kamusi/"],
+    ["Maswali ya interview na majibu","Maswali 80 ya usaili wa kazi kwa Kiingereza, yenye majibu, tafsiri ya Kiswahili na sauti. Fanya mazoezi, au andaa jibu lako la “Tell me about yourself”.","Fanya mazoezi","/interview/maswali-ya-interview/"],
     ["Vichekesho 103 vya Kiswahili na Kiingereza","Mwalimu na mwanafunzi, daktari, mpenzi na wanyama: vichekesho vifupi na safi. Nakili kimoja, au ukitume kama kadi yenye picha.","Soma vichekesho","/cards/vichekesho/"],
     ["Truth or Dare kwa Kiswahili","Maswali na vitendo 172 kwa Kiswahili na Kiingereza. Chezeni pamoja, au tuma ubao wa namba kwenye kikundi chenu.","Cheza Truth or Dare","/games/truth-or-dare-kiswahili/"],
     ["Majina ya kumuita mpenzi","Chagua majina matano unayoyapenda, mtumie mpenzi wako, naye achague moja.","Chagua jina","/name/majina-ya-mpenzi/"],

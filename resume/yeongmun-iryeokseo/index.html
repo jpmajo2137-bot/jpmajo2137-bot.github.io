@@ -259,6 +259,7 @@ footer a{display:inline-block;padding:6px 0}
 .cvpg img{display:block;width:100%;height:100%;object-fit:contain}
 @supports (font:-apple-system-body){.cvpg{height:auto}.cvpg img{width:92%;height:auto;margin:0 auto}}}
 
+.cvv{margin:6px 0 2px;font-size:14px;font-weight:700;color:var(--muted)}
 .cvb{display:block;margin:1px 0 0;font-size:14px;line-height:1.45;font-weight:400;font-style:normal;color:var(--muted)}.cvt .cvb,.cvt h4 span{color:#4b6b55}.cvt h4 span{margin-left:6px;font-size:14px;font-weight:600;letter-spacing:0;text-transform:none}.cvt li{margin:4px 0}
 .cvn{margin:0;padding-left:24px}.cvn li{margin:0 0 18px}.cvn p{margin:0;font-weight:600}.cvn .cvb{margin:3px 0 8px;font-size:15px}
 .cvh{display:grid;gap:4px 26px}.cvh h3{margin:14px 0 4px;font-size:17px}.cvh ul{margin:0;padding-left:20px}.cvh li{margin:6px 0}
@@ -645,7 +646,7 @@ footer a{display:inline-block;padding:6px 0}
   function leaf(x) { return { x: x || '', s: x ? 1 : 0 } }
   function fresh(d) { var o = {}; ONE.forEach(function (k) { o[k] = leaf(d[k]) }); Object.keys(MANY).forEach(function (g) { o[g] = d[g].map(function (e) { var r = {}; MANY[g].forEach(function (k) { r[k] = leaf(e[k]) }); return r }) }); return o }
   function start() { var k = X.kinds[0]; return { k: 0, look: k.look, ink: k.ink, size: X.size, off: k.d.own ? {} : { own: 1 }, mine: {}, n: {}, d: fresh(k.d) } }
-  var s = start(), photo = null
+  var s = start(), photo = null, N = X.n || X.kinds.length // a page with two languages has every sample twice: 0 … N-1 in its own language, N … in English
   function get(p) { var q = p.split('.'); return q.length === 1 ? s.d[p] : (s.d[q[0]][+q[1]] || {})[q[2]] }
   function take(i) {
     var f = fresh(X.kinds[i].d)
@@ -668,10 +669,11 @@ footer a{display:inline-block;padding:6px 0}
     return o
   }
   function seen() { return build(function (p, l) { return blank(l.x) ? '' : l.x }) }
-  function label(p) { var q = p.split('.'); return X.short[q.length === 1 ? p : q[0] === 'edu' && q[2] !== 'w' ? 'e' + q[2] : q[2]] || '' }
+  function label(p) { var q = p.split('.'); return (X.kinds[s.k].short || X.short)[q.length === 1 ? p : q[0] === 'edu' && q[2] !== 'w' ? 'e' + q[2] : q[2]] || '' }
   function out() { return build(function (p, l) { return blank(l.x) ? '' : l.s && fact(p) ? '[' + label(p) + ']' : l.x }) }
   function secs(d) { var k = X.kinds[s.k]; return R.parts(d, k.heads, k.first).filter(function (x) { return !s.off[x.id] }) }
-  function look() { return { look: s.look, ink: s.ink, size: s.size, photo: !!photo, head: X.head, contact: X.kinds[s.k].heads.contact } }
+  function look() { return { look: s.look, ink: s.ink, size: s.size, photo: !!photo, head: X.kinds[s.k].head || X.head, contact: X.kinds[s.k].heads.contact, lang: tongue(s.k) } }
+  function tongue(i) { return X.kinds[i].l || X.l || '' }
   function shown(p) { return !s.off[p.split('.')[0]] }
   function each(f) { ONE.forEach(function (k) { f(k, s.d[k]) }); Object.keys(MANY).forEach(function (g) { s.d[g].forEach(function (e, i) { MANY[g].forEach(function (k) { f(g + '.' + i + '.' + k, e[k]) }) }) }) }
   function state() {
@@ -710,8 +712,8 @@ footer a{display:inline-block;padding:6px 0}
   }
   function press(a, f) { all('[' + a + ']', box).forEach(function (b) { b.setAttribute('aria-pressed', f(b.getAttribute(a)) ? 'true' : 'false') }) }
   function show(whole) {
-    press('data-k', function (x) { return +x === s.k }); press('data-look', function (x) { return x === s.look }); press('data-ink', function (x) { return x === s.ink }); press('data-size', function (x) { return x === s.size }); press('data-sec', function (x) { return !s.off[x] })
-    all('[data-g]', box).forEach(function (g) { g.hidden = !!s.off[g.getAttribute('data-g')] }); all('[data-n]', box).forEach(function (n) { n.hidden = +n.getAttribute('data-n') !== s.k })
+    press('data-lang', function (x) { return +x === (s.k < N ? 0 : 1) }); press('data-k', function (x) { return +x === s.k % N }); press('data-look', function (x) { return x === s.look }); press('data-ink', function (x) { return x === s.ink }); press('data-size', function (x) { return x === s.size }); press('data-sec', function (x) { return !s.off[x] })
+    all('[data-g]', box).forEach(function (g) { g.hidden = !!s.off[g.getAttribute('data-g')] }); all('[data-n]', box).forEach(function (n) { n.hidden = +n.getAttribute('data-n') !== s.k % N })
     if (whole) lists()
     all('[data-p]', box).forEach(fill); $('photo-t').textContent = X.photo[photo ? 1 : 0]; $('nophoto').hidden = !photo; draw(); store()
   }
@@ -740,7 +742,7 @@ footer a{display:inline-block;padding:6px 0}
   function sheets(k) { return Promise.resolve().then(function () { var d = out(); return F.canvases(R.layout(d, secs(d), look()), photo, k) }) }
   function fileName() { var n = s.d.name.s ? '' : s.d.name.x; n = n.normalize ? n.normalize('NFD').replace(/[\u0300-\u036f]/g, '') : n; n = n.replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40); return (n ? n + '-' : '') + X.file }
   function title(d) { return X.word + (/^\[/.test(d.name) || !d.name ? '' : ' – ' + d.name) }
-  function pdf() { return Promise.resolve().then(function () { var d = out(); return F.pdf(R.layout(d, secs(d), look()), photo, title(d)) }) }
+  function pdf() { return Promise.resolve().then(function () { var d = out(); return F.pdf(R.layout(d, secs(d), look()), photo, title(d), look().lang) }) }
   function docx() { return Promise.resolve().then(function () { var d = out(), p = secs(d), o = look(); return F.docx(d, p, o, R.layout(d, p, o).z, photo) }) }
   function pic() { return sheets(2).then(function (c) { var r = doc.createElement('canvas'), g, h = 0; r.width = c[0].width; r.height = c[0].height * c.length; g = r.getContext('2d'); c.forEach(function (x) { g.drawImage(x, 0, h); h += x.height }); return F.jpeg(r) }) }
   var safari = false, can = false
@@ -756,8 +758,8 @@ footer a{display:inline-block;padding:6px 0}
   }
   function give(kind, make, end) { return function () { var n = fileName() + end; if (kind === 'pic' ? can : can && safari) hand(kind, n, make); else work(function () { return make().then(function (b) { down(b, n); finished() }) }) } }
   function sampleFile(i, kind, b) {
-    var k = X.kinds[i], p = R.parts(k.d, k.heads, k.first), o = { look: k.look, ink: k.ink, size: X.size, photo: false, head: X.head, contact: k.heads.contact }, r = R.layout(k.d, p, o), n = X.file + '-' + k.k + (kind === 'pdf' ? '.pdf' : '.docx')
-    function make() { return Promise.resolve(kind === 'pdf' ? F.pdf(r, null, X.word + ' – ' + k.name) : F.docx(k.d, p, o, r.z, null)) }
+    var k = X.kinds[i], p = R.parts(k.d, k.heads, k.first), o = { look: k.look, ink: k.ink, size: X.size, photo: false, head: k.head || X.head, contact: k.heads.contact, lang: tongue(i) }, r = R.layout(k.d, p, o), n = (k.file || X.file + '-' + k.k) + (kind === 'pdf' ? '.pdf' : '.docx')
+    function make() { return Promise.resolve(kind === 'pdf' ? F.pdf(r, null, X.word + ' – ' + k.name, o.lang) : F.docx(k.d, p, o, r.z, null)) }
     function there(x) { var m = b.parentNode.nextElementSibling; if (m) m.textContent = x || '' }
     if (can && safari) hand('s' + i + kind, n, make, there); else work(function () { return make().then(function (f) { down(f, n); finished() }) }, there)
   }
@@ -778,7 +780,8 @@ footer a{display:inline-block;padding:6px 0}
     if ((b = W.up(e.target, 'data-use'))) { begin(); take(+b.getAttribute('data-use')); show(true); say(''); box.scrollIntoView(); return }
     if ((b = W.up(e.target, 'data-file'))) { x = b.getAttribute('data-file').split('/'); sampleFile(+x[0], x[1], b); return }
     if (!box.contains(e.target)) return
-    if ((b = W.up(e.target, 'data-k'))) { begin(); take(+b.getAttribute('data-k')); show(true); say(''); return }
+    if ((b = W.up(e.target, 'data-lang'))) { begin(); take(s.k % N + (+b.getAttribute('data-lang') ? N : 0)); show(true); say(''); return }
+    if ((b = W.up(e.target, 'data-k'))) { begin(); take(+b.getAttribute('data-k') + (s.k < N ? 0 : N)); show(true); say(''); return }
     if ((b = W.up(e.target, 'data-look'))) { begin(); s.look = b.getAttribute('data-look'); s.mine.look = 1; show(); say(''); return }
     if ((b = W.up(e.target, 'data-ink'))) { begin(); s.ink = b.getAttribute('data-ink'); s.mine.ink = 1; show(); say(''); return }
     if ((b = W.up(e.target, 'data-size'))) { begin(); s.size = b.getAttribute('data-size'); show(); say(''); return }
@@ -812,7 +815,7 @@ footer a{display:inline-block;padding:6px 0}
   $('big').addEventListener('click', function () { var on = !/ big/.test(sheet.className); sheet.className = 'cvs' + (on ? ' big' : ''); this.setAttribute('aria-pressed', on ? 'true' : 'false') })
   $('pdf').addEventListener('click', give('pdf', pdf, '.pdf')); $('doc').addEventListener('click', give('doc', docx, '.docx')); $('pic').addEventListener('click', give('pic', pic, '.jpg'))
   $('print').addEventListener('click', function () { work(print) })
-  $('copy').addEventListener('click', function () { var d = out(); begin(); W.copy(R.text(d, secs(d), X.head), function (ok) { say(ok ? t.copied + ' ' + state() : t.fail); if (ok) finished() }) })
+  $('copy').addEventListener('click', function () { var d = out(); begin(); W.copy(R.text(d, secs(d), look().head), function (ok) { say(ok ? t.copied + ' ' + state() : t.fail); if (ok) finished() }) })
   window.addEventListener('pageshow', function (e) { if (e.persisted) [50, 600].forEach(function (n) { setTimeout(function () { show(true) }, n) }) })
   restore(); root.classList.add('cvm'); show(true)
 })(R,(function resumeFiles(R) {
@@ -850,7 +853,7 @@ footer a{display:inline-block;padding:6px 0}
     return '(' + s + ')'
   }
   var NAMES = { h: 'Helvetica', hb: 'Helvetica-Bold', hi: 'Helvetica-Oblique', t: 'Times-Roman', tb: 'Times-Bold', ti: 'Times-Italic' }
-  function pdf(r, photo, title) {
+  function pdf(r, photo, title, lang) {
     var real = r.out.every(function (o) { return !o.t || R.known(o.t) }), parts = [], len = 0, off = [], next = 3, kids = [], fonts = {}, pics = [], jobs = []
     function put(a) { parts.push(a); len += typeof a === 'string' ? a.length : a.size }
     function obj(k, head, b) { off[k] = len; put(k + ' 0 obj\n' + head + '\n'); if (b) { put('stream\n'); put(b); put('\nendstream\n') } put('endobj\n') }
@@ -870,7 +873,7 @@ footer a{display:inline-block;padding:6px 0}
         if (!to || !/^[\x21-\x7e]+$/.test(to)) return
         w = R.width(o.t, o.f, o.z); notes.push({ id: ++note, p: o.p, s: '<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[' + [o.x - (o.a === 'c' ? w / 2 : 0), r.h - o.y - o.z * 0.3, o.x + (o.a === 'c' ? w / 2 : w), r.h - o.y + o.z * 0.9].map(n2).join(' ') + ']/A<</S/URI/URI ' + plain(to) + '>>>>' })
       })
-      obj(1, '<</Type/Catalog/Pages 2 0 R/Lang(en)/ViewerPreferences<</DisplayDocTitle true>>>>'); obj(2, '<</Type/Pages/Count ' + r.pages + '/Kids[' + kids.map(function (k) { return k + ' 0 R' }).join(' ') + ']>>'); obj(3, '<</Title ' + hex(title) + '/Creator(wordgardenapp.com)>>')
+      obj(1, '<</Type/Catalog/Pages 2 0 R/Lang(' + (lang || 'en') + ')/ViewerPreferences<</DisplayDocTitle true>>>>'); obj(2, '<</Type/Pages/Count ' + r.pages + '/Kids[' + kids.map(function (k) { return k + ' 0 R' }).join(' ') + ']>>'); obj(3, '<</Title ' + hex(title) + '/Creator(wordgardenapp.com)>>')
       for (font in fonts) obj(fonts[font], '<</Type/Font/Subtype/Type1/BaseFont/' + NAMES[font] + '/Encoding/WinAnsiEncoding>>')
       if (ph) image(ph, photo.blob, photo.w, photo.h)
       sheets.forEach(function (s, j) { image(pics[j], s.b, s.w, s.h) })
