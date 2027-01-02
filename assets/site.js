@@ -993,6 +993,7 @@
     ["Jaribio la Kiingereza la dakika 2","Kuna maneno ya uongo ndani yake. Jua unajua maneno mangapi ya Kiingereza.","Anza jaribio","/test/kiingereza/"],
     ["SMS za mapenzi, kubembeleza na msamaha","Kwa mpenzi aliye karibu au mbali, anayeumwa au aliyekasirika. Chagua SMS na uitume papo hapo, au weka jina lake kwenye kadi.","Chagua SMS","/cards/mapenzi/"],
     ["Ijumaa Kareem, Jumapili njema, wiki njema","SMS na kadi zenye jina kwa kila siku ya wiki. Nakili ujumbe, kisha uutume.","Chagua SMS","/cards/ijumaa-kareem/"],
+    ["Ugua pole, safari njema, hongera kwa harusi","SMS na kadi zenye jina kwa nyakati muhimu za maisha. Nakili ujumbe, kisha uutume.","Chagua SMS","/cards/ugua-pole/"],
     ["Kamusi ya Kiingereza na Kiswahili","Andika neno la Kiingereza au la Kiswahili upate maana, visawe, mfano na matamshi. Ina maneno 16,953.","Tafuta neno","/kamusi/"],
     ["Maana ya jina lako","Andika jina lako uone maana yake na asili yake, kisha utengeneze kadi yenye neno zuri la Kiingereza kwa kila herufi.","Tafuta maana ya jina","/name/maana-ya-jina/"],
     ["Maswali ya interview na majibu","Maswali 80 ya usaili wa kazi kwa Kiingereza, yenye majibu, tafsiri ya Kiswahili na sauti. Fanya mazoezi, au andaa jibu lako la “Tell me about yourself”.","Fanya mazoezi","/interview/maswali-ya-interview/"],
