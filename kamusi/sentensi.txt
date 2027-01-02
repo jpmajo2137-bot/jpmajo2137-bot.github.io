@@ -255,7 +255,7 @@ I sat in the back of the bus.|Nilikaa nyuma ya basi.
 He is my best friend.|Yeye ni rafiki yangu wa karibu zaidi.
 We play soccer after school.|Sisi hucheza mpira wa miguu baada ya shule.||55083a1217
 Grandpa fell asleep in his favourite chair.|Babu alipitiwa na usingizi kwenye kiti anachokipenda.
-See you next week!|Tuonane wiki ijayo!
+See you next week!|Tuonane wiki ijayo!||cfea6d6b2d
 Mom is busy, so let’s help with dinner.|Mama ana shughuli nyingi, kwa hiyo tumsaidie kupika chakula cha jioni.
 Do you want milk or juice?|Unataka maziwa au juisi?
 What time does the movie start?|Filamu itaanza saa ngapi?

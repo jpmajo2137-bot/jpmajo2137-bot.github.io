@@ -255,7 +255,7 @@ I sat in the back of the bus.|Umupo ako sa likuran ng bus.
 He is my best friend.|Siya ang matalik kong kaibigan.
 We play soccer after school.|Naglalaro kami ng soccer pagkatapos ng klase.||55083a1217
 Grandpa fell asleep in his favorite chair.|Nakatulog si Lolo sa paborito niyang upuan.
-See you next week!|Kita tayo sa susunod na linggo!
+See you next week!|Kita tayo sa susunod na linggo!||cfea6d6b2d
 Mom is busy, so let’s help with dinner.|Abala si Nanay, kaya tulungan natin siya sa hapunan.
 Do you want milk or juice?|Gusto mo ba ng gatas o juice?
 What time does the movie start?|Anong oras magsisimula ang pelikula?

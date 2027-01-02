@@ -966,6 +966,7 @@ Bút hồng viết tiếp một xuân tươi">Sao chép</button><a class="chip m
   if (!box) return
   function next(rule, base) {
     var k = rule.charAt(0), y = base.getFullYear(), i, a, d
+    if (k === 'w') return new Date(y, base.getMonth(), base.getDate() + (+rule.slice(1) - base.getDay() + 7) % 7)
     if (k === 'm') { d = new Date(y, base.getMonth(), +rule.slice(1)); return d < base ? new Date(y, base.getMonth() + 1, +rule.slice(1)) : d }
     if (k === 'f') { d = new Date(y, rule.slice(1, 3) - 1, +rule.slice(3)); return d < base ? new Date(y + 1, rule.slice(1, 3) - 1, +rule.slice(3)) : d }
     for (i = 0, a = rule.slice(1).split(','); i < a.length; i++) { d = new Date(+a[i].slice(0, 4), a[i].slice(4, 6) - 1, +a[i].slice(6)); if (d >= base) return d }
