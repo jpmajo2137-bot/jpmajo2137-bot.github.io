@@ -17522,3 +17522,260 @@ Whoever holds two things will lose one.|Mshika mbili moja humponyoka.|/swahili-i
 When the cat’s away, the mice will play.|Paka akiondoka, panya hutawala.|/swahili-in-english/methali/|48d803edf4
 Home is home, even in a cave.|Nyumbani ni nyumbani hata kama ni pangoni.|/swahili-in-english/methali/|a717075b56
 All that glitters is not gold.|Vyote ving’aavyo si dhahabu.|/swahili-in-english/methali/|5310e3a502
+Soak the chickpeas overnight.|Loweka dengu usiku kucha.|/swahili-in-english/dengu/|daf1b97da1
+How much is a kilo of lentils?|Kilo moja ya adesi ni shilingi ngapi?|/swahili-in-english/dengu/|da11ea551f
+Chickpeas take longer to cook than rice.|Dengu huchukua muda mrefu zaidi kuiva kuliko mchele.|/swahili-in-english/dengu/|e5e2437789
+I’ve put some chickpeas in the soup.|Nimeweka dengu kwenye supu.|/swahili-in-english/dengu/|57fc2a1de7
+Sort them and take out the small stones before you wash them.|Zichambue kuondoa mawe madogo kabla ya kuziosha.|/swahili-in-english/dengu/|9350b1bc44
+A small bag of roasted cashew nuts, please.|Naomba mfuko mdogo wa korosho za kukaanga.|/swahili-in-english/korosho/|fcf4167508
+Are these cashews salted?|Korosho hizi zina chumvi?|/swahili-in-english/korosho/|8e77a2f080
+My uncle grows cashew trees.|Mjomba wangu analima mikorosho.|/swahili-in-english/korosho/|45b93c33b8
+Cashews are more expensive than peanuts.|Korosho ni ghali zaidi kuliko karanga.|/swahili-in-english/korosho/|752972cce9
+Keep them in a tightly closed jar.|Zihifadhi kwenye chupa iliyofungwa vizuri.|/swahili-in-english/korosho/|900aeb66cb
+I’ve boiled some taro for breakfast.|Nimechemsha magimbi kwa ajili ya kifungua kinywa.|/swahili-in-english/magimbi/|a0c2edeebe
+We cook taro in coconut milk.|Tunapika magimbi kwa tui la nazi.|/swahili-in-english/magimbi/|5348ce5f87
+Raw taro makes your mouth itch, so cook it well.|Magimbi mabichi huwasha mdomoni, kwa hiyo yapike vizuri.|/swahili-in-english/magimbi/|e2b35c3726
+Taro grows well near water.|Magimbi hustawi karibu na maji.|/swahili-in-english/magimbi/|2310685d1c
+This jackfruit is ripe and sweet.|Fenesi hili limeiva na ni tamu.|/swahili-in-english/fenesi/|be7f73badf
+Can you cut me a piece of jackfruit, please?|Naomba unikatie kipande cha fenesi.|/swahili-in-english/fenesi/|e3880aca1f
+Put some oil on your hands and on the knife. The sap inside is sticky.|Paka mafuta mikononi na kwenye kisu. Utomvu wake hunata.|/swahili-in-english/fenesi/|147057def8
+You can smell a ripe jackfruit from the road.|Harufu ya fenesi lililoiva hufika hadi barabarani.|/swahili-in-english/fenesi/|e4770f94c1
+We have two jackfruit trees behind the house.|Tuna mifenesi miwili nyuma ya nyumba.|/swahili-in-english/fenesi/|1e72667ab6
+I’d like a glass of soursop juice, please.|Naomba glasi ya juisi ya stafeli.|/swahili-in-english/stafeli/|c6556b8489
+Take out the black seeds first.|Ondoa mbegu nyeusi kwanza.|/swahili-in-english/stafeli/|140acfeed0
+A soursop is soft when it is ripe.|Stafeli huwa laini likiiva.|/swahili-in-english/stafeli/|44d6cb5b73
+This soursop is not ripe yet. Wait two days.|Stafeli hili halijaiva bado. Subiri siku mbili.|/swahili-in-english/stafeli/|964dc07b38
+I prefer custard apples because they are sweeter.|Napenda zaidi topetope kwa sababu ni tamu zaidi.|/swahili-in-english/stafeli/|bc4b145d5f
+We break the fast with dates and water.|Tunafuturu kwa tende na maji.|/swahili-in-english/tende/|998bafa970
+Half a kilo of dates, please.|Naomba nusu kilo ya tende.|/swahili-in-english/tende/|5105cf6271
+These dates are soft and very sweet.|Tende hizi ni laini na tamu sana.|/swahili-in-english/tende/|a543d96604
+Be careful, there is a stone inside.|Kuwa mwangalifu, kuna kokwa ndani.|/swahili-in-english/tende/|1e6d81b642
+What’s the date today?|Leo ni tarehe ngapi?|/swahili-in-english/tende/|e0718bb0a4
+Please write your date of birth here.|Tafadhali andika hapa tarehe yako ya kuzaliwa.|/swahili-in-english/tende/|43067bb5ab
+Wash the okra and cut off the ends.|Osha bamia na ukate ncha zake.|/swahili-in-english/bamia/|fcbba11c93
+Don’t cook the okra for too long.|Usipike bamia kwa muda mrefu sana.|/swahili-in-english/bamia/|8e2b5cb009
+Add some lemon juice to make it less slippery.|Weka maji kidogo ya limau ili zisiteleze sana.|/swahili-in-english/bamia/|e1941f9f01
+We eat okra stew with ugali.|Tunakula mchuzi wa bamia na ugali.|/swahili-in-english/bamia/|fdf646ccab
+My children don’t like okra.|Watoto wangu hawapendi bamia.|/swahili-in-english/bamia/|50a079934c
+Add the garden eggs to the fish stew.|Weka nyanya chungu kwenye mchuzi wa samaki.|/swahili-in-english/nyanya-chungu/|009451c343
+Choose small ones. The big old ones are very bitter.|Chagua ndogo. Kubwa zilizokomaa ni chungu sana.|/swahili-in-english/nyanya-chungu/|1ebe783ebb
+How much is this pile?|Fungu hili ni shilingi ngapi?|/swahili-in-english/nyanya-chungu/|f097f77bc9
+They turn orange or red when they are ripe.|Zikiiva huwa na rangi ya chungwa au nyekundu.|/swahili-in-english/nyanya-chungu/|072e188c1e
+I like them because they are a little bitter.|Nazipenda kwa sababu ni chungu kidogo.|/swahili-in-english/nyanya-chungu/|1437843f71
+Cut the aubergine into thin slices.|Kata biringanya vipande vyembamba.|/swahili-in-english/biringanya/|570d6e3dee
+Fry the slices in a little oil.|Kaanga vipande hivyo kwa mafuta kidogo.|/swahili-in-english/biringanya/|e88163154b
+Two aubergines, please.|Naomba mabiringanya mawili.|/swahili-in-english/biringanya/|ebff89ddfd
+The skin is purple and shiny.|Ganda lake ni la zambarau na linang’aa.|/swahili-in-english/biringanya/|cd7a0294e6
+You can eat the skin too.|Unaweza kula hata ganda lake.|/swahili-in-english/biringanya/|1ceb6b7b37
+A bunch of black grapes, please.|Naomba kichala kimoja cha zabibu nyeusi.|/swahili-in-english/zabibu/|b9d3e20424
+Do these grapes have seeds?|Zabibu hizi zina mbegu?|/swahili-in-english/zabibu/|08b1277171
+Put some raisins in the cake.|Weka zabibu kavu kwenye keki.|/swahili-in-english/zabibu/|78d9a290c2
+Wash the grapes before you eat them.|Osha zabibu kabla ya kuzila.|/swahili-in-english/zabibu/|9f137ef99c
+Raisins are dried grapes.|Zabibu kavu ni zabibu zilizokaushwa.|/swahili-in-english/zabibu/|cc84c8f6e1
+My tongue has turned purple!|Ulimi wangu umekuwa wa zambarau!|/swahili-in-english/zambarau/|f9466edfb7
+We picked up Java plums under the big tree.|Tuliokota zambarau chini ya mti mkubwa.|/swahili-in-english/zambarau/|2da879e84c
+She’s wearing a purple dress.|Amevaa gauni la zambarau.|/swahili-in-english/zambarau/|3ccb678f5a
+The juice leaves stains on your clothes.|Maji yake huacha madoa kwenye nguo.|/swahili-in-english/zambarau/|60782a61e5
+Purple is my favourite colour.|Zambarau ndiyo rangi ninayoipenda zaidi.|/swahili-in-english/zambarau/|b60a13b614
+Who wants the gizzard?|Nani anataka firigisi?|/swahili-in-english/firigisi/|d8ad1c7977
+Clean the gizzards well before you boil them.|Safisha firigisi vizuri kabla ya kuzichemsha.|/swahili-in-english/firigisi/|81501ea6ba
+I’ll have fried gizzards with ugali, please.|Naomba firigisi za kukaanga na ugali.|/swahili-in-english/firigisi/|71163e4f14
+In our family the gizzard is for my father.|Katika familia yetu firigisi ni ya baba.|/swahili-in-english/firigisi/|909eee06ec
+It’s a bit tough, so cook it longer.|Ni ngumu kidogo, kwa hiyo ipike kwa muda mrefu zaidi.|/swahili-in-english/firigisi/|0aa160fc4f
+Knead the dough until it is soft.|Kanda unga hadi uwe laini.|/swahili-in-english/chapati/|d23e045911
+Let the dough rest for half an hour.|Uache unga uliokandwa utulie kwa nusu saa.|/swahili-in-english/chapati/|132acdefbc
+Roll it out into a circle.|Usukume uwe wa duara.|/swahili-in-english/chapati/|9dafbd5a77
+Fry it on both sides until it is golden brown.|Ikaange pande zote mbili hadi iwe ya kahawia.|/swahili-in-english/chapati/|02f752da41
+Two chapatis and a cup of tea, please.|Naomba chapati mbili na kikombe cha chai.|/swahili-in-english/chapati/|67589dc3f8
+A crow is sitting on the roof.|Kunguru ametua juu ya paa.|/swahili-in-english/kunguru/|5e6fa4d154
+The crows woke me up this morning.|Kunguru waliniamsha asubuhi ya leo.|/swahili-in-english/kunguru/|4494f1098c
+Cover the food, or the crows will take it.|Funika chakula, la sivyo kunguru watakichukua.|/swahili-in-english/kunguru/|c692477373
+Crows eat almost anything.|Kunguru hula karibu kila kitu.|/swahili-in-english/kunguru/|4266f8062b
+A crow is bigger than a pigeon.|Kunguru ni mkubwa zaidi kuliko njiwa.|/swahili-in-english/kunguru/|e9bcdb6280
+There’s a monitor lizard near the river.|Kuna kenge karibu na mto.|/swahili-in-english/kenge/|00cd80d022
+It ate our chickens’ eggs.|Alikula mayai ya kuku wetu.|/swahili-in-english/kenge/|7cbf88a814
+Don’t go near it. It can bite.|Usimkaribie. Anaweza kuuma.|/swahili-in-english/kenge/|2f7f852855
+It is much bigger than the lizard on the wall.|Ni mkubwa sana kuliko mjusi wa ukutani.|/swahili-in-english/kenge/|5f38b7c844
+It swims well and it can climb trees.|Huogelea vizuri na anaweza kupanda juu ya miti.|/swahili-in-english/kenge/|f156954830
+My daughter has head lice.|Binti yangu ana chawa wa kichwani.|/swahili-in-english/chawa/|22c59e95e6
+I’ve found a louse in his hair.|Nimeona chawa mmoja kwenye nywele zake.|/swahili-in-english/chawa/|6c2b1c3f5b
+Comb the wet hair with a fine comb.|Chana nywele zikiwa na maji kwa kichana chenye meno ya karibu karibu.|/swahili-in-english/chawa/|c5bd8141a0
+Clean hair can get lice too.|Hata nywele safi zinaweza kupata chawa.|/swahili-in-english/chawa/|c277d8f1f2
+He flatters the boss to get a better job.|Anamsifu bosi kupita kiasi ili apate kazi nzuri zaidi.|/swahili-in-english/chawa/|f35e625dd9
+Don’t be such a crawler!|Acha uchawa!|/swahili-in-english/chawa/|4453ceb22a
+I have a boil on my leg.|Nina jipu mguuni.|/swahili-in-english/jipu/|cc8fd882d9
+It is hard and very painful.|Ni gumu na linauma sana.|/swahili-in-english/jipu/|e095b50d4c
+Pus is coming out.|Linatoa usaha.|/swahili-in-english/jipu/|7211c53f1f
+Don’t squeeze it.|Usilikamue.|/swahili-in-english/jipu/|75f6b3f82c
+Hold a clean, warm, wet cloth on it for ten minutes.|Weka juu yake kitambaa safi chenye maji ya uvuguvugu kwa dakika kumi.|/swahili-in-english/jipu/|2f0fed49f7
+The doctor wants to test my kidneys.|Daktari anataka kupima figo zangu.|/swahili-in-english/figo/|1e82d22d80
+Drink enough water. It’s good for your kidneys.|Kunywa maji ya kutosha. Ni mazuri kwa figo zako.|/swahili-in-english/figo/|20ababfe2f
+High blood pressure can damage the kidneys.|Shinikizo la juu la damu linaweza kuharibu figo.|/swahili-in-english/figo/|2bbf086f6f
+She gave her brother a kidney.|Alimpa kaka yake figo moja.|/swahili-in-english/figo/|e142f9a595
+He goes for dialysis three times a week.|Anakwenda kusafishwa damu mara tatu kwa wiki.|/swahili-in-english/figo/|200e508973
+I have a pain in my lower back.|Nina maumivu ya kiuno.|/swahili-in-english/kiuno/|118fa95a60
+These trousers are too tight at the waist.|Suruali hii inanibana kiunoni.|/swahili-in-english/kiuno/|48de71df9a
+She tied a kanga around her waist.|Alijifunga kanga kiunoni.|/swahili-in-english/kiuno/|1aca3327bf
+What size is your waist?|Kiunoni unavaa saizi gani?|/swahili-in-english/kiuno/|910f8433f9
+Bend your knees when you lift something heavy.|Kunja magoti unaponyanyua kitu kizito.|/swahili-in-english/kiuno/|6e0d512aa0
+My grandfather has a long white beard.|Babu yangu ana ndevu ndefu nyeupe.|/swahili-in-english/ndevu/|ed15145d70
+He shaves every morning.|Hunyoa ndevu kila asubuhi.|/swahili-in-english/ndevu/|238d0e6800
+I’m growing a beard.|Ninafuga ndevu.|/swahili-in-english/ndevu/|e0a6002d9e
+How much is a shave?|Kunyoa ndevu ni shilingi ngapi?|/swahili-in-english/ndevu/|08ec053994
+Could you trim my beard, please?|Naomba unipunguze ndevu.|/swahili-in-english/ndevu/|da61a98a23
+My child has epilepsy.|Mwanangu ana kifafa.|/swahili-in-english/kifafa/|26f7fa8c65
+She’s having a seizure. Please help me!|Amepatwa na kifafa. Tafadhali nisaidie!|/swahili-in-english/kifafa/|dd01a4c617
+He takes his medicine every day.|Hutumia dawa zake kila siku.|/swahili-in-english/kifafa/|0e2c69124c
+Please call an ambulance!|Tafadhali ita gari la wagonjwa!|/swahili-in-english/kifafa/|442c166f86
+Put something soft under the head.|Weka kitu laini chini ya kichwa.|/swahili-in-english/kifafa/|4094b31d79
+Don’t put anything in the mouth.|Usiweke kitu chochote mdomoni.|/swahili-in-english/kifafa/|4bba7e095b
+Don’t hold the person down.|Usimshike kwa nguvu.|/swahili-in-english/kifafa/|59349062f9
+When the shaking stops, turn the person onto their side.|Kutetemeka kukiisha, mgeuze alale kwa ubavu.|/swahili-in-english/kifafa/|31254662b0
+Look at the time and stay with the person.|Angalia saa na ubaki naye.|/swahili-in-english/kifafa/|ba20b7e960
+The cups are in the cupboard.|Vikombe viko kabatini.|/swahili-in-english/kabati/|74988ceed8
+Hang your shirt in the wardrobe.|Tundika shati lako kwenye kabati la nguo.|/swahili-in-english/kabati/|d0f26b3ec7
+The file is in the second cabinet.|Faili liko kwenye kabati la pili.|/swahili-in-english/kabati/|825f5fee19
+Close the cupboard, please.|Funga kabati, tafadhali.|/swahili-in-english/kabati/|2073d32db7
+We need a bigger wardrobe.|Tunahitaji kabati kubwa zaidi la nguo.|/swahili-in-english/kabati/|24d7259390
+Put the pot on the stove.|Bandika sufuria jikoni.|/swahili-in-english/sufuria/|f6c2c98703
+The pot is hot. Use a cloth.|Sufuria ni ya moto. Tumia kitambaa.|/swahili-in-english/sufuria/|526eea2867
+Take the lid off and stir the beans.|Ondoa mfuniko na ukoroge maharagwe.|/swahili-in-english/sufuria/|14be39eef8
+The rice is burnt at the bottom of the pot.|Wali ulio chini kabisa kwenye sufuria umeungua.|/swahili-in-english/sufuria/|0cd0c68600
+Who is going to wash the pots?|Nani ataosha masufuria?|/swahili-in-english/sufuria/|a768756956
+Please bring me the hoe.|Niletee jembe, tafadhali.|/swahili-in-english/jembe/|5957dc105f
+We dig the field with hoes.|Tunalima shamba kwa majembe.|/swahili-in-english/jembe/|56e6aea56d
+The handle of my hoe is broken.|Mpini wa jembe langu umevunjika.|/swahili-in-english/jembe/|8bceb73b99
+She is weeding the maize with a small hoe.|Anapalilia mahindi kwa jembe dogo.|/swahili-in-english/jembe/|887e819583
+This hoe is too heavy for a child.|Jembe hili ni zito mno kwa mtoto.|/swahili-in-english/jembe/|d5fc7d4773
+He cuts the sugar cane with a machete.|Anakata miwa kwa panga.|/swahili-in-english/panga/|4ad0510700
+We’re planning a trip to Arusha.|Tunapanga safari ya Arusha.|/swahili-in-english/panga/|6169ae36b1
+Please arrange the chairs in a circle.|Tafadhali panga viti kwa duara.|/swahili-in-english/panga/|5f9ec72bc4
+We rent a house near the market.|Tumepanga nyumba karibu na soko.|/swahili-in-english/panga/|c2581bb6dc
+Everything went as planned.|Kila kitu kilikwenda kama kilivyopangwa.|/swahili-in-english/panga/|799d312f54
+Stir the ugali with the cooking stick.|Songa ugali kwa mwiko.|/swahili-in-english/mwiko/|e6fc3b57cc
+Don’t leave the wooden spoon in the hot pot.|Usiache mwiko kwenye sufuria ya moto.|/swahili-in-english/mwiko/|96efc667c9
+In our family it’s taboo to start eating before the guests.|Kwetu ni mwiko kuanza kula kabla ya wageni.|/swahili-in-english/mwiko/|db2919aa93
+Is it a taboo or just a habit?|Ni mwiko au ni mazoea tu?|/swahili-in-english/mwiko/|9615066f12
+Every community has its own taboos.|Kila jamii ina miiko yake.|/swahili-in-english/mwiko/|b7092da3b0
+Wear a hat. The sun is very strong.|Vaa kofia. Jua ni kali sana.|/swahili-in-english/kofia/|6a2481b149
+Please take off your hat inside.|Tafadhali vua kofia ukiwa ndani.|/swahili-in-english/kofia/|daf07c205c
+Put on your helmet before we go.|Vaa helmeti kabla hatujaondoka.|/swahili-in-english/kofia/|80faddd4a4
+He lost his black cap at the stadium.|Alipoteza kofia yake nyeusi uwanjani.|/swahili-in-english/kofia/|fde5bd4f6e
+My aunt made this embroidered cap.|Shangazi yangu alishona kofia hii ya kudarizi.|/swahili-in-english/kofia/|752c850771
+I need someone to repair my phone.|Nahitaji fundi wa kutengeneza simu yangu.|/swahili-in-english/fundi/|504016cf7f
+The electrician is coming tomorrow.|Fundi umeme anakuja kesho.|/swahili-in-english/fundi/|54fecb326d
+How much will the repair cost?|Matengenezo yatagharimu kiasi gani?|/swahili-in-english/fundi/|64942db0a7
+When will it be ready?|Itakuwa tayari lini?|/swahili-in-english/fundi/|02f959fcae
+How’s work?|Habari za kazi?|/swahili-in-english/habari/|c6419dab8e
+How’s the family?|Habari za nyumbani?|/swahili-in-english/habari/|ef37c9495d
+Long time no see! How have you been?|Habari za siku nyingi?|/swahili-in-english/habari/|aa81c450fa
+Have you heard the news?|Umesikia habari?|/swahili-in-english/habari/|0e52b41e77
+I have good news for you.|Nina habari njema kwako.|/swahili-in-english/habari/|4e6514ecfb
+Hey, what’s up?|Mambo vipi?|/swahili-in-english/mambo/|0a9f9a7d95
+Not much. And you?|Poa tu. Wewe je?|/swahili-in-english/mambo/|4a9fe2c2e9
+I’m good, thanks.|Niko poa, asante.|/swahili-in-english/mambo/|6e5e5a1de0
+I have a lot of things to do today.|Leo nina mambo mengi ya kufanya.|/swahili-in-english/mambo/|e32c3218cf
+It’s an important matter.|Ni jambo muhimu.|/swahili-in-english/mambo/|84c1888eae
+This phone costs two hundred thousand shillings.|Simu hii ni shilingi laki mbili.|/swahili-in-english/laki-moja/|507220b948
+About three hundred thousand people live in this town.|Watu kama laki tatu wanaishi katika mji huu.|/swahili-in-english/laki-moja/|06a471e47a
+I’ve saved half a million shillings.|Nimeweka akiba ya nusu milioni.|/swahili-in-english/laki-moja/|c57d9927eb
+That’s too much!|Ni nyingi mno!|/swahili-in-english/laki-moja/|3b93c2286b
+You mean a lot to me.|Wewe ni mtu muhimu sana kwangu.|/swahili-in-english/nakupenda/|80c0729884
+I’m so happy to have you.|Nina furaha sana kuwa na wewe.|/swahili-in-english/nakupenda/|014a7039fd
+I love you, Mum.|Nakupenda, mama.|/swahili-in-english/nakupenda/|89558cd814
+We love you all.|Tunawapenda nyote.|/swahili-in-english/nakupenda/|60308fd855
+I like you as a friend.|Nakupenda kama rafiki.|/swahili-in-english/nakupenda/|80480bbee6
+You’re a good friend, but I don’t feel the same.|Wewe ni rafiki mzuri, lakini mimi sina hisia kama hizo.|/swahili-in-english/nakupenda/|9f7055cea3
+My aunt lives in Mombasa.|Shangazi yangu anaishi Mombasa.|/swahili-in-english/shangazi/|b26bf56634
+She’s my father’s sister.|Ni dada wa baba yangu.|/swahili-in-english/shangazi/|88ecc02ed6
+I stayed with my aunt during the holidays.|Nilikaa kwa shangazi wakati wa likizo.|/swahili-in-english/shangazi/|0b57036609
+My aunt’s husband is a teacher.|Mume wa shangazi yangu ni mwalimu.|/swahili-in-english/shangazi/|8ec4cd9853
+Auntie, can you help me?|Shangazi, unaweza kunisaidia?|/swahili-in-english/shangazi/|5bb7905505
+He’s so arrogant that he greets nobody.|Ana kiburi hadi hamsalimii mtu yeyote.|/swahili-in-english/kiburi/|fac0f086ac
+Don’t let money make you arrogant.|Usiruhusu pesa ikupe kiburi.|/swahili-in-english/kiburi/|0e553feb02
+She’s very clever, but she never boasts.|Ana akili sana, lakini hajisifu kamwe.|/swahili-in-english/kiburi/|e8e2436741
+Who does he think he is?|Anajiona nani?|/swahili-in-english/kiburi/|21a6ab9947
+Our teacher is a humble man.|Mwalimu wetu ni mtu mnyenyekevu.|/swahili-in-english/kiburi/|89c4a2e555
+Don’t look down on other people’s work.|Usidharau kazi za watu wengine.|/swahili-in-english/dharau/|03d328b054
+That was very disrespectful.|Hiyo ilikuwa dharau kubwa.|/swahili-in-english/dharau/|488ab52a8b
+He spoke to us with contempt.|Alizungumza nasi kwa dharau.|/swahili-in-english/dharau/|3a7cdf84e8
+Never underestimate a small team.|Kamwe usiidharau timu ndogo.|/swahili-in-english/dharau/|6491ee1c7e
+I feel that you don’t respect me.|Nahisi kwamba unanidharau.|/swahili-in-english/dharau/|8b50c76ed2
+I miss seeing you.|Nimemiss kukuona.|/swahili-in-english/nimekumiss/|45776a27fd
+I miss you a lot.|Nimekukumbuka sana.|/swahili-in-english/nimekumiss/|2702cb3637
+We all miss you at home.|Sote hapa nyumbani tumekumiss.|/swahili-in-english/nimekumiss/|2ce0bfd3f6
+I’ll miss you.|Nitakumiss.|/swahili-in-english/nimekumiss/|a6ad97cd30
+I wish you all the best.|Nakutakia kila la kheri.|/swahili-in-english/kila-la-kheri/|97ac4aadec
+Good luck with your exam!|Kila la kheri kwenye mtihani!|/swahili-in-english/kila-la-kheri/|7fcd9ac987
+Have a safe journey!|Safari njema!|/swahili-in-english/kila-la-kheri/|246685f324
+Have a nice weekend!|Wikendi njema!|/swahili-in-english/kila-la-kheri/|cac876023a
+Happy birthday!|Heri ya kuzaliwa!|/swahili-in-english/kila-la-kheri/|3b298cfec9
+Enjoy your birthday!|Furahia siku yako ya kuzaliwa!|/swahili-in-english/kila-la-kheri/|3f535d4d43
+I wish you many more years.|Nakutakia miaka mingi zaidi.|/swahili-in-english/kila-la-kheri/|581aaa1fb7
+Congratulations, and all the best for the future!|Hongera, na kila la kheri kwa siku zijazo!|/swahili-in-english/kila-la-kheri/|f7cbbaa0f3
+Congratulations on your new baby!|Hongera kwa kupata mtoto!|/swahili-in-english/hongera/|f18ae67ac4
+Congratulations on passing your exam!|Hongera kwa kufaulu mtihani!|/swahili-in-english/hongera/|35912c21a5
+Congratulations on your confirmation!|Hongera kwa kipaimara!|/swahili-in-english/hongera/|0a9e42271b
+Happy birthday, and congratulations on another year!|Hongera kwa kuongeza mwaka mwingine!|/swahili-in-english/hongera/|25d8b6b8f4
+I’m proud of you.|Najivunia wewe.|/swahili-in-english/hongera/|e22881afbe
+I’m proud to have you in my life.|Najivunia kuwa na wewe maishani.|/swahili-in-english/hongera/|fbbb3659e6
+You’ve earned it.|Umestahili.|/swahili-in-english/hongera/|055b45b7ab
+Thank you for letting me know.|Asante kwa taarifa.|/swahili-in-english/asante/|e6d813c32b
+Thank you for loving me.|Asante kwa kunipenda.|/swahili-in-english/asante/|83e908f078
+On behalf of the family, thank you all.|Kwa niaba ya familia, asanteni nyote.|/swahili-in-english/asante/|3fe6b59e1d
+Don’t mention it.|Usijali.|/swahili-in-english/asante/|bde42845d1
+No problem.|Hakuna shida.|/swahili-in-english/asante/|8f11169f55
+I saw him the day before yesterday.|Nilimwona juzi.|/swahili-in-english/juzi/|abf9003875
+We’re leaving the day after tomorrow.|Tunaondoka kesho kutwa.|/swahili-in-english/juzi/|12f415ddc8
+Did you sleep well last night?|Ulilala vizuri jana usiku?|/swahili-in-english/juzi/|6569f75146
+She came two days ago.|Alikuja siku mbili zilizopita.|/swahili-in-english/juzi/|3642b5d3e4
+I’ll call you in two days.|Nitakupigia simu baada ya siku mbili.|/swahili-in-english/juzi/|aa4f1e7461
+You need a lot of patience to teach children.|Unahitaji uvumilivu mwingi kufundisha watoto.|/swahili-in-english/uvumilivu/|a5335a33f6
+She’s honest and hard-working.|Ni mwaminifu na ana bidii.|/swahili-in-english/uvumilivu/|f54094ec3f
+Discipline is the key to success.|Nidhamu ni ufunguo wa mafanikio.|/swahili-in-english/uvumilivu/|695ce3b952
+Thank you for your patience.|Asante kwa uvumilivu wako.|/swahili-in-english/uvumilivu/|4e5f062fb9
+It takes courage to say sorry.|Kuomba msamaha kunahitaji ujasiri.|/swahili-in-english/uvumilivu/|a95384064e
+Please tell me the truth.|Tafadhali niambie ukweli.|/swahili-in-english/uongo/|e75f160f5c
+I don’t like gossip.|Sipendi umbea.|/swahili-in-english/uongo/|d42be3c5c8
+He lost his job because he was careless.|Alipoteza kazi kwa sababu ya uzembe.|/swahili-in-english/uongo/|9a6532f18f
+Greed brought him trouble.|Tamaa ilimletea matatizo.|/swahili-in-english/uongo/|bff67efe80
+Giving or taking a bribe is a crime.|Kutoa au kupokea rushwa ni kosa la jinai.|/swahili-in-english/uongo/|8255b6d9f2
+I’ve hit my elbow on the door.|Nimejigonga kiwiko kwenye mlango.|/swahili-in-english/kiwiko/|90e6eddaf6
+My knee hurts when I climb stairs.|Goti langu linauma ninapopanda ngazi.|/swahili-in-english/kiwiko/|e9391f1095
+She has a thorn in her heel.|Amechomwa na mwiba kisiginoni.|/swahili-in-english/kiwiko/|5e9243d9fb
+Please raise your arm.|Tafadhali inua mkono.|/swahili-in-english/kiwiko/|e24efb37b4
+He broke his ankle in the match.|Alivunjika kifundo cha mguu kwenye mechi.|/swahili-in-english/kiwiko/|beb923b311
+This mattress is too soft for my back.|Godoro hili ni laini mno kwa mgongo wangu.|/swahili-in-english/godoro/|0d0553f5c3
+Please change the sheets.|Tafadhali badilisha mashuka.|/swahili-in-english/godoro/|4e4c9c70d1
+Close the curtains, the sun is too bright.|Funga mapazia, jua ni kali mno.|/swahili-in-english/godoro/|0f7ca15c3d
+Sleep under a mosquito net every night.|Lala ndani ya chandarua kila usiku.|/swahili-in-english/godoro/|c4e2c057b8
+Where are the scissors?|Mkasi uko wapi?|/swahili-in-english/godoro/|08ef1ef628
+What do you do?|Unafanya kazi gani?|/swahili-in-english/seremala/|df17224f4f
+I’m an accountant.|Mimi ni mhasibu.|/swahili-in-english/seremala/|9765e42feb
+I want to be a nurse.|Nataka kuwa muuguzi.|/swahili-in-english/seremala/|e2e8d40983
+She works as a lawyer in Dodoma.|Anafanya kazi ya uanasheria jijini Dodoma.|/swahili-in-english/seremala/|bcd66674a5
+I’m looking for a job.|Natafuta kazi.|/swahili-in-english/seremala/|aff57dbd0b
+I’d like to apply for a loan.|Ningependa kuomba mkopo.|/swahili-in-english/mkopo/|d2fdf70ea0
+What is the interest rate?|Riba ni asilimia ngapi?|/swahili-in-english/mkopo/|9d03284554
+How much do I have to pay back in total?|Nitatakiwa kurejesha jumla ya kiasi gani?|/swahili-in-english/mkopo/|63c87ee586
+We’ve made a profit this month.|Mwezi huu tumepata faida.|/swahili-in-english/mkopo/|dd58ad4cf2
+What’s the weather like today?|Hali ya hewa ikoje leo?|/swahili-in-english/radi/|9bedb920ea
+It’s pouring with rain.|Mvua inanyesha kwa nguvu.|/swahili-in-english/radi/|e441a0ca8b
+Drive slowly in the fog.|Endesha polepole kwenye ukungu.|/swahili-in-english/radi/|795f255e49
+The flood destroyed the bridge.|Mafuriko yaliharibu daraja.|/swahili-in-english/radi/|652d8daa7e
+Don’t stand under a tree in a thunderstorm.|Usisimame chini ya mti wakati wa radi.|/swahili-in-english/radi/|b2c51cdbac
+Underline the verbs in this sentence.|Pigia mstari vitenzi katika sentensi hii.|/swahili-in-english/kitenzi/|183b0ff13c
+Write the plural of these words.|Andika wingi wa maneno haya.|/swahili-in-english/kitenzi/|80024be1ca
+Fill in the gaps.|Jaza nafasi zilizoachwa wazi.|/swahili-in-english/kitenzi/|4aab1a3533
+Choose the correct answer.|Chagua jibu sahihi.|/swahili-in-english/kitenzi/|075f8c52ca
+How do you spell your name?|Jina lako linaandikwaje?|/swahili-in-english/kitenzi/|342ed5aabd
+We’re engaged!|Tumechumbiana!|/swahili-in-english/mchumba/|43adfd6b0e
+You are invited to our wedding.|Umealikwa kwenye harusi yetu.|/swahili-in-english/mchumba/|9a11d67b84
+How long have you been married?|Mmeoana kwa muda gani?|/swahili-in-english/mchumba/|d3f0f7a642
+They got married last year.|Walioana mwaka jana.|/swahili-in-english/mchumba/|ff0f9d77d9
+The bride looks beautiful.|Bibi harusi amependeza sana.|/swahili-in-english/mchumba/|ad71743038
+Can I try these trousers on?|Naweza kujaribu suruali hii?|/swahili-in-english/nguo/|648a4a33aa
+These shoes are too small for me.|Viatu hivi ni vidogo mno kwangu.|/swahili-in-english/nguo/|cc91e754c9
+Do you have this shirt in blue?|Mna shati kama hili la rangi ya bluu?|/swahili-in-english/nguo/|ebcd4ac5be
+Iron your uniform before you go to bed.|Piga pasi sare yako kabla ya kulala.|/swahili-in-english/nguo/|7bf6016a47
+That dress suits you.|Gauni hilo limekupendeza.|/swahili-in-english/nguo/|31a74236cd
