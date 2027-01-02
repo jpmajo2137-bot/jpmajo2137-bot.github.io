@@ -17779,3 +17779,295 @@ These shoes are too small for me.|Viatu hivi ni vidogo mno kwangu.|/swahili-in-e
 Do you have this shirt in blue?|Mna shati kama hili la rangi ya bluu?|/swahili-in-english/nguo/|ebcd4ac5be
 Iron your uniform before you go to bed.|Piga pasi sare yako kabla ya kulala.|/swahili-in-english/nguo/|7bf6016a47
 That dress suits you.|Gauni hilo limekupendeza.|/swahili-in-english/nguo/|31a74236cd
+I’m grateful for your help.|Nashukuru kwa msaada wako.|/english-to-swahili/gratitude/|0a7119f8e0
+We’re grateful to our parents for everything.|Tunawashukuru wazazi wetu kwa kila kitu.|/english-to-swahili/gratitude/|c15b8bedb1
+I’d be grateful if you could call me back.|Ningeshukuru kama ungeweza kunipigia simu.|/english-to-swahili/gratitude/|be9f16588f
+Please accept this small gift as a sign of our gratitude.|Tafadhali pokea zawadi hii ndogo kama ishara ya shukrani zetu.|/english-to-swahili/gratitude/|2f7e1b957d
+Don’t be ungrateful. He did his best.|Usikose shukrani. Alijitahidi kadiri alivyoweza.|/english-to-swahili/gratitude/|f01c425b59
+I really appreciate your help.|Nashukuru sana kwa msaada wako.|/english-to-swahili/appreciate/|e2ad493d53
+We appreciate good teachers.|Tunawathamini walimu wazuri.|/english-to-swahili/appreciate/|36647d6e2d
+I’d appreciate it if you replied today.|Ningeshukuru kama ungejibu leo.|/english-to-swahili/appreciate/|dcd47d1533
+He doesn’t appreciate what his wife does for him.|Hathamini yale ambayo mke wake anamfanyia.|/english-to-swahili/appreciate/|7dfe76285a
+We appreciate the rain after a dry year.|Tunathamini mvua baada ya mwaka wa ukame.|/english-to-swahili/appreciate/|d063e9de9f
+I love my family.|Naipenda familia yangu.|/english-to-swahili/love/|95ddbad714
+A mother’s love has no end.|Upendo wa mama hauna mwisho.|/english-to-swahili/love/|1d3cc265a4
+They fell in love at university.|Walianza kupendana chuoni.|/english-to-swahili/love/|dba89f72bf
+I’d love to see you on Sunday.|Ningependa sana kukuona Jumapili.|/english-to-swahili/love/|468cf026d0
+Good morning, my love.|Habari za asubuhi, mpenzi wangu.|/english-to-swahili/love/|02b02c8ece
+I think I’ve found my soulmate.|Nadhani nimempata mwenzi wangu wa roho.|/english-to-swahili/soulmate/|c1306ee2d9
+You’re my best friend and my soulmate.|Wewe ni rafiki yangu mkubwa na mwenzi wangu wa roho.|/english-to-swahili/soulmate/|8664ce9419
+She’s more than a friend. She’s my soulmate.|Yeye ni zaidi ya rafiki. Ni mwenzi wangu wa roho.|/english-to-swahili/soulmate/|94f06e2a67
+Do you believe in soulmates?|Unaamini kwamba kuna wenzi wa roho?|/english-to-swahili/soulmate/|cf2bf80694
+He’s looking for a life partner.|Anatafuta mwenzi wa maisha.|/english-to-swahili/soulmate/|f6c014b1d2
+I’m so happy to see you!|Nimefurahi sana kukuona!|/english-to-swahili/happiness/|de94f68a9f
+The news filled the house with joy.|Habari hizo ziliijaza nyumba furaha.|/english-to-swahili/happiness/|6a101474c3
+I’m happy with my results.|Nimeridhika na matokeo yangu.|/english-to-swahili/happiness/|f47a0b1e79
+She jumped for joy.|Aliruka kwa furaha.|/english-to-swahili/happiness/|112cf9e017
+We’re proud of our country.|Tunajivunia nchi yetu.|/english-to-swahili/proud/|e1de4679d3
+She’s proud of her work.|Anajivunia kazi yake.|/english-to-swahili/proud/|082da83e94
+You have every reason to be proud.|Una kila sababu ya kuona fahari.|/english-to-swahili/proud/|876a23dc63
+My father cried with pride at my graduation.|Baba alilia kwa fahari kwenye mahafali yangu.|/english-to-swahili/proud/|5820b6d961
+He’s too proud to ask for help.|Ana kiburi, hawezi kuomba msaada.|/english-to-swahili/proud/|cea2a3eb87
+I’m nervous about the interview.|Nina wasiwasi kuhusu usaili (mahojiano).|/english-to-swahili/nervous/|89e93ef4cf
+She was so nervous that her hands shook.|Alikuwa na wasiwasi mno hadi mikono ikatetemeka.|/english-to-swahili/nervous/|49641af4cf
+Don’t worry.|Usijali.|/english-to-swahili/nervous/|51df8f63b0
+Don’t be nervous. You know the answers.|Usiwe na wasiwasi. Majibu unayajua.|/english-to-swahili/nervous/|ea5fef9762
+Dogs make him nervous.|Huwa na wasiwasi akiona mbwa.|/english-to-swahili/nervous/|9225b74ced
+Take a deep breath when you feel nervous.|Vuta pumzi ndefu unapohisi wasiwasi.|/english-to-swahili/nervous/|303c21b8bb
+Anxiety kept her awake all night.|Wasiwasi ulimfanya akeshe usiku kucha.|/english-to-swahili/anxiety/|d641521f1c
+He feels anxious in crowds.|Huwa na wasiwasi akiwa kwenye umati wa watu.|/english-to-swahili/anxiety/|4b0889c1c0
+I’m anxious about my test results.|Nina wasiwasi kuhusu majibu yangu ya vipimo.|/english-to-swahili/anxiety/|f0e5308e95
+Talking to a friend eased my anxiety.|Kuzungumza na rafiki kulinipunguzia wasiwasi.|/english-to-swahili/anxiety/|38d5f5774f
+If the anxiety doesn’t go away, see a doctor.|Wasiwasi usipoisha, mwone daktari.|/english-to-swahili/anxiety/|c9a77b13b9
+Depression is an illness, not a weakness.|Sonona ni ugonjwa, si udhaifu.|/english-to-swahili/depression/|deedf6774c
+After he lost his job, he became depressed.|Baada ya kupoteza kazi, alipata sonona.|/english-to-swahili/depression/|b1f2d99c03
+She has felt sad and tired for weeks.|Amekuwa na huzuni na uchovu kwa wiki kadhaa.|/english-to-swahili/depression/|e741c05719
+You’re not alone. Let’s talk about it.|Hauko peke yako. Tuzungumze juu ya hilo.|/english-to-swahili/depression/|aca43f40a5
+A doctor can help people with depression.|Daktari anaweza kuwasaidia watu wenye sonona.|/english-to-swahili/depression/|74057a81c4
+I’m so stressed about my exams.|Nina msongo wa mawazo kwa sababu ya mitihani.|/english-to-swahili/stress/|dd76c11569
+Work has been very stressful this week.|Kazi imeniletea msongo mkubwa wa mawazo wiki hii.|/english-to-swahili/stress/|b27a45eee8
+Walking in the evening helps me with stress.|Kutembea jioni hunipunguzia msongo wa mawazo.|/english-to-swahili/stress/|17cee2685b
+Don’t stress about small things.|Usihangaike na mambo madogo.|/english-to-swahili/stress/|27807bc95b
+Too much stress can make you ill.|Msongo mwingi wa mawazo unaweza kukufanya uugue.|/english-to-swahili/stress/|5b412aa961
+I’m overwhelmed with work.|Nimezidiwa na kazi.|/english-to-swahili/overwhelmed/|e431ba9f4a
+She felt overwhelmed by all the questions.|Alihisi kuzidiwa na maswali yote hayo.|/english-to-swahili/overwhelmed/|7da00d98ea
+We were overwhelmed by your kindness.|Wema wenu ulitugusa mno.|/english-to-swahili/overwhelmed/|f6067c008a
+When you feel overwhelmed, do one thing at a time.|Unapohisi umelemewa, fanya jambo moja moja.|/english-to-swahili/overwhelmed/|8821bd8f95
+New mothers often feel overwhelmed.|Akina mama wenye watoto wachanga mara nyingi hulemewa.|/english-to-swahili/overwhelmed/|af80859f4b
+I’m tired. I’m going to bed.|Nimechoka. Nakwenda kulala.|/english-to-swahili/exhausted/|bb139fa418
+We were exhausted after the long journey.|Tulikuwa hoi baada ya safari ndefu.|/english-to-swahili/exhausted/|82e3dc72fe
+You look exhausted. Sit down.|Unaonekana umechoka sana. Kaa upumzike.|/english-to-swahili/exhausted/|f595c0ad16
+I’m tired of waiting.|Nimechoka kusubiri.|/english-to-swahili/exhausted/|ad71c04e5e
+The nurses are exhausted after the night shift.|Wauguzi wamechoka sana baada ya zamu ya usiku.|/english-to-swahili/exhausted/|6152ac28cd
+Loyalty is worth more than money.|Uaminifu una thamani kubwa kuliko pesa.|/english-to-swahili/loyalty/|0b8c96e3af
+She’s been loyal to the company for ten years.|Amekuwa mwaminifu kwa kampuni kwa miaka kumi.|/english-to-swahili/loyalty/|1c42d06394
+A loyal friend stays when life gets hard.|Rafiki mwaminifu hubaki nawe maisha yanapokuwa magumu.|/english-to-swahili/loyalty/|8c552b6f22
+We have very loyal customers.|Tuna wateja waaminifu sana.|/english-to-swahili/loyalty/|929da60937
+He proved his loyalty in difficult times.|Alithibitisha uaminifu wake wakati wa shida.|/english-to-swahili/loyalty/|2b43df0c8f
+I trust my sister completely.|Namwamini dada yangu kabisa.|/english-to-swahili/trust/|780a1eb2cf
+Don’t trust a stranger who asks for your password.|Usimwamini mtu usiyemjua anayeomba neno lako la siri.|/english-to-swahili/trust/|f11f6d801b
+It takes time to build trust.|Kujenga imani huchukua muda.|/english-to-swahili/trust/|04f64b33af
+She broke my trust.|Alivunja imani niliyokuwa nayo kwake.|/english-to-swahili/trust/|90c2ecb9dc
+He’s a man you can trust.|Ni mtu wa kuaminika.|/english-to-swahili/trust/|d5bc4ba4ae
+Thank you for being honest with me.|Asante kwa kuniambia ukweli.|/english-to-swahili/honesty/|a8a3b92433
+An honest driver returned my phone.|Dereva mwaminifu alinirudishia simu yangu.|/english-to-swahili/honesty/|a70832cae7
+To be honest, I don’t like this colour.|Kusema kweli, siipendi rangi hii.|/english-to-swahili/honesty/|248c7c512b
+Honesty builds trust.|Ukweli hujenga imani.|/english-to-swahili/honesty/|d795a5f9ff
+Please give me an honest answer.|Tafadhali nipe jibu la kweli.|/english-to-swahili/honesty/|bf4a244568
+She’s a leader of integrity.|Ni kiongozi mwadilifu.|/english-to-swahili/integrity/|c084ea2613
+We’re looking for a cashier with integrity.|Tunatafuta keshia mwadilifu.|/english-to-swahili/integrity/|fc5a92b168
+He lost his job, but he kept his integrity.|Alipoteza kazi, lakini alibaki na uadilifu wake.|/english-to-swahili/integrity/|bb75d42946
+Nobody doubts her integrity.|Hakuna anayetilia shaka uadilifu wake.|/english-to-swahili/integrity/|3c3a7d022e
+Integrity is one of our values.|Uadilifu ni mojawapo ya maadili yetu.|/english-to-swahili/integrity/|95196cd4c0
+Marriage is a big commitment.|Ndoa ni ahadi kubwa.|/english-to-swahili/commitment/|6208e1d0ff
+Learning a language takes time and commitment.|Kujifunza lugha kunahitaji muda na kujituma.|/english-to-swahili/commitment/|9b617cde30
+I can’t come on Sunday. I have other commitments.|Siwezi kuja Jumapili. Nina majukumu mengine.|/english-to-swahili/commitment/|4c9642619b
+She’s committed to her pupils.|Anajitolea kwa ajili ya wanafunzi wake.|/english-to-swahili/commitment/|375c6c460b
+We’re committed to good service.|Tumejitolea kutoa huduma nzuri.|/english-to-swahili/commitment/|160ae454a1
+I finally found the courage to call her.|Hatimaye nilipata ujasiri wa kumpigia simu.|/english-to-swahili/courage/|0a55f80601
+The boy was very brave at the hospital.|Mvulana huyo alikuwa jasiri sana hospitalini.|/english-to-swahili/courage/|0e841314ac
+She had the courage to speak the truth.|Alikuwa na ujasiri wa kusema ukweli.|/english-to-swahili/courage/|14d76388e5
+Be brave. The needle will only hurt for a second.|Kuwa jasiri. Sindano itauma kwa sekunde moja tu.|/english-to-swahili/courage/|36791ac717
+Practice gave her confidence.|Mazoezi yalimfanya ajiamini.|/english-to-swahili/confidence/|e2aa6adb32
+He walked into the interview with confidence.|Aliingia kwenye usaili (mahojiano) akijiamini.|/english-to-swahili/confidence/|97c7b559ab
+I’m confident that we’ll win.|Nina hakika kwamba tutashinda.|/english-to-swahili/confidence/|d5a93d7f69
+Don’t lose confidence because of one mistake.|Usiache kujiamini kwa sababu ya kosa moja.|/english-to-swahili/confidence/|3a294f0557
+She’s quiet but confident.|Ni mkimya lakini anajiamini.|/english-to-swahili/confidence/|a7dece7ed0
+He’s rich, but very humble.|Ni tajiri, lakini ni mnyenyekevu sana.|/english-to-swahili/humble/|ea30878a1a
+The champion thanked everybody. She’s so humble.|Bingwa huyo aliwashukuru wote. Ni mnyenyekevu sana.|/english-to-swahili/humble/|31a51af613
+Humility opens many doors.|Unyenyekevu hufungua milango mingi.|/english-to-swahili/humble/|8e41456198
+Stay humble and keep learning.|Baki mnyenyekevu na uendelee kujifunza.|/english-to-swahili/humble/|19c336b505
+She comes from a humble family.|Anatoka katika familia ya hali ya chini.|/english-to-swahili/humble/|a023c0a9c3
+Be patient. The bus is coming.|Kuwa na subira. Basi linakuja.|/english-to-swahili/patience/|12ae63953d
+I’m losing my patience.|Uvumilivu wangu unaniishia.|/english-to-swahili/patience/|2cdc1a2297
+You need patience to teach small children.|Unahitaji uvumilivu ili kuwafundisha watoto wadogo.|/english-to-swahili/patience/|6fe81b2b27
+He’s very patient with his grandfather.|Ana subira sana na babu yake.|/english-to-swahili/patience/|71c27b1f36
+My grandfather is full of wisdom.|Babu yangu amejaa hekima.|/english-to-swahili/wisdom/|ffe69fa119
+It’s wise to save a little every month.|Ni busara kuweka akiba kidogo kila mwezi.|/english-to-swahili/wisdom/|63ac42a483
+That was a wise decision.|Huo ulikuwa uamuzi wa busara.|/english-to-swahili/wisdom/|db0bb28ac6
+She gave me wise advice.|Alinipa ushauri wa busara.|/english-to-swahili/wisdom/|ea6b5fe2a4
+Wisdom often comes with age.|Mara nyingi hekima huja na umri.|/english-to-swahili/wisdom/|e17c062482
+She has a positive attitude.|Ana mtazamo chanya.|/english-to-swahili/attitude/|e77b7fa483
+His attitude at work has changed.|Mwenendo wake kazini umebadilika.|/english-to-swahili/attitude/|08e932e489
+I like your attitude to learning.|Napenda mtazamo wako kuhusu kujifunza.|/english-to-swahili/attitude/|86bb58ee9c
+We can train skills, but not attitude.|Tunaweza kufundisha ujuzi, lakini si mwenendo.|/english-to-swahili/attitude/|12c4c46361
+Don’t give me that attitude!|Usinijibu kwa dharau!|/english-to-swahili/attitude/|4bc487ec77
+Success made him arrogant.|Mafanikio yalimfanya awe na kiburi.|/english-to-swahili/arrogant/|ab6138e149
+Don’t be arrogant. Everybody makes mistakes.|Usiwe na kiburi. Kila mtu hukosea.|/english-to-swahili/arrogant/|c63f080b48
+She seems arrogant, but she’s only shy.|Anaonekana kuwa na kiburi, lakini ana haya tu.|/english-to-swahili/arrogant/|06a63de528
+I can’t stand his arrogance.|Siwezi kuvumilia kiburi chake.|/english-to-swahili/arrogant/|299426b6ec
+Nobody wants to work with an arrogant boss.|Hakuna anayetaka kufanya kazi na bosi mwenye kiburi.|/english-to-swahili/arrogant/|c3f5aa7066
+Every person has dignity.|Kila binadamu ana utu na heshima yake.|/english-to-swahili/dignity/|2a029c7e4c
+Treat old people with dignity.|Watendee wazee kwa heshima.|/english-to-swahili/dignity/|22ad03150c
+She accepted the result with dignity.|Alikubali matokeo kwa heshima.|/english-to-swahili/dignity/|b485f50d2a
+They were poor, but they never lost their dignity.|Walikuwa maskini, lakini hawakupoteza heshima yao.|/english-to-swahili/dignity/|f72f6894ea
+Our nurses protect the dignity of every patient.|Wauguzi wetu hulinda utu wa kila mgonjwa.|/english-to-swahili/dignity/|608bd51a91
+Thank you for your kindness.|Asante kwa wema wako.|/english-to-swahili/kindness/|0369894413
+She’s kind to everybody.|Ni mwema kwa kila mtu.|/english-to-swahili/kindness/|433146e165
+It was very kind of you to help me.|Umefanya wema sana kunisaidia.|/english-to-swahili/kindness/|3677e0aa97
+Be kind to animals.|Watendee wanyama wema.|/english-to-swahili/kindness/|2bbb7e6387
+A little kindness can change a bad day.|Wema kidogo unaweza kubadilisha siku mbaya.|/english-to-swahili/kindness/|9ad31c0ddd
+The doctor treated us with compassion.|Daktari alituhudumia kwa huruma.|/english-to-swahili/compassion/|a2f52dbcd8
+She’s a compassionate teacher.|Ni mwalimu mwenye huruma.|/english-to-swahili/compassion/|6cc5945a0e
+We should have compassion for people who suffer.|Tunapaswa kuwahurumia watu wanaoteseka.|/english-to-swahili/compassion/|8fc7382fb3
+Their compassion saved many lives.|Huruma yao iliokoa maisha ya wengi.|/english-to-swahili/compassion/|77d7ece309
+Show some compassion to yourself too.|Jihurumie na wewe pia.|/english-to-swahili/compassion/|18de74b3dd
+A good nurse needs empathy.|Muuguzi mzuri anahitaji kuelewa hisia za wagonjwa.|/english-to-swahili/empathy/|166cc77e00
+Try to put yourself in her shoes.|Jaribu kujiweka katika nafasi yake.|/english-to-swahili/empathy/|ddd3c49c32
+Reading stories teaches children empathy.|Kusoma hadithi huwafundisha watoto kuelewa hisia za wengine.|/english-to-swahili/empathy/|41c3e127af
+I know how you feel. It happened to me too.|Najua unavyohisi. Hata mimi yalinipata.|/english-to-swahili/empathy/|7c24946a3e
+He listened to me with great empathy.|Alinisikiliza na kuelewa kabisa nilivyohisi.|/english-to-swahili/empathy/|1d56bf1f35
+Who’s responsible for the keys?|Nani anahusika na funguo?|/english-to-swahili/responsible/|60d677dd79
+She’s a responsible girl.|Ni msichana anayewajibika.|/english-to-swahili/responsible/|ac25839a88
+It’s my responsibility to lock the shop.|Ni jukumu langu kufunga duka.|/english-to-swahili/responsible/|2d686b810a
+He took responsibility for his mistake.|Alikubali kuwajibika kwa kosa lake.|/english-to-swahili/responsible/|3601aee16a
+I was responsible for a team of ten people.|Nilisimamia timu ya watu kumi.|/english-to-swahili/responsible/|d88a000de5
+I feel so blessed today.|Leo najihisi nimebarikiwa sana.|/english-to-swahili/blessed/|46ad7a70bd
+We’re blessed with three children.|Tumebarikiwa watoto watatu.|/english-to-swahili/blessed/|c4f00de4f5
+Be blessed.|Ubarikiwe.|/english-to-swahili/blessed/|c3b23f29f4
+My parents gave us their blessing.|Wazazi wangu walitupatia baraka zao.|/english-to-swahili/blessed/|0ccd80cdee
+Have a blessed Sunday!|Uwe na Jumapili yenye baraka!|/english-to-swahili/blessed/|33295bef37
+By God’s grace, we arrived safely.|Kwa neema ya Mungu, tulifika salama.|/english-to-swahili/grace/|e1404946f5
+She dances with such grace.|Hucheza kwa madaha sana.|/english-to-swahili/grace/|206a351afe
+Let’s say grace before we eat.|Tusali kabla ya kula.|/english-to-swahili/grace/|66ea6d5264
+He accepted defeat with grace.|Alikubali kushindwa kwa staha.|/english-to-swahili/grace/|1aac458ee9
+The bank gave us a grace period of ten days.|Benki ilituongezea siku kumi za kulipa.|/english-to-swahili/grace/|a2aef6f654
+The judge showed mercy to the young man.|Hakimu alimhurumia yule kijana.|/english-to-swahili/mercy/|f653adff40
+He begged for mercy.|Aliomba ahurumiwe.|/english-to-swahili/mercy/|e058ae7d86
+We pray for God’s mercy.|Tunaomba rehema za Mungu.|/english-to-swahili/mercy/|4fdff0ed8f
+The sun showed no mercy that day.|Jua halikuwa na huruma siku hiyo.|/english-to-swahili/mercy/|7766441bb5
+The farmers are at the mercy of the rain.|Wakulima wanategemea mvua tu, hawana njia nyingine.|/english-to-swahili/mercy/|33a18e6b98
+The choir sang to the glory of God.|Kwaya iliimba kwa utukufu wa Mungu.|/english-to-swahili/glory/|7b60d1699f
+The girls’ team brought glory to the school.|Timu ya wasichana iliiletea shule sifa kubwa.|/english-to-swahili/glory/|9737996fd7
+There’s no glory without effort.|Hakuna sifa bila jitihada.|/english-to-swahili/glory/|973f956388
+We saw the mountain in all its glory.|Tuliuona mlima katika uzuri wake wote.|/english-to-swahili/glory/|0e4bcb0943
+It was a glorious morning.|Ilikuwa asubuhi nzuri ajabu.|/english-to-swahili/glory/|22ae5cf7ae
+You can shape your own destiny.|Unaweza kujitengenezea hatima yako.|/english-to-swahili/destiny/|c81812603e
+Nobody knows their destiny.|Hakuna anayejua hatima yake.|/english-to-swahili/destiny/|3aae1ed81f
+She believed it was her destiny to sing.|Aliamini kwamba alizaliwa ili aimbe.|/english-to-swahili/destiny/|36b2074dfb
+Maybe it was destiny that we met.|Labda kukutana kwetu kulikuwa majaliwa.|/english-to-swahili/destiny/|b362164917
+The court will decide his fate.|Mahakama itaamua hatima yake.|/english-to-swahili/destiny/|ba79ff566d
+What’s the purpose of your visit?|Madhumuni ya ziara yako ni nini?|/english-to-swahili/purpose/|c152983b4b
+I didn’t do it on purpose.|Sikufanya kwa makusudi.|/english-to-swahili/purpose/|bf7ee1dc8c
+She came with one purpose: to learn.|Alikuja na lengo moja: kujifunza.|/english-to-swahili/purpose/|dec3d58575
+He wants to find his purpose in life.|Anataka kujua kusudi la maisha yake.|/english-to-swahili/purpose/|7799556379
+This old box serves no purpose.|Boksi hili la zamani halina kazi yoyote.|/english-to-swahili/purpose/|39d1e9e4ed
+Focus on your work.|Zingatia kazi yako.|/english-to-swahili/focus/|5e2dacb088
+I can’t focus with this noise.|Siwezi kuwa makini kwa kelele hizi.|/english-to-swahili/focus/|b9147c5a86
+Today’s lesson focuses on spelling.|Somo la leo linazingatia tahajia.|/english-to-swahili/focus/|cefa9b783c
+She stayed focused until the last minute.|Alibaki makini hadi dakika ya mwisho.|/english-to-swahili/focus/|0d721f96f6
+This photo is out of focus.|Picha hii haiko wazi.|/english-to-swahili/focus/|5460d96ac0
+I value your friendship.|Nauthamini urafiki wako.|/english-to-swahili/value/|d0455fc86f
+The value of this land has gone up.|Thamani ya ardhi hii imepanda.|/english-to-swahili/value/|4cc9d65349
+Good values start at home.|Maadili mema huanzia nyumbani.|/english-to-swahili/value/|edd672b6c4
+Don’t leave valuable things in the car.|Usiache vitu vya thamani ndani ya gari.|/english-to-swahili/value/|fbe5e4e8ff
+At this price it’s good value for money.|Kwa bei hii, unapata thamani ya pesa yako.|/english-to-swahili/value/|34233ef881
+I’m interested in this job.|Navutiwa na kazi hii.|/english-to-swahili/interest/|243f1c91ac
+She shows great interest in science.|Anaonyesha shauku kubwa ya sayansi.|/english-to-swahili/interest/|b8e4a7a70b
+What an interesting story!|Hadithi ya kuvutia kweli!|/english-to-swahili/interest/|eb11bf26eb
+The bank charges twelve per cent interest a year.|Benki inatoza riba ya asilimia kumi na mbili kwa mwaka.|/english-to-swahili/interest/|cec7a21062
+We protect the interests of our members.|Tunalinda maslahi ya wanachama wetu.|/english-to-swahili/interest/|0e976b3ccf
+I regret what I said yesterday.|Najuta kwa niliyoyasema jana.|/english-to-swahili/regret/|9e0564e739
+She regrets leaving school early.|Anajuta kuacha shule mapema.|/english-to-swahili/regret/|c4cf95a5dc
+Try it. You won’t regret it.|Jaribu. Hutajuta.|/english-to-swahili/regret/|3049249e33
+My only regret is that I started so late.|Jambo pekee ninalojutia ni kuchelewa kuanza.|/english-to-swahili/regret/|21d6fa98db
+We regret to inform you that the post has been filled.|Tunasikitika kukujulisha kwamba nafasi hiyo imeshapata mtu.|/english-to-swahili/regret/|781d8b112d
+The court found him guilty.|Mahakama ilimkuta na hatia.|/english-to-swahili/guilty/|81e209cb28
+She said that she was not guilty.|Alisema kwamba hana hatia.|/english-to-swahili/guilty/|d01fc84071
+I feel guilty about forgetting her birthday.|Najilaumu kwa kusahau siku yake ya kuzaliwa.|/english-to-swahili/guilty/|2f5c199323
+Why do you look so guilty?|Mbona unaonekana kama umefanya kosa?|/english-to-swahili/guilty/|e0fa41372b
+Guilt kept him awake all night.|Kujilaumu kulimnyima usingizi usiku kucha.|/english-to-swahili/guilty/|e2de7b447d
+Children are curious about everything.|Watoto hutaka kujua kila kitu.|/english-to-swahili/curious/|a1286b151f
+She’s a bright and curious pupil.|Ni mwanafunzi mwerevu na mdadisi.|/english-to-swahili/curious/|044e17ad2b
+I’m just curious. Why did you move here?|Nataka kujua tu. Kwa nini ulihamia hapa?|/english-to-swahili/curious/|c0811d672e
+Curiosity helps you learn faster.|Udadisi unakusaidia kujifunza haraka zaidi.|/english-to-swahili/curious/|9f0d87d7ca
+He opened the box out of curiosity.|Alifungua boksi kwa sababu ya udadisi.|/english-to-swahili/curious/|60cfd0ac9b
+You’ve worked hard. You deserve a rest.|Umefanya kazi kwa bidii. Unastahili kupumzika.|/english-to-swahili/deserve/|b51fb1a778
+She deserves a better salary.|Anastahili mshahara mzuri zaidi.|/english-to-swahili/deserve/|0875e66247
+Every child deserves a good teacher.|Kila mtoto anastahili mwalimu mzuri.|/english-to-swahili/deserve/|224aded292
+Nobody deserves to be treated like that.|Hakuna anayestahili kutendewa hivyo.|/english-to-swahili/deserve/|e058d1fd25
+They played well and deserved to win.|Walicheza vizuri na walistahili kushinda.|/english-to-swahili/deserve/|c77f397bd9
+Please update your phone.|Tafadhali sasisha simu yako.|/english-to-swahili/update/|d6e834bffb
+Is there any update on my order?|Kuna taarifa yoyote mpya kuhusu oda yangu?|/english-to-swahili/update/|493aa096e5
+Keep me updated.|Endelea kunijulisha.|/english-to-swahili/update/|761cc266e8
+I’ll keep you updated.|Nitaendelea kukupa taarifa.|/english-to-swahili/update/|6d759ef721
+The list was last updated on Monday.|Orodha ilisasishwa mara ya mwisho Jumatatu.|/english-to-swahili/update/|3d6bc65e7b
+Don’t switch it off. It’s still updating.|Usiizime. Bado inajisasisha.|/english-to-swahili/update/|279d6702c6
+You look gorgeous tonight!|Umependeza sana usiku huu!|/english-to-swahili/gorgeous/|647a593bdc
+What a gorgeous dress!|Gauni zuri ajabu!|/english-to-swahili/gorgeous/|76b5241563
+Zanzibar has gorgeous beaches.|Zanzibar ina fukwe za kupendeza mno.|/english-to-swahili/gorgeous/|8a78ed4526
+She was a gorgeous bride.|Alikuwa bibi harusi mrembo sana.|/english-to-swahili/gorgeous/|4260b67826
+We had gorgeous weather all week.|Tulikuwa na hali ya hewa nzuri sana wiki nzima.|/english-to-swahili/gorgeous/|fdc35c3497
+You’ve done an awesome job.|Umefanya kazi nzuri sana.|/english-to-swahili/awesome/|82526cc5b3
+The view from the top was amazing.|Mandhari ya kutoka juu ilikuwa ya kustaajabisha.|/english-to-swahili/awesome/|9b47f1744e
+The concert was awesome!|Tamasha lilikuwa zuri mno!|/english-to-swahili/awesome/|350d479e06
+You’re amazing. Thank you for everything.|Wewe ni mtu wa kipekee. Asante kwa kila kitu.|/english-to-swahili/awesome/|1fcd7608d8
+It’s amazing how fast she learns.|Inashangaza jinsi anavyojifunza haraka.|/english-to-swahili/awesome/|02d65a1f24
+My mother is a nurse.|Mama yangu ni muuguzi.|/english-to-swahili/mother/|4540300ce9
+Mum, I’m home!|Mama, nimerudi!|/english-to-swahili/mother/|b03ee7159b
+She’s a mother of three.|Ni mama wa watoto watatu.|/english-to-swahili/mother/|fff137927d
+Swahili is my mother tongue.|Kiswahili ni lugha yangu ya mama.|/english-to-swahili/mother/|e4c81638a7
+I get on well with my mother-in-law.|Naelewana vizuri na mama mkwe wangu.|/english-to-swahili/mother/|36210c9cf2
+My daughter is five years old.|Binti yangu ana miaka mitano.|/english-to-swahili/daughter/|781b6b63c8
+They have two daughters and a son.|Wana mabinti wawili na mtoto mmoja wa kiume.|/english-to-swahili/daughter/|ee4fb4b45e
+Our youngest daughter starts school in January.|Binti yetu wa mwisho ataanza shule mwezi wa Januari.|/english-to-swahili/daughter/|68e65ef77d
+Whose daughter are you?|Wewe ni binti wa nani?|/english-to-swahili/daughter/|be540ee32f
+His son looks just like him.|Mwanawe wa kiume amefanana naye kabisa.|/english-to-swahili/daughter/|850a1451dd
+Thank you, my friend.|Asante, rafiki yangu.|/english-to-swahili/friend/|b7f7cca102
+She’s my best friend.|Yeye ni rafiki yangu mkubwa.|/english-to-swahili/friend/|223f5ae9b7
+We’ve been friends since primary school.|Tumekuwa marafiki tangu shule ya msingi.|/english-to-swahili/friend/|7b4bdee1ae
+He made new friends in Mombasa.|Alipata marafiki wapya Mombasa.|/english-to-swahili/friend/|8e8eb7a12b
+Happy birthday, bestie!|Heri ya siku ya kuzaliwa, besti!|/english-to-swahili/friend/|932d3553d1
+The whole village shared her grief.|Kijiji kizima kilishiriki majonzi yake.|/english-to-swahili/grief/|83a9bad4b0
+Grief has no timetable.|Majonzi hayana ratiba.|/english-to-swahili/grief/|d6acd62856
+He’s still grieving for his father.|Bado anamwombolezea baba yake.|/english-to-swahili/grief/|b5e37fce07
+There was sadness in her voice.|Kulikuwa na huzuni katika sauti yake.|/english-to-swahili/grief/|9d4eab7eb0
+Cry if you need to. I’m here.|Lia kama unahitaji. Niko hapa.|/english-to-swahili/grief/|49c97fed8b
+I hope you’re well.|Natumaini u mzima.|/english-to-swahili/hope/|5e2242f138
+There’s still hope.|Bado kuna matumaini.|/english-to-swahili/hope/|51a42f84e4
+We hope to see you soon.|Tunatumaini kukuona muda si mrefu.|/english-to-swahili/hope/|090a8c54e6
+She never lost hope.|Hakukata tamaa kamwe.|/english-to-swahili/hope/|a82a80e2c9
+The doctor’s words gave us hope.|Maneno ya daktari yalitupatia matumaini.|/english-to-swahili/hope/|a488a5a3c2
+Can I have some water, please?|Naomba maji, tafadhali.|/english-to-swahili/water/|445ccc4e5c
+There’s no water today.|Leo hakuna maji.|/english-to-swahili/water/|b3069616b1
+The water is boiling.|Maji yanachemka.|/english-to-swahili/water/|403c80099d
+Please water the plants.|Tafadhali mwagilia mimea.|/english-to-swahili/water/|7809f8f51a
+Don’t leave the tap running. Save water.|Usiache bomba wazi. Okoa maji.|/english-to-swahili/water/|e135e05629
+Fry the garlic with the onions.|Kaanga kitunguu saumu pamoja na vitunguu maji.|/english-to-swahili/garlic/|fd81e0f5fc
+Could you buy some garlic at the market?|Unaweza kuninunulia kitunguu saumu sokoni?|/english-to-swahili/garlic/|8163044d5b
+I can smell garlic.|Nasikia harufu ya kitunguu saumu.|/english-to-swahili/garlic/|8babe58f30
+He never eats garlic before a meeting.|Huwa hali kitunguu saumu kabla ya mkutano.|/english-to-swahili/garlic/|0ec5174de0
+I’d like a cup of ginger tea, please.|Ningependa kikombe cha chai ya tangawizi, tafadhali.|/english-to-swahili/ginger/|29295be3f6
+Peel the ginger and cut it into thin slices.|Menya tangawizi na uikate vipande vyembamba.|/english-to-swahili/ginger/|47e21e20d5
+This ginger is very strong.|Tangawizi hii ni kali sana.|/english-to-swahili/ginger/|dd0e5821a6
+Ginger grows under the ground.|Tangawizi huota chini ya ardhi.|/english-to-swahili/ginger/|4865e11521
+Put a small piece of ginger in the pot.|Weka kipande kidogo cha tangawizi kwenye sufuria.|/english-to-swahili/ginger/|cf8d5ff547
+Add half a teaspoon of turmeric.|Ongeza nusu kijiko cha chai cha manjano.|/english-to-swahili/turmeric/|45b7eb620b
+Turmeric makes the rice yellow.|Manjano huufanya wali uwe na rangi ya njano.|/english-to-swahili/turmeric/|0a42e66eab
+Do you have ground turmeric?|Mna manjano ya unga?|/english-to-swahili/turmeric/|de9a17d718
+Fresh turmeric looks like small ginger.|Manjano mabichi hufanana na tangawizi ndogo.|/english-to-swahili/turmeric/|2e7ee4a934
+The turmeric stained my white shirt.|Manjano yalichafua shati langu jeupe.|/english-to-swahili/turmeric/|ff9ff34342
+I love the smell of cinnamon.|Napenda harufu ya mdalasini.|/english-to-swahili/cinnamon/|618e933082
+Sprinkle a little cinnamon on the porridge.|Nyunyiza mdalasini kidogo kwenye uji.|/english-to-swahili/cinnamon/|5dec4cf65f
+Is this ground cinnamon or ginger?|Huu ni mdalasini wa unga au tangawizi?|/english-to-swahili/cinnamon/|dded0b20d5
+Pilau without cinnamon isn’t pilau.|Pilau bila mdalasini si pilau.|/english-to-swahili/cinnamon/|9da1a38c32
+Zanzibar is famous for its cloves.|Zanzibar ni maarufu kwa karafuu zake.|/english-to-swahili/cloves/|29cb8d433e
+Add four cloves to the rice.|Ongeza karafuu nne kwenye wali.|/english-to-swahili/cloves/|74c58ae393
+Cloves are dried flower buds.|Karafuu ni matumba ya maua yaliyokaushwa.|/english-to-swahili/cloves/|92746126bb
+Take the cloves out before you serve the food.|Toa karafuu kabla ya kupakua chakula.|/english-to-swahili/cloves/|1cdf3d9049
+The whole street smells of cloves.|Mtaa mzima unanukia karafuu.|/english-to-swahili/cloves/|7a0595ef6d
+We saw a leopard in the Serengeti.|Tulimwona chui Serengeti.|/english-to-swahili/leopard/|ea4e794345
+The leopard hunts at night.|Chui huwinda usiku.|/english-to-swahili/leopard/|759afecf1f
+A leopard can carry its food up a tree.|Chui anaweza kubeba windo lake hadi juu ya mti.|/english-to-swahili/leopard/|d11e234ee6
+The cheetah is the fastest animal on land.|Duma ndiye mnyama mwenye kasi zaidi nchi kavu.|/english-to-swahili/leopard/|c7138b2cc6
+A leopard can’t change its spots.|Chui hawezi kubadilisha madoadoa yake.|/english-to-swahili/leopard/|16c46522c2
+The eagle flies high above the valley.|Tai huruka juu sana ya bonde.|/english-to-swahili/eagle/|7f84dc31d4
+An eagle can see a small animal from far away.|Tai anaweza kumwona mnyama mdogo kutoka mbali.|/english-to-swahili/eagle/|4b2f967f96
+The eagle built its nest in a tall tree.|Tai alijenga kiota chake juu ya mti mrefu.|/english-to-swahili/eagle/|0f1a9d42be
+Vultures eat dead animals.|Tumbusi hula mizoga.|/english-to-swahili/eagle/|57e424db7f
+Nothing escapes her eagle eye.|Hakuna kinachokwepa macho yake makali.|/english-to-swahili/eagle/|af2328bc3b
+The shop is small. However, it has everything.|Duka ni dogo. Hata hivyo, lina kila kitu.|/english-to-swahili/however/|e609903900
+Although it was raining, we went to school.|Ingawa mvua ilikuwa inanyesha, tulikwenda shule.|/english-to-swahili/however/|7ce24bfdbf
+The bus broke down. Therefore, we arrived late.|Basi liliharibika. Kwa hiyo, tulichelewa kufika.|/english-to-swahili/however/|88d6a35ea2
+You won’t pass unless you practise.|Hutafaulu usipofanya mazoezi.|/english-to-swahili/however/|4bffcefc28
+Don’t buy a new one. Repair the old one instead.|Usinunue mpya. Badala yake, tengeneza ya zamani.|/english-to-swahili/however/|7ad05c708f

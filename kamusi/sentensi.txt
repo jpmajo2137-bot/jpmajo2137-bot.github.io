@@ -213,7 +213,7 @@ This is my new bike.|Hii ni baiskeli yangu mpya.
 There are a lot of stars tonight.|Kuna nyota nyingi usiku wa leo.
 School starts again on Monday.|Shule inafunguliwa tena Jumatatu.
 Is it true that you have a pet snake?|Je, ni kweli kwamba una nyoka wa kufuga?
-Can I have some water, please?|Naweza kupata maji kidogo, tafadhali?
+Can I have some water, please?|Naweza kupata maji kidogo, tafadhali?||445ccc4e5c
 Yes, I would love some more cake.|Ndiyo, ningependa keki zaidi kidogo.
 The keys were at the bottom of my bag.|Funguo zilikuwa chini kabisa ya mkoba wangu.||868a521811
 We sat at a round table for dinner.|Tuliketi kwenye meza ya mviringo kwa chakula cha jioni.

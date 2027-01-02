@@ -1036,6 +1036,7 @@
     ["Maneno 1,764 ya Kiingereza","Katika mada 16, yenye mifano na PDF ya bure.","Tazama orodha","/words/kiingereza/"],
     ["Hii inaitwaje kwa Kiingereza?","Pole, karibu, shemeji, iliki, saa moja asubuhi: tafuta neno la Kiswahili, usikie Kiingereza chake.","Tafuta neno","/kiingereza/"],
     ["Swahili words in English","Korosho, fenesi, kofia, kunguru, laki moja: andika neno la Kiswahili, usikie jina lake la Kiingereza. Maelezo ni kwa Kiingereza rahisi.","Tafuta neno","/swahili-in-english/"],
+    ["English words in Swahili","Gratitude, integrity, patience, however, cloves: andika neno la Kiingereza, upate la Kiswahili, sentensi na sauti.","Tafuta neno","/english-to-swahili/"],
     ["Tenses 12 za Kiingereza","Andika kitenzi uone sentensi katika tenses zote 12. Kuna jedwali la ‑na‑, ‑me‑, ‑li‑ na ‑ta‑, mazoezi na PDF.","Badilisha kitenzi","/kiingereza/tenses/"],
     ["Parts of speech 8","Noun, verb, adjective na nyingine tano: kazi zake, mifano kwa Kiswahili, mazoezi na PDF.","Jifunze aina zote","/kiingereza/parts-of-speech/"],
     ["Active and passive voice","Andika sentensi ya Kiingereza uipate katika passive, hatua kwa hatua. Kuna mazoezi na PDF.","Badilisha sentensi","/kiingereza/active-and-passive-voice/"],

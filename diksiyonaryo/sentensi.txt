@@ -213,7 +213,7 @@ This is my new bike.|Ito ang bago kong bisikleta.
 There are a lot of stars tonight.|Ang daming bituin ngayong gabi.
 School starts again on Monday.|Magsisimula ulit ang klase sa Lunes.
 Is it true that you have a pet snake?|Totoo bang may alaga kang ahas?
-Can I have some water, please?|Puwede po bang makahingi ng tubig?
+Can I have some water, please?|Puwede po bang makahingi ng tubig?||445ccc4e5c
 Yes, I would love some more cake.|Oo, gusto ko pa ng keyk.
 The keys were at the bottom of my bag.|Nasa pinakailalim ng bag ko ang mga susi.||868a521811
 We sat at a round table for dinner.|Umupo kami sa bilog na mesa para maghapunan.
