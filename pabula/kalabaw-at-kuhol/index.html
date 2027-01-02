@@ -231,6 +231,8 @@ footer a{display:inline-block;padding:6px 0}
 .tx{position:relative}
 .tx-bar{position:sticky;top:0;z-index:6;display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px;padding:9px 0;background:var(--bg)}
 .tx-bar .chip{margin:0}
+.tx-set{position:static;margin:0;padding-bottom:0}
+@media(max-width:350px){.tx-set+.tx-bar .chip{padding-left:9px;padding-right:9px;font-size:13.5px}}
 .tx-bar .chip[aria-pressed=true],.tx-bar .chip.on{border-color:var(--leaf);background:var(--leaf);color:var(--leaf-ink)}
 .tx-no{margin:0;color:var(--rose);font-weight:700}
 .tx-no:empty{display:none}
@@ -257,6 +259,15 @@ footer a{display:inline-block;padding:6px 0}
 .tx-m{padding:16px 18px;border-radius:20px;background:var(--sun-soft);color:var(--sun-ink)}
 .tx-m p{margin:0;font-size:21px;font-weight:800;line-height:1.4}
 .tx-m p+p{margin-top:5px;font-size:17px;font-weight:500}
+.tx-m .spk{vertical-align:middle;margin-left:6px;background:var(--card)}
+.tx-w .spk,.tx-wl .spk{margin-right:10px;vertical-align:middle}
+.tx-say{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.tx-say li{margin:0;padding:15px 16px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.tx-say p{display:flex;gap:10px;align-items:center;margin:0;font-size:19px;line-height:1.45}
+.tx-say p+p{margin-top:8px}
+.tx-say p .spk{flex:none}
+.tx-say p:last-child{flex-wrap:wrap;gap:8px;font-size:16px}
+.tx-say a{display:inline-flex;align-items:center;min-height:42px}
 .tx-en{color:var(--muted)}
 .tx-w{width:100%}
 .tx-w small{display:block;color:var(--muted);font-size:15px}
@@ -373,6 +384,7 @@ footer a{display:inline-block;padding:6px 0}
 <section id="from" class="qa"><h2>Saan galing ang kuwento?</h2><p>Kuwento ito ng mga Tinguian (Itneg) sa hilagang Luzon. Nasa aklat ito ni Mabel Cook Cole na “Philippine Folk Tales” (1916) sa pamagat na “The Carabao and the Shell”. Mas malungkot ang wakas sa lumang bersiyon; ang bersiyong ito ay para sa mga bata.</p><p class="tx-en" lang="en">This is a story of the Tinguian (Itneg) people of northern Luzon. It is in Mabel Cook Cole’s book “Philippine Folk Tales” (1916) as “The Carabao and the Shell”. The old version has a sadder ending; this version is for children.</p>
 <h3>Bakit “shell” ang nasa pamagat sa English?</h3><p>“The Carabao and the Shell” ang pamagat sa lumang aklat noong 1916. Kuhol (snail) ang hayop sa bersiyong ito, dahil may bilog itong kabibe at mabagal itong gumapang.</p></section>
 <section id="rest"><h2>Iba pang pabula</h2><ul class="tx-g few"><li><a href="/pabula/pagong-at-matsing/"><img src="/pabula/img/pagong-at-matsing.jpg" alt="Larawan ng pabulang “Ang Pagong at ang Matsing”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Pagong at ang Matsing</b></a></li>
+<li><a href="/pabula/unggoy-at-buwaya/"><img src="/pabula/img/unggoy-at-buwaya.jpg" alt="Larawan ng pabulang “Ang Unggoy at ang Buwaya”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Unggoy at ang Buwaya</b></a></li>
 <li><a href="/pabula/langgam-at-tipaklong/"><img src="/pabula/img/langgam-at-tipaklong.jpg" alt="Larawan ng pabulang “Ang Langgam at ang Tipaklong”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Langgam at ang Tipaklong</b></a></li>
 <li><a href="/pabula/leon-at-daga/"><img src="/pabula/img/leon-at-daga.jpg" alt="Larawan ng pabulang “Ang Leon at ang Daga”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Leon at ang Daga</b></a></li>
 <li><a href="/pabula/pagong-at-kuneho/"><img src="/pabula/img/pagong-at-kuneho.jpg" alt="Larawan ng pabulang “Ang Pagong at ang Kuneho”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Pagong at ang Kuneho</b></a></li>
@@ -381,7 +393,6 @@ footer a{display:inline-block;padding:6px 0}
 <li><a href="/pabula/aso-at-uwak/"><img src="/pabula/img/aso-at-uwak.jpg" alt="Larawan ng pabulang “Ang Aso at ang Uwak”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Aso at ang Uwak</b></a></li>
 <li><a href="/pabula/langgam-at-kalapati/"><img src="/pabula/img/langgam-at-kalapati.jpg" alt="Larawan ng pabulang “Ang Langgam at ang Kalapati”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Langgam at ang Kalapati</b></a></li>
 <li><a href="/pabula/hangin-at-araw/"><img src="/pabula/img/hangin-at-araw.jpg" alt="Larawan ng pabulang “Ang Hangin at ang Araw”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Hangin at ang Araw</b></a></li>
-<li><a href="/pabula/unggoy-at-buwaya/"><img src="/pabula/img/unggoy-at-buwaya.jpg" alt="Larawan ng pabulang “Ang Unggoy at ang Buwaya”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Unggoy at ang Buwaya</b></a></li>
 <li><a href="/pabula/batang-sumigaw-ng-lobo/"><img src="/pabula/img/batang-sumigaw-ng-lobo.jpg" alt="Larawan ng pabulang “Ang Batang Sumigaw ng Lobo”" width="480" height="360" loading="lazy" decoding="async"><b>Ang Batang Sumigaw ng Lobo</b></a></li></ul>
 <p style="margin-top:14px"><a href="/pabula/">Tingnan ang lahat ng pabula</a></p></section>
 <p class="actions" style="margin-top:22px"><a class="btn" href="/pabula/kalabaw-at-kuhol/kalabaw-at-kuhol.pdf" download data-ev="pdf">I-download ang pabula (PDF)</a> <button class="btn alt" type="button" id="share" hidden>Ibahagi ang page na ito</button></p>
@@ -462,7 +473,7 @@ footer a{display:inline-block;padding:6px 0}
   W.give = give; W.$ = $; W.ev = ev; W.up = up; W.make = make; W.play = play; W.stop = stop; W.speak = speak; W.copy = copy
 })({"page":"pabula-kalabaw-at-kuhol","url":"https://wordgardenapp.com/pabula/kalabaw-at-kuhol/?c=share","copied":"Nakopya ang link","copiedText":"Nakopya","stop":""})</script>
 <script>(function fableReader(t) {
-  var W = window.WG, $ = W.$, make = W.make, box = $('tx'), synth = window.speechSynthesis
+  var W = window.WG, $ = W.$, make = W.make, box = $('tx') || make('div'), synth = window.speechSynthesis
   var begun = false, run = 0, reading = null, keep = null, open = null, given = 0, good = 0, picked = []
   function start() { if (!begun) { begun = true; W.ev('start') } }
   function each(list, f) { for (var i = 0; i < list.length; i++) f(list[i], i) }
@@ -474,8 +485,8 @@ footer a{display:inline-block;padding:6px 0}
   function own() { var b = $('tx-say-own'); if (b && synth && voice(t.l).v) b.hidden = false }
   if (synth) { own(); if (synth.addEventListener) synth.addEventListener('voiceschanged', own) }
   function note(m) { $('tx-no').textContent = m }
-  function quiet() {
-    run++; try { synth.cancel() } catch (x) {}
+  function quiet(on) {
+    run++; if (t.rec) { if (!on) W.stop() } else try { synth.cancel() } catch (x) {}
     each(box.querySelectorAll('.tx-s.now'), function (e) { e.classList.remove('now') })
     if (reading) { reading.textContent = t.say[reading.getAttribute('data-fs')]; reading.classList.remove('on'); reading = null }
   }
@@ -492,14 +503,23 @@ footer a{display:inline-block;padding:6px 0}
       synth.speak(u); setTimeout(function () { if (!heard && !over && me === run) mute() }, 4000)
     } catch (e) { mute() }
   }
+  function hear(file, el, then) {
+    var me = ++run, at = new Date().getTime(); note(''); if (el) el.classList.add('now')
+    W.play(file, null, function () { if (el) el.classList.remove('now'); if (me !== run) return; if (new Date().getTime() - at < 120) { quiet(); note(t.rec); return } if (then) then() })
+  }
+  function ahead(s) { if (s && window.fetch) try { window.fetch('/wordgarden-sounds/a/' + s.getAttribute('data-fa') + '.mp3')['catch'](function () {}) } catch (x) {} }
+  function say(n) {
+    var was = open === n; if (n.classList.contains('now')) { quiet(); shut(); return }
+    quiet(); if (n.getAttribute('data-fn') === '0') shut(); else if (!was) sentence(n); hear(n.getAttribute('data-fa'), n)
+  }
   function aloud(b) {
     var l = b.getAttribute('data-fs'), again = reading === b, list, i = 0; quiet(); shut(); if (again) return
     if (box.classList.contains(l === 'en' ? 'v-own' : 'v-en')) view('both')
-    note(''); reading = b; b.textContent = t.stop; b.classList.add('on'); list = box.querySelectorAll((l === 'en' ? '.tx-e' : '.tx-o') + ' .tx-s')
+    note(''); reading = b; b.textContent = t.stop; b.classList.add('on'); list = [].slice.call(box.querySelectorAll((l === 'en' ? '.tx-e' : '.tx-o') + ' .tx-s')); if (t.rec) list.unshift($(l === 'en' ? 'tx-t-en' : 'tx-t-own'))
     ;(function next() {
       var s = list[i++], r; if (reading !== b) return; if (!s) { quiet(); return }
       r = s.getBoundingClientRect(); if (r.top < 90 || r.bottom > window.innerHeight - 80) s.scrollIntoView({ block: 'center', behavior: 'smooth' })
-      tell(l === 'en' ? 'en' : t.l, s.textContent, s, function () { setTimeout(next, 300) })
+      if (t.rec) { ahead(list[i]); hear(s.getAttribute('data-fa'), s, function () { setTimeout(next, i < 2 ? 700 : 350) }) } else tell(l === 'en' ? 'en' : t.l, s.textContent, s, function () { setTimeout(next, 300) })
     })()
   }
   function view(v) { box.classList.remove('v-both', 'v-own', 'v-en'); box.classList.add('v-' + v); each(box.querySelectorAll('[data-fv]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-fv') === v ? 'true' : 'false') }); shut() }
@@ -507,11 +527,11 @@ footer a{display:inline-block;padding:6px 0}
   function show(el, head, l1, line, l2) {
     var b = make('div', 'tx-b'), p = make('p'), x = make('button', 'tx-x', '\u00d7'), o = $('tx-story'), a = o.getBoundingClientRect(), list = el.getClientRects(), r = list[list.length - 1], w, y
     b.id = 'tx-b'; b.setAttribute('role', 'status'); if (head) { p.appendChild(make('b', '', head, l1)); p.appendChild(document.createTextNode(' = ')) } p.appendChild(make('span', '', line, l2)); b.appendChild(p)
-    if (head) { y = make('button', 'spk'); y.type = 'button'; y.setAttribute('aria-label', t.hear); y.innerHTML = '<svg class="i" aria-hidden="true"><use href="#spk"/></svg>'; y.setAttribute('data-fw', head); b.appendChild(y) }
+    if (head) { y = make('button', 'spk'); y.type = 'button'; y.setAttribute('aria-label', t.hear); y.innerHTML = '<svg class="i" aria-hidden="true"><use href="#spk"/></svg>'; y.setAttribute('data-fw', head); if (t.rec) y.setAttribute('data-fa', el.getAttribute('data-fa')); b.appendChild(y) }
     x.type = 'button'; x.setAttribute('aria-label', t.close); b.appendChild(x); o.appendChild(b); w = b.offsetWidth
     b.style.top = r.bottom - a.top + 8 + 'px'; b.style.left = Math.max(0, Math.min(r.left - a.left - 10, a.width - w)) + 'px'; el.classList.add('on'); open = el
   }
-  function word(a) { var same = open === a; shut(); if (!same) show(a, a.textContent, 'en', a.getAttribute('data-fk'), t.html) }
+  function word(a) { var same = open === a; shut(); if (!same) { show(a, a.textContent, 'en', a.getAttribute('data-fk'), t.html); if (t.rec) { quiet(); hear(a.getAttribute('data-fa'), null) } } }
   function sentence(s) {
     var same = open === s, e = s.parentNode.className.indexOf('tx-e') >= 0, two = box.querySelector((e ? '.tx-o' : '.tx-e') + ' .tx-s[data-fn="' + s.getAttribute('data-fn') + '"]'); shut(); if (same) return
     if (box.classList.contains('v-both')) { s.classList.add('on'); two.classList.add('on'); open = s } else show(s, '', '', two.textContent, e ? t.html : 'en')
@@ -555,11 +575,12 @@ footer a{display:inline-block;padding:6px 0}
   document.addEventListener('click', function (e) {
     var a = W.up(e.target, 'data-fk'), v = W.up(e.target, 'data-fv'), s = W.up(e.target, 'data-fs'), n = W.up(e.target, 'data-fn'), w = W.up(e.target, 'data-fw'), c = W.up(e.target, 'data-fc'), i = W.up(e.target, 'data-fi'), o = W.up(e.target, 'data-fo'), l, m
     if (a) { e.preventDefault(); start(); word(a); return }
-    if (w) { start(); quiet(); note(''); tell('en', w.getAttribute('data-fw'), null); return }
+    if (t.rec && W.up(e.target, 'data-a')) { start(); quiet(true); return }
+    if (w) { start(); quiet(); note(''); if (t.rec) hear(w.getAttribute('data-fa'), null); else tell('en', w.getAttribute('data-fw'), null); return }
     if (e.target.className === 'tx-x') { m = open; shut(); if (m && m.focus) m.focus(); return }
     if (v) { start(); view(v.getAttribute('data-fv')); return }
     if (s) { start(); aloud(s); return }
-    if (n) { start(); sentence(n); return }
+    if (n) { start(); if (t.rec) say(n); else sentence(n); return }
     if (c) { start(); l = c.getAttribute('data-fc'); W.copy(whole(l), function (ok) { $('tx-said').textContent = ok ? t.copied : t.url }); W.ev('share'); return }
     if (i) { start(); answer(i); return }
     if (o) { start(); order(o); return }
