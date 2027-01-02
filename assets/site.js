@@ -1003,6 +1003,7 @@
     ["Majina ya watoto na maana zake","Chagua maana unayoitaka: baraka, furaha, nuru au upendo. Pia kuna majina ya mapacha, ya siku ya kuzaliwa na ya kila herufi.","Chagua jina la mtoto","/name/majina-ya-watoto/"],
     ["Friendship quiz","Jibu maswali 10 kukuhusu, tuma kiungo (link) kwa marafiki, na uone nani anakujua vizuri zaidi.","Tengeneza quiz","/games/unanijua-vizuri/"],
     ["FLAMES: mchezo wa majina","Andika majina mawili uone kila hatua hadi jibu. Pia kuna mchezo wa majina wa Wakorea unaotoa asilimia.","Cheza FLAMES","/name/flames-kiswahili/"],
+    ["Kadi ya mwaliko wa harusi na sherehe nyingine","Mifano 24 ya kadi: harusi, send-off, birthday, mahafali na nyingine. Andika majina, tarehe na mahali, kisha uitume kadi yako kwa simu au uichape.","Tengeneza kadi ya mwaliko","/invitation/kadi-ya-mwaliko/"],
     ["Tengeneza kadi bure","Siku ya kuzaliwa, hongera, asante au mapenzi. Chagua picha na maneno, weka jina na picha yako, kisha utume kadi.","Tengeneza kadi","/cards/tengeneza-kadi/"],
     ["Jaribio la Kikorea la dakika 2","Jua unajua maneno mangapi ya Kikorea.","Anza jaribio","/test/kikorea/"],
     ["Soma hadithi ya Kiingereza","Sura 3 fupi zenye tafsiri ya Kiswahili. Gusa neno uone maana yake, sikiliza sentensi, kisha jibu maswali.","Soma hadithi","/english-stories/kiswahili/"],
